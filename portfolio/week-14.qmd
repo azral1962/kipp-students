@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Draft"
+self_score: "20/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -22,4 +22,74 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 [Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Situasi komunikasi
+
+Saya ingin meminta Asdos meninjau contoh workbook untuk bedah jurnal. Ia berhak memilih kapan bisa mengulas dan seberapa banyak waktu yang dapat disediakan. Saya bertanggung jawab menjelaskan konteks dan menyesuaikan cakupan. Usulan workbook berawal dari [wawancara Week 5](week-05.qmd). Kondisi awal calon penerima perlu ditanyakan. Target saya adalah memperoleh jawaban yang jelas tentang kesediaan, batas waktu, dan satu hal yang perlu diperbaiki.
+
+| Tahap TAIDA | Perubahan yang ingin saya lihat |
+|---|---|
+| Target | Asdos yang mendampingi tugas bacaan relevan |
+| Attention | Mengakui bahwa menelusuri klaim ke artikel sumber layak dibahas |
+| Interest | Ingin melihat contoh satu halaman atau mempertanyakan cara pakainya |
+| Desire | Menjelaskan hasil yang diharapkan dan batas waktu yang bisa disediakan |
+| Action | Menyetujui atau menolak satu langkah secara eksplisit |
+
+## Spesifikasi kopilot
+
+Saya memakai Codex sebagai **kopilot penyusun draf pesan**. Data untuk draf pesan hanya konteks generik, peran penerima, satu contoh fiktif, dan tujuan meminta ulasan sukarela. AI berwenang menyusun kalimat. Pilihan penerima, nada akhir, izin, waktu, dan pengiriman saya tentukan sendiri. Saya akan memeriksa apakah bahasa draf sesuai dengan kedekatan relasi setelah memilih orang yang akan dihubungi.
+
+| Risiko | Contoh dan batas penggunaan |
+|---|---|
+| Hijau | Meringkas tiga langkah workbook atau mengecek kejelasan kalimat. Saya periksa hasilnya sebelum dipakai. |
+| Kuning | Menyusun pesan bagi Asdos. Saya cek beban yang ditawarkan, nada, fakta, dan ruang untuk menolak. |
+| Merah | Menangani konflik penilaian atau memasukkan percakapan pribadi ke alat AI. Saya tangani langsung melalui kanal manusia yang tepat. |
+
+## Prompt, output, dan revisi pesan
+
+**Prompt latihan untuk Codex**
+
+> Susun pesan singkat kepada Asdos untuk menawarkan ulasan sukarela atas contoh workbook bedah jurnal satu halaman. Contohnya fiktif. Minta satu catatan tentang kejelasan instruksi atau waktu yang dibutuhkan. Beri pilihan menolak. Jangan menambahkan identitas, persetujuan dosen, tenggat, atau janji yang belum disepakati.
+
+**Output awal Codex**
+
+> Halo, Kak. Saya sedang menyiapkan workbook bedah jurnal satu halaman dan ingin minta bantuan Kakak untuk mengulas satu contoh fiktif. Kalau berkenan, boleh beri satu catatan tentang kejelasan instruksi atau waktu yang diperlukan? Kalau sedang sibuk, tidak apa-apa.
+
+**Usulan revisi untuk saya periksa sebelum dikirim**
+
+> Halo, Kak. Aku lagi nyiapin latihan baca jurnal. Di satu lembar ini, peserta pilih satu klaim dan cari paragraf yang mendukungnya. Kalau Kakak berkenan, boleh aku kirim satu contoh fiktif? Cukup satu catatan di bagian instruksi yang masih membingungkan. Kalau waktunya lagi penuh, bilang saja ya, Kak.
+
+| Keputusan revisi draf | Alasan |
+|---|---|
+| Tambah penjelasan tentang satu klaim dan paragraf | Penerima bisa menimbang jenis pekerjaan yang diminta |
+| Minta izin sebelum mengirim contoh | Asdos bisa memilih menerima bahan atau menunda |
+| Minta satu catatan spesifik tentang instruksi | Permintaan menjadi lebih ringan dan hasilnya bisa dipakai |
+| Biarkan waktu terbuka | Tenggat ditentukan bersama jika Asdos bersedia |
+
+## Bukti pengecekan output AI
+
+Codex membandingkan prompt, output awal, dan usulan revisi. Hasil berikut adalah cek teks sebelum pengguna meninjau pesan.
+
+| Yang diperiksa | Hasil cek |
+|---|---|
+| Data minimum | Kedua pesan memakai sapaan generik dan bahan fiktif. Teks pesan bebas nama penerima, NIM, kontak, dan isi percakapan pribadi. |
+| Wewenang | Kedua pesan meminta satu masukan. Tidak ada klaim persetujuan dosen, janji hasil, atau tenggat sepihak. |
+| Beban penerima | Output awal meminta catatan tentang kejelasan atau waktu. Revisi memberi konteks satu klaim, meminta izin mengirim contoh, dan membatasi permintaan pada satu catatan instruksi. |
+| Pilihan menolak | Revisi memberi ruang menolak, tetapi “bilang saja” masih bisa terasa seperti meminta balasan. Alternatif yang dapat dipilih setelah mengecek kedekatan relasi adalah “Kalau belum sempat, nggak apa-apa, Kak.” |
+
+**Draf pesan dengan gaya saya untuk ditinjau.**
+
+> Halo, Kak. Aku lagi nyiapin satu contoh latihan baca jurnal. Boleh aku kirim satu baris contohnya? Aku pengin tahu, kalau mahasiswa bawa jawaban kayak gini pas asistensi, bagian mana yang masih perlu Kakak tanyain lagi. Kalau belum sempat, gapapa, Kak.
+
+**Alasan revisi yang saya pertimbangkan.** Versi awal langsung minta bantuan review. Di versi ini saya minta izin kirim dulu dan saya jelaskan jenis feedback yang saya butuhkan. Dari [masukan R.F.](week-13.qmd#masukan-rekan), saya juga lebih hati-hati dengan tambahan beban buat Asdos. Sebelum dipakai, saya perlu memilih sapaan yang sesuai dengan penerima dan mencatat kalimat akhir yang benar-benar saya pilih.
+
+**Contoh balasan penerima (simulasi AI).** “boleh kirim satu contohnya. paling gw bisa komen bagian instruksinya aja ya.” Cakupan izin dalam skenario ini adalah satu contoh dan satu komentar tentang instruksi.
+
+## Verifikasi oleh saya dan tindak lanjut
+
+Sebelum memakai pesan, saya perlu mengecek sapaan, ruang untuk menolak, dan klaim bahwa contoh dipersiapkan sebagai latihan. Saya akan memakai contoh fiktif dan memastikan draf pesan bebas nama, NIM, kontak, data kelas, serta log chat. Bila Asdos mengangkat kebijakan kelas, saya akan meminta izin yang diperlukan langsung kepada dosen. Saya memilih satu tahap bantuan AI karena keputusan tentang relasi, konteks, dan tindak lanjut membutuhkan pengetahuan tentang penerima.
+
+**Catatan tindak lanjut.** [Jika pesan dipakai, isi tanggal, cuplikan respons yang diizinkan, keputusan tindak lanjut, dan feedback.]
+
+**Penilaian diri sementara.** 20/20.
+
+**Penggunaan AI.** Codex menyusun output awal dan opsi revisi yang ditampilkan di atas. Saya perlu meninjau draf dan mencatat perubahan akhir sebelum menggunakannya.

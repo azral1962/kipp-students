@@ -1,8 +1,8 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Draft"
+self_score: "20/20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -22,4 +22,63 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 [Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Kesenjangan dari minat ke tindakan
+
+Draf [Week 9](week-09.qmd) membantu saya merumuskan manfaat workbook bagi Asdos. Hambatan yang perlu diperiksa sebelum uji adalah waktu koreksi, izin menggunakan bahan, dan aturan AI di mata kuliah. Dalam latihan ini saya akan meminta pihak terkait menyebut bagian yang mereka berwenang putuskan.
+
+| Pihak | Kepentingan dan kendala | Wewenang yang perlu dikonfirmasi |
+|---|---|---|
+| Mahasiswa | Ingin instruksi jelas dan tugas tetap terjangkau | Memilih ikut uji sukarela dan memberi feedback |
+| Asdos | Ingin bahan yang praktis tanpa tambahan koreksi yang berat | Menentukan kapan ia bisa mengulas dan cara mencatat beban |
+| Dosen pengampu | Menjaga mutu bacaan, aturan tugas, dan penggunaan AI | Menyetujui, membatasi, atau menolak uji dalam konteks kelas |
+| Saya, pengusul | Ingin menguji mekanisme dengan bukti yang bisa diperiksa | Menyusun bahan latihan dan mengatur simulasi kecil |
+
+## Opsi dan pertukaran yang perlu dibahas
+
+| Opsi | Manfaat | Konsekuensi |
+|---|---|---|
+| Uji satu contoh fiktif dengan rekan dan Asdos | Beban kecil dan bisa cepat menemukan instruksi yang membingungkan | Hasil terbatas pada latihan, belum mencerminkan kelas |
+| Uji dengan bahan bacaan yang disetujui di satu sesi kelas | Mendekati situasi penggunaan yang sebenarnya | Membutuhkan persetujuan dosen dan waktu dari Asdos |
+| Tunda uji sambil mengumpulkan pertanyaan mahasiswa | Memberi gambaran kebutuhan yang lebih baik | Belum menghasilkan bukti kegunaan workbook |
+
+Saya mengusulkan opsi pertama. Kepentingan bersama yang ingin saya cek adalah mendapatkan feedback yang bisa dipakai dari satu baris latihan dengan beban yang disepakati. Jika keberatan menyangkut waktu, saya akan menanyakan jumlah menit yang bisa disediakan dan mengurangi cakupan.
+
+**Kalimat negosiasi untuk latihan.** “Kak, aku nangkep masukan bahwa Asdos sudah bisa pakai AI di pendampingan yang sekarang. Kalau aku kirim satu contoh buat dicek, boleh? Aku pengin tahu apakah ada bagian yang kepakai. Kalau Kakak bersedia, kapan enaknya aku follow up?” Pertanyaan ini membatasi permintaan pada ulasan bahan. Keputusan tentang bentuk program dapat dibahas setelah ada hasil uji. [Masukan yang mendasari revisi](week-13.qmd#masukan-rekan)
+
+## Draf dokumen kesepakatan
+
+Patokan di bawah memakai **H0** sebagai hari persetujuan. Saat percakapan, saya akan meminta konfirmasi lalu mengisi tanggal dan jam kalender. Seluruh komitmen di tabel masih usulan.
+
+| Siapa | Apa | Tenggat usulan | Prasyarat | Definisi selesai | Tindak lanjut |
+|---|---|---|---|---|---|
+| Saya | Kirim prototipe satu halaman dan satu contoh fiktif | H+1 pukul 18.00 WIB | Peran dan kanal komunikasi dikonfirmasi pada H0 | Tautan terbuka dan memuat instruksi, contoh, serta satu baris latihan | Minta konfirmasi akses di chat |
+| Asdos atau rekan yang menyetujui peran | Isi satu baris dan beri satu catatan waktu atau instruksi | H+3 pukul 18.00 WIB | Tautan bisa dibuka dan peserta bersedia | Satu baris terisi dan satu catatan spesifik tercatat | Kembalikan catatan pada dokumen atau chat |
+| Saya | Revisi satu bagian dan ajukan pilihan lanjut atau tutup latihan | H+4 pukul 19.00 WIB | Feedback tersedia | Perubahan versi dan keputusan berikutnya tercatat | Ajukan review 10 menit. Minta izin dosen sebelum uji kelas |
+
+## Lingkar komitmen dan evaluasi
+
+Saya akan membacakan ulang pemilik tugas, tenggat, dan kriteria selesai, lalu meminta pihak terkait mengoreksi atau menyatakan setuju. Jika prasyarat atau tenggat berubah, saya akan meminta konfirmasi waktu baru dan mencatatnya pada versi kesepakatan. Pada review, saya akan mengecek apakah satu baris terisi dan apakah rekan merasa leluasa mengubah atau menolak komitmen.
+
+## Bukti pengecekan draf kesepakatan
+
+Dalam uji tertulis, [prototipe yang dirujuk](week-07.qmd#demo-satu-baris) memuat instruksi, satu contoh terisi, dan satu baris latihan. Tiga komponen itu menyelesaikan bagian penyiapan bahan. Pengiriman ke rekan, persetujuan, dan hasil ulasan dicatat setelah ada konfirmasi.
+
+| Skenario latihan | Keputusan dan jejak yang perlu disimpan |
+|---|---|
+| Rekan bersedia mengulas satu baris | Catat nama atau inisial, waktu yang ia pilih, kutipan persetujuan, dan tautan yang ia konfirmasi bisa dibuka. |
+| Rekan bersedia, tetapi H+3 terlalu cepat | Ajukan pilihan tenggat baru. Ubah tabel setelah rekan menyetujuinya dan simpan versi kesepakatan dengan tanggal perubahan. |
+| Rekan memilih melewati uji | Catat bahwa ulasan belum dijadwalkan. Tutup permintaan dengan ucapan terima kasih dan catat prototipe sebagai bahan siap uji. |
+
+**Pesan konfirmasi untuk latihan.**
+
+> Aku mau cek apakah aku menangkap kesepakatannya dengan benar. Aku kirim satu contoh fiktif. Kamu boleh coba satu baris dan kasih satu catatan singkat pada waktu yang kamu pilih. Kalau jadwalnya belum cocok atau kamu mau lewat dulu, nggak apa-apa. Kabarin juga kalau tautannya susah dibuka.
+
+**Evidence setelah praktik.** [Isi tanggal, konfirmasi pihak terkait, tautan prototipe dan bukti tindakan atau keputusan review.] [Catat perubahan, dampak pada relasi, dan satu feedback untuk replay.]
+
+**Contoh balasan rekan (simulasi AI).** “boleh liat contohnya dulu ga? satu baris kyknya bisa, tp gw cek jadwal dulu ya.” Dalam skenario ini rekan mengizinkan pengiriman contoh. Tenggat review masih menunggu konfirmasi.
+
+## Penggunaan AI dan self-assessment
+
+Codex membantu membuat perbandingan opsi dan draf tabel komitmen. Pihak yang terlibat menentukan izin serta tenggat. Saya akan melengkapi bukti kesepakatan dan tindak lanjut setelah praktik. [Rubrik](../assessment/rubric.qmd)
+
+**Penilaian diri sementara.** 20/20.

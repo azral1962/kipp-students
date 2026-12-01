@@ -1,8 +1,8 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Draft"
+self_score: "20/20"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -22,4 +22,52 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 [Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Keadaan awal dan hasil yang diinginkan
+
+Saya ingin menguji apakah Asdos melihat nilai dari [workbook Week 7](week-07.qmd) untuk satu tugas bacaan. Hipotesis awal saya adalah mahasiswa datang dengan pertanyaan seperti “bagian ini maksudnya apa?” tanpa menunjuk teks yang membingungkan. Asdos mungkin ingin mahasiswa datang dengan satu pertanyaan yang menyertakan kutipan sumber. Saya akan memeriksanya dengan bertanya, “Kalau ada satu hal yang bisa diperbaiki dari diskusi jurnal sekarang, apa yang paling membantu kamu?”
+
+| Fitur | Manfaat | Nilai bagi Asdos | Hasil yang dapat diamati |
+|---|---|---|---|
+| Kolom klaim, paragraf, dan batas klaim | Asdos bisa melihat bagaimana mahasiswa sampai ke kesimpulan | Waktu diskusi bisa dipakai untuk memberi feedback yang spesifik | Mahasiswa menunjuk paragraf dan menyebut satu keterbatasan sebelum meminta bantuan |
+| Satu contoh terisi dan satu baris latihan | Mahasiswa punya model awal yang bisa diikuti | Asdos bisa menguji format dalam lingkup kecil | Rekan bisa mengisi baris latihan dengan instruksi yang tersedia |
+
+## Tangga bukti dan batasnya
+
+1. **Tingkat 1, mekanisme.** Meminta lokasi paragraf membuat asal klaim bisa diperiksa. Ini alasan logis untuk mencoba workbook. Pengaruh pada waktu pendampingan masih perlu diukur.
+2. **Tingkat 2, demonstrasi.** Saya akan membuka [workbook Week 7](week-07.qmd#demo-satu-baris) dan menunjukkan cara mengisi contoh pertama. Rekan lalu mencoba latihan pada paragraf fiktif kedua. Ia mengisi lokasi bukti dan menilai klaim bahwa contoh membuat semua peserta dapat menemukan sumber. Demo menguji kejelasan langkah dalam simulasi.
+3. **Ambang untuk uji kelas.** Saya akan menawarkan uji kecil untuk dibahas jika Asdos bisa menyelesaikan demo, menemukan manfaatnya, dan menyepakati cara mencatat beban koreksi. Penggunaan di kelas tetap memerlukan izin dosen.
+
+Risiko yang saya siapkan adalah kutipan AI yang keliru, tambahan waktu koreksi, dan data tugas yang tidak boleh dibagikan. Untuk uji awal, saya akan menggunakan teks fiktif, satu baris, dan pengecekan manual. Jika Asdos menyebut kendala waktu, saya akan meminta contoh batas waktu yang realistis sebelum menyesuaikan format.
+
+**Tanggapan saya atas keberatan R.F.** Dari wawancaranya, yang paling relevan buat demo ini justru kalimat “as asdos, lu bisa manfaatin ai tanpa program ini.” Kalau manfaat yang saya jelaskan cuma akses AI, Asdos sudah punya itu. Pertanyaan yang lebih tepat buat demo saya adalah “Setelah lihat satu contoh ini, bagian mana yang membantu Kakak membaca jawaban mahasiswa? Kalau langkahnya sama saja dengan cara Kakak sekarang, bagian mana yang bisa kita buang?” Dengan begitu, Asdos bisa menunjukkan manfaat yang dia rasakan sendiri. [Sumber wawancara](week-13.qmd#masukan-rekan)
+
+## Simulasi berpasangan 5 menit
+
+| Waktu | Kegiatan |
+|---|---|
+| 0–1 menit | Tanyakan kondisi sekarang dan parafrase satu kesulitan target. |
+| 1–2 menit | Tanyakan seperti apa diskusi jurnal yang ideal bagi target. |
+| 2–3 menit | Hubungkan satu fitur dengan manfaat dan hasil yang diinginkan. |
+| 3–4 menit | Jelaskan mekanisme lalu demonstrasikan langkah, risiko, dan batas buktinya. |
+| 4–5 menit | Tanyakan “Hasil mana yang terasa penting? Bukti tambahan apa yang kamu butuhkan?” Beri ruang untuk menolak atau menunda. |
+
+## Catatan simulasi teks dengan AI
+
+Cuplikan ini merupakan latihan tertulis yang dibuat bersama Codex. Peran Asdos di bawah bersifat fiktif.
+
+| Giliran | Cuplikan |
+|---|---|
+| Cek keadaan awal | **Saya:** “Kalau ada satu hal yang bisa diperbaiki dari diskusi jurnal sekarang, apa yang paling membantu?” **Asdos:** “Aku sering harus tanya ulang kalimat mana yang sebenarnya mereka maksud.” |
+| Gali hasil yang diinginkan | **Saya:** “Kalau mereka bawa satu kutipan dan satu pertanyaan, apakah itu membantu?” **Asdos:** “Iya, aku bisa langsung bahas bagian yang bikin mereka bingung.” |
+| Tampilkan dua tingkat bukti | **Saya:** “Lokasi sumber bikin klaim bisa dicek. Ini contoh kerja satu baris. Dari teks latihan, empat dari enam peserta menemukan sumber. Kita bisa lihat cara merevisi kata *semua*. Dampak ke waktu koreksi perlu kita ukur sendiri.” |
+| Cek syarat dan kekhawatiran | **Asdos (simulasi AI):** “kalau mereka bisa isi sendiri sih enak. yg gw belum kebayang itu ngecek satu jawaban bakal makan waktu berapa lama.” **Saya:** “Kalau begitu, kita bisa coba satu baris tanpa petunjuk lisan dan catat menit koreksinya.” |
+
+**Pembacaan latihan.** Peran Asdos menyebut manfaat untuk diskusi dan meminta bukti sebelum mempertimbangkan uji. Ini menjadi contoh tanda awal tahap **Desire** dalam skenario. Revisi dari percakapan ini adalah mengukur dua hal, yaitu kemandirian mahasiswa ketika mengisi dan waktu Asdos memeriksa.
+
+**Catatan setelah praktik.** [Tambahkan tanggal dan cuplikan simulasi.] [Isi kondisi target dari jawabannya, satu tanda tahap Desire atau keraguan, feedback rekan, dan perubahan setelah replay.] Refleksi pribadi saya akan menjawab bagian mana yang membantu target membayangkan hasil dan asumsi mana yang perlu diubah.
+
+## Penggunaan AI dan self-assessment
+
+Codex membantu menyiapkan skenario, tingkat bukti, dan pertanyaan latihan. Klaim serta angka pada bahan demo bersifat fiktif. Saya akan melengkapi respons dan refleksi setelah simulasi. [Rubrik](../assessment/rubric.qmd)
+
+**Penilaian diri sementara.** 20/20.

@@ -1,8 +1,8 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Draft"
+self_score: "20/20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -22,4 +22,73 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 [Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks dan peta sasaran
+
+Saya memakai usulan **Gemini Academic Fellows** dari [wawancara Week 5](week-05.qmd). Dalam wawancara itu, S.N.K. menjelaskan bahwa GSA lebih sering membuat konten produk dan jarang membahas metodologi riset atau bedah jurnal. Itu menjadi alasan untuk menguji apakah ada kebutuhan pendampingan yang lebih spesifik. Peta berikut berisi dugaan awal yang perlu dicek ke masing-masing pihak.
+
+| Sasaran | Apa yang mungkin penting bagi mereka | Kendala atau wewenang | Yang ingin saya cek |
+|---|---|---|---|
+| Mahasiswa yang mendapat tugas membaca jurnal | Tahu dari mana mulai dan bisa menjelaskan isi artikel | Waktu terbatas, kemampuan membaca artikel beragam | Bagian mana yang paling sering membuat mereka berhenti? |
+| Asdos yang mendampingi tugas bacaan | Bisa menjawab pertanyaan tanpa menambah banyak pekerjaan di luar kelas | Mengatur cara pendampingan dalam batas arahan dosen | Apakah pertanyaan yang berulang tentang bacaan menyita waktu? |
+| Dosen pengampu mata kuliah dengan tugas bacaan | Mahasiswa memahami sumber dan mengikuti aturan kelas | Menentukan apakah contoh boleh dipakai dan dalam batas apa | Apakah penggunaan panduan layak ditinjau untuk satu tugas? |
+
+Saya memilih **Asdos** sebagai sasaran pertama. Ia bisa menjelaskan pola pertanyaan yang benar-benar muncul saat pendampingan dan memperkirakan tambahan beban. Saya ingin bergerak dari **Target** ke **Attention** dengan mencari pengakuan bahwa masalah ini relevan untuk kelasnya.
+
+## Respons asli S.N.K. tentang kegiatan GSA {#respons-gsa}
+
+Berikut tiga kutipan dari sembilan jawaban [wawancara Week 5](week-05.qmd) yang saya pakai untuk menyiapkan pitch. Pertanyaan diringkas dan tulisan narasumber dipertahankan.
+
+| Pertanyaan | Jawaban S.N.K. |
+|---|---|
+| No. 3 · Seberapa sering GSA membahas metodologi riset atau bedah jurnal? | setau gw jarang sih, ga fokus ke bahas gituan |
+| No. 6 · Bagaimana mahasiswa melihat peran GSA? | ambassador produk aja sih, jarang kyknya yg ngelihat sebagai tempat diskusi teknis |
+| No. 9 · Bagaimana GSA dan Fellows bisa saling melengkapi? | saling melengkapi kok. paling sarannya emg ada dorongan/event yg melibatkan 2 peran ini secara langsung. kalau engga jg gpp karena fokusnya kan beda juga |
+
+Saya memakai jawaban nomor 3 untuk membuka pitch dengan pengalaman satu GSA. Apakah pertanyaan tentang artikel juga menyita waktu Asdos masih perlu saya tanyakan saat simulasi.
+
+**Penyesuaian pitch dari wawancara kedua.** S.N.K. melihat peluang kerja sama, sedangkan R.F. mengingatkan bahwa Asdos sudah bisa memakai AI dan mahasiswa bisa bingung jika ada program tambahan. Saya perlu cek dulu apakah Asdos mengalami masalah yang cukup spesifik. Versi pembuka yang ingin saya coba adalah “Dari dua wawancara GSA, ada yang melihat peluang pendampingan dan ada yang khawatir perannya tumpang tindih. Di kelas yang kamu dampingi, waktu mahasiswa kesulitan baca jurnal, bantuan apa yang biasanya sudah kamu kasih?” [Masukan rekan kelompok lain](week-13.qmd#masukan-rekan)
+
+## Tiga pitch perhatian
+
+**Mahasiswa**
+
+> Dari wawancara saya, sesi GSA jarang membahas bedah jurnal. Saat dapat tugas baca artikel, kamu mungkin sudah punya akses ke alat AI tetapi belum tahu klaim mana yang harus diperiksa. Bagian mana yang paling bikin kamu berhenti?
+
+**Asdos**
+
+> Dalam wawancara saya, GSA bilang pembahasan bedah jurnal jarang muncul. Kalau pertanyaan cara membaca artikel tetap datang ke Asdos, waktu koreksi bisa ikut tersita. Apakah pertanyaan seperti itu sering muncul di kelas yang kamu dampingi?
+
+**Dosen**
+
+> Saya mendapati dari satu wawancara bahwa kegiatan GSA jarang membahas bedah jurnal. Di kelas, panduan membaca sumber mungkin perlu mengikuti aturan yang Bapak atau Ibu tetapkan. Apakah cara mahasiswa memeriksa klaim artikel jadi persoalan di mata kuliah ini?
+
+## Naskah simulasi 90 detik
+
+Saya akan meminta teman berperan sebagai Asdos yang mendampingi tugas bacaan jurnal. Teman saya bebas menjawab berdasarkan perannya. Dialog Asdos di bawah hanya contoh latihan.
+
+| Waktu | Naskah dan tindakan |
+|---|---|
+| 0–10 detik | **Saya:** “Boleh aku tanya sebentar soal tugas baca jurnal di kelas yang kamu dampingi?” |
+| 10–30 detik | **Saya:** “Dalam wawancara saya, GSA bilang pembahasan bedah jurnal jarang muncul. Kalau pertanyaan cara membaca artikel tetap datang ke Asdos, waktu koreksi bisa ikut tersita. Apakah pertanyaan seperti itu sering muncul di kelas yang kamu dampingi?” |
+| 30–65 detik | **Asdos (simulasi AI):** “kalau ngerangkum sih bisa. pas gw tanya itu ada di paragraf mana, baru suka bingung nyarinya.” **Saya:** “Biasanya bagian itu muncul saat diskusi atau baru kelihatan waktu kamu koreksi?” Beri waktu teman untuk menjawab. |
+| 65–90 detik | **Saya:** “Kalau aku tangkap, masalahnya muncul waktu mahasiswa diminta nunjukin bagian artikel yang mendukung ringkasannya. Aku nangkepnya benar?” Sesuaikan parafrase dengan jawaban teman. |
+
+Setelah 90 detik, saya akan bertanya, “Kalimat mana yang bikin masalahnya terasa relevan buat kamu? Bagian mana yang perlu aku ubah?” Setelah mendapat masukan, saya akan mencoba lagi satu kalimat yang direvisi dan mencatat tanggapannya.
+
+## Catatan bukti teks
+
+| Yang dicatat | Isian setelah praktik |
+|---|---|
+| Tanggal, tempat, dan peran rekan | [Isi tanggal, tempat, dan inisial rekan yang berperan sebagai Asdos.] |
+| Respons terhadap pitch | [Catat jawaban asli rekan atau parafrase yang akurat. Tambahkan respons nonverbal jika teramati.] |
+| Tahap TAIDA setelah pitch | [Tulis apakah masalah mulai dianggap relevan dan sebutkan kalimat atau perilaku yang mendukung penilaian itu.] |
+| Feedback rekan | [Catat kalimat pitch yang ia komentari dan saran spesifiknya.] |
+| Kalimat revisi dan respons saat dicoba lagi | [Tulis kalimat sebelum dan sesudah revisi, lalu catat tanggapan rekan.] |
+
+**Bukti yang tersedia.** Wawancara Week 5 mendukung pembuka pitch. Catatan simulasi di atas diisi berdasarkan percakapan Week 6.
+
+## Penggunaan AI dan self-assessment
+
+Codex membantu menyusun peta, variasi pitch, naskah latihan, dan format observasi dari portofolio Week 5. Bukti pitch, perubahan respons, dan feedback rekan akan saya tautkan setelah simulasi. [Rubrik](../assessment/rubric.qmd)
+
+**Penilaian diri sementara.** 20/20.
