@@ -72,10 +72,12 @@ Penggunaan AI pada pengalaman ini terbatas sebagai alat bantu refleksi setelah k
 |---|---:|---|
 | Person & Character | 4 | Aku memahami peranku sebagai staff LO dan tetap mempertimbangkan kebutuhan wisudawan serta anggota LO lain. |
 | Objective & State | 4 | Aku dapat mengidentifikasi perbedaan antara permintaan wisudawan dan pembagian LO yang sudah ditetapkan, termasuk kondisi yang perlu dipertimbangkan sebelum mengambil tindakan. |
-| Repertoire, Language & AI | 3 | Aku mempertimbangkan beberapa alternatif tindakan dan menggunakan komunikasi untuk menyampaikan kondisi serta menawarkan solusi. AI digunakan secara retrospektif sebagai alat bantu untuk memetakan dan mengevaluasi barrier, authority, serta trade-off, bukan sebagai pengambil keputusan atau bagian dari negosiasi langsung. |
+| Repertoire, Language & AI | 3 | Aku menggunakan komunikasi langsung untuk menyampaikan kondisi, mempertimbangkan alternatif, dan mengoordinasikan perubahan penugasan. AI digunakan setelah kejadian sebagai alat bantu refleksi untuk memetakan barrier, authority, dan trade-off. Penggunaan AI tidak dilakukan secara real-time selama negosiasi dan tidak digunakan untuk menentukan keputusan. Oleh karena itu, penggunaan AI dalam pengalaman ini masih berada pada tingkat Kompeten, bukan Lanjut. |
 | Response & Adaptation | 4 | Aku mempertimbangkan respons dari wisudawan, kesediaan Kak Kenzie, dan arahan pihak koordinator. Informasi tersebut memengaruhi alternatif yang dipilih dan membuatku menyesuaikan penugasan setelah mendapatkan arahan. |
 | Agreement, Action & Relationship | 4 | Terdapat koordinasi, arahan pembagian LO, dan konfirmasi kesediaanku. Perubahan penugasan tetap mempertimbangkan hubungan kerja dan tanggung jawab pihak terkait. |
 
 Dari pengalaman ini, aku belajar bahwa menghadapi perubahan penugasan tidak cukup hanya dengan menyetujui atau menolak permintaan. Aku perlu memahami batas kewenangan, mempertimbangkan alternatif, memperhatikan respons pihak terkait, dan memastikan keputusan dikoordinasikan dengan pihak yang berwenang. Ke depannya, aku ingin lebih proaktif dalam mengomunikasikan kendala dan menawarkan solusi tanpa mengambil keputusan di luar tanggung jawabku.
+
+**Catatan evidence:** Refleksi ini disusun berdasarkan pengalaman dan urutan kejadian yang benar-benar terjadi. Tidak ada rekaman percakapan atau bukti fisik respons pihak terkait yang dilampirkan. Respons yang dijelaskan dibatasi pada informasi yang benar-benar diketahui dan diingat, tanpa menambahkan asumsi mengenai reaksi pihak lain.
 
 **Total: 19/20 — Lanjut.**
