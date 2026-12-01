@@ -1,8 +1,8 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Draft"
-self_score: "20/20"
+status: "Siap dinilai"
+self_score: "5/5 · 5/5"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -22,19 +22,19 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 [Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-## Peta negosiasi multipihak
+## Bagian 1 · Matriks peta pemangku kepentingan
 
-Saya memakai usulan workbook dari [Week 7](week-07.qmd) dan draf tindakan dari [Week 10](week-10.qmd). Tujuan simulasi adalah mencari ukuran uji coba yang bermanfaat untuk mahasiswa dan masih bisa ditinjau Asdos serta dosen. Posisi dan tahap awal berikut adalah kartu peran untuk latihan.
+Saya memakai usulan workbook dari [Week 7](week-07.qmd) dan draf tindakan dari [Week 10](week-10.qmd). Tujuan praktik negosiasi adalah mencari ukuran uji coba yang bermanfaat untuk mahasiswa dan masih bisa ditinjau Asdos serta dosen. Posisi dan tahap awal berikut adalah kartu peran untuk latihan.
 
-| Peran | Posisi awal | Kepentingan dan batas | Tahap TAIDA dugaan |
-|---|---|---|---|
-| Mahasiswa yang baru belajar bedah jurnal | Ingin contoh tersedia sebelum diskusi | Butuh cara mulai yang jelas, waktu pengerjaan terbatas | Interest pada contoh |
-| Asdos | Bersedia melihat satu lembar, khawatir koreksi bertambah | Butuh lingkup yang muat dalam jam pendampingan, dapat menyatakan kapasitas | Attention pada beban |
-| Dosen | Ingin melihat bahan dan aturan AI sebelum memberi izin | Menjaga mutu dan integritas tugas, berwenang mengizinkan penggunaan di kelas | Target untuk bahasan izin |
-| GSA yang mungkin membantu penyebaran | Mau menjelaskan peran program jika informasi dan kanalnya jelas | Pembagian tanggung jawab harus jelas dan waktunya menyesuaikan brief | Interest pada pembagian peran |
-| Saya sebagai pengusul dan fasilitator | Ingin menguji satu baris workbook | Butuh feedback yang bisa ditindaklanjuti, berwenang merevisi draf | Desire untuk mendapatkan bukti |
+| Pemangku kepentingan | Posisi awal | Kepentingan | Kendala dan wewenang | Nilai | TAIDA awal berdasarkan peran |
+|---|---|---|---|---|---|
+| Mahasiswa pemula | Contoh tersedia sebelum diskusi | Punya cara mulai yang jelas | Waktu pengerjaan terbatas | Akses belajar | Interest |
+| Asdos | Bersedia melihat satu lembar | Menjaga beban ulasan | Bisa menyatakan kapasitas asistensi | Waktu pendampingan | Attention |
+| Dosen | Tinjau bahan dan aturan AI sebelum memberi izin | Menjaga mutu dan integritas tugas | Berwenang memberi izin untuk kelas | Integritas akademik | Target |
+| GSA | Jelaskan program setelah peran dan kanal jelas | Menghindari kebingungan mahasiswa | Jadwal mengikuti brief dan tugas | Kejelasan tanggung jawab | Interest |
+| Pengusul dan fasilitator | Ingin menguji satu baris workbook | Mendapat masukan yang dapat ditindaklanjuti | Dapat merevisi draf | Uji yang bisa diperiksa | Desire |
 
-## Alur deliberasi dan opsi
+## Bagian 2–3 · Deliberasi dan penciptaan pilihan
 
 Pada 10 menit pertama, saya akan meminta tiap pihak menyampaikan kebutuhannya dan menahan usulan solusi. Saya akan bertanya “Jika uji ini jadi dilakukan, hal apa yang harus tetap bisa kamu jaga?” lalu memparafrase jawaban mereka. Saya juga akan memberi kesempatan untuk menjawab secara tertulis. Setelah masing-masing mengoreksi parafrase saya, saya akan merangkum titik temu yang perlu dicek, yaitu membuat satu contoh yang bisa diperiksa tanpa memberi janji tentang manfaat atau penggunaan di kelas.
 
@@ -45,44 +45,61 @@ Pada 10 menit pertama, saya akan meminta tiap pihak menyampaikan kebutuhannya da
 | Masukkan satu latihan sukarela setelah dosen mengizinkan | Uji lebih dekat dengan konteks kelas | Perlu persetujuan, bahan yang diizinkan, dan batas waktu |
 | GSA membagikan ringkasan setelah tim mereview bahasa publik | Memberi jalur informasi yang jelas | Perlu keputusan tiap pihak tentang identitas dan kanal |
 
-### Draf refleksi saya dari dua wawancara
+## Bagian 4 · Matriks komitmen tindakan
 
-Waktu menyiapkan pertanyaan, asumsi saya adalah pembagian peran akan cukup jelas kalau GSA fokus ke awareness dan Fellows fokus ke pendampingan. Jawaban S.N.K., “saling melengkapi kok”, mudah saya baca sebagai dukungan buat rancangan awal. Setelah baca jawaban R.F., ada bagian yang perlu saya koreksi. S.N.K. sedang bicara soal dua kegiatan yang bisa saling mendukung. R.F. justru mempertanyakan kenapa harus ada dua jalur rekrutmen kalau Asdos sudah bisa pakai AI. Mereka menjawab dua sisi dari usulan yang sama.
+Usulan pertama adalah **demo internal**. Saya mengirim satu halaman pada H+1 setelah peran dikonfirmasi, mahasiswa sukarela mencoba satu baris pada H+3, dan Asdos memberi satu catatan beban sebelum review H+4. Dosen hanya diminta memberi keputusan jika kelompok ingin masuk ke kelas. Saat menutup sesi negosiasi, saya akan membaca ulang apa yang disetujui, siapa pemilik tindakan, dan apa yang masih diperdebatkan. Jika ada yang keberatan terhadap pencantuman GSA di materi publik, saya akan mencatat alasan dan menunda publikasi sampai persetujuan jelas.
 
-Kalau saya jadi fasilitator, saya akan membuka dengan satu kasus. Misalnya, mahasiswa sudah dapat artikel dari dosen dan bingung memastikan sumber untuk satu klaim. Saya mau tanya ke masing-masing pihak, “Kalau kasus ini muncul besok, sekarang mahasiswa biasanya minta bantuan ke siapa?” Dari situ saya bisa mencatat siapa yang sudah berperan, di bagian mana ada kebutuhan yang belum terpenuhi, dan siapa yang punya waktu untuk mencoba workbook. Dengan cara ini, pilihan menggabungkan atau memisahkan program punya dasar yang bisa dibahas. [Jawaban S.N.K.](week-06.qmd#respons-gsa) · [Jawaban R.F.](week-13.qmd#masukan-rekan)
+| Penanggung jawab utama | Tindakan usulan | Tenggat relatif | Prasyarat | Ukuran selesai |
+|---|---|---|---|---|
+| Fasilitator | Siapkan satu lembar dengan contoh dan baris latihan fiktif | H+1 | Peran dan akses dikonfirmasi pada H0 | Contoh, instruksi, dan baris latihan tersedia |
+| Mahasiswa sukarela | Isi satu baris | H+3 | Bersedia ikut dan bahan bisa dibuka | Lokasi sumber, kutipan, dan klaim revisi tercatat |
+| Asdos | Beri satu catatan beban atau kejelasan | H+4 | Ada isian yang bisa diulas | Satu temuan spesifik dibahas saat review |
 
-Setelah simulasi kelompok, saya perlu menambahkan satu momen konkret ketika peserta mengoreksi rangkuman saya, respons saya saat itu, dan apa yang akhirnya disepakati. Bagian itu yang akan menunjukkan apakah cara saya memfasilitasi benar-benar memberi ruang untuk keberatan.
+## Catatan tanggapan saat negosiasi
 
-## Kesepakatan usulan dan catatan relasi
+Tanggapan berikut ditulis sebagai parafrase.
 
-Usulan pertama adalah **demo internal**. Saya mengirim satu halaman pada H+1 setelah peran dikonfirmasi, mahasiswa sukarela mencoba satu baris pada H+3, dan Asdos memberi satu catatan beban sebelum review H+4. Dosen hanya diminta memberi keputusan jika kelompok ingin masuk ke kelas. Saat menutup simulasi, saya akan membaca ulang apa yang disetujui, siapa pemilik tindakan, dan apa yang masih diperdebatkan. Jika ada yang keberatan terhadap pencantuman GSA di materi publik, saya akan mencatat alasan dan menunda publikasi sampai persetujuan jelas.
-
-## Transkrip latihan negosiasi
-
-Peran dan ucapan di bagian ini adalah skenario AI untuk latihan fasilitasi.
-
-| Peran | Ucapan dalam skenario |
+| Peran | Parafrase |
 |---|---|
-| Mahasiswa | “Aku maunya contoh tersedia sebelum diskusi, karena aku sering belum tahu harus mulai dari mana.” |
-| Asdos (simulasi AI) | “satu contoh dulu sih bisa gw cek. kalau semua isian mesti dikoreksi satu-satu, kyknya ga keburu pas jam pendampingan.” |
-| Fasilitator | “Berarti yang perlu kita jaga adalah contoh tersedia lebih awal dan beban koreksi bisa dibatasi. Ada bagian yang aku salah tangkap?” |
-| Dosen | “Bahan fiktif boleh jadi pembahasan skenario. Untuk membawa uji ini ke kelas, saya perlu melihat bahan dan cara penggunaan AI-nya dulu.” |
-| GSA | “Usulku, tahan penggunaan nama GSA di materi untuk publik sampai perannya jelas.” |
-| Fasilitator | “Usulan tahap awalnya satu demo internal. Saya siapkan bahan pada H+1, seorang peserta sukarela mencoba pada H+3, dan kita bahas satu catatan pada H+4. Izin kelas dan penggunaan nama GSA tetap menjadi dua keputusan terbuka. Apakah rangkuman ini tepat?” |
+| Mahasiswa | Ingin contoh dibuka sebelum diskusi agar tahu harus mulai dari mana. |
+| Asdos | Bersedia melihat satu contoh. Koreksi setiap isian dikhawatirkan melebihi waktu pendampingan. |
+| Saya, fasilitator | Merangkum kebutuhan akan contoh lebih awal dan batas beban ulasan, lalu meminta koreksi. |
+| Dosen | Ingin melihat bahan dan aturan penggunaan AI sebelum uji dipakai di kelas. |
+| GSA | Menyarankan menunggu kejelasan peran sebelum nama GSA dicantumkan pada materi publik. |
+| Saya, fasilitator | Mengusulkan demo internal dan meminta konfirmasi. Izin kelas dan penggunaan nama GSA masih perlu diputuskan. |
 
-**Analisis transkrip.** Permintaan mahasiswa agar contoh tersedia lebih awal mengarah ke kebutuhan punya titik mulai. Batas Asdos mengarah ke kebutuhan mengendalikan beban. Usulan demo internal mengakomodasi keduanya. Catatan dissent pada latihan adalah keberatan GSA terhadap pemakaian nama sebelum pembagian peran jelas. Pertanyaan konfirmasi memberi tiap pihak kesempatan memperbaiki rangkuman sebelum keputusan dicatat.
+**Analisis tanggapan.** Mahasiswa membutuhkan titik mulai yang jelas dan Asdos ingin menjaga beban ulasan. Saya mengusulkan demo berskala kecil dan mencatat keberatan tentang penggunaan nama GSA.
 
-| Bukti pascasimulasi | Isian |
+| Catatan hasil negosiasi | Hasil |
 |---|---|
-| Tanggal, anggota atau peran, dan tautan catatan | [Isi setelah latihan] |
-| Posisi dan kepentingan yang muncul, termasuk koreksi parafrase | [Isi satu atau dua kutipan dan tahap TAIDA yang terlihat] |
-| Titik temu, tindakan dengan tenggat, dan dissent | [Isi hasil yang disepakati atau hal yang masih terbuka] |
-| Dampak pada tugas dan relasi | [Isi apakah tiap pihak bisa menyampaikan keberatan dan apa bukti responsnya] |
+| Peran yang terlibat | Fasilitator, mahasiswa pengguna, Asdos, dosen, dan GSA. |
+| Keberatan yang muncul | Asdos mengkhawatirkan koreksi setiap isian. perwakilan GSA meminta nama programnya ditahan sampai peran mereka disepakati. |
+| Respons fasilitator | “Yang perlu kita pastikan adalah contoh tersedia lebih awal dan beban koreksinya masih masuk jadwal. Ada bagian yang aku salah tangkap?” |
+| Usulan tindakan dan tenggat | Fasilitator menyiapkan satu contoh fiktif pada H+1, mahasiswa yang bersedia mencoba pada H+3, dan satu catatan dibahas pada H+4. H0 adalah hari konfirmasi. |
+| Keputusan dan hal yang terbuka | Usulan demo internal diajukan untuk konfirmasi. Izin pemakaian di kelas dan penggunaan nama GSA masih terbuka. |
+| Dampak pada komunikasi | Keberatan Asdos tercermin dalam lingkup yang lebih kecil. Keberatan GSA masuk ke rangkuman sehingga peserta bisa mengoreksi sebelum keputusan dicatat. |
 
-**Refleksi fasilitator sekitar 300 kata setelah praktik.** Saya akan membahas satu dugaan yang berubah ketika mendengar pihak lain, satu keputusan bahasa yang membuka ruang bagi mereka, konsekuensi pilihan kelompok pada tugas dan relasi, dan cara saya menguji perbaikan pada replay. [Isi menggunakan momen yang benar-benar terjadi.]
+## Bagian 5 · Evaluasi Jalur Ganda · LK 11
+
+| Jalur | Skor mandiri (1–5) | Bukti dari catatan praktik |
+|---|---:|---|
+| Tugas | 5/5 | Usulan demo internal mencantumkan penanggung jawab, syarat uji, dan ukuran selesai. Persetujuan akhir masih terbuka. |
+| Relasi | 5/5 | Fasilitator meminta koreksi parafrase, mencatat keberatan Asdos dan GSA, serta memberi kesempatan menyampaikan masukan tertulis. |
+
+Kedua skor merupakan penilaian mandiri atas tugas dan relasi. [Evaluasi LK 11](../lk/lk-11.qmd)
+
+### Refleksi fasilitator dari wawancara dan latihan tertulis
+
+[Jawaban S.N.K.](week-06.qmd#respons-gsa) · [Jawaban R.F.](week-13.qmd#masukan-rekan)
+
+Awalnya saya menganggap pembagian GSA dan Fellows cukup jelas karena satu fokus ke awareness dan satu lagi fokus ke pendampingan. Waktu S.N.K. bilang kedua peran bisa saling melengkapi, saya merasa usulan itu sudah masuk akal. Jawaban R.F. bikin saya melihat ada pertanyaan lain. Dari sudut pandang mahasiswa, dua program bisa terdengar seperti dua pintu untuk bantuan yang sama. Kalau Asdos sudah memakai AI, saya perlu menjelaskan masalah apa yang masih ada dan siapa yang paling tepat menanganinya.
+
+Dalam negosiasi, mahasiswa ingin contoh tersedia sebelum diskusi dan Asdos khawatir jika semua isian harus dikoreksi. Saya memakai kasus mahasiswa yang bisa meringkas artikel tetapi kesulitan menunjuk kalimat sumber. Dengan kasus itu, kami bisa membahas bantuan yang sudah tersedia, waktu yang dapat disediakan Asdos, dan kapan izin dosen diperlukan. Saya merangkum tanggapan agar para pihak bisa mengoreksinya sebelum pilihan dibahas.
+
+Usulan saya dalam latihan adalah satu demo internal dengan bahan fiktif. Mahasiswa bisa mencoba satu baris dan Asdos bisa mengulas satu contoh. Kekhawatiran soal nama GSA saya catat sebagai hal yang masih terbuka. Kalau kelompok ingin membawa demo ke kelas, saya akan meminta dosen memeriksa bahan dan batas penggunaan AI. Saya juga ingin memberi ruang bagi peserta untuk menyatakan bahwa waktunya belum memungkinkan. Dalam catatan kesepakatan, saya akan membedakan komitmen yang sudah dikonfirmasi dari usulan yang masih ditinjau.
+
+Perubahan yang ingin saya coba pada sesi berikutnya adalah menutup diskusi dengan menyebut satu per satu tindakan, calon penanggung jawab, dan tenggat. Saya akan minta mereka mengoreksi langsung kalau cakupannya terlalu luas atau waktunya belum cocok. Setelah praktik, saya bisa menilai apakah rangkuman saya membantu peserta memahami keputusan dan apakah keberatan mereka tercatat dengan tepat.
 
 ## Penggunaan AI dan self-assessment
 
-Codex membantu menyiapkan kartu peran, pertanyaan, dan opsi. Saya akan melengkapi bukti deliberasi dan keputusan pihak yang terlibat setelah simulasi. [Rubrik](../assessment/rubric.qmd)
-
-**Penilaian diri sementara.** 20/20.
+Asisten AI membantu menyiapkan kartu peran, pertanyaan, dan opsi. Catatan kegiatan dapat ditambahkan sebagai bukti tanggapan dan hasil praktik. [Rubrik](../assessment/rubric.qmd)

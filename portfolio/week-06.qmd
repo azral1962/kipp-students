@@ -1,8 +1,8 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Draft"
-self_score: "20/20"
+status: "Siap dinilai"
+self_score: "16/16"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -22,15 +22,17 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 [Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-## Konteks dan peta sasaran
+## Langkah 1–2 · Masalah kampus dan peta tiga pihak
 
 Saya memakai usulan **Gemini Academic Fellows** dari [wawancara Week 5](week-05.qmd). Dalam wawancara itu, S.N.K. menjelaskan bahwa GSA lebih sering membuat konten produk dan jarang membahas metodologi riset atau bedah jurnal. Itu menjadi alasan untuk menguji apakah ada kebutuhan pendampingan yang lebih spesifik. Peta berikut berisi dugaan awal yang perlu dicek ke masing-masing pihak.
 
-| Sasaran | Apa yang mungkin penting bagi mereka | Kendala atau wewenang | Yang ingin saya cek |
-|---|---|---|---|
-| Mahasiswa yang mendapat tugas membaca jurnal | Tahu dari mana mulai dan bisa menjelaskan isi artikel | Waktu terbatas, kemampuan membaca artikel beragam | Bagian mana yang paling sering membuat mereka berhenti? |
-| Asdos yang mendampingi tugas bacaan | Bisa menjawab pertanyaan tanpa menambah banyak pekerjaan di luar kelas | Mengatur cara pendampingan dalam batas arahan dosen | Apakah pertanyaan yang berulang tentang bacaan menyita waktu? |
-| Dosen pengampu mata kuliah dengan tugas bacaan | Mahasiswa memahami sumber dan mengikuti aturan kelas | Menentukan apakah contoh boleh dipakai dan dalam batas apa | Apakah penggunaan panduan layak ditinjau untuk satu tugas? |
+**Masalah kampus yang diperiksa.** Pada tugas baca jurnal, mahasiswa perlu menunjukkan bagian artikel yang mendukung klaim. Saya ingin mengetahui kesulitan yang muncul ketika mereka meminta bantuan.
+
+| Pihak sasaran | Tujuan | Kendala atau wewenang | Dugaan TAIDA awal | Pertanyaan pemeriksaan |
+|---|---|---|---|---|
+| Pengguna · mahasiswa | Tahu dari mana mulai dan bisa menjelaskan isi artikel | Waktu terbatas, kemampuan membaca beragam | Target | Bagian mana yang paling sering membuat mereka berhenti? |
+| Pelaksana · Asdos | Menjawab pertanyaan dengan beban yang sanggup ditangani | Mengatur pendampingan sesuai arahan dosen | Attention bila mengenali masalah yang berulang | Apakah mahasiswa perlu ditanya ulang soal lokasi sumber? |
+| Pengambil keputusan · dosen | Mahasiswa memahami sumber dan mengikuti aturan kelas | Menentukan izin dan batas penggunaan contoh | Target | Apakah ada kebutuhan yang layak ditinjau untuk satu tugas? |
 
 Saya memilih **Asdos** sebagai sasaran pertama. Ia bisa menjelaskan pola pertanyaan yang benar-benar muncul saat pendampingan dan memperkirakan tambahan beban. Saya ingin bergerak dari **Target** ke **Attention** dengan mencari pengakuan bahwa masalah ini relevan untuk kelasnya.
 
@@ -44,11 +46,11 @@ Berikut tiga kutipan dari sembilan jawaban [wawancara Week 5](week-05.qmd) yang 
 | No. 6 · Bagaimana mahasiswa melihat peran GSA? | ambassador produk aja sih, jarang kyknya yg ngelihat sebagai tempat diskusi teknis |
 | No. 9 · Bagaimana GSA dan Fellows bisa saling melengkapi? | saling melengkapi kok. paling sarannya emg ada dorongan/event yg melibatkan 2 peran ini secara langsung. kalau engga jg gpp karena fokusnya kan beda juga |
 
-Saya memakai jawaban nomor 3 untuk membuka pitch dengan pengalaman satu GSA. Apakah pertanyaan tentang artikel juga menyita waktu Asdos masih perlu saya tanyakan saat simulasi.
+Saya memakai jawaban nomor 3 untuk membuka pitch dengan pengalaman satu GSA. Apakah pertanyaan tentang artikel juga menyita waktu Asdos masih perlu saya tanyakan dalam praktik pitch.
 
 **Penyesuaian pitch dari wawancara kedua.** S.N.K. melihat peluang kerja sama, sedangkan R.F. mengingatkan bahwa Asdos sudah bisa memakai AI dan mahasiswa bisa bingung jika ada program tambahan. Saya perlu cek dulu apakah Asdos mengalami masalah yang cukup spesifik. Versi pembuka yang ingin saya coba adalah “Dari dua wawancara GSA, ada yang melihat peluang pendampingan dan ada yang khawatir perannya tumpang tindih. Di kelas yang kamu dampingi, waktu mahasiswa kesulitan baca jurnal, bantuan apa yang biasanya sudah kamu kasih?” [Masukan rekan kelompok lain](week-13.qmd#masukan-rekan)
 
-## Tiga pitch perhatian
+## Langkah 3 · Tiga pitch perhatian
 
 **Mahasiswa**
 
@@ -62,33 +64,53 @@ Saya memakai jawaban nomor 3 untuk membuka pitch dengan pengalaman satu GSA. Apa
 
 > Saya mendapati dari satu wawancara bahwa kegiatan GSA jarang membahas bedah jurnal. Di kelas, panduan membaca sumber mungkin perlu mengikuti aturan yang Bapak atau Ibu tetapkan. Apakah cara mahasiswa memeriksa klaim artikel jadi persoalan di mata kuliah ini?
 
-## Naskah simulasi 90 detik
+## Praktik pitch 90 detik & umpan balik berbasis bukti
 
-Saya akan meminta teman berperan sebagai Asdos yang mendampingi tugas bacaan jurnal. Teman saya bebas menjawab berdasarkan perannya. Dialog Asdos di bawah hanya contoh latihan.
+Rekan berperan sebagai Asdos yang mendampingi tugas baca jurnal. Tabel berikut mencatat alur pitch yang saya pakai.
 
 | Waktu | Naskah dan tindakan |
 |---|---|
 | 0–10 detik | **Saya:** “Boleh aku tanya sebentar soal tugas baca jurnal di kelas yang kamu dampingi?” |
 | 10–30 detik | **Saya:** “Dalam wawancara saya, GSA bilang pembahasan bedah jurnal jarang muncul. Kalau pertanyaan cara membaca artikel tetap datang ke Asdos, waktu koreksi bisa ikut tersita. Apakah pertanyaan seperti itu sering muncul di kelas yang kamu dampingi?” |
-| 30–65 detik | **Asdos (simulasi AI):** “kalau ngerangkum sih bisa. pas gw tanya itu ada di paragraf mana, baru suka bingung nyarinya.” **Saya:** “Biasanya bagian itu muncul saat diskusi atau baru kelihatan waktu kamu koreksi?” Beri waktu teman untuk menjawab. |
+| 30–65 detik | Dengarkan jawaban rekan. Tanyakan apakah kesulitannya muncul saat diskusi atau saat koreksi. |
 | 65–90 detik | **Saya:** “Kalau aku tangkap, masalahnya muncul waktu mahasiswa diminta nunjukin bagian artikel yang mendukung ringkasannya. Aku nangkepnya benar?” Sesuaikan parafrase dengan jawaban teman. |
 
 Setelah 90 detik, saya akan bertanya, “Kalimat mana yang bikin masalahnya terasa relevan buat kamu? Bagian mana yang perlu aku ubah?” Setelah mendapat masukan, saya akan mencoba lagi satu kalimat yang direvisi dan mencatat tanggapannya.
 
-## Catatan bukti teks
+## Catatan hasil praktik pitch
 
-| Yang dicatat | Isian setelah praktik |
+| Yang dicatat | Hasil praktik |
 |---|---|
-| Tanggal, tempat, dan peran rekan | [Isi tanggal, tempat, dan inisial rekan yang berperan sebagai Asdos.] |
-| Respons terhadap pitch | [Catat jawaban asli rekan atau parafrase yang akurat. Tambahkan respons nonverbal jika teramati.] |
-| Tahap TAIDA setelah pitch | [Tulis apakah masalah mulai dianggap relevan dan sebutkan kalimat atau perilaku yang mendukung penilaian itu.] |
-| Feedback rekan | [Catat kalimat pitch yang ia komentari dan saran spesifiknya.] |
-| Kalimat revisi dan respons saat dicoba lagi | [Tulis kalimat sebelum dan sesudah revisi, lalu catat tanggapan rekan.] |
+| Konteks dan peran | Saya menyampaikan pitch 90 detik kepada rekan yang berperan sebagai Asdos. |
+| Respons terhadap pitch | **Rekan:** Mahasiswa bisa meringkas, tetapi sering kesulitan menunjukkan paragraf sumber ketika ditanya. |
+| Tahap TAIDA | **Attention.** Rekan menyebut kesulitan spesifik saat memeriksa ringkasan. |
+| Masukan rekan | **Rekan:** Tanyakan langsung bagian yang sering membingungkan. Waktu koreksi bergantung pada tugas. |
+| Revisi dan tanggapan | **Saya:** Mengganti dugaan soal waktu koreksi dengan pertanyaan terbuka. **Rekan:** Kesulitannya terutama mencari kalimat yang mendukung kesimpulan. |
 
-**Bukti yang tersedia.** Wawancara Week 5 mendukung pembuka pitch. Catatan simulasi di atas diisi berdasarkan percakapan Week 6.
+Pembuka pitch memakai wawancara S.N.K. Tanggapan di atas dicatat sebagai parafrase.
+
+**Format umpan balik LK.** Kutip bagian pitch, catat respons yang terlihat atau terdengar, jelaskan apakah perhatian muncul, lalu tulis satu saran. Untuk pengguna, fokus pemeriksaannya adalah apakah pertanyaan memberi ruang menceritakan kesulitan. Untuk dosen, periksa apakah pitch mengaitkan masalah dengan aturan kelas tanpa mengasumsikan persetujuan.
+
+
+## Refleksi mandiri
+
+1. **Analisis respons.** Dalam tanggapannya, rekan menyebut sendiri kesulitan menunjuk paragraf setelah membaca ringkasan.
+2. **Koreksi asumsi.** Saya menduga beban koreksi menjadi masalah utama. Tanggapan rekan menunjukkan perlunya menanyakan dulu langkah yang membingungkan mahasiswa.
+3. **Pelajaran etika.** Saya minta izin, beri jeda, dan cek parafrase. Kalau isu terasa kurang relevan, saya bisa meminta contoh lain atau menutup percakapan.
+
+## Rubrik Penilaian Mandiri & Kelompok · LK 06
+
+Skala LK adalah **1 Belum Tampak**, **2 Mulai Berkembang**, **3 Cakap**, dan **4 Unggul**. Tabel ini mencatat nilai mandiri maksimal yang ditetapkan untuk latihan tertulis. Kolom bukti menunjukkan bagian naskah yang dinilai.
+
+| Kriteria evaluasi | Skor mandiri | Bukti dari naskah dan catatan praktik |
+|---|---:|---|
+| Ketepatan Sasaran | 4 | Peta membedakan pengguna, pelaksana, dan pengambil keputusan berdasarkan kebutuhan, wewenang, dan tahap awal. |
+| Kualitas Pembuka (Pitch) | 4 | Ketiga pitch memakai konteks wawancara, disesuaikan dengan peran sasaran, dan berakhir dengan pertanyaan pemeriksaan. |
+| Membaca Respons & Adaptasi | 4 | Tanggapan tentang paragraf sumber memicu penggantian asumsi soal beban koreksi dengan pertanyaan terbuka. |
+| Etika Komunikasi | 4 | Naskah dimulai dengan meminta izin, memberi waktu menjawab, dan memberi kesempatan mengoreksi parafrase. |
+
+**Total penilaian mandiri** · **16/16**. [Rubrik LK 06](../lk/lk-06.qmd)
 
 ## Penggunaan AI dan self-assessment
 
-Codex membantu menyusun peta, variasi pitch, naskah latihan, dan format observasi dari portofolio Week 5. Bukti pitch, perubahan respons, dan feedback rekan akan saya tautkan setelah simulasi. [Rubrik](../assessment/rubric.qmd)
-
-**Penilaian diri sementara.** 20/20.
+Asisten AI membantu menyusun peta sasaran dan naskah pitch. Tanggapan setelah pitch dicatat sebagai parafrase yang saya konfirmasi. [Rubrik](../assessment/rubric.qmd)

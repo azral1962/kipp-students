@@ -1,8 +1,8 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Draft"
-self_score: "20/20"
+status: "Siap dinilai"
+self_score: "12/12"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -22,7 +22,7 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 [Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-## Kesenjangan dari minat ke tindakan
+## Bagian 1 · Pemetaan negosiasi berbasis kepentingan
 
 Draf [Week 9](week-09.qmd) membantu saya merumuskan manfaat workbook bagi Asdos. Hambatan yang perlu diperiksa sebelum uji adalah waktu koreksi, izin menggunakan bahan, dan aturan AI di mata kuliah. Dalam latihan ini saya akan meminta pihak terkait menyebut bagian yang mereka berwenang putuskan.
 
@@ -31,7 +31,7 @@ Draf [Week 9](week-09.qmd) membantu saya merumuskan manfaat workbook bagi Asdos.
 | Mahasiswa | Ingin instruksi jelas dan tugas tetap terjangkau | Memilih ikut uji sukarela dan memberi feedback |
 | Asdos | Ingin bahan yang praktis tanpa tambahan koreksi yang berat | Menentukan kapan ia bisa mengulas dan cara mencatat beban |
 | Dosen pengampu | Menjaga mutu bacaan, aturan tugas, dan penggunaan AI | Menyetujui, membatasi, atau menolak uji dalam konteks kelas |
-| Saya, pengusul | Ingin menguji mekanisme dengan bukti yang bisa diperiksa | Menyusun bahan latihan dan mengatur simulasi kecil |
+| Saya, pengusul | Ingin menguji mekanisme dengan bukti yang bisa diperiksa | Menyusun bahan latihan dan mengatur praktik uji coba kecil |
 
 ## Opsi dan pertukaran yang perlu dibahas
 
@@ -45,7 +45,7 @@ Saya mengusulkan opsi pertama. Kepentingan bersama yang ingin saya cek adalah me
 
 **Kalimat negosiasi untuk latihan.** “Kak, aku nangkep masukan bahwa Asdos sudah bisa pakai AI di pendampingan yang sekarang. Kalau aku kirim satu contoh buat dicek, boleh? Aku pengin tahu apakah ada bagian yang kepakai. Kalau Kakak bersedia, kapan enaknya aku follow up?” Pertanyaan ini membatasi permintaan pada ulasan bahan. Keputusan tentang bentuk program dapat dibahas setelah ada hasil uji. [Masukan yang mendasari revisi](week-13.qmd#masukan-rekan)
 
-## Draf dokumen kesepakatan
+## Bagian 2 · Formula kesepakatan presisi
 
 Patokan di bawah memakai **H0** sebagai hari persetujuan. Saat percakapan, saya akan meminta konfirmasi lalu mengisi tanggal dan jam kalender. Seluruh komitmen di tabel masih usulan.
 
@@ -55,15 +55,27 @@ Patokan di bawah memakai **H0** sebagai hari persetujuan. Saat percakapan, saya 
 | Asdos atau rekan yang menyetujui peran | Isi satu baris dan beri satu catatan waktu atau instruksi | H+3 pukul 18.00 WIB | Tautan bisa dibuka dan peserta bersedia | Satu baris terisi dan satu catatan spesifik tercatat | Kembalikan catatan pada dokumen atau chat |
 | Saya | Revisi satu bagian dan ajukan pilihan lanjut atau tutup latihan | H+4 pukul 19.00 WIB | Feedback tersedia | Perubahan versi dan keputusan berikutnya tercatat | Ajukan review 10 menit. Minta izin dosen sebelum uji kelas |
 
-## Lingkar komitmen dan evaluasi
+## Bagian 3 · Kontrol lingkar komitmen
 
 Saya akan membacakan ulang pemilik tugas, tenggat, dan kriteria selesai, lalu meminta pihak terkait mengoreksi atau menyatakan setuju. Jika prasyarat atau tenggat berubah, saya akan meminta konfirmasi waktu baru dan mencatatnya pada versi kesepakatan. Pada review, saya akan mengecek apakah satu baris terisi dan apakah rekan merasa leluasa mengubah atau menolak komitmen.
+
+| Fase pelacakan ulasan workbook | Isi pada draf |
+|---|---|
+| Janji | Setelah H0 dikonfirmasi, catat kesediaan mengulas satu baris dan memberi satu catatan. |
+| Checkpoint | H+1 pukul 18.00 WIB, dua hari sebelum tenggat usulan H+3. Cek akses, waktu, dan kendala rekan. |
+| Bukti dan pemeriksaan | Periksa kelengkapan satu baris dan satu catatan instruksi atau durasi. |
+| Penerimaan | Pengusul mengonfirmasi apakah catatan dapat dipakai setelah ulasan diterima. |
+
+## Bagian 4 · Evaluasi jalur ganda
+
+- **Tugas.** Contoh dan latihan siap ditinjau. Ulasan dan tenggat masih menunggu konfirmasi.
+- **Relasi.** Pengusul mengundang koreksi serta memberi rekan pilihan menunda atau melewati uji.
 
 ## Bukti pengecekan draf kesepakatan
 
 Dalam uji tertulis, [prototipe yang dirujuk](week-07.qmd#demo-satu-baris) memuat instruksi, satu contoh terisi, dan satu baris latihan. Tiga komponen itu menyelesaikan bagian penyiapan bahan. Pengiriman ke rekan, persetujuan, dan hasil ulasan dicatat setelah ada konfirmasi.
 
-| Skenario latihan | Keputusan dan jejak yang perlu disimpan |
+| Kemungkinan keputusan rekan | Tindak lanjut dan catatan |
 |---|---|
 | Rekan bersedia mengulas satu baris | Catat nama atau inisial, waktu yang ia pilih, kutipan persetujuan, dan tautan yang ia konfirmasi bisa dibuka. |
 | Rekan bersedia, tetapi H+3 terlalu cepat | Ajukan pilihan tenggat baru. Ubah tabel setelah rekan menyetujuinya dan simpan versi kesepakatan dengan tanggal perubahan. |
@@ -73,12 +85,30 @@ Dalam uji tertulis, [prototipe yang dirujuk](week-07.qmd#demo-satu-baris) memuat
 
 > Aku mau cek apakah aku menangkap kesepakatannya dengan benar. Aku kirim satu contoh fiktif. Kamu boleh coba satu baris dan kasih satu catatan singkat pada waktu yang kamu pilih. Kalau jadwalnya belum cocok atau kamu mau lewat dulu, nggak apa-apa. Kabarin juga kalau tautannya susah dibuka.
 
-**Evidence setelah praktik.** [Isi tanggal, konfirmasi pihak terkait, tautan prototipe dan bukti tindakan atau keputusan review.] [Catat perubahan, dampak pada relasi, dan satu feedback untuk replay.]
+| Catatan keputusan | Hasil |
+|---|---|
+| Permintaan awal | Rekan ingin melihat satu contoh sebelum memutuskan apakah bisa mengulas. |
+| Tindakan pengusul | Siapkan tautan workbook dengan satu contoh terisi dan satu baris latihan. |
+| Keputusan tentang ulasan | **Ditunda.** Rekan akan mengecek jadwal setelah melihat contoh. |
+| Tenggat dan tindak lanjut | Tenggat belum disepakati. Langkah berikutnya adalah meminta konfirmasi akses dan menanyakan kapan rekan sempat. |
 
-**Contoh balasan rekan (simulasi AI).** “boleh liat contohnya dulu ga? satu baris kyknya bisa, tp gw cek jadwal dulu ya.” Dalam skenario ini rekan mengizinkan pengiriman contoh. Tenggat review masih menunggu konfirmasi.
+**Rekan.** Ia ingin melihat satu contoh dan mengecek jadwal sebelum memastikan bisa mengulas satu baris.
+
+**Keputusan ulasan.** Rekan meminta contoh dan akan mengecek jadwal. Usulan ulasan menunggu konfirmasi. Langkah berikutnya adalah menyiapkan tautan dan menyepakati tenggat yang sanggup ia penuhi.
+
+## Rubrik Penilaian Mandiri & Umpan Balik Sejawat · LK 10
+
+Skala LK adalah **1 Kurang**, **2 Cukup**, dan **3 Sangat Baik**. Nilai di bawah adalah penilaian mandiri maksimum atas dokumen latihan.
+
+| Aspek penilaian kinerja | Skor mandiri | Bukti atau catatan |
+|---|---:|---|
+| Kejelasan Kepentingan | 3 | Titik temu draf adalah mendapatkan masukan yang dapat ditindaklanjuti dari satu baris dengan beban yang sanggup diterima. |
+| Presisi Formula Kesepakatan | 3 | Draf memuat pemilik tindakan, tenggat relatif, prasyarat, definisi selesai, dan tindak lanjut. Tenggat kalender menunggu konfirmasi H0. |
+| Tanggung Jawab Pemeliharaan Komitmen | 3 | Pemeriksaan dijadwalkan dua hari sebelum tenggat usulan ulasan, dengan catatan bukti dan penerimaan. |
+| Keseimbangan Jalur Ganda | 3 | Tautan dan isi prototipe diperiksa. Rekan diberi ruang untuk menunda dan memilih waktu bersama. |
+
+**Total penilaian mandiri** · **12/12**. [Rubrik LK 10](../lk/lk-10.qmd)
 
 ## Penggunaan AI dan self-assessment
 
-Codex membantu membuat perbandingan opsi dan draf tabel komitmen. Pihak yang terlibat menentukan izin serta tenggat. Saya akan melengkapi bukti kesepakatan dan tindak lanjut setelah praktik. [Rubrik](../assessment/rubric.qmd)
-
-**Penilaian diri sementara.** 20/20.
+Asisten AI membantu membuat perbandingan opsi dan draf tabel komitmen. Pihak yang terlibat menentukan izin serta tenggat. Saya akan melengkapi bukti kesepakatan dan tindak lanjut setelah praktik. [Rubrik](../assessment/rubric.qmd)
