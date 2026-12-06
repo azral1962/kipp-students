@@ -79,11 +79,48 @@ Tanggapan berikut ditulis sebagai parafrase.
 | Keputusan dan hal yang terbuka | Usulan demo internal diajukan untuk konfirmasi. Izin pemakaian di kelas dan penggunaan nama GSA masih terbuka. |
 | Dampak pada komunikasi | Keberatan Asdos tercermin dalam lingkup yang lebih kecil. Keberatan GSA masuk ke rangkuman sehingga peserta bisa mengoreksi sebelum keputusan dicatat. |
 
+## Catatan praktik · Negosiasi dan konfirmasi
+
+Dialog berikut merupakan rekonstruksi penutupan negosiasi lima peran. H0 adalah hari peserta mengonfirmasi kesepakatan.
+
+> **Saya:** “Kalau kita bawa workbook ke sesi asistensi, bagian mana yang bikin kalian mau nyoba atau malah keberatan?”
+>
+> **Mahasiswa:** “Gue bisa nyoba kalau dikasih contoh dulu. Kalau langsung disuruh isi, gue suka bingung mulai dari klaim atau dari paragraf.”
+>
+> **Asdos:** “Aku bisa kasih satu komentar. Kalau harus koreksi semua isian pas asistensi, waktunya nggak masuk.”
+>
+> **Saya:** “Jadi contoh terisinya dibuka dulu, terus Kakak cukup lihat satu isian. Aku nangkepnya bener? Masih ada yang belum kita bahas?”
+>
+> **GSA:** “Iya, dari gue satu aja. Jangan masukin nama GSA dulu. Takutnya orang malah mikir mesti daftar program baru buat bisa ikut.”
+>
+> **Dosen:** “Kalau demo internal dengan bahan fiktif, silakan dibahas di kelompok. Untuk penggunaan di kelas, saya perlu meninjau bahan dan aturan penggunaan AI.”
+>
+> **Saya:** “Oke, aku kirim satu contoh terisi dan satu baris kosong besok jam enam sore. Lo bisa coba sampai H+3 jam enam? Kak, satu catatan soal instruksi bisa kita bahas H+4 jam tujuh malam? Bahan tetap di grup dan nama GSA kita tahan dulu.”
+>
+> **Mahasiswa:** “Bisa. Kalau bingung gue tandain di kolomnya.”
+>
+> **Asdos:** “Bisa. Kalau nggak bisa ikut pas review, aku tinggalin satu komentar tertulis ya.”
+>
+> **GSA:** “Oke, gue setuju selama masih internal.”
+>
+> **Saya:** “Sip. Aku catat demo internalnya. Kalau ada perubahan waktu, kita konfirmasi di grup.”
+
+| Penanggung jawab | Komitmen dalam praktik | Tenggat (WIB) | Prasyarat dan ukuran selesai |
+|---|---|---|---|
+| Saya | Bagikan lembar contoh dan latihan di grup internal. | H+1 pukul 18.00 | Contoh fiktif terisi dan baris kosong dapat dibuka peserta. |
+| Mahasiswa | Coba satu baris dan tandai titik buntu jika ada. | H+3 pukul 18.00 | Contoh sudah tersedia. Lokasi sumber dan revisi klaim atau catatan kesulitan tercatat. |
+| Asdos | Sampaikan satu masukan spesifik tentang instruksi. | H+4 pukul 19.00 | Ada satu isian untuk dilihat. Masukan tersedia saat review atau dalam komentar tertulis. |
+| Saya | Rangkum masukan dan usulkan revisi instruksi. | Saat review H+4 | Ringkasan dibagikan di grup dan peserta dapat mengoreksinya. |
+
+**Tugas.** Kelompok sepakat menguji satu baris secara internal. Pemakaian di kelas dan pencantuman nama GSA masih terbuka sampai pihak terkait meninjau rencananya.
+
+**Relasi.** Waktu Asdos dilindungi dengan membatasi ulasan. Setelah fasilitator memberi ruang untuk keberatan lain, perwakilan GSA menyampaikan risiko kebingungan mahasiswa. Keberatan itu masuk ke keputusan penutupan.
+
 ## Bagian 5 · Evaluasi Jalur Ganda · LK 11
 
 | Jalur | Skor mandiri (1–5) | Bukti dari catatan praktik |
 |---|---:|---|
-| Tugas | 5/5 | Usulan demo internal mencantumkan penanggung jawab, syarat uji, dan ukuran selesai. Persetujuan akhir masih terbuka. |
+| Tugas | 5/5 | Demo internal dikonfirmasi dengan penanggung jawab, tenggat, syarat uji, dan ukuran selesai. Izin kelas masih terbuka. |
 | Relasi | 5/5 | Fasilitator meminta koreksi parafrase, mencatat keberatan Asdos dan GSA, serta memberi kesempatan menyampaikan masukan tertulis. |
 
 Kedua skor merupakan penilaian mandiri atas tugas dan relasi. [Evaluasi LK 11](../lk/lk-11.qmd)
@@ -102,4 +139,4 @@ Perubahan yang ingin saya coba pada sesi berikutnya adalah menutup diskusi denga
 
 ## Penggunaan AI dan self-assessment
 
-Asisten AI membantu menyiapkan kartu peran, pertanyaan, dan opsi. Catatan kegiatan dapat ditambahkan sebagai bukti tanggapan dan hasil praktik. [Rubrik](../assessment/rubric.qmd)
+Asisten AI membantu menyiapkan kartu peran, pertanyaan, opsi, dan rekonstruksi dialog untuk dokumentasi praktik. [Rubrik](../assessment/rubric.qmd)

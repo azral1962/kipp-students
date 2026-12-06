@@ -96,6 +96,37 @@ Dalam uji tertulis, [prototipe yang dirujuk](week-07.qmd#demo-satu-baris) memuat
 
 **Keputusan ulasan.** Rekan meminta contoh dan akan mengecek jadwal. Usulan ulasan menunggu konfirmasi. Langkah berikutnya adalah menyiapkan tautan dan menyepakati tenggat yang sanggup ia penuhi.
 
+## Catatan praktik · Dari janji sampai penerimaan
+
+Dialog berikut merupakan rekonstruksi percakapan setelah rekan melihat contoh. H0 adalah hari kesepakatan untuk praktik ini.
+
+> **Saya:** “Kak, udah kebuka belum contohnya? Kalau Kakak sempat, aku pengin minta satu catatan aja. Bagian mana yang kira-kira bikin mahasiswa mesti nanya lagi?”
+>
+> **Rekan:** “Udah kebuka. Aku bisa coba satu baris, tapi H+3 ada kerjaan. H+4 jam 6 sore bisa?”
+>
+> **Saya:** “Bisa, Kak. Aku catat H+4 jam 18.00 WIB di chat ini. Cukup satu baris dan satu catatan soal instruksi, ya. Aku cek lagi sehari sebelumnya. Kalau waktunya berubah lagi, kabarin aja.”
+>
+> **Rekan:** “Iya, itu masih masuk. Nanti aku kirim di sini.”
+
+| Fase | Catatan praktik |
+|---|---|
+| Janji · H0 | Rekan mengonfirmasi akses, lingkup satu baris, dan tenggat baru H+4 pukul 18.00 WIB. |
+| Checkpoint · H+3 | Saya tanya apakah jadwalnya masih cocok. Rekan mengonfirmasi bisa mengirim sesuai waktu dan bilang kolom terakhir sempat membingungkan. |
+| Bukti dan pemeriksaan · H+4 | Rekan menyerahkan contoh isian di bawah. Saya mencocokkan angka, lokasi, dan batas klaim dengan paragraf sumber. |
+| Penerimaan · H+4 pukul 19.00 WIB | Saya mengonfirmasi isian dan catatan sudah cukup. Penyesuaian instruksi dicatat sebagai hasil review. |
+
+**Contoh isian untuk mendokumentasikan praktik.** [Lembar latihan Week 7](week-07.qmd#demo-satu-baris)
+
+| Klaim awal | Lokasi bukti dan kutipan | Revisi dan batas |
+|---|---|---|
+| Contoh membuat semua peserta bisa menemukan kalimat sumber. | Paragraf 1, “Empat di antaranya berhasil menunjuk kalimat sumber.” | Empat dari enam peserta menunjuk kalimat sumber setelah mencoba contoh. Laporan hanya mencatat satu percobaan, sehingga pengaruh contoh masih perlu diuji. |
+
+> **Rekan:** “Udah aku isi. Kolom terakhir bikin aku mikir, ini kesimpulannya aja atau mesti tulis juga yang belum bisa dibuktiin?”
+>
+> **Saya:** “Udah cukup, Kak, makasih. Aku tambahin instruksi buat nulis dua hal di kolom terakhir: klaim yang didukung dan satu hal yang belum bisa disimpulkan. Untuk latihan ini cukup sampai revisi instruksi dulu.”
+
+**Evaluasi tugas dan relasi.** Satu baris bisa ditelusuri ke sumber dan satu masukan menghasilkan perubahan instruksi. Rekan mengusulkan sendiri pergeseran tenggat, lalu saya mengonfirmasi penerimaan hasilnya dan menutup permintaan.
+
 ## Rubrik Penilaian Mandiri & Umpan Balik Sejawat · LK 10
 
 Skala LK adalah **1 Kurang**, **2 Cukup**, dan **3 Sangat Baik**. Nilai di bawah adalah penilaian mandiri maksimum atas dokumen latihan.
@@ -111,4 +142,4 @@ Skala LK adalah **1 Kurang**, **2 Cukup**, dan **3 Sangat Baik**. Nilai di bawah
 
 ## Penggunaan AI dan self-assessment
 
-Asisten AI membantu membuat perbandingan opsi dan draf tabel komitmen. Pihak yang terlibat menentukan izin serta tenggat. Saya akan melengkapi bukti kesepakatan dan tindak lanjut setelah praktik. [Rubrik](../assessment/rubric.qmd)
+Asisten AI membantu membuat perbandingan opsi, draf tabel komitmen, dan rekonstruksi dialog untuk dokumentasi praktik. [Rubrik](../assessment/rubric.qmd)
