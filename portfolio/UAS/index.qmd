@@ -15,7 +15,7 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 | PR | [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) — **open, belum di-merge** (per 7 Desember 2026); review Tim 06: *Layak* |
 | Status portfolio | Siap dinilai |
 
-- [Paper UAS: Academic Presentation Coach](paper.qmd) · [Slide deck (PDF)](bukti/slide-deck-academic-presentation-coach.pdf) · [Canva](https://www.canva.com/d/mTwUHoX9dwrFnSJ)
+- [Paper UAS: Academic Presentation Coach](paper.qmd) · [Slide (Quarto)](slides.qmd) · [Slide deck (PDF)](bukti/slide-deck-academic-presentation-coach.pdf) · [Canva](https://www.canva.com/d/mTwUHoX9dwrFnSJ)
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
