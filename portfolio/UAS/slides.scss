@@ -1,0 +1,31 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: "Aptos", "Segoe UI", Arial, sans-serif;
+$presentation-heading-font: "Aptos Display", "Segoe UI", Arial, sans-serif;
+$presentation-heading-color: #153238;
+$presentation-heading-font-weight: 700;
+$presentation-font-size-root: 42px;
+$body-bg: #f7f7f2;
+$body-color: #1c292c;
+$link-color: #216869;
+
+/*-- scss:rules --*/
+.reveal .slides { text-align: left; }
+.reveal h2 { margin-bottom: 0.6em; }
+.reveal .kicker { color: #216869; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.6em; }
+.reveal .card {
+  background: #ffffff; border: 1px solid #cbd6d2; border-left: 8px solid #216869;
+  border-radius: 10px; padding: 0.6em 0.8em; margin-bottom: 0.5em; font-size: 0.8em;
+}
+.reveal .card.coral { border-left-color: #d65f4b; }
+.reveal .card.gold { border-left-color: #d89b2b; }
+.reveal .card.green { border-left-color: #86c20e; }
+.reveal .card strong { color: #153238; }
+.reveal .quote { font-style: italic; color: #52676b; border-left: 4px solid #d89b2b; padding-left: 0.8em; font-size: 0.8em; }
+.reveal .rule {
+  background: #153238; color: #f7f7f2; border-radius: 10px; padding: 0.6em 0.9em; font-size: 0.8em;
+}
+.reveal .small { font-size: 0.7em; color: #52676b; }
+.reveal .foto img { border-radius: 14px; max-height: 640px; }
+.reveal .flow { display: flex; gap: 0.5em; }
+.reveal .flow .card { flex: 1; }
+.reveal table { font-size: 0.75em; }
