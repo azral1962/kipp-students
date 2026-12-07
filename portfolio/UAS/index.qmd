@@ -32,4 +32,4 @@ Alur belajar *AI for Academic Writing* (LP-03) dan tujuh artefak tema 03 di repo
 
 ## Pernyataan penggunaan AI
 
-Paper dan slide disusun dengan bantuan Claude (Anthropic) berdasarkan isi repositori dan panduan proyek. [ISI: bagian yang saya periksa dan sunting sendiri.]
+Pemanfaatan AI difokuskan untuk membantu memahami sistematika dan tahapan teknis pengerjaan proyek UAS secara komprehensif, serta menyajikan contoh penerapan yang relevan guna memperjelas ekspektasi luaran yang harus dihasilkan
