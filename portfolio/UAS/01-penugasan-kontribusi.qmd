@@ -17,4 +17,4 @@ title: "Penugasan dan Kontribusi"
 
 1. **Prompt v0.1** — peran *Academic Presentation Coach*, masukan sumber, audit masukan, rencana 5-6 slide TAIDA, skrip ≤ 650 kata, simulasi Q&A, batasan ketat, dan checklist verifikasi manusia. Teks ini dimuat di S-V02 Langkah 5 dan PR #59.
 2. **Draf v0.2** (6 Desember 2026) — menjawab dua temuan uji T1: larangan fakta baru di kalimat pembuka/ilustrasi (label `[SARAN GAYA]`), slide Action wajib memuat batasan dan satu langkah tindak lanjut, tabel klaim-bukti, langkah berhenti bila masukan wajib kosong, dan batas teks slide disamakan dengan S-V02. Berkas siap PR ada di folder transit `_triune-siap-pr/` pada repo portfolio ini; belum masuk repo resmi.
-3. [ISI SENDIRI: keputusan lain yang benar-benar Anda ambil, misalnya alasan memilih format keluaran, atau koordinasi dengan Fayza/Olsen]
+3. Koordinasi dengan Fayza dan Olsen
