@@ -1,0 +1,107 @@
+---
+title: ""
+lang: id
+pagetitle: "Prompt penguji yang meminta alasan"
+format:
+  revealjs:
+    theme: [simple]
+    slide-level: 2
+    slide-number: c/t
+    mermaid:
+      theme: neutral
+    width: 1280
+    height: 720
+---
+
+## Chatbot sudah bilang paham. Apa buktinya?
+
+- [P-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files) · Tim 02 · AI for Learning
+- Satu jawaban pendek memberi bukti terbatas.
+- Targetnya menguji alasan dan memeriksa rujukan.
+
+```{mermaid}
+%%| fig-width: 10.5
+flowchart LR
+  A["Jawaban singkat"] --> B["Apa buktinya?"]
+  B --> C["Cek rujukan dan minta alasan"]
+```
+
+::: {.notes}
+Buka dengan contoh payung dan jas hujan. Dua kebiasaan sering terlihat bersamaan. Minta audiens mempertimbangkan apakah kebiasaan membawa payung menyebabkan orang memakai jas hujan. Seorang pelajar bisa menjawab singkat karena ia salah memahami sebab akibat atau karena belum sempat menjelaskan pikirannya. P-L02 memberikan format tanya jawab untuk memperoleh bukti tambahan dan memeriksa koreksi. Target demo ini adalah melihat satu pertanyaan penerapan, bagaimana bukti diambil dari jawaban, dan bagaimana pelajar bisa memeriksa rujukan yang dipakai. Tekankan bahwa contoh dalam prompt menggambarkan keluaran yang diharapkan. Saat mendemonstrasikan, sediakan bahan rujukan yang boleh dibagikan dan minta peserta memberi alasan terlebih dahulu. Dengan begitu, kita punya sebuah jawaban untuk diperiksa, serta kesempatan melihat apakah tanggapan AI benar-benar terkait dengan kata-kata yang ditulis oleh peserta.
+:::
+
+## Uji dugaan sebelum memberi label
+
+- Kutip bagian jawaban yang relevan.
+- Pertimbangkan jawaban ambigu dan rujukan terbatas.
+- Ajukan satu pertanyaan pembeda.
+
+```{mermaid}
+%%| fig-width: 10.5
+flowchart LR
+  A["Jawaban pengguna"] --> B{"Alasan jelas?"}
+  B -->|Ya| C["Bandingkan dengan rujukan"]
+  B -->|Belum| D["Minta klarifikasi"]
+  C --> E["Umpan balik terarah"]
+  D --> E
+```
+
+::: {.notes}
+Jelaskan bahwa prompt membedakan tiga kemungkinan saat memeriksa jawaban terhadap bahan: didukung, belum cukup bukti, atau bertentangan dengan rujukan. Sebelum mengambil kesimpulan, lihat apakah jawaban yang diberikan jelas dan dapat dikaitkan dengan kutipan yang tersedia. Pada contoh payung, ajukan satu pertanyaan tentang keadaan lain yang bisa menjelaskan kedua perilaku. Jawaban berikutnya memberi kesempatan menilai apakah pelajar mengenali faktor seperti cuaca. Jika bahan acuan kosong, prompt harus menyatakan keterbatasan pemeriksaan faktual. Ini memberi pengguna kesempatan menyediakan sumber atau menilai apakah percakapan perlu dihentikan. P-L02 memakai bahasa yang berfokus pada gagasan. Tunjukkan bedanya saat praktik: tanyakan alasan yang dapat diperbaiki, beri waktu menjawab, lalu periksa apakah tanggapan berikutnya menjadi lebih jelas dan dapat didukung oleh rujukan yang dipakai bersama. Tekankan peran alasan tertulis.
+:::
+
+## Satu giliran, satu jejak bukti
+
+- Pelajar mencoba sebelum melihat petunjuk.
+- AI mengaitkan tanggapan dengan jawaban dan sumber.
+- Manusia memeriksa koreksi sebelum menerimanya.
+
+```{mermaid}
+%%| fig-width: 10.5
+flowchart LR
+  A["Topik, tujuan, rujukan"] --> B["AI bertanya"]
+  B --> C["Pelajar menjawab"]
+  C --> D["AI menunjuk bukti"]
+  D --> E["Manusia memverifikasi"]
+```
+
+::: {.notes}
+Jalankan contoh dalam satu putaran. Isi topik, tujuan belajar, rujukan, batas materi, dan tingkat soal. Biarkan AI bertanya sekali dan beri kesempatan kepada pelajar untuk mencoba tanpa petunjuk. Setelah itu lihat tiga bagian keluaran yang paling berguna: bagian jawaban yang menjadi bukti, kesesuaian terhadap rujukan, dan pertanyaan berikutnya. Minta audiens menunjuk kalimat pada sumber yang mendukung koreksi. Bila model mengutip isi yang sebenarnya tidak ditulis oleh pengguna, tandai sebagai kegagalan dan minta perbaikan. Peran individu terlihat saat ia memberi alasan dan memeriksa sumber. Kontribusi tim terlihat ketika anggota lain memeriksa apakah petunjuk membocorkan kunci dan membantu memperjelas instruksi. AI menyarankan pertanyaan dan umpan balik sementara. Simpan kegiatan pada bahan yang boleh dibagikan dan hapus data yang dapat mengenali peserta. Simpan catatan versi bahan.
+:::
+
+## Bukti uji paket dan batas prompt
+
+- Data C-L01 mencatat P-L01 v0.4 pada Gemini web.
+- Empat peserta luar tim mengikuti uji alur ringkas.
+- S4 belum mendapat skor penuh.
+- Log khusus P-L02 masih diperlukan.
+
+```{mermaid}
+%%| fig-width: 10.5
+flowchart LR
+  A["Uji C-L01 · 4 peserta"] --> B["P-L01 v0.4 tercatat"]
+  A --> C["S4 tetap sulit"]
+  D["P-L02 dirujuk dalam protokol"] --> E["Perlu log versi dan keluaran"]
+```
+
+::: {.notes}
+Sampaikan apa yang dapat dipastikan dari data. Empat pengguna di luar Tim 01 dan Tim 02 menjalani uji alur ringkas. Rata-rata skor bergerak dari tiga ke tujuh koma lima dan dua peserta memenuhi seluruh kriteria. Belum ada skor penuh pada soal menemukan kesalahan chatbot. Catatan kasus menyebut P-L01 versi nol koma empat pada Gemini web. Protokol juga menyebut P-L02, sedangkan PR prompt menyatakan contoh keluarannya bersifat simulasi dan belum memuat log khusus. Karena itu gunakan hasil C-L01 untuk menunjukkan kebutuhan yang relevan. Untuk menilai P-L02, tim masih perlu versi prompt yang dipakai, nama model, masukan, respons aktual, dan catatan pemeriksaan. Peragakan contoh payung sebagai demonstrasi format. Bila ada hasil penggunaan yang belum ditautkan, tambahkan bukti anonim dan keputusan revisinya. Catat argumen sebelum menilai hasil.
+:::
+
+## Coba dan periksa satu putaran
+
+- Gunakan tujuan jelas dan rujukan yang diizinkan.
+- Jawab, lalu periksa dasar koreksi AI.
+- Catat versi, keluaran anonim, dan revisi.
+
+```{mermaid}
+%%| fig-width: 10.5
+flowchart LR
+  A["Siapkan rujukan"] --> B["Coba satu giliran"]
+  B --> C["Verifikasi kutipan"]
+  C --> D["Catat dan bagikan temuan"]
+```
+
+::: {.notes}
+Untuk latihan lima belas menit, pilih satu konsep dan satu teks rujukan yang boleh dibagikan. Tempel prompt P-L02 dari tautan artefak, lalu isi tujuan dengan satu tindakan yang bisa diamati, seperti menjelaskan perbedaan korelasi dan sebab akibat. Jawab satu pertanyaan, baca tanggapan AI, dan cocokkan kutipan dengan jawaban asli serta koreksinya dengan sumber. Jika tidak cukup bukti, tulis apa yang perlu diperiksa pada giliran berikutnya. Simpan model dan versi bila tersedia, konfigurasi prompt, masukan anonim, satu keluaran, dan catatan apakah harus direvisi. Pakai contoh yang aman untuk latihan dan hindari mengunggah data pribadi atau nilai. Ajak peserta membagikan temuan di diskusi Triune dengan menyebut P-L02, terutama ketika prompt terlalu dini membocorkan kunci atau belum bisa menunjukkan sumber yang mendukung sebuah koreksi.
+:::

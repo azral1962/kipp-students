@@ -1,0 +1,108 @@
+---
+title: ""
+lang: id
+pagetitle: "Kuis yang menunjukkan letak salah paham"
+format:
+  revealjs:
+    theme: [simple]
+    slide-level: 2
+    slide-number: c/t
+    mermaid:
+      theme: neutral
+    width: 1280
+    height: 720
+---
+
+## Apa yang keliru di balik satu angka?
+
+- [S-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files) · Tim 02 · AI for Learning
+- Satu angka benar belum menjelaskan cara berpikir.
+- Targetnya dua soal sepadan dan umpan balik terarah.
+
+```{mermaid}
+%%| fig-width: 10.5
+flowchart LR
+  A["Jawaban angka"] --> B["Alasan belum terlihat"]
+  B --> C["Soal menunjukkan letak keliru"]
+```
+
+::: {.notes}
+Mulai dengan contoh mahasiswa yang menjawab soal Bayes memakai rumus dan mendapat angka yang benar. Ketika ditanya mengapa jumlah positif palsu masuk ke penyebut, ia belum bisa menjelaskan. Ajak audiens memikirkan satu pertanyaan tambahan yang bisa menunjukkan letak kesulitannya. S-L02 membantu mahasiswa dan asisten pengajar menyusun latihan yang menampilkan alasan, bukan sekadar hasil. Target dalam demo ini adalah membuat satu pasangan soal dengan tuntutan penalaran sepadan, menyiapkan kunci yang bisa diperiksa dengan tabel, dan menulis umpan balik yang mendorong percobaan berikutnya. Sampaikan bahwa contoh tes penyakit digunakan untuk membahas probabilitas, dengan data ilustratif. Akhiri pembuka dengan meminta audiens memilih satu miskonsepsi yang mau diuji, misalnya tertukarnya dua arah kondisi atau lupa memasukkan positif palsu pada penyebut. Pilihan itu akan menjadi dasar kedua soal.
+:::
+
+## Rancang soal dari miskonsepsi
+
+- Pilih satu miskonsepsi utama per soal.
+- Beri alasan untuk setiap pilihan salah.
+- Cocokkan kesulitan kedua bentuk soal.
+
+```{mermaid}
+%%| fig-width: 10.5
+flowchart LR
+  A["Miskonsepsi yang dipilih"] --> B["Gejala pada jawaban"]
+  B --> C["Set A"]
+  B --> D["Set B"]
+  C --> E["Periksa kesepadanan"]
+  D --> E
+```
+
+::: {.notes}
+Perlihatkan bagaimana dugaan miskonsepsi diterjemahkan ke pilihan jawaban. Dalam soal tes penyakit, pilihan yang memakai sensitivitas sebagai peluang sakit setelah hasil positif dapat menunjukkan kondisi tertukar. Pilihan dengan penyebut yang hanya menghitung kasus positif benar dapat membantu menemukan masalah lain. Minta pengguna menulis alasan singkat, karena pilihan yang sama juga bisa muncul karena menebak. Soal kedua boleh mengganti konteks menjadi pesan yang ditandai oleh penyaring, dengan langkah hitung yang tetap sepadan. Tim memeriksa apakah informasi yang disediakan, jumlah langkah, dan beban membaca masih seimbang. AI boleh membantu membuat draf distraktor berdasarkan daftar miskonsepsi buatan manusia. Sebelum digunakan, penulis menghitung ulang setiap kunci dan membaca kembali distraktor. Pengguna kemudian mendapat umpan balik dari kesalahan yang bisa ditunjukkan pada jawabannya. Tekankan peran alasan tertulis.
+:::
+
+## Umpan balik yang bisa langsung dicoba
+
+- Sebutkan bagian jawaban yang sudah tepat.
+- Tunjukkan letak kesalahan dan satu langkah perbaikan.
+- Verifikasi kunci dengan frekuensi alami.
+
+```{mermaid}
+%%| fig-width: 10.5
+flowchart LR
+  A["Jawaban + alasan"] --> B["Yang sudah tepat"]
+  B --> C["Letak keliru"]
+  C --> D["Langkah perbaikan"]
+  D --> E["Soal transfer"]
+```
+
+::: {.notes}
+Gunakan contoh singkat. Pelajar sudah mengenali jumlah orang sakit yang dinyatakan positif tetapi menjadikannya satu-satunya penyebut. Umpan balik pertama mengakui bahwa pembilang sudah sesuai. Berikutnya, tunjukkan bahwa penyebut harus memuat hasil positif dari orang sakit dan dari orang sehat. Beri tindakan yang bisa langsung dilakukan: gambarkan dua baris populasi, hitung hasil positif pada masing-masing baris, lalu jumlahkan. Sebelum mengirim umpan balik, periksa hitungan dengan tabel frekuensi alami. Minta pelajar mencoba soal pasangan setelah membaca masukan supaya kita melihat apakah langkah perbaikannya dipahami. Manfaat cara ini terlihat dalam keputusan revisi. Jika beberapa orang tersandung pada instruksi yang sama, tim dapat memperbaiki redaksi soal dan mencatat alasan perubahan. Gunakan data anonim, dan simpan penilaian akhir serta koreksi di tangan manusia. Simpan catatan versi bahan.
+:::
+
+## Pilot menemukan soal yang perlu dibenahi
+
+- Pilot Form A mencakup lima orang.
+- Soal kritik chatbot paling membingungkan.
+- Uji paket bersama naik dari 3 ke 7,5/10.
+- Bukti uji khusus tutorial masih diperlukan.
+
+```{mermaid}
+%%| fig-width: 10.5
+flowchart LR
+  A["Pilot · 5 orang"] --> B["S4 sulit dipahami"]
+  B --> C["Uji paket · 4 orang"]
+  C --> D["Rencana revisi S4"]
+```
+
+::: {.notes}
+Pisahkan pilot instrumen dari uji paket. Pada pilot lima orang, soal yang menanyakan kesalahan penalaran chatbot paling membingungkan. Tim belum mengubahnya sebelum uji utama karena keterbatasan waktu. Empat peserta luar tim mengikuti uji alur ringkas C-L01. Rata-rata naik dari tiga ke tujuh koma lima, dan dua peserta mencapai seluruh kriteria. Namun tidak ada skor penuh pada soal kritik chatbot. Tutorial S-L02 dirujuk untuk latihan formatif dan instrumen. Data yang ada menggambarkan paket bersama dengan beberapa artefak, sehingga uji tutorial tersendiri masih perlu dicatat. Temuan itu memberi contoh keputusan berbasis bukti. Tim mempertimbangkan waktu tambahan atau redaksi soal kritik yang lebih ringkas. Mintalah peserta baru mencoba versi berikutnya dan bandingkan alasan mereka, durasi, serta skor untuk soal yang direvisi. Catat argumen sebelum menilai hasil.
+:::
+
+## Bawa pulang satu pasangan soal
+
+- Pilih konsep, tulis dua soal, hitung dua kunci.
+- Minta rekan mencoba satu soal.
+- Catat revisi dan beri label S-L02.
+
+```{mermaid}
+%%| fig-width: 10.5
+flowchart LR
+  A["Pilih miskonsepsi"] --> B["Tulis dua soal"]
+  B --> C["Periksa kunci"]
+  C --> D["Coba pada rekan"]
+  D --> E["Catat revisi"]
+```
+
+::: {.notes}
+Tutup dengan ajakan mencoba satu bagian tutorial. Alokasikan sekitar dua puluh menit untuk pasangan soal kecil. Pilih satu miskonsepsi dari materi yang sedang dipelajari. Tulis dua konteks berbeda dengan beban hitung dan alasan yang sama. Susun kunci, lalu periksa keduanya secara manual dengan tabel frekuensi. Minta satu rekan membaca satu soal tanpa penjelasan tambahan dan menunjukkan bagian yang membingungkan. Tulis satu respons formatif untuk jawaban yang ia berikan. Perjelas instruksinya, atau revisi distraktor jika alasan pilihan tidak sesuai dugaan awal. Catat perubahan dan alasannya agar penulis berikutnya bisa menilai dampaknya. Arahkan audiens ke tutorial S-L02 dan diskusi Triune untuk berbagi satu temuan anonim. Sebutkan konsep dan versi soal yang dicoba agar tim bisa menelusuri masukan dan memberi tindak lanjut. Tekankan peran alasan tertulis.
+:::

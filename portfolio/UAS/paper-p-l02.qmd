@@ -1,0 +1,70 @@
+---
+title: "Prompt penguji yang meminta alasan"
+lang: id
+format:
+  html:
+    toc: false
+  typst:
+    papersize: a4
+    fontsize: 10.5pt
+    margin:
+      x: 21mm
+      y: 18mm
+---
+
+**P-L02 · Prompt penguji pemahaman dan miskonsepsi**
+Tim 02 · AI for Learning · Artefak oleh Daffa Ramadhan Elengi. [Baca prompt P-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files)
+
+## Abstrak
+
+Chatbot bisa memberi umpan balik yang meyakinkan meski jawaban pelajar ambigu atau rujukannya belum cukup. P-L02 menyusun percakapan formatif yang meminta penjelasan, mengaitkan koreksi dengan potongan jawaban, dan mengecek kesesuaiannya dengan bahan ajar. Dugaan miskonsepsi diuji dengan pertanyaan pembeda. Mahasiswa lalu memperbaiki alasannya atau mencoba contoh baru. Dalam kasus Bayes bersama Tim 01–02, kemampuan mengenali kesalahan chatbot masih menjadi tantangan. Hasil kasus memberi alasan untuk menguji prompt, sementara contoh input–output P-L02 masih bersifat ilustratif dan bukti uji versi spesifiknya perlu dilengkapi.
+
+**Kata kunci** · prompt formatif, miskonsepsi, rujukan, umpan balik, verifikasi AI
+
+## Attention dan Target · Apakah satu jawaban cukup?
+
+Mahasiswa menulis bahwa payung menyebabkan orang memakai jas hujan karena keduanya sering muncul bersamaan. Chatbot bisa langsung melabeli jawaban itu tanpa mengecek alasan atau konteksnya. Target P-L02 adalah menghasilkan percakapan yang memuat satu pertanyaan penerapan, bukti dari jawaban, pemeriksaan terhadap rujukan, dan satu pertanyaan lanjutan. Pelajar harus dapat menilai dasar koreksi dan menjelaskan ulang gagasannya. [Contoh ilustratif P-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files)
+
+## Interest · Bedakan dugaan dari bukti
+
+Jawaban singkat dapat menunjukkan konsep yang keliru, instruksi yang ambigu, atau penjelasan yang belum selesai. Prompt meminta kutipan singkat dari jawaban dan mengelompokkan pemeriksaan berdasarkan dukungan rujukan. Ketika rujukan belum cukup, percakapan berlanjut dengan klarifikasi. Prinsip umpan balik formatif di sini adalah memberi petunjuk yang bisa digunakan pelajar untuk memperbaiki pekerjaan berikutnya. [Black dan Wiliam, 1998](https://doi.org/10.1080/0969595980050102) · [Hattie dan Timperley, 2007](https://doi.org/10.3102/003465430298487)
+
+## Desire · Periksa mekanisme dan batas klaim
+
+P-L02 memberi struktur bagi pelajar untuk menjawab dulu dan memeriksa sendiri satu koreksi. Contoh payung membuka pertanyaan tentang faktor lain yang dapat menjelaskan kedua kebiasaan sekaligus. AI mengusulkan pertanyaan serta umpan balik, pelajar memeriksa rujukan, dan tim atau pengajar menetapkan batas pemakaian serta penilaian.
+
+Uji alur ringkas C-L01 pada empat pengguna luar tim mencatat rata-rata **3 → 7,5/10** serta dua peserta yang memenuhi seluruh kriteria. Tidak ada skor penuh pada soal mengenali kesalahan chatbot. Data kasus menyebut P-L01 v0.4 pada Gemini web. Protokol menyebut P-L02, sementara PR #54 masih perlu log yang mengonfirmasi versi, masukan, dan keluaran aktual. [Kasus C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files) · [Status uji P-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/54)
+
+```{=typst}
+#pagebreak()
+```
+
+## Action · Uji satu putaran dalam 15 menit
+
+1. **Menit 0–3.** Pilih satu konsep, satu tujuan penerapan, dan kutipan rujukan yang boleh dibagikan. Hapus data pribadi.
+2. **Menit 3–6.** Jalankan prompt. Jawab pertanyaan awal dengan alasan sebelum meminta umpan balik.
+3. **Menit 6–10.** Cocokkan apakah kutipan berasal dari jawabanmu dan koreksi didukung rujukan. Tandai klaim yang perlu dicek.
+4. **Menit 10–13.** Jawab satu pertanyaan pembeda atau contoh baru. Periksa apakah bantuan AI memberi ruang untuk mencoba.
+5. **Menit 13–15.** Catat tanggal, model, versi prompt, input, output anonim, dan satu revisi yang diperlukan. Bahas temuan dengan mencantumkan ID P-L02. [Forum Triune](https://github.com/azral1962/kipp-triune-academic-commons/discussions)
+
+## Penutup dan integritas AI
+
+Gunakan prompt pada latihan formatif berisiko rendah. Tingkat pemahaman perlu ditinjau dari alasan dan beberapa contoh. Penilaian akhir berada pada pengajar atau pengguna yang berwenang. Jika AI menambahkan fakta tanpa dukungan, kembali ke sumber dan catat kegagalan itu.
+
+**Atribusi AI.** P-L02 mendefinisikan AI sebagai penanya dan pemberi umpan balik sementara. Contoh yang dirujuk merupakan simulasi format. Codex membantu menyusun dan memeriksa draf paper serta deck terhadap sumber. Penulis artefak perlu mengesahkan materi sebelum diseminasi. [Batas dan skenario uji P-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files)
+
+## Pustaka dan bukti
+
+- Black, P., & Wiliam, D. (1998). *Assessment and classroom learning*. [DOI](https://doi.org/10.1080/0969595980050102)
+- Hattie, J., & Timperley, H. (2007). *The power of feedback*. [DOI](https://doi.org/10.3102/003465430298487)
+- KIPP Triune Academic Commons. (2026). [Prompt P-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files) · [Kasus C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files)
+
+## Pemetaan TAIDA
+
+| Tahap | Isi |
+|---|---|
+| Target | Pelajar bisa memeriksa dasar koreksi terhadap rujukan. |
+| Attention | Chatbot dapat terlalu cepat menyimpulkan miskonsepsi. |
+| Interest | Bedakan bukti, dugaan, dan bahan yang kurang. |
+| Desire | Satu pertanyaan pembeda membuka kesempatan menjelaskan ulang. |
+| Action | Jalankan satu putaran, verifikasi keluaran, lalu catat revisi. |

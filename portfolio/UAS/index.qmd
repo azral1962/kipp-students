@@ -1,11 +1,25 @@
 ---
-title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+title: "Portfolio UAS — Tim 02 · AI for Learning"
+status: "Siap dinilai"
 ---
 
-Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
+Tim 02 mengembangkan modul metakognisi, tutorial penilaian formatif, dan prompt penguji pemahaman. Bersama Tim 01, tim menyusun C-L01 dan alur belajar probabilitas bersyarat dan Teorema Bayes. [Repositori resmi Triune](https://github.com/azral1962/kipp-triune-academic-commons) · [Register artefak](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/ARTIFACT_REGISTER.csv)
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Anggota yang terkonfirmasi.** Muhammad Orkhan (18225091), Cecilia Maura Ciptami P (18225049), Daffa Ramadhan Elengi (18222009), Winda Naila Nur Aisyah (18225069), dan Virdhi Yastana Buma (18225005). Nama dan peran ditelusuri dari PR Triune, lalu NIM dicocokkan dengan daftar peserta KIPP. Roster Triune mencantumkan Tim 02 dan Tim 03 sebagai mitra review, dengan kolom nama anggota masih kosong. Konfirmasi apakah daftar lima anggota ini sudah final. [Daftar peserta KIPP](../../lk/lk-UTS/soal-uts.qmd) · [Roster Triune](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/governance/team-roster.csv)
+
+**Periode terdokumentasi.** Tim 01–02 menetapkan kriteria pada 5 Desember 2026. Wawancara, pilot instrumen, dan uji alur ringkas tercatat pada 6 Desember. Status PR diperiksa pada 7 Desember 2026. Tanggal mulai, showcase, dan pengumpulan mengikuti konfirmasi koordinator atau dosen. [PR C-L01 #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61)
+
+**Kemajuan.** K-L02 sudah masuk ke `main` Triune lewat PR #53, dengan status `draft` di register. Kasus bersama mencatat tiga wawancara dan uji alur ringkas pada empat pengguna luar Tim 01–02. Tindak lanjut review substantif, bukti showcase, dan sebagian refleksi masih perlu dilengkapi. [PR #53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53) · [Review dan uji](02-review-dan-uji.qmd)
+
+## Paper TAIDA dan deck
+
+| Artefak | Paper | Deck RevealJS |
+|---|---|---|
+| K-L02 · Metakognisi | [Dari merasa paham ke mampu menjelaskan](paper-k-l02.qmd) | [Deck K-L02](deck-k-l02.qmd) |
+| S-L02 · Latihan formatif | [Kuis yang menunjukkan letak salah paham](paper-s-l02.qmd) | [Deck S-L02](deck-s-l02.qmd) |
+| P-L02 · Prompt penguji | [Prompt penguji yang meminta alasan](paper-p-l02.qmd) | [Deck P-L02](deck-p-l02.qmd) |
+
+Ketiga pasangan merupakan bahan diseminasi untuk ditinjau penulis. C-L01 dan Learning Path merupakan pekerjaan bersama Tim 01–02. Koordinasikan paper dan deck bersama serta lokasi publikasi final dengan kedua tim. [Bab 6 panduan resmi](https://azral1962.github.io/kipp-uas-2026/chapters/06-diseminasi-paper-dan-slide.html)
 
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
@@ -15,9 +29,12 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
+- [x] ID penugasan, PR dan kontribusi kelima anggota yang terkonfirmasi dapat ditelusuri.
+- [x] Wawancara tiga calon pengguna dan uji alur ringkas pada empat pengguna luar tim terdokumentasi di kasus bersama. Konfirmasi apakah catatan wawancara bersama dihitung untuk syarat Tim 02.
+- [ ] Tautkan Issue artefak jika tersedia dan konfirmasi roster final serta periode tim.
+- [ ] Catat review lintas tim yang diterima, tindak lanjut minimal satu masukan substantif, dan hasil validasi PR.
+- [x] Draf paper dan deck untuk K-L02, S-L02, dan P-L02 sudah tertaut.
+- [ ] Konfirmasi paket diseminasi bersama Tim 01, tautkan aktivitas GitHub Discussions dan bukti showcase, serta lengkapi refleksi individual.
 - [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 - [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
