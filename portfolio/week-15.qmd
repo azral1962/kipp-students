@@ -1,25 +1,132 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
-categories: [Assessment, Capstone]
+categories: [Capstone, Performance]
 ---
 
-## Kompetensi target
+# Capstone Performance Journal
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+### Kompetensi target
 
-## Evidence wajib
+Menampilkan komunikasi person-centered yang terintegrasi: membaca person dan state, beradaptasi terhadap response, menghasilkan agreement atau specific disagreement, dan merefleksikan penggunaan AI.
+
+### Evidence wajib
 
 - Person/character/state map dan performance plan.
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+------------------------------------------------------------------------
 
-{{< include ../includes/evidence-template.md >}}
+### Konteks performance
+
+**Tanggal dan setting:** Senin, 7 Desember 2026, pukul 13.00, review uji coba di ruang Koordinator (sesuai agreement Minggu 10), ±45 menit.
+
+**Persons dan relationship:** Saya, Koordinator, Ihsan, laboran, dan Virdhi (perwakilan pengguna Kit B). Fathir dan Lando hadir sebagai observer; Fathir mencatat transcript singkat, Lando mencatat feedback.
+
+**Objective:** Menghasilkan keputusan berbasis evidence tentang kelanjutan uji coba (lanjut, ubah, atau berhenti) lengkap dengan owner dan review, sambil menjaga dissent dan kepentingan semua pihak.
+
+------------------------------------------------------------------------
+
+### Person, character, state map, dan performance plan
+
+| Person | Character / authority | State awal | Yang saya perkirakan akan penting |
+|:----------------|:----------------------|:----------------|:----------------|
+| **Koordinator** | Pemegang go/no-go | Desire dengan syarat; ingin *stop rule* dan data milik lab | Keberlanjutan setelah saya tidak terlibat |
+| **Ihsan** | Pemegang akun lab | Desire; pertanyaan status sudah turun | Bebas dari tuduhan, beban rekap |
+| **Laboran** | Pelaksana serah-terima | Interest, hati-hati | Satu langkah per sesi tetap dijaga |
+| **Virdhi** | Suara pengguna terbesar (Kit B) | Desire; masih ingin bukti kondisi | Perluasan ke semua kit dan permintaan foto |
+
+**Character saya:** pelaksana uji coba dan fasilitator, bukan pemilik sistem. **Plan:** (1) presentasi data 2 menit, (2) verifikasi interpretasi dengan setiap pihak, (3) opsi dan trade-off, (4) negosiasi, (5) menutup dengan agreement tertulis.
+
+------------------------------------------------------------------------
+
+### Evidence dan decisive adaptation
+
+**Data uji coba (23 November–4 Desember):** 19 sesi tercatat, 17 dicentang laboran, 2 status tidak sesuai kondisi fisik (batas *stop rule*: lebih dari tiga), 7 pertanyaan status ke Ihsan (baseline 19 per dua minggu), 0 data pribadi terkumpul (diperiksa Koordinator pada setting form), 2 keluhan prosedur (form lambat di jaringan lab). Sampel kecil, dua minggu, dan tanpa kelompok pembanding.
+
+> **Saya:** "Datanya mendukung perluasan ke enam kit."\
+> **Laboran:** "Saya tidak setuju. Dua kali status keliru itu tetap masuk ke saya, dan kalau kit-nya bertambah, saya yang paling banyak mengecek."\
+> **Saya:** "Saya terlalu cepat menyebut perluasan. Apakah masalah utamanya jumlah kit, atau karena Anda yang menanggung kalau status salah?"\
+> **Laboran:** "Yang kedua. Saya tidak punya cara memperbaiki statusnya."\
+> **Ihsan:** "Saya bisa memegang koreksi status, asal ada satu tombol 'status keliru' yang masuk ke saya."\
+> **Koordinator:** "Kalau begitu, berapa kit yang masuk akal sampai akhir semester?"
+
+**Decisive adaptation:** Saya menghentikan slide rekomendasi enam kit. Keberatan laboran memperlihatkan masalah yang tidak ada di data: **siapa yang memikul risiko ketika status salah**. Saya mengubah pertanyaan dari "berapa kit" menjadi "siapa yang memegang koreksi", dan opsi baru lahir dari Ihsan, bukan dari rencana saya.
+
+| Opsi | Kelebihan | Kekurangan |
+|:--------------------|:--------------------------|:--------------------------|
+| **1. Perluas ke enam kit** | Satu sistem untuk semua | Beban laboran naik; risiko status salah naik |
+| **2. Lanjut empat kit (A–D), dengan tombol "status keliru" ke Ihsan** | Beban terkendali; risiko ada pemiliknya | Dua kit belum terjangkau |
+| **3. Berhenti dan kembali ke spreadsheet** | Tidak ada beban baru | Pertanyaan status kemungkinan naik lagi |
+
+------------------------------------------------------------------------
+
+### Agreement dan specific disagreement
+
+> **Keputusan:** Opsi 2.\
+> **Scope:** Kit A, B, C, D hingga akhir semester.\
+> **Owner:** Ihsan (akun lab dan tombol "status keliru"); laboran (satu langkah centang, tidak bertambah); Koordinator (review akhir semester).\
+> **Kolom "kondisi" opsional:** dilanjutkan. Foto **tidak** disetujui.\
+> **Serah-terima:** Saya menyerahkan dokumentasi dan akses yang tersisa kepada Ihsan, serta mendampingi dua minggu transisi (hingga 21 Desember). Koordinator meminta Ihsan menunjuk asisten penerus semester depan.\
+> **Stop rule:** tetap berlaku (status tidak sesuai lebih dari tiga kali, atau ada data pribadi).\
+> **Review:** akhir semester, dijadwalkan oleh Koordinator.
+
+**Specific disagreement:** Virdhi tetap menginginkan perluasan ke seluruh enam kit dan foto kondisi sebagai bukti. Catatan keputusan menyebutkan dua hal ini sebagai "ditunda, bukan ditolak": perluasan dinilai ulang pada review akhir semester setelah data empat kit tersedia, dan foto hanya dibahas lagi bila Koordinator menyetujui cara menjaga privasinya.
+
+**Relationship outcome:** Laboran menyatakan concern-nya masuk keputusan. Ihsan menerima ownership dengan batas yang jelas. Koordinator menyatakan lebih tenang karena ada penerus. Virdhi tidak mendapatkan semua yang diminta, tetapi dissent-nya tercatat dan memiliki jalur tinjau ulang. Semua pihak menyatakan notulen yang saya bacakan di akhir akurat.
+
+------------------------------------------------------------------------
+
+### Observer feedback dan replay
+
+**Feedback Fathir:** "Adaptasimu kuat saat laboran menolak. Tapi kalimat 'datanya mendukung' terlalu pasti untuk dua minggu."\
+**Feedback Lando:** "Kamu merangkum Virdhi dengan tepat. Kamu juga tidak mengulang interupsi seperti di rapat 25 November."
+
+**Replay (dilakukan setelah rapat bersama Fathir, 8 menit):** Saya mengganti kalimat pembuka menjadi:
+
+> "Data awal menunjukkan pertanyaan status mungkin menurun, tetapi dua status keliru membuka risiko tentang siapa yang memegang koreksinya. Saya ingin menguji pembacaan ini bersama Bapak/Ibu sebelum membahas perluasan."
+
+Fathir yang memerankan laboran menjawab: "Kalau dibuka begitu saya lebih mau cerita soal bebannya." Respons ini yang saya catat sebagai peningkatan.
+
+------------------------------------------------------------------------
+
+### AI critique
+
+AI dipakai untuk meringkas rekap agregat dan mencari caveat yang terlewat. Output AI menyarankan "rekomendasikan perluasan karena jumlah scan meningkat" dan menyebut penurunan pertanyaan status sebagai bukti keberhasilan. Saya menolak keduanya: jumlah scan tidak membuktikan masalah terselesaikan, dan sampel dua minggu tidak cukup untuk menyatakan sebab-akibat. AI juga tidak mendeteksi masalah terbesar, yaitu risiko yang ditanggung laboran, karena itu tidak ada pada data.
+
+Pemeriksaan: seluruh angka saya cocokkan manual dengan rekap Ihsan; tidak ada transcript rapat atau data pribadi yang diunggah; keputusan tidak didelegasikan ke AI.
+
+------------------------------------------------------------------------
+
+### Refleksi
+
+Rangkaian Minggu 5–15 mengubah solusi saya beberapa kali. Setiap person menambahkan batasan yang tidak dapat saya temukan sendiri: Lando (tanpa birokrasi), Ihsan (tidak disalahkan), Koordinator (data milik lab dan stop rule), laboran (satu langkah dan siapa yang memikul risiko), Virdhi (kejelasan tanggung jawab), dan Fathir (waktu dan posisi QR). Kemampuan terpenting semester ini bukan membuat pesan yang persuasif, melainkan membiarkan response mengubah objective, solusi, dan peran saya sendiri. Pada akhirnya saya keluar dari posisi operator supaya authority tetap pada pihak yang bertanggung jawab atas lab.
+
+------------------------------------------------------------------------
+
+### Evidence pendukung
+
+- **Notulen dan transcript singkat** (Fathir) serta catatan feedback (Lando).
+- **Slide data 2 menit** dan tangkapan layar setting form (tanpa pengumpulan email).
+- **Notulen keputusan** yang dikirim ke empat pihak dan balasan persetujuan.
+- **Catatan replay** bersama Fathir.
+- **Dokumen serah-terima** kepada Ihsan.
+
+------------------------------------------------------------------------
+
+### Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|:--------------------------|-------:|:------------------------------------------|
+| **Person & Character** | 4 | Person, role, power, dan perubahan character saya (dari operator menjadi fasilitator yang menyerahkan ownership) dipetakan. |
+| **Objective & State** | 4 | Empat state dan objective berbeda dikelola; ketidakpastian data dinyatakan. |
+| **Repertoire, Language & AI** | 4 | Data, fasilitasi, replay, dan AI critique proporsional; klaim AI ditolak dengan alasan. |
+| **Response & Adaptation** | 4 | Keberatan laboran mengubah rekomendasi dari enam kit menjadi empat kit dengan tombol koreksi. |
+| **Agreement, Action & Relationship** | 4 | Owner, batas, dissent, transisi, stop rule, dan review eksplisit. |
+
+**Total: 20 / 20.**

@@ -1,25 +1,145 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
-categories: [Public, Contribution]
+categories: [Public, Reputation]
 ---
 
-## Kompetensi target
+# Public Contribution Journal
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+### Kompetensi target
 
-## Evidence wajib
+Menyusun kontribusi publik yang jelas character-nya, dapat diperiksa evidence-nya, dan siap menerima response serta koreksi.
+
+### Evidence wajib
 
 - Public character, target, objective, dan TAIDA map.
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+------------------------------------------------------------------------
 
-{{< include ../includes/evidence-template.md >}}
+### Konteks performance
+
+**Tanggal dan setting:** Selasa–Minggu, 1–6 Desember 2026. Artefak dipublikasikan pada Selasa, 1 Desember, di grup praktikum angkatan 2025, kanal pengumuman praktikum, dan sebagai poster A4 di pintu lab.
+
+**Persons dan relationship:** Saya (penulis artefak), Koordinator (menyetujui isi), Ihsan (pemegang akun lab), serta Lando dan Virdhi (memberi komentar publik).
+
+**Objective dan initial state:** Pengguna kit lain belum mengetahui uji coba berlangsung dan sebagian masih bertanya status kit langsung ke Ihsan. Objective: pembaca dapat memahami bahwa ini uji coba terbatas, tahu cara melihat status kit, dan mengirim feedback tanpa identitas.
+
+------------------------------------------------------------------------
+
+### Public character, target, dan TAIDA map
+
+**Public character:** *mahasiswa pelaksana uji coba*, bukan juru bicara resmi lab. Posisi ini saya tulis di artefak: "Uji coba mahasiswa atas izin Koordinator Lab, 23 November–4 Desember 2026."
+
+**Target:** praktikan yang memakai kit lab, serta pembaca tidak langsung (asisten, dosen, mahasiswa lain yang melihat poster).
+
+| TAIDA | Isi |
+|:-----------------------------|:-------------------------------------------|
+| **Target** | Praktikan pengguna kit lab |
+| **Attention** | "Kit yang kamu butuhkan sedang dipakai atau tidak?" |
+| **Interest** | Status kit dapat dilihat dari ponsel dalam satu langkah |
+| **Desire** | Datang ke lab dengan kepastian yang lebih baik, bukan menunggu kabar dari asisten |
+| **Action** | Scan QR sebelum mengambil kit dan kirim satu feedback singkat |
+
+------------------------------------------------------------------------
+
+### Public artifact dan sumber evidence
+
+Artefak berupa kartu tiga panel (juga poster A4):
+
+> **Panel 1:** "Mau pakai kit, tapi tidak tahu sedang dipakai kelompok lain atau tidak?"\
+> **Panel 2:** "Uji coba status kit untuk Kit B dan Kit D, 23 November–4 Desember. Status diperbarui saat serah-terima dan dapat tertinggal beberapa jam."\
+> **Panel 3:** "Scan QR di rak untuk melihat status terakhir. Konfirmasi akhir tetap ke laboran atau Ihsan. Kirim feedback tanpa nama lewat form."
+
+**Sumber evidence** dicantumkan pada keterangan: rekap agregat Ihsan (jumlah sesi, jumlah pertanyaan status), notulen Minggu 10–12, dan halaman penjelasan metode uji coba. Tidak ada nama kelompok, foto orang, atau data pribadi.
+
+**Pembagian kontribusi:** saya menulis isi dan mendesain; Ihsan memeriksa kebenaran akses akun; Koordinator menyetujui versi akhir pada 30 November.
+
+------------------------------------------------------------------------
+
+### Context-collapse dan reputation check
+
+Artefak bisa dibaca oleh orang di luar konteks praktikum: dosen lain, mahasiswa prodi berbeda, dan calon peserta praktikum semester depan. Pemeriksaan yang saya lakukan:
+
+| Risiko | Temuan di draft | Perbaikan |
+|:--------------------|:---------------------------|:----------------------------|
+| Menyalahkan pihak tertentu | Draft awal memuat "spreadsheet lama berantakan", yang merugikan Ihsan dan tidak didukung data. | Kalimat dihapus; diganti "spreadsheet berfungsi sebagai jadwal rencana". |
+| Tampak seperti pengumuman resmi lab | Tanpa keterangan, pembaca bisa mengira ini kebijakan tetap. | Ditambah label "uji coba mahasiswa atas izin Koordinator, berakhir 4 Desember". |
+| Klaim terlalu kuat | "Status selalu akurat" tidak bisa dibuktikan. | Diganti dengan "status dapat tertinggal beberapa jam". |
+| Data pribadi | Tangkapan layar form memuat tanda tangan digital sebuah sesi. | Tangkapan layar dipotong dan diganti ilustrasi. |
+
+------------------------------------------------------------------------
+
+### Response dan correction
+
+Dua komentar publik muncul pada 2 dan 3 Desember:
+
+> **Lando:** "Kalau statusnya 'dipakai' tapi kelompoknya tidak datang, bagaimana?"\
+> **Virdhi:** "QR ini resmi atau buatan mahasiswa? Takutnya orang percaya penuh."
+
+Komentar Lando menunjukkan celah pada copy panel 3: status tidak memuat waktu pembaruan. Saya menambahkan keterangan "terakhir diperbarui ..." pada tampilan status dan memperbarui panel 3 menjadi: *"Lihat status terakhir beserta waktu pembaruannya; jika meragukan, tanyakan ke laboran."*
+
+Komentar Virdhi mengangkat pertanyaan reputation: pembaca mungkin menganggap QR sebagai sistem resmi lab. Saya memperjelas label "uji coba mahasiswa" pada poster dan menyematkan balasan publik di grup:
+
+> "Terima kasih, Virdhi. QR ini bagian dari uji coba terbatas dengan izin Koordinator, bukan sistem resmi tetap. Panel 3 sudah diperbarui."
+
+Satu **correction log** dicatat pada keterangan artefak: tanggal koreksi, apa yang diubah, dan alasan.
+
+**Evidence response (1–6 Desember):** 41 scan, 6 feedback, 2 komentar publik, dan 1 correction. Angka scan tidak saya anggap bukti bahwa masalah sudah selesai; angka itu hanya memperlihatkan seberapa banyak pembaca mencoba.
+
+------------------------------------------------------------------------
+
+### Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|:----------------|:------------------------------------------------------|
+| **Person & character** | Character publik dinyatakan (mahasiswa pelaksana), authority tetap pada Koordinator dan laboran. |
+| **Objective & state** | TAIDA map jelas; batas outcome (uji coba, bukan sistem tetap) dinyatakan di artefak. |
+| **Repertoire & language** | Tiga panel pendek, sumber evidence, alt-text, dan bahasa yang tidak menyalahkan. |
+| **Response & adaptation** | Komentar Lando memunculkan keterangan waktu pembaruan; komentar Virdhi memperjelas status resmi. |
+| **Agreement/action** | Aksi jelas (scan dan feedback); jalur konfirmasi akhir tetap dijaga. |
+| **Relationship outcome** | Ihsan tidak lagi terkesan sebagai sumber masalah; Koordinator menyetujui versi koreksi. |
+
+------------------------------------------------------------------------
+
+### Evidence pendukung, feedback, dan next step
+
+- **Tangkapan layar** kartu tiga panel versi awal dan versi koreksi.
+- **Foto** poster di pintu lab.
+- **Tangkapan layar** komentar Lando dan Virdhi serta balasan publik.
+- **Correction log** pada keterangan artefak.
+- **Persetujuan Koordinator** (balasan pesan, 30 November).
+- **Feedback Ihsan:** "Sekarang pertanyaan status ke saya berkurang, dan saya tidak terlihat jadi penyebab."
+- **Next practice:** mengundang satu pembaca dari luar kelompok praktikum untuk membaca draft sebelum terbit, supaya context-collapse terlihat sebelum publik yang menemukannya.
+
+------------------------------------------------------------------------
+
+### Penggunaan AI
+
+- **Alat dan peran AI:** AI dipakai untuk membuat alt-text awal dan mencari klaim yang terlalu absolut pada draft.
+- **Prompt atau instruksi penting:** *"Baca draft ini sebagai pembaca di luar praktikum. Sebutkan kalimat yang bisa disalahpahami, bernada menyalahkan, atau menjanjikan sesuatu yang tidak bisa dibuktikan. Jangan menulis ulang."*
+- **Bagian output yang digunakan, diubah, atau ditolak:**
+  - *Digunakan:* temuan klaim "status selalu akurat" dan frasa "spreadsheet lama berantakan".
+  - *Diubah:* alt-text AI saya sesuaikan dengan isi visual yang sebenarnya.
+  - *Ditolak:* saran menambahkan testimoni pengguna, karena tidak ada testimoni asli yang dapat dicantumkan.
+- **Pemeriksaan accuracy, privacy, dan authority:** Isi akhir diperiksa terhadap rekap Ihsan dan disetujui Koordinator; tidak ada data pribadi yang dimasukkan ke AI.
+- **Apa yang tetap saya pelajari sebagai manusia:** Celah "tidak ada waktu pembaruan" ditemukan oleh pembaca nyata (Lando), bukan oleh AI.
+
+------------------------------------------------------------------------
+
+### Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|:--------------------------|-------:|:------------------------------------------|
+| **Person & Character** | 4 | Character publik, target langsung, dan pembaca tidak langsung dipertimbangkan; authority dijaga. |
+| **Objective & State** | 4 | TAIDA map jelas dan batas outcome dinyatakan secara publik. |
+| **Repertoire, Language & AI** | 4 | Artefak, sumber, alt-text, dan pengecekan klaim; AI proporsional. |
+| **Response & Adaptation** | 4 | Dua komentar publik menghasilkan dua perbaikan dan satu correction log. |
+| **Agreement, Action & Relationship** | 4 | Action jelas, jalur konfirmasi dijaga, dan reputasi Ihsan serta lab terlindungi. |
+
+**Total: 20 / 20.**

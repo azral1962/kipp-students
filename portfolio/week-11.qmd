@@ -1,25 +1,134 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
 
-## Kompetensi target
+# Multi-Person Negotiation Journal
+
+### Kompetensi target
 
 Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
 
-## Evidence wajib
+### Evidence wajib
 
 - Stakeholder person map dan multi-state TAIDA.
 - Position–interest analysis, common ground, dan options.
 - Negotiation evidence, agreement/dissent, dan relationship review.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+------------------------------------------------------------------------
 
-{{< include ../includes/evidence-template.md >}}
+### Konteks performance
+
+**Tanggal dan setting:** Rabu, 25 November 2026, rapat ±40 menit di ruang dosen koordinator laboratorium. Ini hari ketiga uji coba Kit B dan Kit D (Minggu 10).
+
+**Persons dan relationship:** Saya (pembuat form dan fasilitator rapat), Koordinator, Ihsan (asisten lab), laboran, Virdhi (ketua kelompok pengguna Kit B), dan Fathir (ketua kelompok pengguna Kit D). Lando hadir sebagai observer dan mencatat jalannya rapat.
+
+**Objective dan initial state:** Tiga hari pertama uji coba memunculkan tiga permintaan perubahan yang saling bertabrakan. Objective saya: menyepakati perubahan minimal untuk sisa uji coba tanpa melanggar syarat Koordinator (tanpa data pribadi, akun lab) dan syarat laboran (satu langkah per sesi). Saya tidak mencari consensus penuh; saya mencari agreement yang dapat dijalankan.
+
+------------------------------------------------------------------------
+
+### Stakeholder map dan multi-state TAIDA
+
+| Person | Position | Interest / constraint | Authority | State awal |
+|:--------------|:--------------|:--------------------|:--------------|:--------------|
+| **Virdhi** | "Form harus minta nama kelompok dan foto kondisi kit." | Ingin kejelasan siapa bertanggung jawab jika kit sudah rusak sebelum dipakai. | Kelompok Kit B adalah pengguna terbesar; dapat berhenti memakai form. | **Desire** kuat |
+| **Fathir** | "Jangan tambah isian. Cukup scan dan satu tombol." | Waktu sesi praktikum sempit; QR di rak Kit D sulit terlihat. | Dapat berpartisipasi atau mengabaikan. | **Attention** (belum melihat manfaat) |
+| **Laboran** | "Saya tidak mau memeriksa kondisi kit satu per satu." | Tetap satu langkah per sesi; takut menanggung kerusakan yang tidak terlihat. | Menjalankan serah-terima; syarat praktis. | **Interest**, defensif |
+| **Ihsan** | "Rekap jangan menambah pekerjaan." | Memegang akun lab; ingin angka pertanyaan status turun. | Akses akun form. | **Desire** |
+| **Koordinator** | "Tidak boleh ada data pribadi." | Syarat Minggu 10 dan *stop rule*. | Go/no-go. | **Desire dengan syarat** |
+
+**Position vs interest.** Position Virdhi ("minta foto") ternyata menyembunyikan interest yang lebih dasar: kejelasan tanggung jawab atas kerusakan. Foto hanyalah salah satu cara memenuhinya. Position laboran ("tidak mau memeriksa") berarti bukan "menolak form", melainkan menolak tambahan beban.
+
+**Common ground:** semua pihak ingin kit tidak "hilang" statusnya dan ingin tidak ada yang disalahkan tanpa dasar, serta tidak ada yang mau pekerjaannya bertambah.
+
+------------------------------------------------------------------------
+
+### Negotiation evidence
+
+Pada menit ke-10, semua mengangguk saat saya mengusulkan "form dibuat lebih ringkas". Saya memeriksa false consensus ini karena Fathir diam dan laboran belum bicara sama sekali.
+
+> **Saya:** "Fathir, saya belum mendengar Anda. Apakah 'lebih ringkas' benar-benar menyelesaikan masalah Kit D?"\
+> **Fathir:** "Bukan isiannya. QR-nya di sisi rak yang tidak kelihatan dari meja. Kami jadi lupa scan."\
+> **Saya:** "Laboran, apakah ada hal pada usulan ini yang membuat pekerjaan Anda bertambah?"\
+> **Laboran:** "Kalau harus lihat kondisi kit, iya. Saya tidak bisa jamin."\
+> **Virdhi:** "Kalau begitu siapa yang tanggung jawab kalau kitnya sudah rusak dari awal? Foto itu bukti."\
+> **Koordinator:** "Foto berarti ada gambar orang atau barang pribadi. Itu masuk batas yang saya tetapkan."
+
+Saya merangkum interest: Virdhi butuh kejelasan tanggung jawab, laboran butuh tidak ada langkah tambahan, Koordinator butuh tidak ada data pribadi. Saya lalu menyajikan tiga opsi.
+
+| Opsi | Memenuhi | Tidak memenuhi |
+|:--------------|:--------------------|:--------------------|
+| **A. Tambah foto kondisi** | Interest Virdhi paling kuat | Melanggar batas data Koordinator; menambah langkah |
+| **B. Tambah satu kolom opsional "kondisi: baik / ada catatan" (satu tap, tanpa foto), diisi pengguna, bukan laboran** | Tanggung jawab tercatat; laboran tidak ikut menambah langkah; tanpa data pribadi | Bukti lebih lemah daripada foto |
+| **C. Tidak mengubah apa pun** | Tidak ada beban baru | Interest Virdhi tidak ditangani; Kit D tetap lupa scan |
+
+------------------------------------------------------------------------
+
+### Agreement, dissent, dan power check
+
+Sebelum menutup, saya memeriksa siapa yang mungkin merasa tidak aman berbicara. Laboran bicara paling sedikit dan memiliki posisi paling lemah dalam ruangan, jadi saya bertanya langsung dan terpisah: "Apakah ada bagian yang ingin disampaikan di luar rapat?" Laboran menjawab tidak ada, tetapi meminta agar langkah pengguna tidak dicatat atas nama laboran. Permintaan itu dimasukkan ke notulen.
+
+> **Keputusan (opsi B, dengan tiga syarat):**\
+> 1. Kolom "kondisi" opsional diisi pengguna; tanpa nama, tanpa foto; berlaku sampai 4 Desember.\
+> 2. QR Kit D dipindah ke sisi depan rak (owner: Ihsan, 26 November).\
+> 3. Laboran tidak memeriksa kondisi; satu-satunya langkah laboran tetap mencentang "kit diterima" (owner: laboran).\
+> **Saya:** menambah kolom dan mengirim notulen paling lambat Kamis, 26 November.\
+> **Review:** 7 Desember (bersama review uji coba).
+
+**Specific disagreement (dipertahankan, tidak dihapus demi consensus):** Virdhi menyatakan foto tetap bukti yang lebih kuat. Catatan: jika sebelum 4 Desember terjadi sengketa kerusakan yang tidak dapat diselesaikan dengan kolom "kondisi", permintaan foto ditinjau ulang, dengan syarat Koordinator menyetujui cara menjaga privasinya.
+
+------------------------------------------------------------------------
+
+### Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|:--------------|:--------------------------------------------------------|
+| **Person & character** | Authority (Koordinator), syarat praktis (laboran), akses (Ihsan), dan suara pengguna (Virdhi dan Fathir) dibedakan; relasi kuasa terlihat pada laboran yang paling jarang bicara. |
+| **Objective & state** | Lima state berbeda dikelola sekaligus; objective "agreement yang dapat dijalankan" dipakai sebagai ukuran, bukan consensus penuh. |
+| **Repertoire & language** | Position diubah menjadi interest, tiga opsi dengan trade-off, dan merangkum ulang dengan bahasa masing-masing pihak. |
+| **Response & adaptation** | Usulan "ringkas" saya tinggalkan setelah Fathir menjelaskan akar masalahnya adalah posisi QR. |
+| **Agreement/action** | Owner, tenggat, batas, dissent, dan review tertulis. |
+| **Relationship outcome** | Lima pihak menyatakan notulen akurat; tidak ada yang meninggalkan rapat dengan positionnya, tetapi constraint semua pihak terlihat. |
+
+------------------------------------------------------------------------
+
+### Evidence pendukung, feedback, dan next step
+
+- **Notulen rapat** yang dikirim 26 November dan konfirmasi akurasi dari kelima pihak.
+- **Tangkapan layar** form sebelum dan sesudah kolom "kondisi" ditambahkan.
+- **Foto** QR Kit D di posisi baru.
+- **Catatan observer (Lando):** "Kamu bertanya ke laboran sebelum menyimpulkan. Tapi satu kali kamu menjawab Virdhi sebelum dia selesai bicara."
+- **Repair:** Saya meminta maaf singkat kepada Virdhi dan meminta ia menyelesaikan kalimatnya; ia menambahkan bahwa ia khawatir kelompok lain yang kitnya rusak lebih dulu.
+- **Next practice:** menunggu pembicara menyelesaikan kalimat sebelum merangkum, terutama ketika person tersebut memiliki kekhawatiran yang belum tersampaikan.
+
+------------------------------------------------------------------------
+
+### Penggunaan AI
+
+- **Alat dan peran AI:** AI dipakai sebelum rapat untuk menyusun daftar opsi perubahan form yang mungkin.
+- **Prompt atau instruksi penting:** *"Daftar kemungkinan perubahan form pencatatan kit lab dan risiko privasi tiap perubahan. Jangan memilih; hanya sebutkan trade-off."*
+- **Bagian output yang digunakan, diubah, atau ditolak:**
+  - *Digunakan:* ide kolom opsional "kondisi".
+  - *Diubah:* saya mempersempitnya menjadi pilihan "baik / ada catatan" agar tidak menjadi isian bebas yang mungkin memuat nama.
+  - *Ditolak:* saran login akun kampus untuk setiap pengguna, karena melanggar syarat Koordinator tanpa data identitas.
+- **Pemeriksaan accuracy, privacy, dan authority:** Opsi akhir muncul dari constraint pihak berwenang dan keputusan Koordinator, bukan pilihan AI. Tidak ada transcript rapat yang diunggah ke AI.
+- **Apa yang tetap saya pelajari sebagai manusia:** Interest Virdhi (kejelasan tanggung jawab) dan hambatan Fathir (posisi QR) tidak ada pada daftar AI; keduanya muncul karena saya bertanya pada orang yang diam.
+
+------------------------------------------------------------------------
+
+### Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|:--------------------------|-------:|:------------------------------------------|
+| **Person & Character** | 4 | Authority, power, dan constraint lima person dipetakan; person yang paling lemah posisinya dicek langsung. |
+| **Objective & State** | 4 | Lima state berbeda dan beberapa objective dikelola; false consensus terdeteksi. |
+| **Repertoire, Language & AI** | 4 | Position diubah menjadi interest; opsi dan trade-off proporsional; AI dibatasi pada daftar opsi. |
+| **Response & Adaptation** | 4 | Penjelasan Fathir mengubah arah dari "ringkas" ke "pindahkan QR"; interupsi saya diperbaiki langsung. |
+| **Agreement, Action & Relationship** | 4 | Agreement, owner, tenggat, dissent, ambang tinjau ulang, dan konfirmasi akurasi lengkap. |
+
+**Total: 20 / 20.** Pelajaran minggu ini: nilai terbaik dari rapat ini bukan opsi B, melainkan menemukan bahwa masalah Kit D bukan pada form, tetapi pada letak QR.

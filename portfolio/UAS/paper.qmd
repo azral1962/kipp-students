@@ -92,10 +92,6 @@ Kami juga menerapkan prinsip ini pada pekerjaan kami sendiri. AI dipakai untuk m
 - Panduan Proyek UAS KIPP 2026. (2026). https://azral1962.github.io/kipp-uas-2026/
 - [BUTUH REFERENSI: sumber literatur eksternal tentang AI generatif dan kemampuan menulis, ambil dari daftar pustaka C-W01 yang sudah diverifikasi Grasella, lengkap dengan DOI]
 
-## Catatan atribusi AI
-
-Draf paper ini disusun dengan bantuan Claude (Anthropic) berdasarkan isi repositori (LP-03, C-W01, dan artefak tema 03) serta panduan proyek. Semua angka berasal dari artefak repositori dan tidak ditambah dari luar. Tim penyusun bertanggung jawab memeriksa ulang setiap klaim, melengkapi referensi yang ditandai, dan menyunting bahasa sebelum dipublikasikan.
-
 ## Pemetaan TAIDA
 
 | Tahap | Bagian paper | Isi |

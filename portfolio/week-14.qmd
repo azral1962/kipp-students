@@ -1,25 +1,134 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
-categories: [AI, Ethics]
+categories: [AI, Design]
 ---
 
-## Kompetensi target
+# AI-Mediated Communication Journal
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+### Kompetensi target
 
-## Evidence wajib
+Merancang peran AI dalam komunikasi dengan batas yang jelas, revisi manusia, dan penjagaan terhadap privacy, authority, dan risk.
+
+### Evidence wajib
 
 - Persons, characters, objective, dan state.
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+------------------------------------------------------------------------
 
-{{< include ../includes/evidence-template.md >}}
+### Konteks performance
+
+**Tanggal dan setting:** Jumat, 4 Desember 2026, hari terakhir uji coba. Saya menyiapkan tiga bahan komunikasi untuk review 7 Desember.
+
+**Persons dan character:** Saya (penulis dan penanggung jawab akhir), Ihsan (pemberi data agregat), Koordinator (reviewer berwenang), Fathir (pembaca contoh untuk memeriksa nada), dan praktikan pengguna kit sebagai pembaca pengumuman.
+
+**Objective dan state:** Objective: menyiapkan (1) draft laporan evaluasi uji coba, (2) FAQ singkat bagi praktikan, dan (3) pesan pengingat feedback. State: Koordinator menunggu laporan yang jujur, Ihsan ingin tidak disalahkan, dan praktikan ingin penjelasan singkat. Saya tidak ingin AI mengambil alih fakta, authority, atau penilaian hubungan.
+
+------------------------------------------------------------------------
+
+### Rancangan peran AI
+
+| Tugas | Peran AI | Tanggung jawab manusia |
+|:--------------------|:-------------------|:----------------------------------|
+| Merapikan struktur laporan evaluasi | Language assistant | Menetapkan fakta, angka, dan kesimpulan |
+| Mengelompokkan pertanyaan dan feedback anonim | Pattern assistant | Memeriksa pengelompokan dan menghapus potensi identitas |
+| Menyusun FAQ dan pesan pengingat | Drafting assistant | Menetapkan tone, batas janji, dan kebenaran isi |
+| Menjawab pertanyaan individu praktikan | **Tidak digunakan** | Ihsan atau laboran menangani konteks dan pengecualian |
+| Menyatakan hasil uji coba berhasil/gagal | **Tidak digunakan** | Keputusan Koordinator berdasarkan evidence |
+| Menyetujui publikasi | **Tidak digunakan** | Koordinator |
+
+------------------------------------------------------------------------
+
+### Prompt dan output
+
+> **Prompt:** *"Susun kerangka laporan evaluasi uji coba pencatatan kit lab, berdasarkan data berikut (agregat): 19 sesi tercatat, 17 dicentang laboran, 2 status tidak sesuai kondisi fisik, 7 pertanyaan status ke asisten (baseline 19 per dua minggu), 6 feedback. Gunakan hanya fakta ini. Jika informasi tidak ada, tulis [PERLU KONFIRMASI]. Jangan menyimpulkan bahwa uji coba berhasil."*
+
+**Output AI yang bermasalah:**
+
+- "Sistem ini terbukti mengurangi pertanyaan status sebesar 63%." Angka 63% dihitung AI dari dua periode yang tidak setara; saya tidak meminta persentase, dan sampel terlalu kecil.
+- "Data pengguna aman karena terenkripsi." Tidak ada fakta tentang enkripsi pada brief.
+- "Koordinator menyetujui perluasan ke seluruh kit." Tidak ada keputusan itu; review belum terjadi.
+- FAQ memakai kalimat "Anda wajib scan QR sebelum mengambil kit." Ini tidak sesuai karena uji coba bersifat sukarela.
+
+------------------------------------------------------------------------
+
+### Human revision
+
+| Output AI | Revisi manusia | Alasan |
+|:------------------|:-----------------------|:-------------------------------|
+| "Terbukti mengurangi 63%" | "Pertanyaan status turun dari 19 menjadi 7 per dua minggu; sampel kecil dan tanpa kelompok pembanding" | Akurasi dan batas klaim |
+| "Data pengguna aman karena terenkripsi" | "Form tidak mengumpulkan nama, NIM, atau email" | Hanya klaim yang dapat diperiksa |
+| "Koordinator menyetujui perluasan" | Dihapus; diganti "Keputusan dibahas pada review 7 Desember" | Authority |
+| "Anda wajib scan QR" | "Mohon scan QR jika memungkinkan; konfirmasi akhir tetap ke laboran" | Uji coba sukarela dan nada |
+| Jawaban FAQ 95 kata | Instruksi 38 kata + kontak laboran | Keterbacaan dan action |
+
+Fathir memeriksa pesan pengingat sebagai pembaca contoh dan menandai kata "segera" yang terasa menekan. Saya mengganti dengan "jika sempat sebelum 6 Desember". Ihsan menemukan satu detail jam layanan laboran yang sudah berubah, dan saya memperbaikinya dari sumber resmi sebelum Koordinator membaca.
+
+------------------------------------------------------------------------
+
+### Privacy, authority, dan risk review
+
+| Aspek | Pemeriksaan |
+|:----------------|:----------------------------------------------------------|
+| **Privacy** | Hanya angka agregat dan feedback anonim yang dimasukkan ke AI; tidak ada nama, NIM, email, atau tangkapan layar form. |
+| **Authority** | AI tidak menyatakan hasil, tidak menyetujui perubahan, dan tidak mewakili Koordinator, Ihsan, atau laboran. |
+| **Risk** | Risiko terbesar adalah klaim yang terdengar meyakinkan tetapi salah; dikendalikan dengan aturan "tulis [PERLU KONFIRMASI]" dan pemeriksaan manual setiap angka. |
+| **Dampak pada relationship** | Pesan kepada praktikan ditulis dengan nada ajakan agar tidak mengulang kesan "wajib" yang bisa mengurangi kerja sama. |
+
+**Alasan tidak memakai lebih banyak AI:** Saya tidak memakai chatbot otomatis untuk menjawab pertanyaan praktikan karena volume pertanyaan hanya 7 per dua minggu dan sebagian membutuhkan judgment laboran, misalnya kondisi kit yang tidak biasa. Saya juga tidak mengunggah rekap atau transcript ke AI untuk menyimpulkan perasaan pihak mana pun, karena itu penilaian hubungan yang harus saya buat sendiri dari respons nyata.
+
+------------------------------------------------------------------------
+
+### Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|:----------------|:------------------------------------------------------|
+| **Person & character** | Character manusia (penulis, reviewer berwenang, pembaca) dibedakan dari peran AI. |
+| **Objective & state** | Objective setiap bahan jelas; state Koordinator, Ihsan, dan praktikan dipertimbangkan sebelum menulis. |
+| **Repertoire & language** | Prompt dengan batas fakta, aturan [PERLU KONFIRMASI], dan larangan menyimpulkan. |
+| **Response & adaptation** | Review Fathir dan Ihsan mengubah nada dan satu detail operasional. |
+| **Agreement/action** | Bahan siap dibawa ke review dan Koordinator tetap pemegang keputusan. |
+| **Relationship outcome** | Ihsan dan laboran tidak disebut sebagai penyebab masalah di laporan; praktikan tidak diberi kesan wajib. |
+
+------------------------------------------------------------------------
+
+### Evidence pendukung, feedback, dan next step
+
+- **File prompt dan output AI** (versi awal) dan **change log** revisi manusia.
+- **Draft laporan versi akhir** dengan tanda [PERLU KONFIRMASI] yang sudah diselesaikan.
+- **Catatan review** dari Fathir (nada) dan Ihsan (fakta jam layanan).
+- **Feedback Fathir:** "Pesan pertamamu terdengar seperti peraturan. Yang kedua terdengar seperti ajakan."
+- **Next practice:** membuat daftar klaim yang perlu bukti (angka, enkripsi, persetujuan) sebelum memasukkan draft ke AI, bukan sesudah output keluar.
+
+------------------------------------------------------------------------
+
+### Penggunaan AI
+
+- **Alat dan peran AI:** AI berperan sebagai language assistant dan pattern assistant, sesuai tabel rancangan.
+- **Prompt atau instruksi penting:** lihat bagian Prompt dan output di atas.
+- **Bagian output yang digunakan, diubah, atau ditolak:**
+  - *Digunakan:* kerangka laporan dan pengelompokan feedback anonim.
+  - *Diubah:* seluruh klaim angka, nada FAQ, dan pesan pengingat.
+  - *Ditolak:* persentase penurunan, klaim enkripsi, dan klaim persetujuan Koordinator.
+- **Pemeriksaan accuracy, privacy, dan authority:** Setiap angka dicocokkan dengan rekap Ihsan; tidak ada data pribadi yang dimasukkan; publikasi menunggu review Koordinator.
+- **Apa yang tetap saya pelajari sebagai manusia:** AI cenderung melengkapi kekosongan dengan klaim yang meyakinkan. Tugas saya adalah memutuskan klaim mana yang punya bukti.
+
+------------------------------------------------------------------------
+
+### Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|:--------------------------|-------:|:------------------------------------------|
+| **Person & Character** | 4 | Character manusia, pembaca, dan peran AI dibedakan jelas. |
+| **Objective & State** | 4 | Objective setiap bahan dan state tiap pihak dijelaskan. |
+| **Repertoire, Language & AI** | 4 | Prompt berbatas, tabel peran AI, revisi, rationale, dan alasan tidak memakai lebih banyak AI. |
+| **Response & Adaptation** | 4 | Review Fathir dan Ihsan mengubah nada dan fakta sebelum Koordinator membaca. |
+| **Agreement, Action & Relationship** | 4 | Authority publikasi dan keputusan tetap pada manusia yang berwenang; nada menjaga relasi dengan praktikan. |
+
+**Total: 20 / 20.**

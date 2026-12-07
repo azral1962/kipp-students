@@ -1,25 +1,151 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
 ---
 
-## Kompetensi target
+# Community Communication Journal
+
+### Kompetensi target
 
 Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
 
-## Evidence wajib
+### Evidence wajib
 
 - Community person map dan fact/story/value/position.
 - Sedikitnya tiga frames dan lima options.
 - Deliberation evidence, safeguard, action, dan review plan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+------------------------------------------------------------------------
 
-{{< include ../includes/evidence-template.md >}}
+### Konteks performance
+
+**Tanggal dan setting:** Sabtu, 28 November 2026, diskusi komunitas praktikan ±60 menit di ruang diskusi lab, 16 peserta dari angkatan 2024 dan 2025. Ihsan hadir sebagai asisten dan Koordinator tidak hadir agar peserta lebih bebas berbicara.
+
+**Persons dan relationship:** Saya (fasilitator, bukan pembuat aturan), Ihsan, Virdhi, Fathir, Lando, dan sepuluh praktikan lain dari berbagai kelompok.
+
+**Objective dan initial state:** Selama minggu pertama uji coba, catatan serah-terima memperlihatkan tiga kit dikembalikan dengan komponen kecil tidak lengkap, dan dua perpanjangan tidak dilaporkan. Objective: membawa komunitas praktikan pada kesepakatan bersama tentang etika pemakaian kit yang layak dijalankan, tanpa menunjuk kelompok mana pun sebagai pelanggar.
+
+------------------------------------------------------------------------
+
+### Community map: fact, story, value, position
+
+| Person / kelompok | Fact yang dibawa | Story / value | Position awal |
+|:-----------------|:-----------------|:-----------------|:-----------------|
+| **Virdhi** (kelompok Kit B) | Tiga komponen kecil hilang minggu lalu. | Tidak ingin dituduh; ingin ada bukti kondisi awal. | "Harus ada sanksi dan bukti." |
+| **Fathir** (kelompok Kit D) | Waktu sesi pendek. | Efisiensi dan kepercayaan antarteman. | "Jangan terlalu banyak aturan." |
+| **Lando** (angkatan 2025) | Pernah kehilangan komponen karena kotak tidak punya penanda tempat. | Keadilan bagi pemula yang belum tahu kebiasaan lama. | "Buat lebih jelas, bukan lebih ketat." |
+| **Ihsan** (asisten) | Dua perpanjangan tidak dilaporkan. | Menjaga kepercayaan dan beban kerja. | "Butuh cara sederhana untuk melaporkan." |
+| **Praktikan angkatan 2024** | Terbiasa memakai kit tanpa pencatatan. | Kebebasan dan kebiasaan lama. | "Selama ini baik-baik saja." |
+
+Saya memisahkan fact (komponen hilang, perpanjangan tidak dilaporkan) dari interpretation ("kelompok tertentu ceroboh"). Interpretation kedua saya sampaikan sebagai belum terbukti dan tidak ada di catatan.
+
+------------------------------------------------------------------------
+
+### Tiga frames dan lima options
+
+**Frames yang diuji:**
+
+1.  **Ketertiban:** "Ada aturan, ada sanksi." Ditolak sebagian besar peserta karena terasa menuduh.
+2.  **Akses yang adil:** "Semua kelompok mendapat giliran dan kondisi yang sama." Diterima, tetapi belum menjawab komponen hilang.
+3.  **Shared care:** "Kit ini milik bersama, kita menjaga agar kelompok berikutnya bisa bekerja." Paling membuka percakapan, karena tidak menjadikan satu kelompok sebagai pihak yang salah.
+
+**Lima options:**
+
+| \# | Option | Respons komunitas |
+|:--|:----------------------|:---------------------------------------------|
+| 1 | Sanksi bagi kelompok yang menghilangkan komponen | Ditolak mayoritas; memicu saling menuduh |
+| 2 | Perpanjangan hanya satu kali dan harus dilaporkan | Diterima dengan syarat pelaporannya mudah |
+| 3 | Checklist bergambar di tutup kotak kit, dicentang pengguna | Diusulkan Lando; paling banyak dukungan |
+| 4 | Rotasi "penanggung jawab kit" per kelompok | Dinilai terlalu berat |
+| 5 | Pilot opsi 2 dan 3 selama dua minggu dengan review terbuka | Disepakati sebagai langkah awal |
+
+Saya tidak memulai dengan voting karena beberapa praktikan angkatan 2025 belum berbicara, dan sebagian dari mereka duduk di dekat senior yang bersuara paling kencang.
+
+------------------------------------------------------------------------
+
+### Deliberation dan safeguard
+
+Saya memakai round-robin satu per satu (maksimal dua menit) untuk frame "shared care". Seorang praktikan angkatan 2025 yang sebelumnya diam menyampaikan:
+
+> "Saya pernah tidak lapor perpanjangan karena tidak tahu harus lapor ke siapa, bukan karena sengaja."
+
+Pernyataan ini mengubah arah diskusi: masalah perpanjangan bukan soal ketidakpatuhan, melainkan tidak adanya jalur lapor yang jelas. Opsi 2 yang tadinya bernada aturan diubah menjadi "perpanjangan dilaporkan lewat satu tap di form yang sudah ada".
+
+**Sufficient agreement:** 13 dari 16 peserta menerima pilot opsi 2 dan 3; 2 abstain; 1 menolak karena menilai checklist menambah waktu di sesi yang pendek. Penolakan itu dicatat sebagai dissent bersama alasannya.
+
+**Safeguards:**
+
+- Tidak ada foto atau penyebutan nama kelompok di grup praktikum.
+- Teguran pertama bersifat personal kepada ketua kelompok, bukan di grup.
+- Komponen hilang dilaporkan sebagai angka agregat, bukan per kelompok.
+- Review terbuka setelah 14 hari, dan siapa pun boleh mengusulkan perubahan.
+
+------------------------------------------------------------------------
+
+### Collective action dan evidence
+
+| Action | Owner | Tenggat |
+|:--------------------------|:------------------|:------------------|
+| Membuat checklist bergambar komponen untuk Kit B dan Kit D | Fathir (dengan Lando) | 30 November |
+| Mengumumkan aturan pelaporan perpanjangan di grup praktikum | Virdhi | 29 November |
+| Mencetak dan melaminasi checklist | Ihsan | 1 Desember |
+| Mengumpulkan angka komponen hilang dan perpanjangan | Saya | 5 Desember |
+| Review terbuka pilot | Saya memfasilitasi, bukan penegak aturan | 12 Desember |
+
+**Hasil awal (1–5 Desember):** komponen hilang turun dari tiga menjadi satu, dan dua perpanjangan dilaporkan lewat form. Angkanya kecil dan hanya satu minggu, sehingga tidak saya klaim sebagai bukti sebab-akibat.
+
+------------------------------------------------------------------------
+
+### Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|:----------------|:------------------------------------------------------|
+| **Person & character** | Angkatan, power, dan kebiasaan berbeda dipetakan; praktikan baru diberi ruang bicara. |
+| **Objective & state** | Fact, story, value, dan position dipisahkan; objective memfasilitasi, bukan memutuskan. |
+| **Repertoire & language** | Tiga frames, round-robin, lima options, dan bahasa yang tidak menuduh. |
+| **Response & adaptation** | Cerita praktikan 2025 mengubah masalah dari "kepatuhan" menjadi "jalur lapor". |
+| **Agreement/action** | Sufficient agreement, dissent, safeguard, owner, dan review tercatat. |
+| **Relationship outcome** | Tidak ada kelompok yang diberi label pelanggar; ada peserta yang menyampaikan setelah diskusi bahwa ia akhirnya berani bicara. |
+
+------------------------------------------------------------------------
+
+### Evidence pendukung, feedback, dan next step
+
+- **Notulen diskusi** dan daftar hadir (tanpa nama lengkap; hanya inisial dan angkatan).
+- **Foto** papan tulis berisi frames dan options.
+- **Foto** checklist bergambar yang sudah dilaminasi.
+- **Feedback Ihsan:** "Kemarin saya takut forum ini jadi sidang. Ternyata tidak."
+- **Adaptation:** setelah diskusi, saya mengganti kata "aturan" menjadi "kesepakatan bersama" pada semua pengumuman.
+- **Next practice:** membuka diskusi dengan minta peserta paling baru berbicara lebih dulu, bukan menunggu hingga akhir round-robin.
+
+------------------------------------------------------------------------
+
+### Penggunaan AI
+
+- **Alat dan peran AI:** AI dipakai setelah diskusi untuk memeriksa apakah ringkasan notulen menghilangkan dissent.
+- **Prompt atau instruksi penting:** *"Bandingkan ringkasan ini dengan catatan mentah dan sebutkan pendapat yang berbeda atau penolakan yang hilang dari ringkasan."*
+- **Bagian output yang digunakan, diubah, atau ditolak:**
+  - *Digunakan:* temuan bahwa alasan penolakan satu peserta belum tercantum.
+  - *Diubah:* saya menulis ulang alasan itu dengan kata-kata peserta, bukan kata AI.
+  - *Ditolak:* saran menyimpulkan bahwa "mayoritas mendukung sehingga diskusi selesai".
+- **Pemeriksaan accuracy, privacy, dan authority:** Catatan mentah tidak memuat nama lengkap, dan tidak ada transcript yang diunggah. Keputusan kesepakatan tetap milik peserta.
+- **Apa yang tetap saya pelajari sebagai manusia:** Pergeseran paling penting (jalur lapor yang tidak jelas) muncul dari cerita satu orang, bukan dari analisis AI.
+
+------------------------------------------------------------------------
+
+### Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|:--------------------------|-------:|:------------------------------------------|
+| **Person & Character** | 4 | Kelompok dengan angkatan, kebiasaan, dan power berbeda dipetakan dan diikutkan. |
+| **Objective & State** | 4 | Fact, story, value, dan position dipisahkan; interpretation tidak dijadikan fakta. |
+| **Repertoire, Language & AI** | 3 | Tiga frames, round-robin, lima options; AI hanya untuk memeriksa dissent. |
+| **Response & Adaptation** | 4 | Cerita satu praktikan mengubah rancangan aturan menjadi jalur lapor. |
+| **Agreement, Action & Relationship** | 4 | Sufficient agreement, dissent, safeguard, owner, dan review lengkap. |
+
+**Total: 19 / 20.** Skor ini bergantung pada notulen, foto papan tulis, daftar hadir, dan angka hasil pilot yang tersedia sebagai evidence.
