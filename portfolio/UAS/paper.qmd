@@ -12,7 +12,7 @@ format:
 categories: [UAS, Paper, Prompt, TAIDA]
 ---
 
-**Tim:** Tim 10 (pasangan Tim 09) · **Peran:** P (Prompt) · **Tema:** 05, AI for Visualization & Presentation · **Artefak:** Academic Presentation Coach (P-V02, kode 05.03.02) · **Pull request:** [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) · **Slide pendamping:** [slide deck UAS](https://www.canva.com/d/AatSRL7yZ5rLjEZ)
+**Tim:** Tim 10 (pasangan Tim 09) · **Peran:** P (Prompt) · **Tema:** 05, AI for Visualization & Presentation · **Artefak:** Academic Presentation Coach (P-V02, kode 05.03.02) · **Pull request:** [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) · **Slide pendamping:** [slide deck UAS](https://www.canva.com/d/mTwUHoX9dwrFnSJ)
 
 ## Abstrak {.unnumbered}
 

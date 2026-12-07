@@ -5,7 +5,7 @@ title: "Showcase dan Hasil"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** artefak [P-V02 di PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) · slide P-V02 (12 slide): [Canva](https://www.canva.com/d/AatSRL7yZ5rLjEZ) · [PDF](bukti/slide-p-v02-academic-presentation-coach.pdf) · bukti showcase Tim 10: [ISI SENDIRI setelah showcase: tanggal, rekaman/foto tim].
+**Tautan artefak/katalog dan bahan atau bukti showcase:** artefak [P-V02 di PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) · slide P-V02 (12 slide): [Canva](https://www.canva.com/d/mTwUHoX9dwrFnSJ) · [PDF](bukti/slide-deck-academic-presentation-coach.pdf) · bukti showcase Tim 10: [ISI SENDIRI setelah showcase: tanggal, rekaman/foto tim].
 
 Showcase dilakukan **per tim**. Rencana bagian P-V02 (sekitar 1 menit), disusun dengan TAIDA:
 

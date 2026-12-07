@@ -5,5 +5,5 @@ Utamakan tautan ke Issue, PR, komentar review, catatan uji dan artefak pada repo
 ## Slide deck UAS
 
 - Artefak: Prompt 05.03.02 Academic Presentation Coach (Tim 10)
-- Desain Canva: https://www.canva.com/d/kKFvU2yufX2PB4C
+- Desain Canva: https://www.canva.com/d/mTwUHoX9dwrFnSJ
 - PDF: [slide-deck-academic-presentation-coach.pdf](slide-deck-academic-presentation-coach.pdf)
