@@ -1,9 +1,5 @@
 
 ---
-title: "Di Balik Tulisan yang Tampak Sempurna"
-subtitle: "AI for Academic Writing · KIPP Triune Academic Commons"
-author: "Michelle Nataneilla (18225071) · Tim 05"
-date: "2026-12-07"
 lang: id
 format:
   revealjs:
@@ -15,6 +11,12 @@ format:
 ---
 
 ## 1. Dilema: tulisan rapi belum tentu tepat {.smaller}
+
+### Di Balik Tulisan yang Tampak Sempurna
+
+AI for Academic Writing · KIPP Triune Academic Commons
+
+**Michelle Nataneilla (18225071) · Tim 05**
 
 - AI menghasilkan tulisan yang tampak rapi dan meyakinkan
 - Kerapian tidak menjamin kebenaran atau kekuatan argumen
