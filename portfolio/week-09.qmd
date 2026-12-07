@@ -1,25 +1,137 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
 ---
 
-## Kompetensi target
+# Desire-State Journal
+
+### Kompetensi target
 
 Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
 
-## Evidence wajib
+### Evidence wajib
 
 - Current dan desired state milik person.
 - Feature–benefit–value–outcome chain.
 - Risk, evidence threshold, response, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+------------------------------------------------------------------------
 
-{{< include ../includes/evidence-template.md >}}
+### Konteks performance
+
+**Tanggal dan setting:** Selasa, 10 November 2026, pertemuan ±25 menit di ruang dosen koordinator laboratorium.
+
+**Persons dan relationship:** Saya, Ihsan (asisten lab), dan dosen koordinator laboratorium (selanjutnya "Koordinator"). Ihsan yang mengatur pertemuan; ini interaksi pertama saya dengan Koordinator di luar perkuliahan.
+
+**Objective dan initial state:** Setelah Ihsan menunjukkan *Interest* (Minggu 7), objective minggu ini adalah merumuskan **desired state** bersama Koordinator, dengan kata-kata Koordinator sendiri, lalu menguji apakah *status board* benar-benar menuju ke sana. Initial state Koordinator: **problem aware** (sudah mendengar ringkasan dari Ihsan), tetapi belum memiliki gambaran keadaan yang diinginkan.
+
+------------------------------------------------------------------------
+
+### Current dan desired state milik person
+
+Saya membuka pertemuan dengan pertanyaan: *"Kalau tiga bulan lagi urusan jadwal kit ini sudah beres, keadaan seperti apa yang Ibu harapkan?"*
+
+| Elemen | Rumusan target |
+|:-----------------------|:-----------------------|
+| **Current state** | Status kit hanya diketahui asisten; perpanjangan lewat chat pribadi; Koordinator baru tahu ada bentrok ketika mahasiswa mengeluh di akhir semester. |
+| **Desired state** | "Saya ingin ada **jejak** siapa memakai kit apa dan kapan, supaya kalau ada kerusakan atau keluhan, kita tidak saling menebak. Dan asisten tidak jadi tempat komplain." |
+| **Value** | Akuntabilitas pemakaian aset lab dan perlindungan asisten dari beban relasional. |
+| **Acceptable risk** | Uji coba dua kit, dua minggu, dapat dihentikan kapan saja oleh Koordinator. |
+| **Evidence threshold** | Ada catatan pemakaian lengkap untuk setiap sesi selama uji coba; pertanyaan status ke asisten turun dibanding rekap awal (19 per dua minggu); tidak ada keluhan pengguna soal prosedur tambahan. |
+
+Desired state Koordinator berbeda dari asumsi saya. Saya mengira yang diinginkan adalah "bentrok jadwal berkurang". Koordinator justru menekankan **jejak pemakaian** (akuntabilitas aset), sedangkan berkurangnya bentrok dianggap konsekuensi.
+
+------------------------------------------------------------------------
+
+### Feature–benefit–value–outcome chain
+
+| Feature | Benefit | Value | Outcome |
+|:-----------------------|:-----------------------|:-----------------------|:-----------------------|
+| Form 3 isian via QR (kit, status, perkiraan selesai) | Setiap mulai/selesai/perpanjangan tercatat otomatis dengan *timestamp* | Jejak pemakaian aset tersedia untuk Koordinator | Keluhan dan kerusakan dapat ditelusuri tanpa saling menebak |
+| Tampilan *read-only* status saat ini | Pengguna mengecek sendiri sebelum datang | Asisten tidak menjadi tempat bertanya/komplain | Pertanyaan status ke asisten berkurang |
+| Perpanjangan = ubah "perkiraan selesai" | Perpanjangan tetap boleh, tetapi terlihat | Fleksibilitas proyek tetap terjaga | Bentrok jadwal berkurang |
+
+Saya menyampaikan rantai ini sebagai hypothesis yang masih perlu diuji: *"Ini dugaan rantai sebab-akibatnya, Bu. Bagian yang paling lemah menurut saya adalah apakah mahasiswa disiplin mengisi saat selesai."*
+
+------------------------------------------------------------------------
+
+### Percakapan, response, dan adaptation
+
+> **Koordinator:** "Kalau mahasiswa yang isi sendiri, bagaimana saya tahu datanya benar? Bisa saja mereka isi asal."\
+> **Saya:** "Berarti jejak pemakaian baru bernilai bagi Ibu kalau bisa dicocokkan dengan kondisi fisik kit, ya?"\
+> **Koordinator:** "Betul. Data yang tidak bisa dicek sama saja dengan tidak ada data."
+
+**Adaptation:** Saya menambahkan satu titik verifikasi yang sudah ada secara alami, yaitu **serah-terima fisik di laboran**. Saat kit dikembalikan, laboran cukup mencentang "kit diterima" pada baris yang sama. Ini tidak menambah prosedur bagi mahasiswa (constraint Lando tetap terjaga) dan memberi Koordinator data yang dapat diverifikasi.
+
+Desired state yang disepakati berubah dari *"bentrok jadwal berkurang"* menjadi:
+
+> **"Setiap pemakaian kit punya jejak yang dapat diverifikasi, pengguna bisa mengecek status sendiri, dan asisten tidak lagi menjadi perantara informasi."**
+
+Koordinator mengulang rumusan ini dengan kata-katanya sendiri ("intinya ada jejak, dan Ihsan tidak jadi tempat komplain"), yang saya catat sebagai konfirmasi.
+
+------------------------------------------------------------------------
+
+### Risk dan safeguard
+
+| Risk | Safeguard | Pemilik |
+|:-----------------------|:-----------------------|:-----------------------|
+| Mahasiswa lupa mengisi "selesai" sehingga status basi | *Timestamp* pembaruan terakhir tampil jelas; laboran mencentang saat serah-terima | Pengguna, laboran |
+| Data diisi asal | Dicocokkan dengan centang serah-terima laboran | Laboran |
+| Data pribadi terekspos | Form hanya meminta nama kelompok, bukan nama/NIM individu; tidak mengumpulkan email | Saya |
+| Beban laboran bertambah | Dibatasi satu centang per sesi; ditanyakan langsung ke laboran sebelum uji coba | Saya, Ihsan |
+
+Koordinator belum menyetujui uji coba. Ia meminta saya terlebih dahulu memastikan laboran bersedia dan menyusun rencana uji coba tertulis.
+
+------------------------------------------------------------------------
+
+### Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|:-----------------------|:-----------------------|
+| **Person & character** | Koordinator berpikir dalam kerangka akuntabilitas aset dan kebijakan; bahasa saya disesuaikan menjadi lebih formal dan berbasis data. |
+| **Objective & state** | Desired state dirumuskan oleh target dan dikonfirmasi lewat pengulangan; state berpindah ke **Desire dengan syarat**. |
+| **Repertoire & language** | Pertanyaan pembuka berorientasi masa depan; value chain disajikan sebagai hypothesis beserta titik terlemahnya. |
+| **Response & adaptation** | Concern validitas data menambah titik verifikasi di laboran tanpa menambah prosedur bagi mahasiswa. |
+| **Agreement/action** | Tindak lanjut: konfirmasi laboran dan rencana uji coba tertulis; belum ada persetujuan pilot. |
+| **Relationship outcome** | Koordinator meminta saya kembali dengan rencana tertulis, sinyal bahwa ia menganggap usulan ini serius. |
+
+------------------------------------------------------------------------
+
+### Evidence pendukung, feedback, dan next step
+
+- **Catatan pertemuan** yang dikirim ke Koordinator dan Ihsan melalui email pada hari yang sama, berisi rumusan desired state yang disepakati.
+- **Tabel value chain** versi sebelum (tanpa verifikasi laboran) dan sesudah.
+- **Prototipe form v3** dengan kolom "kit diterima (laboran)".
+- **Feedback observer (Ihsan):** "Kamu tidak langsung presentasi, itu yang bikin Ibu mau ngomong panjang."
+- **Next practice:** menyiapkan opsi uji coba dengan *trade-off* yang jelas sebelum pertemuan pengambilan keputusan.
+
+------------------------------------------------------------------------
+
+### Penggunaan AI
+
+- **Alat dan peran AI:** AI dipakai untuk menguji lompatan logika pada value chain.
+- **Prompt atau instruksi penting:** *"Periksa rantai feature → benefit → value → outcome berikut. Tunjukkan panah mana yang paling lemah dan asumsi apa yang tersembunyi. Jangan menambahkan angka."*
+- **Bagian output yang digunakan, diubah, atau ditolak:**
+  - *Digunakan:* AI menandai asumsi "pengguna akan disiplin mengisi status" sebagai titik terlemah; saya menyampaikannya secara terbuka kepada Koordinator.
+  - *Ditolak:* Klaim AI bahwa solusi ini "dapat mengurangi bentrok hingga 80%", karena belum ada data uji coba.
+- **Pemeriksaan accuracy, privacy, dan authority:** Tidak ada nama dosen, asisten, atau laboratorium yang dimasukkan ke AI. Keputusan desired state sepenuhnya milik Koordinator.
+- **Apa yang tetap saya pelajari sebagai manusia:** Desired state tidak bisa saya tulis sendiri; ia baru muncul ketika target diberi ruang bicara tentang masa depan yang ia inginkan.
+
+------------------------------------------------------------------------
+
+### Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|:-----------------------|-----------------------:|:-----------------------|
+| **Person & Character** | 4 | Value Koordinator (akuntabilitas aset) dikenali dan dipakai sebagai bahasa utama. |
+| **Objective & State** | 4 | Current/desired state, risk, dan evidence threshold eksplisit serta dikonfirmasi target. |
+| **Repertoire, Language & AI** | 4 | Value chain disajikan sebagai hypothesis dengan titik lemah yang diakui; AI dipakai untuk menguji logika, bukan membuat angka. |
+| **Response & Adaptation** | 4 | Concern validitas data mengubah mekanisme (verifikasi laboran) tanpa melanggar constraint pengguna. |
+| **Agreement, Action & Relationship** | 4 | Desired state disepakati tertulis; tindak lanjut (konfirmasi laboran dan rencana uji coba) jelas pemiliknya. |
+
+**Total: 20 / 20.** Perubahan terbesar minggu ini bukan pada bahasa saya, melainkan pada solusi: desired state Koordinator (jejak yang dapat diverifikasi) membuat saya menambahkan satu titik verifikasi yang sebelumnya tidak terpikirkan.

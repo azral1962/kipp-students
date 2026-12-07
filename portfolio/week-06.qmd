@@ -1,25 +1,125 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
 ---
 
-## Kompetensi target
+# Target–Attention Journal
+
+### Kompetensi target
 
 Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
 
-## Evidence wajib
+### Evidence wajib
 
 - Target map dan alasan memilih satu target.
 - Problem/opportunity pitch serta evidence.
 - Response, state sesudah pitch, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+------------------------------------------------------------------------
 
-{{< include ../includes/evidence-template.md >}}
+### Konteks performance
+
+**Tanggal dan setting:** Selasa, 20 Oktober 2026, percakapan tatap muka ±15 menit di ruang asisten laboratorium setelah sesi praktikum.
+
+**Persons dan relationship:** Saya (mahasiswa pengguna lab) dan Ihsan, asisten laboratorium yang memegang spreadsheet jadwal pemakaian *hardware kit*. Kami saling mengenal dari praktikum, tetapi belum pernah membahas pengelolaan jadwal.
+
+**Objective dan initial state:** Melanjutkan *shared problem statement* Minggu 5. Tujuan percakapan ini bukan menawarkan solusi, melainkan membuat target mengakui bahwa ketidakjelasan status pemakaian perangkat adalah masalah yang relevan baginya. *Initial state* Ihsan: **unaware/netral**; ia menganggap jadwal sudah berjalan karena "semua sudah ada di spreadsheet".
+
+------------------------------------------------------------------------
+
+### Target map dan alasan memilih satu target
+
+| Person | Relevance | Authority | Current state |
+|:-----------------------|:-----------------------|:-----------------------|:-----------------------|
+| **Ihsan (asisten lab, pengelola jadwal)** | Menerima permintaan perpanjangan sesi lewat pesan pribadi; memperbarui spreadsheet | Dapat mengubah cara pencatatan harian | Unaware/Netral |
+| **Dosen koordinator laboratorium** | Bertanggung jawab atas kebijakan penggunaan lab | Dapat menyetujui aturan baru atau pilot | Unaware |
+| **Laboran (teknisi lab)** | Menyerahkan dan menerima kembali perangkat fisik | Dapat mencatat serah-terima | Belum dilibatkan |
+| **Lando dan dua ketua kelompok lain** | Pengguna yang kehilangan waktu pengujian | Dapat menguji solusi dan memberi data | Problem aware |
+
+**Target yang dipilih: Ihsan.** Ia memiliki pengalaman langsung dengan alur perpanjangan informal yang menjadi akar masalah, sehingga dapat memvalidasi atau membantah temuan saya. Saya sengaja **tidak** langsung mendatangi dosen koordinator, karena meminta persetujuan kebijakan sebelum orang yang menjalankan proses mengakui masalahnya berisiko terlihat seperti "melaporkan" asisten.
+
+------------------------------------------------------------------------
+
+### Problem/opportunity pitch serta evidence
+
+**Evidence yang saya kumpulkan sebelum pitch:**
+
+- Tiga wawancara teranonymisasi: Lando dan dua ketua kelompok lain.
+- Dua dari tiga kelompok mengalami bentrok jadwal; total waktu pengujian yang hilang ±5 jam dalam dua minggu (3 jam dari kelompok Lando, ±2 jam dari satu kelompok lain).
+- Perbandingan spreadsheet jadwal dengan pengakuan pengguna: tiga sesi tercatat "selesai" pada spreadsheet, padahal perangkat masih dipakai karena perpanjangan informal.
+
+**Attention pitch:**
+
+> "Kak, saya habis ngobrol dengan tiga kelompok yang pakai *hardware kit*. Dua kelompok bilang mereka datang karena spreadsheet menunjukkan slot kosong, tapi perangkatnya masih dipakai kelompok lain yang memperpanjang lewat chat. Totalnya sekitar lima jam pengujian yang hilang dalam dua minggu. Ini baru tiga kelompok, jadi saya belum berani bilang semua kelompok mengalaminya. Saya juga tidak menganggap ini kesalahan Kakak. Boleh saya tanya, dari sisi Kakak, seberapa sering permintaan perpanjangan masuk lewat chat?"
+
+------------------------------------------------------------------------
+
+### Response, state sesudah pitch, dan adaptation
+
+**Response Ihsan:**
+
+> **Ihsan:** "Perpanjangan itu memang sering, mungkin tiga atau empat kali seminggu. Tapi itu kan karena proyeknya molor. Kalau saya tolak, mereka yang komplain. Lagian spreadsheet itu cuma jadwal rencana, bukan status *real-time*."\
+> **Saya:** "Jadi Kakak sebenarnya terjepit di tengah: kalau menolak perpanjangan, satu kelompok dirugikan; kalau mengizinkan, kelompok berikutnya tidak tahu. Dan spreadsheet tidak pernah dirancang untuk menunjukkan status saat ini?"\
+> **Ihsan:** "Iya, betul. Saya juga capek ditanya 'kit-nya udah selesai belum' di chat."
+
+**State assessment:** Ihsan berpindah dari **unaware/netral** menjadi **problem aware dengan reservation**. Ia mengakui masalah visibilitas dan bebannya sendiri (pertanyaan berulang di chat), tetapi meragukan bahwa perpanjangan bisa dikurangi. Belum ada sinyal *Interest* terhadap solusi apa pun.
+
+**Adaptation:** Saya semula berencana menutup dengan "bagaimana kalau perpanjangan dicatat di spreadsheet?". Setelah mendengar posisi Ihsan yang terjepit, saya mengubah objective menjadi mengumpulkan evidence yang lebih kuat:
+
+> "Masuk akal, perpanjangan tidak bisa dilarang. Bagaimana kalau selama dua minggu saya rekap jumlah perpanjangan dan pertanyaan status yang masuk ke Kakak, tanpa nama kelompok? Jadi kita punya angka sebelum bicara solusi."
+
+Ihsan setuju mengirim hitungan agregat (jumlah perpanjangan dan jumlah pertanyaan status per hari) setiap Jumat selama dua minggu. Saya tidak meminta akses ke chat pribadinya.
+
+------------------------------------------------------------------------
+
+### Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|:-----------------------|:-----------------------|
+| **Person & character** | Ihsan berada di posisi terjepit antara dua kelompok pengguna; pitch dibingkai agar tidak terdengar sebagai tuduhan. |
+| **Objective & state** | Objective "mendapat pengakuan masalah" tercapai; state berpindah ke *problem aware with reservation*. |
+| **Repertoire & language** | Pitch ringkas berisi angka, batasan sampel, dan pertanyaan terbuka; bahasa semi-informal sesuai relasi kakak-adik tingkat. |
+| **Response & adaptation** | Keberatan "perpanjangan tidak bisa dilarang" diterima; objective digeser ke pengumpulan data agregat. |
+| **Agreement/action** | Rekap agregat jumlah perpanjangan dan pertanyaan status, dikirim setiap Jumat selama dua minggu. |
+| **Relationship outcome** | Ihsan menyebut bebannya sendiri secara sukarela, tanda percakapan dirasakan aman dan tidak menyalahkan. |
+
+------------------------------------------------------------------------
+
+### Evidence pendukung, feedback, dan next step
+
+- **Target map** versi sebelum dan sesudah percakapan (laboran ditambahkan setelah Ihsan menyebut serah-terima fisik).
+- **Catatan percakapan** yang ditulis segera setelah pertemuan, dengan izin Ihsan.
+- **Pesan konfirmasi** Ihsan tentang kesepakatan rekap agregat setiap Jumat.
+- **Feedback observer (rekan sekelas, role-play ulang di kelas):** pitch awal saya terlalu panjang (±70 detik) sebelum dipangkas; observer menilai frasa "saya tidak menganggap ini kesalahan Kakak" efektif menurunkan sikap defensif.
+- **Next practice:** menyampaikan relevance dalam 30 detik tanpa menghilangkan keterbatasan data.
+
+------------------------------------------------------------------------
+
+### Penggunaan AI
+
+- **Alat dan peran AI:** AI dipakai untuk menguji draf pitch: apakah setiap kalimat merupakan *evidence* atau *inference*.
+- **Prompt atau instruksi penting:** *"Tandai setiap kalimat dalam pitch berikut sebagai EVIDENCE (data yang saya kumpulkan) atau INFERENCE (kesimpulan saya). Jangan menambah data baru."*
+- **Bagian output yang digunakan, diubah, atau ditolak:**
+  - *Digunakan:* AI menandai kalimat "spreadsheet tidak akurat" sebagai *inference*; saya menggantinya dengan fakta "tiga sesi tercatat selesai padahal perangkat masih dipakai".
+  - *Ditolak:* Saran AI untuk menyebut "potensi kerugian ratusan jam per semester", karena angka itu ekstrapolasi tanpa dasar.
+- **Pemeriksaan accuracy, privacy, dan authority:** Nama asisten dan kelompok disamarkan sebelum dimasukkan ke AI; seluruh angka berasal dari wawancara saya sendiri.
+- **Apa yang tetap saya pelajari sebagai manusia:** Membaca posisi Ihsan yang terjepit dan memutuskan untuk tidak mendorong solusi hanya bisa dilakukan saat percakapan berlangsung.
+
+------------------------------------------------------------------------
+
+### Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|:-----------------------|-----------------------:|:-----------------------|
+| **Person & Character** | 4 | Target dipilih berdasarkan relevance dan pengalaman langsung; posisi Ihsan yang terjepit dikenali dan dihormati. |
+| **Objective & State** | 4 | State awal (*unaware*) dan sesudah pitch (*problem aware with reservation*) dinilai eksplisit berbasis respons target. |
+| **Repertoire, Language & AI** | 4 | Pitch ringkas memuat evidence dan batas sampel; AI dibatasi untuk memisahkan evidence dan inference. |
+| **Response & Adaptation** | 4 | Keberatan target mengubah objective dari usulan solusi menjadi pengumpulan data agregat. |
+| **Agreement, Action & Relationship** | 4 | Rekap data agregat mingguan disepakati dengan batas privasi jelas; Ihsan terbuka menyampaikan bebannya sendiri. |
+
+**Total: 20 / 20.** Pelajaran utama minggu ini: target pertama bukanlah orang dengan authority tertinggi, melainkan orang yang paling dekat dengan masalah dan paling mungkin merasa disalahkan. Membuatnya merasa aman lebih penting daripada cepat sampai ke solusi.

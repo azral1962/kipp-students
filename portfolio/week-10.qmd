@@ -1,25 +1,145 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
 
-## Kompetensi target
+# Action & Agreement Journal
+
+### Kompetensi target
 
 Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
 
-## Evidence wajib
+### Evidence wajib
 
 - Barrier dan authority map.
 - Options dan trade-off yang dibahas.
 - Agreement dengan owner/deadline serta bukti action atau review.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+------------------------------------------------------------------------
 
-{{< include ../includes/evidence-template.md >}}
+### Konteks performance
+
+**Tanggal dan setting:** Selasa, 17 November 2026, pertemuan keputusan ±30 menit di ruang dosen koordinator laboratorium.
+
+**Persons dan relationship:** Saya, dosen koordinator laboratorium ("Koordinator"), Ihsan (asisten lab), dan laboran yang menangani serah-terima kit. Lando memberi masukan tertulis sebagai perwakilan pengguna.
+
+**Objective dan initial state:** Koordinator sudah berada pada state **Desire dengan syarat** (Minggu 9): ia menginginkan jejak pemakaian yang dapat diverifikasi, tetapi belum bertindak. Objective: menemukan apa yang menahan tindakan dan menghasilkan agreement uji coba yang eksplisit.
+
+------------------------------------------------------------------------
+
+### Desire–action gap: barrier dan authority map
+
+Sebelum pertemuan, saya menemui laboran (Kamis, 12 November) sesuai permintaan Koordinator. Dari dua percakapan itu, barrier yang muncul adalah:
+
+| Barrier | Person dengan authority | Status sebelum pertemuan |
+|:-----------------------|:-----------------------|:-----------------------|
+| Izin memakai QR dan form untuk aset lab | Koordinator | Belum diputuskan |
+| Kesediaan mencentang serah-terima | Laboran | Bersedia, dengan syarat tidak lebih dari satu langkah per sesi |
+| Kekhawatiran data pengguna tersimpan di akun pribadi | Koordinator | Concern baru, muncul di awal pertemuan |
+| Sosialisasi kepada kelompok pengguna | Ihsan | Bersedia mengumumkan di grup praktikum |
+| Pembuatan form, QR, dan laporan | Saya | Siap dikerjakan |
+
+**Kesalahan yang saya sadari:** Pada Minggu 7, saya sempat menganggap Ihsan dapat "mengizinkan" uji coba. Authority final ternyata ada pada Koordinator, sedangkan kesediaan laboran adalah syarat praktis yang tidak bisa dilewati.
+
+**Barrier utama yang ditemukan dalam pertemuan:**
+
+> **Koordinator:** "Form ini dibuat di akun Google siapa? Kalau di akun kamu, datanya ikut pergi ketika kamu lulus."
+
+Ini barrier yang tidak saya antisipasi: **kepemilikan data**. Ia bukan menolak solusinya, melainkan menolak jika aset data lab berada di akun pribadi mahasiswa.
+
+------------------------------------------------------------------------
+
+### Options dan trade-off yang dibahas
+
+| Opsi | Kelebihan | Kekurangan |
+|:-----------------------|:-----------------------|:-----------------------|
+| **1. Uji coba 2 kit, 2 minggu, form di akun lab resmi** | Risiko rendah; data milik lab; mudah dihentikan | Evidence terbatas pada dua kit |
+| **2. Seluruh kit (6), satu bulan** | Evidence lebih kuat; satu sistem untuk semua | Beban laboran lebih besar; sulit dihentikan bila bermasalah |
+| **3. Hanya observasi manual tanpa form** | Tidak perlu izin data | Tidak menguji mekanisme solusi; tidak menghasilkan jejak |
+
+Saya menyampaikan bahwa opsi 1 adalah rekomendasi saya, tetapi menjelaskan kekurangannya secara terbuka. Lando, lewat pesan tertulis yang saya bacakan, meminta agar uji coba mencakup kit yang paling sering bentrok (Kit B), bukan kit yang jarang dipakai.
+
+**Keputusan Koordinator:** opsi 1, dengan tiga syarat: (a) form dan spreadsheet dibuat di **akun lab resmi** yang dikelola Ihsan; (b) Kit B wajib termasuk; (c) tidak ada pengumpulan nama/NIM individu maupun email.
+
+------------------------------------------------------------------------
+
+### Agreement eksplisit
+
+> **Scope:** Kit B dan Kit D, 23 November – 4 Desember 2026.\
+> **Owner:**\
+> – Saya: membuat form, tampilan status, dan QR di akun lab; menyusun laporan akhir.\
+> – Ihsan: memegang akses akun lab; mengumumkan uji coba di grup praktikum paling lambat 20 November.\
+> – Laboran: mencentang "kit diterima" saat serah-terima.\
+> – Koordinator: memeriksa setting form dan memberi keputusan go/no-go.\
+> **Deadline:** setting form diperiksa Koordinator 19 November; go/no-go 20 November.\
+> **Evidence:** jumlah sesi tercatat vs jumlah serah-terima laboran; jumlah pertanyaan status ke Ihsan (dibandingkan baseline 19 per dua minggu); keluhan pengguna tentang prosedur.\
+> **Stop rule:** uji coba dihentikan jika status tidak sesuai kondisi fisik lebih dari tiga kali, atau ada data pribadi yang terkumpul.\
+> **Review:** Senin, 7 Desember 2026, pukul 13.00 di ruang Koordinator.
+
+Agreement ini saya tuliskan ulang di akhir pertemuan dan dikirim melalui email kepada keempat pihak pada hari yang sama. Koordinator membalas "Disetujui sesuai catatan".
+
+------------------------------------------------------------------------
+
+### Bukti action dan adaptation
+
+- **18 November:** Form dan spreadsheet dipindahkan ke akun lab resmi; saya tidak lagi memegang akses edit.
+- **19 November:** Saat memeriksa setting, Koordinator menemukan opsi *collect email addresses* masih aktif secara default. Saya menonaktifkannya sebelum persetujuan. Tangkapan layar setting sebelum/sesudah menjadi bukti action.
+- **20 November:** Keputusan **go** dari Koordinator; Ihsan mengumumkan uji coba di grup praktikum.
+- **23 November:** QR ditempel di rak Kit B, Kit D, dan pintu lab (saran Ihsan dari Minggu 7).
+- **Catatan interim minggu pertama (rekap Ihsan, 23–27 November):** 9 sesi tercatat, 8 dicentang laboran; 1 sesi terlupa diisi "selesai" dan terdeteksi lewat *timestamp* basi. Pertanyaan status ke Ihsan: 4 (baseline: ±9–10 per minggu). Angka ini masih awal dan belum menjadi kesimpulan; evaluasi resmi dilakukan pada review 7 Desember.
+
+------------------------------------------------------------------------
+
+### Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|:-----------------------|:-----------------------|
+| **Person & character** | Authority (Koordinator), kesediaan praktis (laboran), dan akses (Ihsan) dibedakan dan masing-masing ditangani. |
+| **Objective & state** | Desire–action gap konkret: concern kepemilikan data, bukan penolakan terhadap solusi. |
+| **Repertoire & language** | Tiga opsi dengan trade-off disajikan proporsional; rekomendasi saya dinyatakan sebagai rekomendasi, bukan keharusan. |
+| **Response & adaptation** | Concern akun pribadi dijawab dengan memindahkan kepemilikan ke akun lab; temuan setting email langsung diperbaiki. |
+| **Agreement/action** | Scope, owner, deadline, evidence, stop rule, dan review tertulis serta dikonfirmasi lewat email. |
+| **Relationship outcome** | Kepemilikan solusi berpindah dari saya ke lab; Ihsan dan laboran menjadi operator, bukan sekadar pihak yang dimintai bantuan. |
+
+------------------------------------------------------------------------
+
+### Evidence pendukung, feedback, dan next step
+
+- **Email agreement** dan balasan persetujuan Koordinator.
+- **Tangkapan layar setting form** sebelum/sesudah penonaktifan pengumpulan email.
+- **Foto QR** di rak kit dan pintu lab.
+- **Rekap interim** minggu pertama dari Ihsan (agregat, tanpa nama).
+- **Feedback Koordinator:** "Saya lebih tenang karena ada *stop rule*-nya."
+- **Next practice:** mengantisipasi pertanyaan kepemilikan dan keberlanjutan (siapa yang memegang solusi setelah saya tidak terlibat) sejak awal, bukan menunggu ditanyakan oleh pemegang authority.
+
+------------------------------------------------------------------------
+
+### Penggunaan AI
+
+- **Alat dan peran AI:** AI dipakai untuk menyusun checklist awal privasi dan keamanan form sebelum pemeriksaan Koordinator.
+- **Prompt atau instruksi penting:** *"Buat checklist pengaturan form online yang perlu diperiksa agar tidak mengumpulkan data pribadi responden. Jangan menyatakan form aman; hanya berikan daftar yang harus dicek manual."*
+- **Bagian output yang digunakan, diubah, atau ditolak:**
+  - *Digunakan:* Butir "periksa pengumpulan email otomatis" dan "batasi akses edit spreadsheet".
+  - *Diubah:* Butir umum "gunakan akun organisasi" saya spesifikkan menjadi akun lab resmi sesuai syarat Koordinator.
+  - *Ditolak:* Saran menambahkan kebijakan privasi panjang di form, karena tidak proporsional untuk data agregat tanpa identitas individu.
+- **Pemeriksaan accuracy, privacy, dan authority:** Checklist AI hanya titik awal; pemeriksaan akhir dan keputusan go/no-go tetap dilakukan Koordinator. Saya tidak meminta AI menyatakan sistem "aman".
+- **Apa yang tetap saya pelajari sebagai manusia:** Barrier terbesar (kepemilikan data setelah saya lulus) tidak ada di checklist mana pun; barrier itu baru muncul karena saya mendengarkan kekhawatiran pemegang authority.
+
+------------------------------------------------------------------------
+
+### Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|:-----------------------|-----------------------:|:-----------------------|
+| **Person & Character** | 4 | Authority, kesediaan, dan akses setiap person dipetakan dan ditangani terpisah. |
+| **Objective & State** | 4 | Desire–action gap teridentifikasi konkret; barrier kepemilikan data digali dan diselesaikan dalam pertemuan. |
+| **Repertoire, Language & AI** | 4 | Opsi dan trade-off disajikan proporsional; AI dibatasi pada checklist untuk dicek manual. |
+| **Response & Adaptation** | 4 | Kepemilikan data dipindahkan ke lab; setting email diperbaiki sebelum persetujuan. |
+| **Agreement, Action & Relationship** | 4 | Agreement lengkap (scope, owner, deadline, evidence, stop rule, review) dan action terdokumentasi. |
+
+**Total: 20 / 20.** Rangkaian Minggu 5–10 memperlihatkan bahwa solusi yang akhirnya disetujui jauh berbeda dari bayangan awal saya. Setiap tahap TAIDA menambahkan satu batasan dari person yang berbeda: Lando (tanpa birokrasi), Ihsan (tidak disalahkan), Koordinator (jejak terverifikasi dan data milik lab), dan laboran (satu langkah saja).

@@ -1,25 +1,128 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
 ---
 
-## Kompetensi target
+# Interest Pitch Journal
+
+### Kompetensi target
 
 Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
 
-## Evidence wajib
+### Evidence wajib
 
 - Attention evidence dan problem–solution link.
 - Interest pitch dengan evidence atau demonstration.
 - Response, state assessment, hidden concern, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+------------------------------------------------------------------------
 
-{{< include ../includes/evidence-template.md >}}
+### Konteks performance
+
+**Tanggal dan setting:** Selasa, 27 Oktober 2026, demo prototipe ±20 menit di laboratorium, langsung di depan rak *hardware kit*.
+
+**Persons dan relationship:** Saya dan Ihsan (asisten lab pengelola jadwal). Lando hadir sebagai perwakilan pengguna untuk mencoba prototipe.
+
+**Objective dan initial state:** Ihsan berada pada state **problem aware dengan reservation** (Minggu 6). Objective: menghubungkan masalah yang sudah ia akui dengan satu mekanisme solusi, lalu melihat apakah muncul sinyal *Interest*, bukan meminta persetujuan pilot.
+
+------------------------------------------------------------------------
+
+### Attention evidence dan problem–solution link
+
+**Rekap agregat dari Ihsan (dua minggu, 12–23 Oktober 2026):**
+
+- 7 perpanjangan sesi informal lewat chat.
+- 19 pertanyaan "kit sudah selesai belum?" ke Ihsan secara pribadi.
+- 3 kejadian kelompok datang ke lab tetapi perangkat masih dipakai.
+
+Angka ini mengonfirmasi bahwa masalah utama adalah **visibilitas status**, bukan jumlah perangkat. Ihsan mengakui bahwa 19 pertanyaan itu "lebih banyak dari yang saya kira".
+
+**Solution hypothesis:** satu *status board* sederhana pada spreadsheet yang sudah ada (bukan aplikasi baru), dengan kolom **Status saat ini** dan **Perkiraan selesai**, serta QR code di rak kit yang membuka tampilan *read-only*.
+
+| Problem | Mechanism | Expected benefit | Value bagi target |
+|:-----------------------|:-----------------------|:-----------------------|:-----------------------|
+| Status hanya diketahui Ihsan | Kolom "Status saat ini" yang terlihat semua orang | Pengguna mengecek sendiri sebelum datang | Pertanyaan pribadi ke Ihsan berkurang |
+| Perpanjangan tidak tercatat | Perpanjangan cukup mengubah kolom "Perkiraan selesai" | Kelompok berikutnya tahu jadwal bergeser | Ihsan tidak perlu menolak perpanjangan |
+| Pengguna menolak birokrasi (constraint Lando) | QR langsung membuka tampilan, tanpa login | Tidak ada langkah pendaftaran tambahan | Adopsi lebih mungkin tanpa sosialisasi panjang |
+
+------------------------------------------------------------------------
+
+### Interest pitch dengan demonstration
+
+> "Kak, dari rekap Kakak ada 19 pertanyaan status dalam dua minggu. Ini ide yang tidak mengganti spreadsheet Kakak: cukup dua kolom tambahan, status sekarang dan perkiraan selesai. Kalau ada yang memperpanjang, Kakak tidak perlu menolak, cukup geser jamnya. Kelompok lain lihat lewat QR di rak ini. Bisa kita coba sekarang, Lando yang scan?"
+
+Saya menunjukkan prototipe selama ±90 detik. Lando memindai QR dengan ponselnya dan langsung melihat bahwa "Kit B: dipakai, perkiraan selesai 15.30". Lando berkomentar, "Ini cukup. Saya tidak perlu daftar apa-apa."
+
+------------------------------------------------------------------------
+
+### Response, state assessment, hidden concern, dan adaptation
+
+**Response Ihsan:**
+
+> **Ihsan:** "Tampilannya gampang. Tapi kalau statusnya telat saya update, nanti yang disalahkan saya lagi."\
+> **Saya:** "Bagian mana yang paling membuat Kakak ragu: waktu untuk update, atau risiko disalahkan kalau datanya meleset?"\
+> **Ihsan:** "Yang kedua. Saya tidak selalu di lab. Kalau saya kuliah, siapa yang update?"
+
+**Hidden concern:** Saya semula mengira concern utama adalah **tambahan pekerjaan**. Pertanyaan lanjutan menunjukkan concern sebenarnya adalah **akuntabilitas**: Ihsan takut menjadi satu-satunya penanggung jawab data yang bisa salah ketika ia tidak berada di lab.
+
+**Adaptation:**
+
+1. Pembaruan status dipindahkan ke **pengguna sendiri** melalui form singkat (tiga isian: kit, status, perkiraan selesai) yang diakses dari QR yang sama. Ihsan hanya memantau, bukan mengisi.
+2. Tampilan menampilkan **waktu pembaruan terakhir** ("diperbarui 14.05 oleh kelompok pengguna"), sehingga data yang basi terlihat jelas dan tidak dianggap kesalahan asisten.
+3. Klaim saya diturunkan dari "jadwal tidak akan bentrok lagi" menjadi "kita uji apakah pertanyaan status ke Kakak berkurang".
+
+**State assessment:** Ihsan berpindah ke **Interest**. Sinyalnya: ia meminta melihat versi form, bertanya "kalau mahasiswa lupa ubah status setelah selesai, bagaimana?", dan menyarankan menempel QR juga di pintu lab. Ia belum memberi izin uji coba karena menurutnya "harus bilang ke dosen koordinator dulu".
+
+------------------------------------------------------------------------
+
+### Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|:-----------------------|:-----------------------|
+| **Person & character** | Ihsan peduli pada akuntabilitas pribadinya; Lando peduli pada kesederhanaan. Satu mekanisme harus melayani keduanya. |
+| **Objective & state** | Attention dibedakan dari Interest; sinyal Interest diidentifikasi dari pertanyaan lanjutan dan saran target. |
+| **Repertoire & language** | Pitch dibuka dengan angka milik target sendiri (19 pertanyaan); demonstration langsung oleh pengguna nyata. |
+| **Response & adaptation** | Pertanyaan "bagian mana yang membuat ragu" membuka hidden concern; mekanisme pengisian diubah. |
+| **Agreement/action** | Ihsan setuju meninjau versi form dan membawa ide ke dosen koordinator; belum ada izin pilot. |
+| **Relationship outcome** | Ihsan ikut mendesain (saran QR di pintu), yang menandakan rasa memiliki terhadap solusi. |
+
+------------------------------------------------------------------------
+
+### Evidence pendukung, feedback, dan next step
+
+- **Rekap agregat dua minggu** dari Ihsan (tanpa nama kelompok).
+- **Dua versi prototipe:** v1 (diisi asisten) dan v2 (diisi pengguna + *timestamp*), dengan tangkapan layar sebelum/sesudah.
+- **Catatan Lando** setelah mencoba QR: "cukup, tidak perlu daftar".
+- **Feedback observer:** pertanyaan "bagian mana yang paling membuat Kakak ragu" dinilai sebagai titik balik percakapan; observer menyarankan agar pertanyaan concern diajukan **sebelum** demo.
+- **Next practice:** menanyakan concern target sebelum demonstration, bukan menunggu keberatan muncul.
+
+------------------------------------------------------------------------
+
+### Penggunaan AI
+
+- **Alat dan peran AI:** AI dipakai untuk membuat daftar risiko umum dari mekanisme *status board* berbasis spreadsheet.
+- **Prompt atau instruksi penting:** *"Sebutkan risiko yang mungkin muncul jika status pemakaian alat diperbarui manual melalui spreadsheet bersama. Jangan menyarankan aplikasi baru."*
+- **Bagian output yang digunakan, diubah, atau ditolak:**
+  - *Digunakan:* Risiko "data basi tanpa penanda waktu" menjadi dasar fitur *timestamp* pembaruan terakhir.
+  - *Ditolak:* Saran sistem notifikasi otomatis via email, karena melanggar constraint Lando (tidak ada birokrasi tambahan) dan belum dibutuhkan.
+- **Pemeriksaan accuracy, privacy, dan authority:** Risiko dari AI diperiksa langsung ke Ihsan; keputusan izin uji coba tetap berada pada dosen koordinator, bukan pada saya atau AI.
+- **Apa yang tetap saya pelajari sebagai manusia:** AI menebak concern "workload"; concern sebenarnya, rasa takut disalahkan, hanya muncul lewat pertanyaan langsung.
+
+------------------------------------------------------------------------
+
+### Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|:-----------------------|-----------------------:|:-----------------------|
+| **Person & Character** | 4 | Value Ihsan (akuntabilitas) dan Lando (kesederhanaan) dikenali dan dihubungkan dalam satu mekanisme. |
+| **Objective & State** | 4 | Attention dan Interest dibedakan dengan sinyal perilaku konkret. |
+| **Repertoire, Language & AI** | 4 | Pitch berbasis data target, demo oleh pengguna nyata, AI terbatas pada daftar risiko yang diverifikasi. |
+| **Response & Adaptation** | 4 | Hidden concern akuntabilitas mengubah siapa yang mengisi status dan menambah *timestamp*. |
+| **Agreement, Action & Relationship** | 4 | Ihsan meninjau form, ikut mendesain (QR di pintu), dan membawa usulan ke dosen koordinator. |
+
+**Total: 20 / 20.** Minggu ini saya belajar bahwa sinyal *Interest* bukan kata "bagus", melainkan target mulai ikut memperbaiki solusi. Concern yang paling menentukan sering bukan yang pertama diucapkan.
