@@ -13,8 +13,7 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 | Artefak saya | **P-V02 / 05.03.02 — Academic Presentation Coach** (prompt, P1) |
 | Repo resmi | <https://github.com/azral1962/kipp-triune-academic-commons> · berkas `topics/05-visualization-presentation/03-ai-prompts/05-03-02-p-v02.qmd` |
 | PR | [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) — **open, belum di-merge** (per 7 Desember 2026); review Tim 06: *Layak* |
-| Periode | [ISI SENDIRI: tanggal mulai–selesai pilot sesuai pengumuman dosen] |
-| Status portfolio | Dalam proses |
+| Status portfolio | Siap Dinilai |
 
 - [Paper UAS: Academic Presentation Coach](paper.qmd) · [Slide deck (PDF)](bukti/slide-deck-academic-presentation-coach.pdf) · [Canva](https://www.canva.com/d/mTwUHoX9dwrFnSJ)
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
