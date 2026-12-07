@@ -1,12 +1,20 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Dalam proses"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
-
+| Butir | Isi |
+|---|---|
+| Mahasiswa | Muhammad Aquilla Arizqy — 18225017 |
+| Tim | Tim 10, tema 05 *AI for Visualization & Presentation* (pasangan kasus: Tim 09) |
+| Anggota Tim 10 dan artefak | Olsen Danilson Sitohang (L/C, kasus 05.04.01), Jevon (Knowledge 05.01.02 K-V02), Fayza Kamilia (Skill 05.02.02 S-V02), Lana Dzakira Cahyadi (C, kasus 05.04.01), Muhammad Aquilla Arizqy (Prompt 05.03.02 P-V02). [ISI SENDIRI: cek nama lengkap/NIM anggota lain sesuai roster] |
+| Artefak saya | **P-V02 / 05.03.02 — Academic Presentation Coach** (prompt, P1) |
+| Repo resmi | <https://github.com/azral1962/kipp-triune-academic-commons> · berkas `topics/05-visualization-presentation/03-ai-prompts/05-03-02-p-v02.qmd` |
+| PR | [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) — **open, belum di-merge** (per 7 Desember 2026); review Tim 06: *Layak* |
+| Periode | [ISI SENDIRI: tanggal mulai–selesai pilot sesuai pengumuman dosen] |
+| Status portfolio | Dalam proses |
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
@@ -15,9 +23,12 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
+- [x] ID penugasan dan PR artefak saya dapat ditelusuri (P-V02, PR #59).
+- [ ] Issue: belum ada Issue yang ditautkan ke PR #59. [ISI SENDIRI: buat/tautkan Issue bila diminta koordinator]
+- [x] Review tim lain tercatat (Tim 06, 6 Desember 2026).
+- [ ] Uji pengguna di luar tim untuk P-V02 belum tercatat.
+- [ ] Bukti showcase belum ada (showcase hari 20–21).
+- [ ] Refleksi individual masih draf dan harus ditulis ulang dengan pengalaman sendiri.
 - [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 - [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
