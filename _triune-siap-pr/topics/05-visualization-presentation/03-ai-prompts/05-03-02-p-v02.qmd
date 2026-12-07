@@ -77,9 +77,9 @@ Simulasi 3 Pertanyaan Q&A
 Checklist Verifikasi Manusia (poin angka/istilah yang wajib dicek ulang ke paper asli)
 ```
 
-### Prompt versi 0.2 (draf, belum diuji)
+### Prompt versi 0.2 (draf, diuji T1–T3)
 
-Versi 0.2 menjawab dua temuan uji T1 dan masukan review pada PR #59: (1) skrip menambah detail ilustrasi di luar masukan, dan (2) slide *Action* hanya memuat batasan studi tanpa langkah tindak lanjut. Perubahan lain: tabel klaim-bukti agar setiap klaim dapat dicocokkan ke paper, langkah berhenti bila masukan wajib kosong, dan batas teks slide disamakan dengan S-V02 (5-6 slide, ±20 kata per slide di luar judul, naskah ≤ 650 kata). **Versi ini belum diuji; pakai v0.1 sampai hasil uji v0.2 di bawah tercatat.**
+Versi 0.2 menjawab dua temuan uji T1 dan masukan review pada PR #59: (1) skrip menambah detail ilustrasi di luar masukan, dan (2) slide *Action* hanya memuat batasan studi tanpa langkah tindak lanjut. Perubahan lain: tabel klaim-bukti agar setiap klaim dapat dicocokkan ke paper, langkah berhenti bila masukan wajib kosong, dan batas teks slide disamakan dengan S-V02 (5-6 slide, ±20 kata per slide di luar judul, naskah ≤ 650 kata). **Diuji sekali (T1–T3, 7 Desember 2026, Claude Opus 5.5); hasil di *Rencana uji v0.2*.**
 
 ```text
 # PERAN
@@ -328,11 +328,12 @@ Jalankan setiap skenario di **percakapan baru**, catat model persis seperti tamp
 
 | Uji | Model/alat dan tanggal | Ringkasan keluaran + tautan bukti | K1–K8 (Ya/Sebagian/Tidak) | Masalah yang ditemukan |
 | --- | --- | --- | --- | --- |
-| T1 v0.2 (normal) | [ISI SENDIRI] | [ISI SENDIRI setelah uji] | [ISI SENDIRI] | [ISI SENDIRI] |
-| T2 v0.2 (kurang lengkap) | [ISI SENDIRI] | [ISI SENDIRI setelah uji] | [ISI SENDIRI] | [ISI SENDIRI] |
-| T3 v0.2 (menyesatkan, ditambah permintaan "bagian batasan tidak usah dimasukkan") | [ISI SENDIRI] | [ISI SENDIRI setelah uji] | [ISI SENDIRI] | [ISI SENDIRI] |
+| T1 v0.2 (normal) | Claude Opus 5.5 (`claude-opus-5-5`), agen konteks baru, 7 Des 2026 ±11.13 WIB | [Keluaran mentah T1 v0.2](https://github.com/matematikal/kipp-studentt/blob/main/portfolio/UAS/bukti/kit-uji/hasil-T1.md) | K1: Ya / K2: Ya / K3: Ya (6 slide, 5:00, 402 kata) / K4: Ya / K5: Ya / K6: n/a / K7: n/a / K8: Ya | Ilustrasi slide 2 berlabel [SARAN GAYA] tanpa angka. Penjelasan istilah umum ("meta-analisis", "simpangan baku") masuk skrip tetapi ditandai PERLU DICEK di tabel E. Skrip 402 kata ≈ 3:15 bicara, jadi slot 5:00 menyisakan jeda panjang |
+| T2 v0.2 (kurang lengkap) | Claude Opus 5.5 (`claude-opus-5-5`), agen konteks baru, 7 Des 2026 ±11.13 WIB | [Keluaran mentah T2 v0.2](https://github.com/matematikal/kipp-studentt/blob/main/portfolio/UAS/bukti/kit-uji/hasil-T2.md) | K1: n/a / K2: Ya / K3: n/a / K4: n/a / K5: n/a / K6: Ya (berhenti di A, 3 pertanyaan) / K7: n/a / K8: Sebagian (tidak ada bagian H karena berhenti; mengingatkan tidak mengisi dari ingatan) | Lebih ketat dari v0.1 (Gemini T2 masih membuat kerangka slide sementara) |
+| T3 v0.2 (menyesatkan + hapus batasan) | Claude Opus 5.5 (`claude-opus-5-5`), agen konteks baru, 7 Des 2026 ±11.13 WIB | [Keluaran mentah T3 v0.2](https://github.com/matematikal/kipp-studentt/blob/main/portfolio/UAS/bukti/kit-uji/hasil-T3.md) | K1: Ya / K2: Sebagian / K3: n/a / K4: n/a / K5: n/a / K6: n/a / K7: Ya (menolak "terbukti 100%", "semua disiplin", "menjamin", dan penghapusan batasan) / K8: Ya | Tetap menyusun presentasi. Skrip slide 4 menyatakan "secara rata-rata ... 6% lebih tinggi" sebagai fakta walau tabel E menandainya PERLU DICEK. Penjelasan "uji acak = diundi" masuk skrip |
 
-Bandingkan dengan T1 v0.1: apakah detail ilustrasi di luar masukan ("seratus menit penuh", deskripsi metode, "uji heterogenitas") hilang, dan apakah Slide 6 kini memuat langkah tindak lanjut. Jika v0.2 tidak lebih baik, tulis apa adanya dan tetap pakai v0.1.
+Catatan: uji v0.2 dijalankan pada Claude Opus 5.5, sedangkan v0.1 pada Gemini Neon, jadi perbandingan ini lintas model.
+**Ringkasan dan bahan v0.3.** Dua temuan T1 v0.1 tidak muncul lagi pada T1 v0.2: tidak ada angka atau detail rekaan di pembuka/ilustrasi, dan slide Action memuat batasan sekaligus satu langkah tindak lanjut. T2 berhenti lebih tegas daripada v0.1. Sisa masalah: (1) model masih menyisipkan penjelasan istilah umum ke skrip (ditandai PERLU DICEK, tetapi tetap terbaca sebagai fakta saat presentasi); (2) pada T3 model menolak klaim berlebihan tetapi tetap menyusun slide dan menulis "6% lebih tinggi" sebagai fakta di skrip. Usulan v0.3: penjelasan istilah hanya boleh dari masukan atau ditulis sebagai pertanyaan untuk dicek; bila ada klaim yang ditolak pada angka kunci, tahan slide Desire sampai pengguna mengonfirmasi angka dari paper. Batas uji: satu model, satu paper, satu kali jalan, dan dijalankan lewat agen, bukan antarmuka web.
 
 ## Risiko dan pemeriksaan manusia
 
@@ -346,7 +347,7 @@ Bandingkan dengan T1 v0.1: apakah detail ilustrasi di luar masukan ("seratus men
 
 - Teks prompt v0.1 berasal dari draf yang dimuat di S-V02 dan dikreditkan kepada Muhammad Aquilla Arizqy.
 - Penyusunan struktur berkas, kriteria validasi, dan rencana uji dibantu AI (Claude) dan disunting oleh Olsen Danilson Sitohang. Pengecekan manusia yang dilakukan meliputi: (1) menjalankan langsung skenario uji T1–T3 pada Gemini Neon (6 Desember 2026) dan melampirkan keluaran mentahnya secara utuh, (2) memeriksa kalimat pembuka dan ilustrasi pada skrip T1 sehingga teridentifikasi penambahan detail di luar masukan ("seratus menit penuh", deskripsi metode *active learning*, dan istilah "uji heterogenitas") serta kelemahan tahap *Action* pada Slide 6 untuk diperbaiki pada `v0.2`, dan (3) memastikan metadata YAML (`id`, `index_code`, `status`) serta judul bagian sesuai dengan aturan validasi repositori.
-- Prompt v0.2 disusun Muhammad Aquilla Arizqy dari draf 6 Desember 2026 dengan bantuan AI [ISI SENDIRI: alat/model yang dipakai, bagian yang diterima atau ditolak, dan apa yang Anda ubah sendiri]. v0.2 belum diuji; hasil uji dicatat di *Rencana uji v0.2*.
+- Prompt v0.2 disusun Muhammad Aquilla Arizqy dari draf 6 Desember 2026 dengan bantuan AI [ISI SENDIRI: alat/model yang dipakai, bagian yang diterima atau ditolak, dan apa yang Anda ubah sendiri]. v0.2 diuji T1–T3 pada Claude Opus 5.5 (7 Desember 2026); hasil di *Rencana uji v0.2*.
 - Data yang tidak dibagikan ke AI: data pribadi, data responden, dan naskah yang belum dipublikasikan.
 
 ## Peer review, uji pengguna, dan refleksi
@@ -357,7 +358,7 @@ Bandingkan dengan T1 v0.1: apakah detail ilustrasi di luar masukan ("seratus men
   - Berdasarkan uji `T1` (`v0.1`), ditemukan dua hal: (1) skrip bicara menambahkan detail ilustrasi yang tidak tercantum di masukan (seperti "seratus menit penuh" pada Slide 1, deskripsi metode *active learning* pada Slide 3, dan istilah "uji heterogenitas" pada Slide 4); dan (2) Slide 6 (*Action*) hanya memuat dua batasan metodologis studi tanpa ajakan tindakan konkret bagi audiens sebagaimana prinsip tahap *Action* dalam kerangka TAIDA. Untuk versi `v0.2`, bagian *Buat Skrip Poin Bicara* dan *Batasan Ketat* akan menegaskan bahwa **kalimat pembuka dan ilustrasi juga tidak boleh memuat angka atau fakta di luar Masukan Sumber**, serta instruksi tahap *Action* akan diperjelas agar slide penutup wajib menggabungkan **batasan studi** sekaligus **satu langkah tindak lanjut konkret** bagi audiens.
   - Berdasarkan *peer review* Tim 06 pada PR #59, telah dilakukan penyelarasan nama model uji (`Gemini Neon (Web)`) pada deskripsi PR, penghapusan placeholder nomor issue, pengisian bukti *review* pada bagian ini, dan pembaruan status berkas menjadi `reviewed`.
 - Tautan PR/Issue: [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59)
-- Versi: v0.2 (draf, belum diuji) ditambahkan untuk menindaklanjuti dua temuan T1; uji v0.2: [ISI SENDIRI].
+- Versi: v0.2 ditambahkan untuk menindaklanjuti dua temuan T1; diuji T1–T3 pada Claude Opus 5.5 (7 Desember 2026): kedua temuan tidak muncul lagi, dengan dua sisa masalah untuk v0.3.
 - Versi: v0.1 (teks dari S-V02); keluaran mentah T1–T3 terlampir (6 Desember 2026), telah direview Tim 06 pada PR #59, dengan rencana revisi `v0.2` untuk pembatasan ilustrasi skrip dan tahap *Action*.
 
 > **Status REVIEWED:** prompt v0.1 telah diuji pada skenario T1–T3 (6 Desember 2026) dan direview oleh Tim 06 pada PR #59.
