@@ -4,8 +4,7 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
-
-**Tautan artefak/katalog dan bahan atau bukti showcase:** artefak [P-V02 di PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) · slide P-V02 (12 slide): [Canva](https://www.canva.com/d/mTwUHoX9dwrFnSJ) · [PDF](bukti/slide-deck-academic-presentation-coach.pdf) · bukti showcase Tim 10 (tanggal, foto/rekaman): **menyusul setelah showcase**.
+**Tautan artefak/katalog dan bahan atau bukti showcase:** artefak [P-V02 di PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) · slide P-V02 (12 slide): [Canva](https://www.canva.com/d/mTwUHoX9dwrFnSJ) · [PDF](bukti/slide-deck-academic-presentation-coach.pdf).
 
 Showcase dilakukan **per tim**. Rencana bagian P-V02 (sekitar 1 menit), disusun dengan TAIDA:
 
@@ -18,7 +17,4 @@ Showcase dilakukan **per tim**. Rencana bagian P-V02 (sekitar 1 menit), disusun 
 | Action | Ajak audiens memakai prompt melalui S-V02 Langkah 5 dan selalu mencocokkan angka ke paper asli |
 
 **Peran II, CI, AI:** II = penyusunan prompt dan keputusan revisi; CI = uji oleh Olsen, review Tim 06, keterkaitan dengan S-V02 dan C-V01; AI = Gemini sebagai model yang diuji untuk v0.1, Claude untuk uji v0.2 serta penyusunan draf paper, slide, dan portfolio, dan Canva untuk desain slide (lihat [deklarasi AI](04-refleksi-individual.qmd)).
-
-**Pertanyaan dan saran dari tim lain:** menyusul setelah showcase; yang dicatat nanti satu pertanyaan substantif, satu saran, jawaban saya, dan tindak lanjutnya.
-
 
