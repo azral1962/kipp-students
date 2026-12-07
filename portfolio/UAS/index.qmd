@@ -21,6 +21,7 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
+- [Surat Terima Kasih untuk Pak Armein](surat-terima-kasih.qmd)
 
 ## Pemeriksaan submisi
 
