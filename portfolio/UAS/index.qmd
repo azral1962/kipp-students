@@ -1,4 +1,3 @@
-
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
 status: "Siap dinilai"
