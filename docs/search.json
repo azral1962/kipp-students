@@ -1414,7 +1414,7 @@
     "href": "portfolio/index.html",
     "title": "Indeks Portfolio",
     "section": "",
-    "text": "Perbarui metadata di bagian atas setiap file week-XX.qmd. Nilai status yang disarankan: Belum dimulai, Draft, Siap dinilai, Perlu revisi, atau Tercapai.\n\n\n\n\n\n\nTipButuh contoh?\n\n\n\nLihat contoh portfolio lengkap untuk Minggu 1–15. Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.\n\n\n\n\n\n\n\n\n   \n    \n    \n      Urut berdasar\n      Default\n      \n        Evidence\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nMinggu\n\n\n\nEvidence\n\n\n\nStatus\n\n\n\nSelf\n\n\n\nAssessor\n\n\n\n\n\n\n\n\n2\n\n\nIntra-Self Communication Journal\n\n\nSelesai\n\n\n19\n\n\n—\n\n\n\n\n\n\n3\n\n\nRelationship Conversation\n\n\nSelesai\n\n\n20\n\n\n—\n\n\n\n\n\n\n4\n\n\nFive-Language Translation Portfolio\n\n\nSelesai\n\n\n—\n\n\n—\n\n\n\n\n\n\n5\n\n\nProfessional Discovery Interview\n\n\nSeleai\n\n\n20\n\n\n—\n\n\n\n\n\n\n6\n\n\nTarget–Attention Challenge\n\n\nSelesai\n\n\n20\n\n\n—\n\n\n\n\n\n\n7\n\n\nProblem–Solution Interest Pitch\n\n\nSelesai\n\n\n20\n\n\n—\n\n\n\n\n\n\n8\n\n\nPortfolio Minggu 8 - UTS KIPP\n\n\nSiap dinilai\n\n\n-\n\n\n-\n\n\n\n\n\n\n9\n\n\nDesire-State Communication\n\n\nSelesai\n\n\n20\n\n\n—\n\n\n\n\n\n\n10\n\n\nAction & Agreement Challenge\n\n\nSelesai\n\n\n20\n\n\n—\n\n\n\n\n\n\n11\n\n\nMulti-Person Negotiation Challenge\n\n\nBelum dimulai\n\n\n—\n\n\n—\n\n\n\n\n\n\n12\n\n\nCommunity Communication Challenge\n\n\nBelum dimulai\n\n\n—\n\n\n—\n\n\n\n\n\n\n13\n\n\nPublic Contribution Challenge\n\n\nBelum dimulai\n\n\n—\n\n\n—\n\n\n\n\n\n\n14\n\n\nAI-Mediated Communication Design\n\n\nBelum dimulai\n\n\n—\n\n\n—\n\n\n\n\n\n\n15\n\n\nCapstone Performance Portfolio\n\n\nBelum dimulai\n\n\n—\n\n\n—\n\n\n\n\n\n\n \n\n\nCharacter Map Journal\n\n\n \n\n\n \n\n\n \n\n\n\n\n\n\nTidak ada yang cocok\n Kembali ke atas",
+    "text": "Perbarui metadata di bagian atas setiap file week-XX.qmd. Nilai status yang disarankan: Belum dimulai, Draft, Siap dinilai, Perlu revisi, atau Tercapai.",
     "crumbs": [
       "Beranda",
       "Indeks Portfolio"
@@ -5743,7 +5743,7 @@
     "href": "portfolio/UAS/index.html#pernyataan-penggunaan-ai",
     "title": "UAS KIPP 2026: AI for Academic Writing",
     "section": "Pernyataan penggunaan AI",
-    "text": "Pernyataan penggunaan AI\nPaper dan slide disusun dengan bantuan Claude (Anthropic) berdasarkan isi repositori dan panduan proyek. [ISI: bagian yang saya periksa dan sunting sendiri.]"
+    "text": "Pernyataan penggunaan AI\nPemanfaatan AI difokuskan untuk membantu memahami sistematika dan tahapan teknis pengerjaan proyek UAS secara komprehensif, serta menyajikan contoh penerapan yang relevan guna memperjelas ekspektasi luaran yang harus dihasilkan"
   },
   {
     "objectID": "portfolio/UAS/slide-showcase.html",
@@ -5786,5 +5786,16 @@
     "title": "AI for Academic Writing",
     "section": "Mulai dalam 15 menit",
     "text": "Mulai dalam 15 menit\n\nBuka LP-03 di portal kipp-triune-academic-commons.\nTulis tiga poin outline sendiri, lalu uji dengan P-W01.\nBeri umpan balik lewat Issue atau komentar PR.\n\n\n\n\n\n\nflowchart LR\n  A[\"Buka: LP-03 di portal\"] --&gt; B[\"Coba: outline v1 lalu P-W01\"]\n  B --&gt; C[\"Verifikasi: cek satu sitasi\"]\n  C --&gt; D[\"Umpan balik: Issue atau PR\"]\n\n\n\n\n\n\n\nBagaimana cara mulai? Cukup lima belas menit. Pertama, buka alur LP-03 di portal kipp-triune-academic-commons. Kedua, ambil satu pertanyaan dari tugas yang sedang kalian kerjakan, lalu tulis tiga poin outline sendiri, tanpa AI. Setelah itu, tempel prompt P-W01 dan outline kalian ke chatbot AI mana pun. Versi gratis sudah cukup. Perhatikan apakah AI bertanya dan menguji, atau malah menulis ulang outline kalian. Ketiga, verifikasi: pilih satu sitasi dan buka sumber aslinya. Keempat, beri umpan balik kepada kami lewat Issue atau komentar Pull Request di repositori, dengan menyebut kode artefaknya. Masukan kalian langsung kami pakai untuk revisi berikutnya. Kalau ingin alur lengkap, tiga sesi LP-03 butuh sekitar enam sampai delapan jam. Pesan penutup kami: AI boleh membantu, tetapi tulisannya tetap milik kalian. Terima kasih, kami siap menjawab pertanyaan."
+  },
+  {
+    "objectID": "portfolio/index.html#uas",
+    "href": "portfolio/index.html#uas",
+    "title": "Indeks Portfolio",
+    "section": "UAS",
+    "text": "UAS\n\nPaper TAIDA UAS\nSlide showcase UAS (5 menit)",
+    "crumbs": [
+      "Beranda",
+      "Indeks Portfolio"
+    ]
   }
 ]
