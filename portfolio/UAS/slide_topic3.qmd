@@ -1,157 +1,158 @@
-
 ---
+pagetitle: "Showcase 5 Menit — Tema 3: AI for Academic Writing"
+author: "Michelle Nataneilla (18225071) · Tim 05 bersama Tim 06"
 lang: id
 format:
   revealjs:
     theme: simple
-    slide-number: true
+    width: 1600
+    height: 900
+    margin: 0.05
+    slide-number: c/t
+    footer: "KIPP Triune Academic Commons · Tema 3 AI for Academic Writing · UAS KIPP 2026"
     transition: fade
-    width: 1280
-    height: 720
     mermaid:
       theme: neutral
-include-in-header:
-  - text: |
-      <style>
-      .reveal .slides section ul { font-size: 0.72em; }
-      .reveal .mermaid svg { max-height: 420px; max-width: 100%; }
-      .reveal .mermaid,
-      .reveal .mermaid svg,
-      .reveal .mermaid text,
-      .reveal .mermaid tspan,
-      .reveal .mermaid .nodeLabel,
-      .reveal .mermaid .edgeLabel,
-      .reveal .mermaid .label,
-      .reveal .mermaid foreignObject div {
-        font-family: Arial, Helvetica, sans-serif !important;
-        font-size: 16px !important;
-        line-height: 1.2 !important;
-      }
-      </style>
 ---
 
-## 1 · Dilema: tulisan rapi belum tentu tepat
+## Tema 3: AI for Academic Writing {.smaller}
 
-### Di Balik Tulisan yang Tampak Sempurna
+*Tema 3 — AI for Academic Writing · [Attention + Target]*
 
-AI for Academic Writing · KIPP Triune Academic Commons
-
-**Michelle Nataneilla (18225071) · Tim 05**
+- Pengguna: mahasiswa S1 yang menulis dengan bantuan AI
+- Masalah: draf AI tampak rapi, klaim belum terverifikasi
+- Target: menyusun dan merevisi tulisan 800–1.500 kata
+- Ukuran: klaim berbukti, sitasi terbuka, revisi tercatat, AI dinyatakan
 
 ```{mermaid}
-%%{init: {"fontFamily": "Arial, Helvetica, sans-serif", "themeVariables": {"fontFamily": "Arial, Helvetica, sans-serif", "fontSize": "16px"}}}%%
 flowchart LR
-  A["Tulisan AI tampak rapi"] --> B["Kerapian belum menjamin kebenaran"]
-  B --> C["Tulisan kritis dan dapat dipertanggungjawabkan"]
-  style B fill:#ffe9b3
-  style C fill:#c8f0d0
+  A["Kondisi saat ini:<br/>draf AI rapi,<br/>belum diverifikasi"] --> B["Kesenjangan:<br/>klaim hanya dari abstrak,<br/>hasil belum dicek ulang"]
+  B --> C["Target:<br/>tulisan 800–1.500 kata,<br/>klaim dapat ditelusuri"]
+  style A fill:#fde8e4,stroke:#d65f4b
+  style B fill:#fff3d6,stroke:#d89b2b
+  style C fill:#e3f3d0,stroke:#5c9a0e
 ```
 
-- AI menghasilkan tulisan yang tampak rapi dan meyakinkan
-- Kerapian tidak menjamin kebenaran atau kekuatan argumen
-- Target: tulisan kritis dan dapat dipertanggungjawabkan
-
 ::: {.notes}
-AI generatif sekarang dapat membantu mahasiswa menghasilkan tulisan akademik yang terlihat rapi dan meyakinkan. Namun, tulisan yang terlihat bagus belum tentu memiliki argumen yang kuat atau informasi yang benar. Masalahnya muncul ketika kita terlalu percaya pada hasil AI tanpa memeriksa kembali sumber, data, dan kesesuaian isinya. Dalam konteks penulisan akademik, hal ini cukup berisiko karena setiap informasi dan argumen harus bisa dipertanggungjawabkan. Melalui tema AI for Academic Writing, saya ingin menunjukkan bagaimana AI bisa digunakan sebagai alat bantu tanpa menggantikan proses berpikir mahasiswa. Target akhirnya bukan sekadar menghasilkan tulisan yang lebih cepat atau terlihat lebih baik, tetapi membangun kebiasaan menulis yang kritis, terverifikasi, dan tetap melibatkan keputusan manusia.
+Selamat siang. Saya Michelle dari Tim 05, bersama Tim 06 menggarap Tema 3, AI untuk Penulisan Akademik. Kita mulai dari dilema: AI bisa menghasilkan draf yang tampak selesai dalam hitungan menit. Karena terlihat rapi, banyak mahasiswa berhenti di draf pertama. Pada kasus nyata kami, C-W01, satu draf kajian tentang AI dan kemampuan menulis mahasiswa ternyata menyimpan sembilan kesalahan setelah diperiksa. Salah satunya mengubah hasil analisis: dua responden yang tidak pernah memakai AI ikut dikelompokkan sebagai pengguna pendamping. Jadi kesenjangannya jelas. Kondisi sekarang: draf rapi tetapi belum diverifikasi. Target kami: setelah mengikuti alur ini, Anda mampu menyusun dan merevisi tulisan pendek, sekitar 800 sampai 1.500 kata, dengan klaim yang bisa ditelusuri ke sumber dan penggunaan AI yang dinyatakan jujur. Tulisannya tetap milik Anda. AI hanya pendamping.
 :::
 
-## 2 · Akar masalah: AI tanpa verifikasi
+## Masalah: draf AI tanpa verifikasi {.smaller}
 
-:::: {.columns}
-::: {.column width="55%"}
+*[Interest]*
+
+::: {.columns}
+::: {.column width="42%"}
+- Sumber dari abstrak: jumlah sampel keliru (102 → 50)
+- Analisis AI jalan tanpa error, logika salah (ρ −0,83 → −0,79)
+- Referensi AI: DOI ada, metadata penulis keliru
+- Dampak: kesalahan terbawa ke draf akhir
+:::
+::: {.column width="58%"}
 ```{mermaid}
-%%{init: {"fontFamily": "Arial, Helvetica, sans-serif", "themeVariables": {"fontFamily": "Arial, Helvetica, sans-serif", "fontSize": "16px"}}}%%
 flowchart TD
-  Q["Draf tampak selesai"] --> A["AI sembarangan"]
-  Q --> B["Triune Intelligence"]
-  A --> A1["Hasil diterima apa adanya"]
-  A1 --> A2["Data dan argumen keliru"]
-  B --> B1["Individu, kolektif, dan AI"]
-  B1 --> B2["Periksa sumber dan data"]
-  B2 --> B3["Tulisan dapat dipertanggungjawabkan"]
-  style A2 fill:#f8c8c8
-  style B3 fill:#c8f0d0
+  Q["Pertanyaan penelitian"] --> A1["Jalur AI sembarangan:<br/>minta AI menulis semuanya"]
+  A1 --> A2["Draf rapi,<br/>sumber tidak dicek"]
+  A2 --> A3["Kesalahan menumpuk"]
+  Q --> B1["Jalur Triune:<br/>outline v1 ditulis sendiri"]
+  B1 --> B2["AI bertanya dan mengkritik<br/>(II + AI)"]
+  B2 --> B3["Teman mereview<br/>(CI)"]
+  B3 --> B4["Draf dapat<br/>dipertanggungjawabkan"]
+  style A3 fill:#fde8e4,stroke:#d65f4b
+  style B4 fill:#e3f3d0,stroke:#5c9a0e
 ```
 :::
-::: {.column width="45%"}
-- Dua responden salah diklasifikasikan sebagai pengguna AI
-- Korelasi berubah dari −0,83 menjadi −0,79 setelah koreksi
-- Jumlah sampel dan tahun publikasi referensi juga tidak konsisten
 :::
-::::
 
 ::: {.notes}
-Masalah penggunaan AI tanpa verifikasi terlihat dari evaluasi yang dilakukan terhadap salah satu draf akademik. Terdapat sembilan temuan, termasuk dua responden yang sebenarnya bukan pengguna AI tetapi salah diklasifikasikan sebagai pengguna. Setelah kedua responden tersebut dikeluarkan, jumlah sampel berubah dari 25 menjadi 23 dan korelasi berubah dari minus 0,83 menjadi minus 0,79. Selain itu, ditemukan ketidakkonsistenan jumlah sampel dan tahun publikasi referensi. Temuan ini menunjukkan bahwa hasil analisis yang terlihat meyakinkan tetap perlu diperiksa kembali. Karena itu, ada perbedaan antara menggunakan AI secara sembarangan dan menerapkan Triune Intelligence. Dalam pendekatan kedua, AI digunakan bersama kemampuan individu dan masukan kolektif, sementara manusia tetap memeriksa sumber, data, serta interpretasi sebelum menerima hasilnya.
+Mengapa itu terjadi? Dari kasus C-W01 ada tiga pola. Pertama, AI menyusun draf dari ringkasan sumber, sehingga sembilan paper awalnya hanya dibaca dari abstrak. Setelah teks lengkap dibuka, jumlah responden dan temuan utama pada beberapa paper ternyata keliru. Kedua, kode analisis buatan AI berjalan tanpa error tetapi tetap salah secara logika. Ketiga, pada pengujian prompt kami, satu referensi yang disertai DOI memiliki metadata penulis yang tidak tepat. Perhatikan diagram. Jalur kiri, AI sembarangan, berhenti di draf rapi lalu kesalahan menumpuk. Jalur kanan adalah Triune Intelligence: individu menulis outline sendiri lebih dulu, AI bertanya dan mengkritik, lalu teman mereview sebagai kecerdasan kolektif. Setiap tahap punya pemeriksaan manusia. Di sini terlihat peran II, CI, dan AI sekaligus. Pesan utamanya: AI mempercepat proses, tetapi kebenaran hanya terjamin oleh pemeriksaan manusia di setiap tahap.
 :::
 
-## 3 · Artefak sebagai solusi
+## Artefak dan alur kerja (PUDAL) {.smaller}
 
-:::: {.columns}
-::: {.column width="55%"}
+*[Desire — Mekanisme]*
+
+::: {.columns}
+::: {.column width="40%"}
+- K-W01, K-W02: struktur argumen, sitasi, atribusi AI
+- S-W01 + P-W01: outline v1 mandiri, lalu uji AI Coach
+- S-W02 + P-W02: revisi paragraf, kritik klaim tanpa bukti
+- C-W01: tabel jejak perbaikan
+:::
+::: {.column width="60%"}
 ```{mermaid}
-%%{init: {"fontFamily": "Arial, Helvetica, sans-serif", "themeVariables": {"fontFamily": "Arial, Helvetica, sans-serif", "fontSize": "16px"}}}%%
+sequenceDiagram
+  participant M as Mahasiswa
+  participant A as AI Coach
+  participant R as Teman Reviewer
+  M->>M: Tulis outline v1 tanpa AI (S-W01)
+  M->>A: Uji outline v1 (P-W01)
+  A-->>M: Pertanyaan dan masukan
+  M->>M: Putuskan terima atau tolak, catat alasan
+  M->>R: Kirim draf dan tabel jejak perbaikan
+  R-->>M: Komentar per kriteria rubrik
+```
+:::
+:::
+
+::: {.notes}
+Ini mekanisme artefaknya. Alurnya mengikuti siklus PUDAL dan urutannya disengaja: pengetahuan, keterampilan, lalu prompt. Mahasiswa memilih satu pertanyaan penelitian dan menulis outline versi satu tanpa AI, memakai S-W01. Baru setelah itu Academic Outline Coach, P-W01, menguji outline tersebut. Prompt ini dirancang agar AI menjelaskan alasan setiap bagian dan menilai outline dengan lima kriteria berskor nol sampai dua, bukan menulis menggantikan Anda. Mahasiswa yang memutuskan masukan mana diterima atau ditolak, dan mencatat alasannya. Kemudian draf dikritik lewat Critical Writing Reviewer, P-W02, dan dikirim ke teman bersama tabel jejak perbaikan. Reviewer memberi komentar per kriteria rubrik. Jadi AI bertanya, manusia memutuskan, dan jejaknya dapat diperiksa orang lain. Perlu dicatat, P-W02 saat ini masih berupa kerangka. Dengan urutan ini, penulis selalu punya gagasan sendiri sebelum AI ikut campur, sehingga tulisan tetap miliknya.
+:::
+
+## Bukti uji dan batasan {.smaller}
+
+*[Desire — Bukti]*
+
+::: {.columns}
+::: {.column width="40%"}
+- C-W01: 9 kesalahan tercatat dalam 3 versi draf
+- 6 paper dicek teks lengkap, 3 dicocokkan abstrak resmi
+- P-W01: V1 vs V2 pada 5 skenario
+- Batasan: 1 draf, 1 penulis; uji pengguna luar tim belum ada
+:::
+::: {.column width="60%"}
+```{mermaid}
 flowchart TD
-  A["Mahasiswa menentukan topik"] --> B["P-W01: menyusun kerangka"]
-  B --> C["Verifikasi sumber dan argumen"]
-  D["Draf akademik"] --> E["C-W01: evaluasi kualitas draf"]
-  E --> F["Revisi dan review sejawat"]
+  G["Quality Gate Tema 3"] --> E1["Ada: C-W01<br/>9 kesalahan, 6 paper teks lengkap"]
+  G --> E2["Ada: P-W01<br/>5 skenario, V1 vs V2"]
+  G --> E3["Belum: 5 artefak<br/>masih draf"]
+  G --> E4["Belum: uji pengguna<br/>di luar tim"]
+  E3 --> N["Review tim lain<br/>+ uji pengguna"]
+  E4 --> N
+  N --> S["Status reviewed<br/>setelah bukti dicatat"]
+  style E1 fill:#e3f3d0,stroke:#5c9a0e
+  style E2 fill:#e3f3d0,stroke:#5c9a0e
+  style E3 fill:#fff3d6,stroke:#d89b2b
+  style E4 fill:#fff3d6,stroke:#d89b2b
 ```
 :::
-::: {.column width="45%"}
-- P-W01 Academic Outline Coach: membantu menyusun kerangka
-- C-W01: mengevaluasi draf melalui sembilan temuan
-- AI membantu, mahasiswa memutuskan, teman meninjau
 :::
-::::
 
 ::: {.notes}
-Tim 05 dan Tim 06 merancang tujuh artefak untuk tema ini. Pada kesempatan ini, saya fokus pada dua artefak yang sudah memiliki isi untuk dievaluasi, yaitu P-W01 dan C-W01. P-W01 atau Academic Outline Coach membantu mahasiswa menyusun kerangka tulisan akademik. Versi keduanya menambahkan aturan kecukupan informasi, asumsi yang dinyatakan secara eksplisit, dan pemeriksaan metadata referensi seperti judul, penulis, jurnal, tahun, serta DOI. P-W01 juga diuji melalui lima skenario dan mendapatkan masukan dari peer reviewer Tim 06, yaitu Davindra Rasya Nugroho. Sementara itu, C-W01 digunakan untuk mengevaluasi kualitas draf akademik. Evaluasinya menghasilkan sembilan temuan yang dapat digunakan sebagai dasar revisi. Kedua artefak ini menunjukkan bahwa AI dapat membantu proses penulisan dan evaluasi, tetapi mahasiswa tetap bertanggung jawab atas keputusan dan hasil akhirnya.
+Sekarang bukti dan batasannya, tanpa dilebih-lebihkan. Yang sudah ada: kasus C-W01 mencatat sembilan kesalahan dalam tiga versi draf. Enam paper dicek ke teks lengkap, tiga lainnya dicocokkan dengan abstrak resmi. Untuk P-W01, kami membandingkan V1 dan V2 pada lima skenario dengan input yang sama. V2 menambahkan aturan kecukupan informasi, rubrik lima kriteria, dan larangan mengarang referensi. Reviewernya Davindra dari Tim 06. Yang belum ada: lima artefak lain, yaitu K-W01, K-W02, S-W01, S-W02, dan P-W02, masih berstatus kerangka draf. Uji pengguna dari luar tim juga belum tercatat, jadi kami belum bisa mengklaim efektivitas umum. Batasan lain: C-W01 hanya satu draf dari satu penulis, dan hasil AI bisa bervariasi. Status reviewed baru diberikan setelah review tim lain dan uji pengguna tercatat. Tidak ada angka dalam slide ini yang kami karang.
 :::
 
-## 4 · Bukti, batasan, dan etika
+## Quick-start 15 menit {.smaller}
 
-:::: {.columns}
-::: {.column width="55%"}
-```{mermaid}
-%%{init: {"fontFamily": "Arial, Helvetica, sans-serif", "themeVariables": {"fontFamily": "Arial, Helvetica, sans-serif", "fontSize": "16px"}}}%%
-flowchart TD
-  E["Bukti evaluasi"] --> P["5 skenario P-W01"]
-  E --> C["9 temuan C-W01"]
-  E --> R["Peer review Tim 06"]
-  L["Batasan"] --> L1["Belum ada uji pengguna eksternal"]
-  L --> L2["Satu draf dan satu penulis"]
-  L --> L3["Reliabilitas antarpenilai belum diuji"]
-```
-:::
-::: {.column width="45%"}
-- 5 skenario pengujian P-W01, membandingkan versi 1 dan 2
-- 9 temuan evaluasi draf melalui C-W01
-- Survei 25 responden (23 pengguna AI): ρ = −0,78, p < 0,001
-- Bukti masih terbatas dan belum menunjukkan hubungan sebab-akibat
-:::
-::::
+*[Action]*
 
-::: {.notes}
-Evaluasi artefak dilakukan melalui beberapa bentuk pengujian. P-W01 diuji menggunakan lima skenario untuk membandingkan versi pertama dan kedua. C-W01 menghasilkan sembilan temuan dari evaluasi satu draf akademik. Selain itu, terdapat survei terhadap 25 responden, dengan 23 di antaranya merupakan pengguna AI. Hasilnya menunjukkan korelasi negatif sebesar minus 0,78 antara penggunaan AI untuk menyusun tulisan dan kepercayaan diri menulis tanpa AI, dengan nilai p kurang dari 0,001. Namun, korelasi ini tidak membuktikan hubungan sebab-akibat. Hasil evaluasi juga masih memiliki keterbatasan. Pengujian pengguna eksternal belum dilakukan, reliabilitas rubrik antarpenilai belum diuji, dan evaluasi C-W01 masih berfokus pada satu draf dari satu penulis. Karena itu, hasil ini belum bisa digeneralisasi. AI tetap diposisikan sebagai alat bantu, sedangkan pemeriksaan bukti, interpretasi, dan keputusan akademik berada pada manusia.
-:::
-
-## 5 · Mulai dalam 15–30 menit
+- Buka: alur belajar Tema 3 di portal Triune
+- Coba: outline v1 tanpa AI, lalu uji dengan P-W01
+- Verifikasi: DOI terbuka dan isi sumber cocok dengan klaim
+- Umpan balik: Issue atau PR dengan ID artefak
 
 ```{mermaid}
-%%{init: {"fontFamily": "Arial, Helvetica, sans-serif", "themeVariables": {"fontFamily": "Arial, Helvetica, sans-serif", "fontSize": "16px"}}}%%
 flowchart LR
-  A["Pilih topik"] --> B["Susun kerangka dengan P-W01"]
-  B --> C["Verifikasi sumber dan argumen"]
-  C --> D["Evaluasi draf dengan C-W01"]
-  D --> E["Masukan melalui Issue/PR"]
-  style E fill:#c8f0d0
+  O["Buka<br/>Alur belajar Tema 3"] --> C["Coba<br/>Outline v1 tanpa AI,<br/>lalu P-W01"]
+  C --> V["Verifikasi<br/>Cek DOI dan sitasi"]
+  V --> F["Umpan balik<br/>Issue atau komentar PR"]
+  F -. "belum memuaskan" .-> C
+  style O fill:#e3f3d0,stroke:#5c9a0e
+  style F fill:#dff0f2,stroke:#216869
 ```
 
-- Pilih topik tulisan dan tentukan fokus awal
-- Susun kerangka menggunakan P-W01
-- Periksa sumber dan evaluasi draf dengan C-W01
-- Beri masukan melalui Issue atau komentar PR
+github.com/azral1962/kipp-triune-academic-commons
 
 ::: {.notes}
-Untuk mulai mencoba, teman-teman bisa memilih satu topik tulisan akademik yang sedang dikerjakan dan menentukan fokus awalnya. Setelah itu, gunakan P-W01 untuk membantu menyusun kerangka. Kerangka tersebut tetap perlu diperiksa agar alur pembahasan dan argumennya sesuai dengan tujuan tulisan. Selanjutnya, periksa sumber yang digunakan dan evaluasi draf dengan C-W01 untuk menemukan bagian yang masih perlu diperbaiki. Proses ini dapat dimulai dalam waktu sekitar 15 sampai 30 menit menggunakan topik dan draf yang sudah dimiliki. Jika menemukan bagian yang membingungkan atau memiliki saran pengembangan, teman-teman juga bisa memberikan masukan melalui Issue atau komentar Pull Request di repositori. Harapannya, artefak ini dapat terus dikembangkan bersama. Pada akhirnya, AI bukan pengganti proses berpikir, melainkan alat bantu untuk membuat proses menulis akademik menjadi lebih terarah dan kritis.
+Bagaimana Anda mulai? Lima belas menit cukup untuk putaran pertama. Satu, buka alur belajar Tema 3 di portal Triune. Dua, pilih satu pertanyaan penelitian dari tugas Anda dan tulis outline versi satu sendiri, tanpa AI. Lalu uji dengan Academic Outline Coach dan catat saran yang Anda terima atau tolak. Tiga, verifikasi: buka setiap DOI dan pastikan isi sumber cocok dengan klaim Anda. Empat, kirim umpan balik lewat Issue atau komentar pull request dengan menyebut ID artefaknya, misalnya P-W01. Jika hasilnya belum memuaskan, ulangi dari tahap Coba. Kami mengundang tim lain memberi satu pertanyaan dan satu saran, dan mengundang Anda menguji alurnya. Kami tidak menjanjikan hasil instan, dan kami terbuka terhadap kritik atas alur ini. AI membantu berpikir, tetapi nalar, verifikasi, dan integritas tetap pada manusia.
 :::
