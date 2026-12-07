@@ -1,6 +1,6 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Dalam proses"
+status: "Siap dinilai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
@@ -13,7 +13,7 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 | Artefak saya | **P-V02 / 05.03.02 — Academic Presentation Coach** (prompt, P1) |
 | Repo resmi | <https://github.com/azral1962/kipp-triune-academic-commons> · berkas `topics/05-visualization-presentation/03-ai-prompts/05-03-02-p-v02.qmd` |
 | PR | [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) — **open, belum di-merge** (per 7 Desember 2026); review Tim 06: *Layak* |
-| Status portfolio | Dalam proses |
+| Status portfolio | Siap dinilai |
 
 - [Paper UAS: Academic Presentation Coach](paper.qmd) · [Slide deck (PDF)](bukti/slide-deck-academic-presentation-coach.pdf) · [Canva](https://www.canva.com/d/mTwUHoX9dwrFnSJ)
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
@@ -29,6 +29,6 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 - [x] Review tim lain tercatat (Tim 06, 6 Desember 2026).
 - [x] Refleksi individual dan deklarasi penggunaan AI sudah ditulis.
 - [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
