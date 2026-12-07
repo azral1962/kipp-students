@@ -29,6 +29,7 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 - [x] Review tim lain tercatat (Tim 06, 6 Desember 2026).
 - [x] Refleksi individual dan deklarasi penggunaan AI sudah ditulis.
 - [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] Ubah metadata status menjadi **Siap dinilai**.
+- [ ] Kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
