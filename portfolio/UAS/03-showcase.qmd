@@ -5,6 +5,18 @@ title: "Showcase dan Hasil"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+**Tautan artefak/katalog dan bahan atau bukti showcase:** artefak [P-V02 di PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) · bahan showcase Tim 10: [ISI SENDIRI setelah showcase: tautan slide/rekaman/foto tim, tanggal].
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+Showcase dilakukan **per tim**. Rencana bagian P-V02 (sekitar 1 menit), disusun dengan TAIDA:
+
+| Tahap | Isi yang disampaikan |
+|---|---|
+| Target | Mahasiswa S1 yang harus menyajikan satu paper dalam 5 menit |
+| Attention | Contoh nyata dari uji T3: permintaan "terbukti 100%" dan "menjamin nilai naik 6%" ditolak oleh prompt |
+| Interest | Demo singkat: masukan sumber → audit → rencana 5-6 slide → checklist verifikasi manusia (keluaran mentah T1) |
+| Desire | Hasil uji: angka T1 cocok dengan paper; kelemahan yang ditemukan (ilustrasi di luar masukan, slide Action) dan perbaikannya di v0.2 |
+| Action | Ajak audiens memakai prompt melalui S-V02 Langkah 5 dan selalu mencocokkan angka ke paper asli |
+
+**Peran II, CI, AI:** II = penyusunan prompt dan keputusan revisi; CI = uji oleh Olsen, review Tim 06, keterkaitan dengan S-V02 dan C-V01; AI = Gemini sebagai model yang diuji; [ISI SENDIRI: alat AI lain yang Anda pakai dan cara memeriksanya].
+
+**Pertanyaan dan saran dari tim lain:** [ISI SENDIRI setelah showcase: satu pertanyaan substantif, satu saran, jawaban Anda, dan tindak lanjutnya].
