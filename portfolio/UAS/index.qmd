@@ -12,7 +12,7 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Paper Topic 3](paper_topic3.qmd)
-- [Slide Topic 3](slide_topic3.qmd)
+- [Slide Topic 3](slide_topic3.pdf)
 - [Refleksi Individual](04-refleksi-individual.qmd)
 
 ## Pemeriksaan submisi
