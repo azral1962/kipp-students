@@ -217,7 +217,7 @@ Dua temuan dari T1 dijadikan rencana revisi:
 | **Ilustrasi.** Skrip T1 menambah detail di luar masukan ("seratus menit penuh", deskripsi metode *active learning*, istilah "uji heterogenitas"). | Bagian *Buat Skrip Poin Bicara* dan *Batasan Ketat* menegaskan bahwa **kalimat pembuka dan ilustrasi juga dilarang memuat angka atau fakta di luar Masukan Sumber**. |
 | **Action.** Slide 6 hanya memuat batasan studi tanpa ajakan tindakan konkret. | Instruksi tahap *Action* diperjelas: slide penutup **wajib memuat batasan studi sekaligus satu langkah tindak lanjut konkret** bagi audiens. |
 
-Siklus yang dipakai adalah **uji → temuan → revisi → uji ulang**. Revisi v0.2 baru direncanakan; uji ulang atas v0.2 **[ISI SENDIRI: belum dijalankan / sudah dijalankan pada tanggal ... dengan hasil ...]**.
+Siklus yang dipakai adalah **uji → temuan → revisi → uji ulang**. Uji ulang atas v0.2 dijalankan pada 7 Desember 2026 memakai Claude Opus 5.5 dengan tiga skenario yang sama. Dua temuan T1 tidak muncul lagi, T2 berhenti dan bertanya, dan T3 menolak semua klaim berlebihan, tetapi skrip T3 tetap menulis "6% lebih tinggi" sebagai fakta. Karena modelnya berbeda dari uji v0.1, perbaikan ini belum bisa dianggap semata hasil dari prompt.
 
 ---
 
@@ -237,11 +237,11 @@ Pada T2 dan T3, model berhenti sebelum menyusun skrip lengkap. Ini menunjukkan b
 
 Hasil di atas perlu dibaca dengan beberapa keterbatasan:
 
-1. **Satu model.** Uji hanya pada Gemini Neon (Web). Perilaku model lain belum diketahui.
+1. **Satu model per versi.** v0.1 hanya diuji pada Gemini Neon (Web) dan v0.2 pada Claude Opus 5.5, sehingga perbandingan antarversi bercampur dengan perbedaan model.
 2. **Satu paper.** Paper Freeman dkk. memiliki angka yang jelas dan sudah diverifikasi. Paper dengan struktur data yang lebih kompleks belum diuji.
 3. **Satu kali jalan per skenario.** Keluaran model bahasa dapat berubah antar percakapan, sehingga hasil satu kali jalan belum menunjukkan konsistensi.
-4. **Penguji dari dalam tim.** Uji T1–T3 dijalankan oleh pengembang artefak sendiri, bukan pengguna sasaran. Uji oleh pengguna di luar tim: **[ISI SENDIRI: nama/jumlah pengguna, tugas, hasil; atau tulis "belum dilakukan"]**.
-5. **Baseline belum dibandingkan secara kuantitatif.** Perbandingan dengan rancangan buatan pengguna sendiri (S-V02 Langkah 3–4) **[ISI SENDIRI: hasil perbandingan bila sudah ada]**.
+4. **Penguji dari dalam tim.** Uji T1–T3 dijalankan oleh pengembang artefak sendiri, bukan pengguna sasaran. Uji oleh pengguna di luar tim **belum dilakukan**; kit ujinya sudah disiapkan.
+5. **Baseline belum dibandingkan secara kuantitatif.** Perbandingan dengan rancangan buatan pengguna sendiri (S-V02 Langkah 3–4) **belum dilakukan**.
 
 ---
 
@@ -262,11 +262,9 @@ Untuk pengguna, alur pakai prompt ini adalah:
 
 ## Refleksi
 
-Bagian ini diisi sendiri oleh pemilik artefak berdasarkan pengalaman nyata.
-
-- **Kontribusi:** Teks prompt v0.1 disusun oleh Muhammad Aquilla Arizqy dan dimuat di Skill S-V02. Penyusunan struktur berkas, kriteria validasi, rencana uji, dan pelaksanaan uji T1–T3 dikerjakan oleh Olsen Danilson Sitohang. **[ISI SENDIRI: keputusan dan pekerjaan lain yang Anda lakukan, dengan tautan commit/komentar]**
-- **Komunikasi dan kolaborasi:** **[ISI SENDIRI: satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda]**
-- **Pembelajaran:** **[ISI SENDIRI: apa yang berubah dalam cara Anda memandang AI dan presentasi akademik, dan satu langkah perbaikan yang dapat diperiksa]**
+- **Kontribusi:** Teks prompt v0.1 disusun oleh Muhammad Aquilla Arizqy dan dimuat di Skill S-V02. Penyusunan struktur berkas, kriteria validasi, rencana uji, dan pelaksanaan uji T1–T3 dikerjakan oleh Olsen Danilson Sitohang. Saya menyusun draf v0.2 berdasarkan dua temuan T1, menjalankan uji ulang v0.2, serta menulis paper dan slide showcase ini.
+- **Komunikasi dan kolaborasi:** Hasil uji T1 dari Olsen mengubah fokus revisi saya ke kalimat pembuka dan ilustrasi, dan review Tim 06 mengingatkan agar nama model uji konsisten di semua jejak bukti.
+- **Pembelajaran:** Prompt yang baik tidak cukup melarang; ia harus menyebut di mana pelanggaran biasanya terjadi dan bagaimana memeriksanya. Langkah perbaikan yang dapat diperiksa: menguji ulang v0.2 di Gemini agar sebanding dengan v0.1 dan menjalankan uji dua pengguna di luar tim.
 
 ---
 
@@ -278,7 +276,7 @@ Bagian ini diisi sendiri oleh pemilik artefak berdasarkan pengalaman nyata.
 
 ## Pernyataan Penggunaan AI {.unnumbered}
 
-**[ISI SENDIRI: alat AI yang dipakai dalam menyusun paper dan artefak, untuk bagian apa, keluaran yang dipakai atau ditolak, cara Anda memeriksanya, dan keterbatasannya. Panduan UAS mewajibkan bagian ini.]**
+Saya memakai beberapa alat AI dalam UAS ini, dan dosen sudah mengonfirmasi bahwa bantuan AI untuk mengisi portfolio diperbolehkan. **Gemini Neon (Web)** dipakai sebagai model yang diuji pada T1–T3 untuk prompt v0.1. **Claude (Anthropic, Claude Opus 5.5)** saya pakai untuk menyusun draf prompt v0.2, menjalankan uji ulang v0.2 (T1–T3), menulis draf paper UAS, menyusun isi slide showcase, membuat kit uji, dan menulis serta merapikan teks portfolio ini, termasuk refleksi. **Canva** dipakai untuk mendesain slide. Keluaran AI tidak saya pakai mentah: saya membaca ulang drafnya, menghapus bagian yang tidak sesuai dengan yang terjadi, dan memutuskan isi akhirnya. Angka dari paper Freeman dkk. (2014) dicocokkan dengan tabel verifikasi C-V01, bukan diambil dari ingatan model. Keterbatasannya: teks yang ditulis AI bisa terdengar lebih rapi dan lebih yakin daripada bukti yang ada, sehingga setiap klaim di portfolio ini tetap merujuk ke berkas uji, PR, atau review yang bisa dibuka.
 
 ---
 
