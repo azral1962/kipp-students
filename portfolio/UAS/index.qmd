@@ -16,6 +16,7 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 | Periode | [ISI SENDIRI: tanggal mulai–selesai pilot sesuai pengumuman dosen] |
 | Status portfolio | Dalam proses |
 
+- [Paper UAS: Academic Presentation Coach](paper.qmd) · [Slide deck (PDF)](bukti/slide-deck-academic-presentation-coach.pdf) · [Canva](https://www.canva.com/d/mTwUHoX9dwrFnSJ)
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
