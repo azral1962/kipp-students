@@ -1,0 +1,35 @@
+---
+title: "UAS KIPP 2026: AI for Academic Writing"
+subtitle: "Tim 05 (bersama Tim 06) · Tema 03"
+author: "Dimas Nurizki Falah (NIM: 18225055)"
+date: "2026-12-07"
+lang: id
+format:
+  html:
+    toc: true
+---
+
+Halaman ini mengumpulkan tiga keluaran UAS sesuai [panduan proyek](https://azral1962.github.io/kipp-uas-2026/): artefak, paper TAIDA, dan slide 5 menit.
+
+## 1. Artefak
+
+Alur belajar *AI for Academic Writing* (LP-03) dan tujuh artefak tema 03 di repositori [kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons).
+
+| Kontribusi saya | Bukti |
+| --- | --- |
+| Uji pengguna `U02` untuk LP-03 (peserta Tim 04, Sesi 3 dengan P-W02) | Commit di [PR #57](https://github.com/azral1962/kipp-triune-academic-commons/pull/57) |
+| Uji pengguna C-W01 bersama Rijal (`U01` Tim 10, `U02` Tim 08) | [PR #39](https://github.com/azral1962/kipp-triune-academic-commons/pull/39) |
+| Tester K-W01, S-W01, P-W01 | [ISI: tautan komentar atau Issue hasil uji] |
+| Review K-W02 | [ISI: tautan komentar review di PR #41] |
+
+## 2. Paper TAIDA
+
+[Paper TAIDA](paper-uas.qmd): *Menulis dengan AI Tanpa Kehilangan Tulisan Sendiri*.
+
+## 3. Slide 5 menit
+
+[Slide showcase](slide-uas.qmd), format RevealJS, 5 slide dengan diagram Mermaid dan catatan pembicara.
+
+## Pernyataan penggunaan AI
+
+Paper dan slide disusun dengan bantuan Claude (Anthropic) berdasarkan isi repositori dan panduan proyek. [ISI: bagian yang saya periksa dan sunting sendiri.]

@@ -1,0 +1,129 @@
+---
+title: "AI for Academic Writing"
+subtitle: "AI sebagai pendamping, bukan pengganti"
+author:
+  - name: "Dimas Nurizki Falah · 18225055"
+    affiliation: "Tim 05 bersama Tim 06"
+date: "2026-12-07"
+lang: id
+format:
+  revealjs:
+    theme: [default, ../../slides/slides.scss]
+    width: 1600
+    height: 900
+    margin: 0.06
+    slide-number: c/t
+    show-slide-number: all
+    controls: true
+    progress: true
+    hash: true
+    transition: fade
+    background-transition: fade
+    center: false
+    navigation-mode: linear
+    logo: ../../slides/cover.png
+    footer: "Komunikasi Inter Personal dan Publik · UAS KIPP 2026"
+    css: slide-uas.css
+---
+
+
+## Dilema: draf rapi belum tentu benar
+
+- AI menulis draf rapi dalam hitungan menit.
+- Mahasiswa berhenti di draf pertama karena terlihat selesai.
+- Target: tulisan bisa dipertanggungjawabkan dan tetap milik penulis.
+
+```{mermaid}
+flowchart LR
+  A["Sekarang:<br/>draf AI rapi,<br/>belum diverifikasi"] --> G{"Kesenjangan"}
+  G --> B["Target:<br/>setiap klaim<br/>bisa ditelusuri"]
+  G --> C["Target:<br/>penulis bisa<br/>menjelaskan tulisannya"]
+```
+
+::: {.notes}
+Selamat siang. Kami Tim 05 dan Tim 06 dari tema AI for Academic Writing. Kami mulai dari dilema yang dekat dengan kita semua. AI bisa menulis draf yang rapi dalam hitungan menit. Masalahnya, karena sudah terlihat selesai, banyak mahasiswa berhenti di draf pertama. Kesalahan di dalamnya ikut terkumpul, dan kemampuan menulis kita tidak ikut berkembang. Di sisi kiri diagram ini adalah kondisi sekarang: draf rapi yang belum diverifikasi. Di sisi kanan adalah target kami. Pertama, setiap klaim dalam tulisan bisa ditelusuri ke sumber atau data. Kedua, penulis bisa menjelaskan ulang tulisannya tanpa melihat teks. Kesenjangan di tengah itulah yang ingin kami tutup. Kami tidak melarang AI. Kami mengubah perannya, dari penulis pengganti menjadi pendamping yang bertanya dan mengkritik, sementara keputusan tetap di tangan mahasiswa.
+:::
+
+## Akar masalah: AI tanpa verifikasi
+
+- Draf AI disusun dari ringkasan, bukan teks lengkap.
+- Case study C-W01: 9 kesalahan dalam satu draf.
+- Satu kesalahan sempat mengubah hasil analisis data.
+
+```{mermaid}
+flowchart TD
+  subgraph S["AI Sembarangan"]
+    S1["AI menulis draf"] --> S2["Langsung<br/>dikumpulkan"]
+    S2 --> S3["Kesalahan<br/>tersembunyi"]
+  end
+  subgraph T["Triune Intelligence"]
+    T1["Individu:<br/>menulis dan berpikir<br/>sendiri dulu"] --> T2["AI:<br/>bertanya dan<br/>mengkritik"]
+    T2 --> T3["Kolektif:<br/>review teman dan<br/>uji pengguna"]
+    T3 --> T4["Tulisan<br/>terverifikasi"]
+  end
+```
+
+::: {.notes}
+Kenapa masalah ini terjadi? Akar masalahnya adalah AI yang dipakai tanpa verifikasi. Draf dari AI biasanya disusun dari ringkasan atau abstrak, bukan dari teks lengkap sumbernya. Kami menguji ini pada case study C-W01. Satu draf kajian yang disusun dengan bantuan AI direvisi tiga kali, dan kami menemukan sembilan kesalahan. Contohnya, jumlah responden sebuah paper tertulis seratus dua, padahal yang dianalisis lima puluh. Satu kesalahan bahkan mengubah hasil analisis data. Diagram ini membandingkan dua cara kerja. Di kiri, AI sembarangan: AI menulis, langsung dikumpulkan, kesalahan tetap tersembunyi. Di kanan, Triune Intelligence: individu berpikir dan menulis sendiri dulu, AI bertanya dan mengkritik, lalu kecerdasan kolektif lewat review teman dan uji pengguna memeriksa hasilnya. Hasilnya adalah tulisan yang terverifikasi. Bedanya bukan pada ada atau tidaknya AI, melainkan pada siapa yang memeriksa dan kapan.
+:::
+
+## Solusi: alur LP-03 dan Writing Agent
+
+- Tujuh artefak: K-W01, K-W02, S-W01, S-W02, P-W01, P-W02, C-W01.
+- Urutan K → S → P: coba sendiri, baru pakai AI.
+- AI bertanya dan mengkritik; mahasiswa yang memutuskan.
+
+```{mermaid}
+sequenceDiagram
+  participant M as Mahasiswa
+  participant AI as AI (P-W01, P-W02)
+  participant V as Verifikasi manusia
+  M->>M: Outline v1 tanpa AI (S-W01)
+  M->>AI: Uji outline
+  AI-->>M: Pertanyaan dan masukan
+  M->>M: Putuskan, tulis draf (S-W02)
+  M->>AI: Minta kritik draf
+  AI-->>M: Klaim tanpa bukti ditandai
+  M->>V: Jejak perbaikan, cek sitasi, review teman
+```
+
+::: {.notes}
+Solusi kami adalah alur belajar LP-03 yang menyatukan tujuh artefak. K-W01 dan K-W02 memberi pengetahuan dasar: struktur karya ilmiah, pola klaim, bukti, dan penalaran, serta aturan sitasi dan atribusi AI. S-W01 dan S-W02 adalah latihan menyusun outline dan merevisi paragraf. P-W01 dan P-W02 adalah prompt yang membentuk Writing Agent kami: Academic Outline Coach dan Critical Writing Reviewer. Aturan jalannya sederhana: Knowledge, lalu Skill, lalu Prompt. Mahasiswa selalu mencoba sendiri sebelum meminta bantuan AI. Diagram ini menunjukkan alurnya. Mahasiswa menulis outline pertama tanpa AI. AI menguji outline itu dengan pertanyaan, bukan menulis ulang. Mahasiswa memutuskan masukan mana yang diterima. Setelah draf jadi, AI menandai klaim tanpa bukti. Terakhir, verifikasi manusia: jejak perbaikan, cek sitasi, dan review teman. Dengan begitu, AI tidak pernah memegang langkah pertama.
+:::
+
+## Bukti, batasan, dan etika AI
+
+- C-W01 diuji dua pengguna dari Tim 10 dan Tim 08.
+- LP-03: U01 skor 19/20, U02 skor 18/20.
+- Batasan: sampel kecil, rubrik belum diuji antarpenilai.
+- Perbaikan: label prompt diseragamkan, kolom wajib P-W02 diperjelas.
+
+```{mermaid}
+flowchart TD
+  C["C-W01:<br/>9 perbaikan tercatat"] --> Q{"Quality Gate"}
+  U1["Uji pengguna C-W01:<br/>U01 Tim 10,<br/>U02 Tim 08"] --> Q
+  U2["Uji pengguna LP-03:<br/>U01 19/20,<br/>U02 18/20"] --> Q
+  R["Peer review<br/>Tim 10"] --> Q
+  Q --> L["Batasan<br/>dicatat terbuka"]
+```
+
+::: {.notes}
+Apa buktinya? Kami mengumpulkan empat jenis bukti. Pertama, C-W01 dengan sembilan perbaikan yang tercatat di tabel jejak perbaikan. Kedua, langkah aksi C-W01 diuji dua pengguna dari Tim 10 dan Tim 08. Temuannya, langkah pertama terlalu luas, dan langkah kedua terhambat paywall. Ketiga, alur LP-03 diuji dua pengguna. Penguji pertama memperoleh skor rubrik sembilan belas dari dua puluh, dinilai oleh tim penyusun. Penguji kedua dari Tim 04 hanya menjalankan Sesi 3 selama sekitar lima belas menit, dan memperoleh skor delapan belas dari dua puluh. Keempat, peer review dari Tim 10. Kami juga jujur soal batasan. Sampelnya kecil, satu penguji per uji. Rubrik belum diuji antarpenilai. Prompt P-W01 kadang masih menulis outline sendiri. Dari hasil uji, kami menyeragamkan label P-W01 dan P-W02, serta menjelaskan kolom mana yang wajib diisi di P-W02. Soal etika, setiap penggunaan AI kami nyatakan, dan sumber dicek ke teks aslinya.
+:::
+
+## Mulai dalam 15 menit
+
+- Buka LP-03 di portal kipp-triune-academic-commons.
+- Tulis tiga poin outline sendiri, lalu uji dengan P-W01.
+- Beri umpan balik lewat Issue atau komentar PR.
+
+```{mermaid}
+flowchart LR
+  A["Buka:<br/>LP-03 di portal"] --> B["Coba:<br/>outline v1<br/>lalu P-W01"]
+  B --> C["Verifikasi:<br/>cek satu sitasi"]
+  C --> D["Umpan balik:<br/>Issue atau PR"]
+```
+
+::: {.notes}
+Bagaimana cara mulai? Cukup lima belas menit. Pertama, buka alur LP-03 di portal kipp-triune-academic-commons. Kedua, ambil satu pertanyaan dari tugas yang sedang kalian kerjakan, lalu tulis tiga poin outline sendiri, tanpa AI. Setelah itu, tempel prompt P-W01 dan outline kalian ke chatbot AI mana pun. Versi gratis sudah cukup. Perhatikan apakah AI bertanya dan menguji, atau malah menulis ulang outline kalian. Ketiga, verifikasi: pilih satu sitasi dan buka sumber aslinya. Keempat, beri umpan balik kepada kami lewat Issue atau komentar Pull Request di repositori, dengan menyebut kode artefaknya. Masukan kalian langsung kami pakai untuk revisi berikutnya. Kalau ingin alur lengkap, tiga sesi LP-03 butuh sekitar enam sampai delapan jam. Pesan penutup kami: AI boleh membantu, tetapi tulisannya tetap milik kalian. Terima kasih, kami siap menjawab pertanyaan.
+:::

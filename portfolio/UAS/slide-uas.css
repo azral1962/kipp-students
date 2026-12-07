@@ -1,0 +1,49 @@
+/* Diagram Mermaid: samakan font ukur dan font tampil agar teks muat di kotak */
+:root, .reveal {
+  --mermaid-font-family: Arial, Helvetica, sans-serif;
+}
+.reveal .cell-output-display svg foreignObject div,
+.reveal .cell-output-display svg foreignObject span,
+.reveal .cell-output-display svg foreignObject p {
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+  margin: 0 !important;
+}
+
+/* Warna diagram: kotak abu-abu, teks gelap, garis abu tua */
+.reveal .cell-output-display svg .node rect,
+.reveal .cell-output-display svg .node polygon,
+.reveal .cell-output-display svg .node circle,
+.reveal .cell-output-display svg rect.actor,
+.reveal .cell-output-display svg .note {
+  fill: #e6e6e6 !important;
+  stroke: #555555 !important;
+}
+.reveal .cell-output-display svg .cluster rect {
+  fill: #f2f2f2 !important;
+  stroke: #999999 !important;
+}
+.reveal .cell-output-display svg foreignObject div,
+.reveal .cell-output-display svg foreignObject span,
+.reveal .cell-output-display svg foreignObject p,
+.reveal .cell-output-display svg text,
+.reveal .cell-output-display svg tspan,
+.reveal .cell-output-display svg .cluster-label,
+.reveal .cell-output-display svg .nodeLabel {
+  color: #1a1a1a !important;
+  fill: #1a1a1a !important;
+}
+.reveal .cell-output-display svg .flowchart-link,
+.reveal .cell-output-display svg .edgePath path,
+.reveal .cell-output-display svg .messageLine0,
+.reveal .cell-output-display svg .messageLine1,
+.reveal .cell-output-display svg .actor-line {
+  stroke: #555555 !important;
+}
+.reveal .cell-output-display svg marker path,
+.reveal .cell-output-display svg .arrowheadPath,
+.reveal .cell-output-display svg .arrowMarkerPath {
+  fill: #555555 !important;
+  stroke: #555555 !important;
+}
