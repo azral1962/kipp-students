@@ -4,266 +4,218 @@ week: 15
 status: "Siap dinilai"
 self_score: "17"
 assessor_score: "—"
-description: "Capstone integrasi kemampuan komunikasi melalui pemahaman stakeholder, penyesuaian pendekatan, pengambilan tindakan, dan evaluasi performa komunikasi selama satu semester."
+description: "Capstone integrasi kemampuan komunikasi melalui pemetaan stakeholder, analisis peran dan kewenangan, penyesuaian pendekatan, pengambilan keputusan, serta evaluasi performa komunikasi selama satu semester."
 categories: [Assessment, Capstone]
 ---
 
-## Kompetensi target
+## Kompetensi Target
 
-Mengintegrasikan kemampuan memahami person, character, objective, dan state; memilih repertoire dan language yang sesuai; melakukan response dan adaptation; serta menghasilkan agreement, action, dan relationship yang tetap memperhatikan kepentingan pihak lain. Selain itu, mampu mengevaluasi penggunaan AI secara kritis sebagai alat bantu komunikasi.
+Pada minggu ke-15, aku mengevaluasi kemampuan komunikasi yang telah dikembangkan selama satu semester melalui berbagai kegiatan organisasi dan kepanitiaan. Evaluasi ini berfokus pada kemampuan memahami stakeholder, membaca perubahan peran dan kewenangan, menentukan tujuan komunikasi, menyesuaikan cara penyampaian, serta memastikan komunikasi menghasilkan tindakan yang jelas.
 
-## Evidence wajib
+Kompetensi yang dievaluasi meliputi:
 
-- Person, character, dan state map berdasarkan pengalaman komunikasi.
-- Performance plan dan penjelasan objective.
-- Analisis tindakan serta decisive adaptation.
-- Agreement, action, dan relationship outcome.
-- Evaluasi performa dan alternatif pendekatan melalui replay reflektif.
-- AI critique dan reflection terhadap penggunaan AI.
+- Person & Character: mengenali karakter, posisi, kebutuhan, serta perubahan peran dan kewenangan pihak yang terlibat.
+- Objective & State: memahami tujuan komunikasi dan kondisi yang sedang dihadapi.
+- Repertoire & Language: memilih cara penyampaian dan bahasa yang sesuai dengan lawan bicara.
+- Response & Adaptation: menyesuaikan respons ketika muncul perubahan atau kendala.
+- Agreement, Action & Relationship: memastikan komunikasi menghasilkan kejelasan tindakan dan hubungan kerja yang tetap baik.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Evidence Wajib
 
-## Konteks performance
+Evaluasi dilakukan dengan mempertimbangkan beberapa bentuk evidence:
 
-**Tanggal dan setting:**
+- Pemetaan stakeholder dan konteks komunikasi.
+- Penjelasan situasi serta tindakan yang dilakukan dalam kegiatan.
+- Analisis perubahan peran, kewenangan, dan pendekatan komunikasi.
+- Rekonstruksi alur komunikasi berdasarkan pengalaman.
+- Evaluasi dan replay reflektif.
+- AI critique dan refleksi terhadap penggunaan AI.
+- Konfirmasi atau feedback pihak lain apabila tersedia.
 
-Portofolio ini merangkum pengalaman komunikasi selama satu semester perkuliahan di ITB. Salah satu kasus utama yang dibahas adalah proses penugasan LO Wisuda HMIF 2026 pada 29 Oktober 2026. Setelah pembagian awal dilakukan, seorang wisudawan menghubungiku secara langsung dan meminta agar aku menjadi LO-nya, meskipun sebelumnya ia tidak memilihku melalui formulir.
+Pengalaman yang direkonstruksi berdasarkan ingatan dibedakan dari kutipan percakapan dan bukti eksternal. Dengan demikian, setiap bagian menunjukkan secara jelas sumber informasi yang digunakan.
 
-**Persons dan relationship:**
+## Konteks Performance
 
-Selama kegiatan organisasi, aku berinteraksi dengan anggota tim, peserta kegiatan, rekan panitia, koordinator, dan anggota kelompok. Setiap pihak memiliki kebutuhan informasi, tingkat keterlibatan, serta kewenangan yang berbeda. Hal tersebut membuatku perlu menyesuaikan cara berkomunikasi berdasarkan situasi, bukan menggunakan pendekatan yang sama untuk semua orang.
+Selama semester ini, aku terlibat dalam kegiatan Elektrikal, Staff Humas PTD KSEP, HMIF, dan AMI Tour Kampus ITB. Setiap kegiatan memiliki karakteristik stakeholder dan kebutuhan komunikasi yang berbeda.
 
-Dalam kasus HMIF, pihak yang terlibat adalah aku sebagai staff LO, wisudawan yang meminta aku menjadi LO-nya, Kak Kenzie yang juga bersedia menangani wisudawan tersebut, dan koordinator LO yang memiliki kewenangan dalam pembagian tugas.
+Kasus utama yang dianalisis adalah pembagian LO Wisuda HMIF pada sekitar 29 Oktober 2026. Saat itu, aku sudah mendapatkan penugasan melalui plotting, tetapi seorang wisudawan menghubungiku secara langsung dan meminta agar aku menjadi LO-nya meskipun tidak memilihku melalui formulir. Di sisi lain, Kak Kenzie juga bersedia menangani wisudawan tersebut. Aku kemudian menyampaikan situasi ini kepada koordinator dan mengikuti keputusan pembagian yang ditetapkan.
 
-**Objective dan initial state:**
+Kasus tersebut menjadi contoh bagaimana perubahan situasi dapat memengaruhi posisi seseorang dalam komunikasi. Aku perlu memahami permintaan pihak lain tanpa mengabaikan pembagian tugas dan kewenangan koordinator.
 
-Tujuan utamaku adalah meningkatkan kemampuan berkomunikasi dalam lingkungan kerja kelompok dan organisasi, terutama dalam menyampaikan informasi, memahami kebutuhan orang lain, menyelesaikan perbedaan kepentingan, dan menjaga koordinasi.
-
-Pada awalnya, aku cenderung berfokus pada penyampaian informasi dan penyelesaian tugas. Seiring bertambahnya pengalaman, aku mulai memahami bahwa komunikasi juga membutuhkan kemampuan membaca situasi, memperhatikan respons orang lain, dan menyesuaikan pendekatan agar tujuan bersama dapat tercapai.
-
-Dalam kasus HMIF, kondisi awalnya adalah aku sudah mendapatkan penugasan wisudawan berdasarkan hasil plotting. Namun, seorang wisudawan kemudian menghubungiku secara langsung dan meminta agar aku menjadi LO-nya. Di sisi lain, Kak Kenzie juga bersedia menangani wisudawan tersebut. Aku perlu merespons permintaan itu tanpa mengubah pembagian tugas secara sepihak.
-
-**Person, character, dan state map:**
-
-| Person / Character | Role & Relationship | Objective / Concern | Communication Needs |
-|---|---|---|---|
-| Aku | Staff LO yang sudah mendapatkan penugasan awal | Merespons permintaan wisudawan tanpa mengabaikan pembagian tugas | Memahami batas kewenangan dan mengomunikasikan situasi kepada koordinator |
-| Wisudawan | Pihak yang meminta aku menjadi LO-nya | Ingin didampingi oleh LO yang dipilihnya | Mendapat respons dan kejelasan mengenai permintaannya |
-| Kak Kenzie | Rekan staff yang juga bersedia menjadi LO wisudawan tersebut | Mendapat kejelasan mengenai pembagian tugas | Koordinasi agar tidak terjadi penugasan yang tumpang tindih |
-| Koordinator LO | Pihak yang memiliki kewenangan mengatur pembagian tugas | Menjaga pembagian LO tetap terkoordinasi | Mendapat informasi mengenai permintaan wisudawan dan kondisi penugasan |
-
-**Performance plan:**
-
-1. Memahami posisi dan kepentingan setiap pihak sebelum merespons permintaan.
-2. Tidak langsung menjanjikan perubahan penugasan sebelum berkoordinasi.
-3. Menyampaikan situasi kepada koordinator, termasuk permintaan wisudawan dan kesediaan Kak Kenzie.
-4. Mengikuti keputusan pihak yang memiliki kewenangan atas pembagian tugas.
-5. Menjaga komunikasi tetap baik dengan pihak yang terlibat meskipun hasil keputusan tidak sesuai dengan permintaan awal.
-
-## Evidence dan decisive adaptation
-
-Pengalaman dalam beberapa kegiatan organisasi memberiku kesempatan untuk menghadapi situasi komunikasi yang berbeda. Dari pengalaman tersebut, aku belajar bahwa keberhasilan komunikasi tidak hanya ditentukan oleh pesan yang disampaikan, tetapi juga oleh bagaimana pesan diterima dan ditindaklanjuti.
-
-**1. Koordinasi pekerjaan dalam Elektrikal**
-
-Dalam kegiatan Elektrikal, aku bekerja bersama anggota lain untuk menyelesaikan pekerjaan yang membutuhkan koordinasi. Situasi ini menuntut kejelasan pembagian tugas dan penyampaian informasi agar setiap anggota memahami hal yang perlu dikerjakan.
-
-Tantangannya adalah perbedaan tanggung jawab dan kebutuhan koordinasi antaranggota. Informasi yang kurang jelas dapat menyebabkan kesalahpahaman mengenai pekerjaan yang harus dilakukan.
-
-**Decisive adaptation:**
-
-Aku belajar untuk lebih memperhatikan kejelasan informasi dan koordinasi sebelum melanjutkan pekerjaan. Aku juga perlu memastikan bahwa hal yang disampaikan dapat dipahami oleh anggota lain, bukan hanya menganggap informasi sudah jelas karena telah disampaikan.
-
-**2. Penyampaian informasi sebagai Staff Humas PTD KSEP**
-
-Sebagai Staff Humas PTD KSEP, aku membantu komunikasi antara peserta dan panitia. Peserta membutuhkan informasi praktis seperti alur pendaftaran, pelaksanaan kegiatan, absensi, dan kontak yang dapat dihubungi. Di sisi lain, aku juga perlu berkoordinasi dengan CP dan panitia lain agar informasi yang diberikan tetap sesuai dengan informasi internal.
-
-Tantangan dalam situasi ini adalah perbedaan pemahaman antara panitia dan peserta. Informasi yang sudah dipahami oleh panitia belum tentu langsung dimengerti oleh peserta yang belum mengetahui alur kegiatan.
-
-**Decisive adaptation:**
-
-Aku belajar untuk tidak hanya meneruskan informasi, tetapi juga memperhatikan kebutuhan penerima. Penyampaian informasi perlu dibuat sederhana, jelas, dan praktis tanpa menghilangkan hal penting. Jika ada informasi yang belum pasti, aku perlu memastikan terlebih dahulu kepada pihak terkait daripada memberikan jawaban berdasarkan asumsi sendiri.
-
-**3. Menangani perbedaan penugasan LO Wisuda HMIF 2026**
-
-Dalam proses penugasan LO Wisuda HMIF 2026, aku sudah mendapatkan penugasan wisudawan berdasarkan hasil plotting awal. Namun, setelah pembagian tersebut, seorang wisudawan menghubungiku secara langsung dan meminta agar aku menjadi LO-nya. Di sisi lain, Kak Kenzie juga bersedia menangani wisudawan tersebut.
-
-Situasi ini membuatku perlu mempertimbangkan permintaan wisudawan, kesediaan rekan lain, dan pembagian tugas yang sudah ditentukan. Aku tidak bisa langsung menerima permintaan tersebut karena perubahan penugasan juga berkaitan dengan kewenangan koordinator.
-
-Jika aku langsung menyetujui permintaan tersebut, pembagian awal berisiko berubah tanpa koordinasi. Sebaliknya, jika langsung menolak, aku belum tentu memahami apakah permintaan tersebut masih dapat dipertimbangkan oleh koordinator.
-
-**Decisive adaptation:**
-
-Aku memilih untuk mengomunikasikan situasi tersebut kepada koordinator daripada mengubah penugasan secara sepihak. Setelah itu, koordinator mengarahkan agar wisudawan tersebut ditangani oleh Kak Kenzie dan aku mendapatkan penugasan wisudawan yang berbeda.
-
-Dalam situasi tersebut, terdapat perbedaan kewenangan antara pihak yang terlibat. Wisudawan memiliki kepentingan untuk memilih LO yang mendampinginya, tetapi keputusan akhir mengenai pembagian tugas tetap berada pada koordinator. Kak Kenzie merupakan rekan staff yang juga bersedia menangani wisudawan tersebut, sedangkan posisiku berubah dari staff yang menerima hasil plotting menjadi pihak yang diminta langsung oleh wisudawan. Aku menyadari bahwa permintaan tersebut tidak otomatis memberiku kewenangan untuk mengubah pembagian tugas. Karena itu, aku tetap perlu berkoordinasi dengan koordinator sebelum mengambil tindakan.
-
-Dari situasi ini, aku memahami bahwa respons yang baik tidak selalu berarti langsung memenuhi permintaan seseorang. Aku tetap perlu mendengarkan dan menghargai keinginan pihak lain, tetapi juga harus mempertimbangkan aturan, kepentingan rekan kerja, dan batas kewenangan dalam organisasi.
-
-**4. Membangun keterlibatan anggota dalam AMI Tour Kampus ITB**
-
-Saat menjadi ketua kelompok AMI Tour Kampus ITB, aku menghadapi anggota dengan tingkat keaktifan dan kenyamanan berkomunikasi yang berbeda. Tidak semua anggota langsung aktif ketika komunikasi dilakukan melalui grup.
-
-Aku menyadari bahwa kurangnya respons dalam grup tidak selalu berarti anggota tidak tertarik atau tidak ingin berpartisipasi. Setiap orang mungkin membutuhkan pendekatan yang berbeda untuk merasa nyaman dalam kelompok.
-
-**Decisive adaptation:**
-
-Aku menggabungkan komunikasi melalui grup dan komunikasi personal. Grup digunakan untuk menyampaikan informasi yang perlu diketahui bersama, sedangkan komunikasi personal digunakan untuk membangun kedekatan dengan anggota yang belum banyak terlibat. Aku mencoba memulai percakapan melalui sapaan dan obrolan ringan sebelum mengajak mereka berpartisipasi.
-
-Pendekatan ini membantuku memahami bahwa membangun keterlibatan tidak cukup hanya dengan memberikan instruksi kepada seluruh anggota. Aku juga perlu menciptakan ruang komunikasi yang membuat setiap anggota merasa lebih nyaman untuk menyampaikan pendapat.
-
-Dari keempat pengalaman tersebut, aku melihat adanya perubahan pendekatan komunikasiku. Dalam Elektrikal, aku belajar menjaga kejelasan koordinasi. Dalam KSEP, aku belajar menyesuaikan informasi dengan kebutuhan penerima. Dalam HMIF, aku belajar memahami batas kewenangan dan kepentingan stakeholder. Sementara itu, dalam AMI Tour Kampus, aku belajar membangun keterlibatan melalui pendekatan personal.
-
-## Outcome
-
-Pengalaman tersebut membantuku memahami bahwa komunikasi yang efektif perlu menghasilkan kejelasan mengenai tindakan selanjutnya, bukan hanya memastikan pesan sudah disampaikan.
-
-**Agreement dan action:**
-
-| Konteks | Tindakan | Outcome yang dapat diidentifikasi |
+| Kegiatan | Stakeholder | Kebutuhan komunikasi |
 |---|---|---|
-| Elektrikal | Memperhatikan kejelasan informasi dan koordinasi pekerjaan | Menjadi pengalaman untuk memahami pentingnya kejelasan pembagian tugas, meskipun belum ada feedback formal yang dapat digunakan untuk mengukur hasilnya |
-| PTD KSEP | Menyesuaikan penyampaian informasi dengan kebutuhan peserta dan berkoordinasi dengan panitia | Membantu menjaga kejelasan dan konsistensi informasi |
-| HMIF - LO Wisuda | Mengomunikasikan permintaan wisudawan kepada koordinator dan mengikuti arahannya | Wisudawan ditangani oleh Kak Kenzie dan aku mendapatkan penugasan wisudawan yang berbeda |
-| AMI Tour Kampus | Menggabungkan komunikasi grup dan personal | Memberikan ruang bagi anggota dengan tingkat keaktifan berbeda untuk mulai terlibat |
+| Elektrikal | Anggota tim dan pihak yang terlibat | Menyamakan pemahaman dan melakukan koordinasi tugas. |
+| PTD KSEP | Peserta, panitia, dan contact person | Menyampaikan informasi kegiatan dan menjawab pertanyaan peserta. |
+| HMIF Wisuda 2026 | Wisudawan, Kak Kenzie sebagai calon LO, dan koordinator | Memastikan permintaan wisudawan dan pembagian LO dikoordinasikan dengan jelas. |
+| AMI Tour Kampus ITB | Anggota kelompok dan panitia | Menjaga komunikasi kelompok dan mendorong partisipasi anggota. |
 
-Dalam kasus HMIF, aku tidak langsung mengubah pembagian LO berdasarkan permintaan personal. Aku memilih mengomunikasikan situasi kepada koordinator agar keputusan tetap mengikuti pihak yang memiliki kewenangan. Hasil akhirnya, wisudawan tersebut ditangani oleh Kak Kenzie dan aku mendapatkan penugasan wisudawan yang berbeda.
+## Person & Character Mapping
 
-**Relationship outcome:**
+| Pihak | Peran dan karakteristik | Kebutuhan atau kepentingan |
+|---|---|---|
+| Aku | Anggota tim, staf humas, LO, dan ketua kelompok sesuai kegiatan. | Menjalankan tanggung jawab dan menjaga koordinasi. |
+| Peserta PTD KSEP | Pihak yang membutuhkan informasi kegiatan. | Mendapatkan informasi yang jelas dan konsisten. |
+| Wisudawan HMIF | Pihak yang memiliki preferensi terhadap LO. | Meminta LO yang diinginkan. |
+| Kak Kenzie | Calon LO lain yang juga bersedia menangani wisudawan tersebut. | Mendapatkan kejelasan pembagian tugas. |
+| Koordinator LO | Pihak yang memiliki kewenangan menentukan pembagian LO. | Menjaga pembagian tugas tetap terkoordinasi. |
+| Anggota AMI Tour | Anggota kelompok dengan tingkat keaktifan dan kenyamanan komunikasi berbeda. | Mendapatkan informasi dan ruang untuk berpartisipasi. |
 
-Aku belajar bahwa menjaga hubungan baik membutuhkan kemampuan memahami sudut pandang orang lain. Dalam HMIF, aku perlu menghargai permintaan wisudawan sekaligus mempertimbangkan kesediaan Kak Kenzie dan kewenangan koordinator. Dalam KSEP, aku perlu memperhatikan kebutuhan peserta agar komunikasi tidak hanya berorientasi pada penyampaian informasi dari panitia.
+### Analisis Peran dan Power dalam Kasus HMIF
 
-Sementara itu, dalam AMI Tour Kampus, aku memahami bahwa anggota yang belum aktif belum tentu tidak peduli. Mereka mungkin membutuhkan pendekatan yang berbeda agar lebih nyaman untuk terlibat.
+Dalam kasus HMIF, posisiku mengalami perubahan ketika wisudawan menghubungiku secara langsung. Awalnya, aku berada pada posisi sebagai LO yang sudah mendapatkan penugasan melalui plotting. Setelah menerima permintaan tersebut, aku juga menjadi pihak yang secara langsung diminta oleh wisudawan untuk mendampinginya.
 
-Secara keseluruhan, aku semakin memahami bahwa hubungan kerja yang baik dibangun melalui komunikasi yang jelas, sikap terbuka, dan kesediaan mempertimbangkan kepentingan pihak lain.
+Perubahan ini membuatku memiliki hubungan komunikasi langsung dengan wisudawan, tetapi tidak otomatis memberiku kewenangan untuk mengubah pembagian LO. Permintaan wisudawan merupakan preferensi yang perlu dipertimbangkan, sedangkan keputusan pembagian tetap berada pada koordinator. Kak Kenzie juga merupakan calon LO yang bersedia menangani wisudawan tersebut.
 
-## Analisis komunikasi
+Karena itu, aku perlu membedakan antara pihak yang menyampaikan preferensi, pihak yang menjalankan tugas, dan pihak yang memiliki kewenangan mengambil keputusan. Aku memilih menyampaikan situasi kepada koordinator daripada langsung menerima permintaan dan mengubah penugasan sendiri.
 
-| Elemen | Evidence dan analisis |
+Dari pengalaman ini, aku memahami bahwa posisi seseorang dalam komunikasi tidak selalu sama dengan kewenangan yang dimilikinya. Hubungan langsung dengan stakeholder dapat menambah tanggung jawab untuk merespons permintaan, tetapi keputusan tetap perlu mengikuti struktur koordinasi yang berlaku.
+
+## Performance Plan
+
+Untuk menghadapi situasi komunikasi yang berbeda, aku menggunakan langkah berikut:
+
+1. Mengidentifikasi pihak yang terlibat dan memahami posisi masing-masing.
+2. Menentukan tujuan komunikasi serta informasi yang perlu disampaikan.
+3. Memilih media dan cara komunikasi yang sesuai.
+4. Menyesuaikan respons ketika muncul perubahan situasi atau perbedaan kepentingan.
+5. Memastikan hasil komunikasi menghasilkan keputusan dan tindak lanjut yang jelas.
+
+## Pelaksanaan dan Adaptasi Komunikasi
+
+### 1. Elektrikal
+
+Dalam kegiatan Elektrikal, aku bekerja bersama anggota lain untuk menyelesaikan tugas yang membutuhkan koordinasi. Pengalaman ini membuatku memahami bahwa komunikasi dalam tim tidak hanya berkaitan dengan menyampaikan informasi, tetapi juga memastikan setiap anggota memiliki pemahaman yang sama mengenai pekerjaan yang dilakukan.
+
+Aku perlu memperhatikan kejelasan informasi dan menyesuaikan komunikasi dengan kebutuhan koordinasi. Dari pengalaman ini, aku belajar bahwa asumsi yang tidak diklarifikasi dapat menimbulkan perbedaan pemahaman dalam pengerjaan tugas.
+
+### 2. Staff Humas PTD KSEP
+
+Sebagai Staff Humas PTD KSEP, aku menjadi penghubung komunikasi antara peserta dan panitia. Peserta membutuhkan informasi mengenai alur registrasi, pelaksanaan kegiatan, presensi, serta contact person yang dapat dihubungi.
+
+Dalam menjalankan tugas tersebut, aku perlu memastikan informasi yang disampaikan sesuai dengan arahan panitia. Jika ada pertanyaan yang membutuhkan informasi lebih lanjut, aku perlu berkoordinasi dengan contact person atau panitia terkait terlebih dahulu agar jawaban yang diberikan tidak berbeda dengan informasi resmi.
+
+Pengalaman ini mengajarkanku untuk tidak langsung menjawab sesuatu yang belum pasti. Aku perlu memastikan informasi terlebih dahulu sebelum menyampaikannya kepada peserta.
+
+### 3. HMIF Wisuda 2026 - LO
+
+Pada sekitar 29 Oktober 2026, aku mengalami situasi terkait pembagian LO Wisuda HMIF. Saat itu, aku sudah mendapatkan penugasan sebagai LO melalui proses plotting. Namun, ada seorang wisudawan yang menghubungiku secara langsung dan meminta agar aku menjadi LO-nya, meskipun sebelumnya ia tidak memilihku melalui formulir. Di sisi lain, Kak Kenzie juga bersedia menjadi LO untuk wisudawan tersebut.
+
+Situasi ini membuatku perlu mempertimbangkan permintaan wisudawan sekaligus pembagian tugas yang sudah ditentukan. Aku tidak langsung mengubah penugasan sendiri karena keputusan pembagian LO berada pada kewenangan koordinator.
+
+Aku kemudian menyampaikan situasi tersebut kepada koordinator dan meminta arahan. Koordinator memutuskan bahwa wisudawan tersebut ditangani oleh Kak Kenzie. Selanjutnya, aku mendapatkan penugasan untuk mendampingi wisudawan lain.
+
+| Tahap | Situasi dan tindakan |
 |---|---|
-| Person & Character | Aku mulai memahami bahwa setiap pihak memiliki kebutuhan, karakter, dan kewenangan yang berbeda. Pengalaman HMIF memperlihatkan pentingnya mempertimbangkan kepentingan beberapa stakeholder. Aku juga dapat melihat perbedaan posisi antara wisudawan yang menyampaikan permintaan, staff yang menjalankan penugasan, dan koordinator yang berwenang menentukan pembagian LO. |
-| Objective & State | Aku belajar menentukan tujuan komunikasi berdasarkan kondisi yang dihadapi. Dalam KSEP, tujuannya adalah memastikan peserta memahami informasi. Dalam HMIF, tujuannya adalah menyelesaikan persoalan penugasan tanpa mengabaikan kewenangan koordinator. |
-| Repertoire & Language | Aku menggunakan pendekatan yang berbeda sesuai situasi, mulai dari koordinasi pekerjaan, penyampaian informasi praktis, komunikasi dengan koordinator, hingga pendekatan personal kepada anggota kelompok. |
-| Response & Adaptation | Aku tidak hanya mengandalkan satu cara komunikasi. Dalam HMIF, aku memilih berkoordinasi sebelum mengubah penugasan. Dalam AMI Tour Kampus, aku menggabungkan komunikasi grup dan personal untuk meningkatkan keterlibatan anggota. |
-| Agreement & Action | Aku memahami bahwa komunikasi perlu menghasilkan tindakan yang jelas. Hal ini terlihat dari penyesuaian penugasan LO melalui arahan koordinator dan koordinasi informasi antara peserta dengan panitia KSEP. |
-| Relationship Outcome | Aku belajar menjaga hubungan kerja dengan tetap menghargai kebutuhan dan sudut pandang pihak lain, termasuk ketika keputusan yang diambil tidak sepenuhnya sesuai dengan keinginan salah satu pihak. |
+| Kondisi awal | Aku sudah mendapatkan penugasan LO melalui plotting. |
+| Perubahan situasi | Seorang wisudawan menghubungiku dan meminta agar aku menjadi LO-nya, meskipun tidak memilihku melalui formulir. |
+| Stakeholder lain | Kak Kenzie juga bersedia menjadi LO untuk wisudawan tersebut. |
+| Adaptasi | Aku menyampaikan situasi kepada koordinator dan tidak mengubah pembagian secara sepihak. |
+| Keputusan | Koordinator menentukan bahwa wisudawan tersebut ditangani oleh Kak Kenzie. |
+| Tindak lanjut | Aku menerima penugasan untuk mendampingi wisudawan lain. |
 
-## Observer feedback dan replay
+**Decisive adaptation:**
 
-Aku belum memiliki feedback observer tertulis yang secara khusus mengevaluasi seluruh pengalaman komunikasi dalam portofolio ini. Oleh karena itu, evaluasi dilakukan melalui refleksi pribadi terhadap tindakan yang sudah dilakukan dan pendekatan alternatif yang dapat digunakan ketika menghadapi situasi serupa.
+Keputusan penting yang aku ambil dalam situasi ini adalah tidak langsung menerima permintaan wisudawan atau mengubah penugasan LO secara sepihak. Meskipun wisudawan menghubungiku secara langsung, aku menyadari bahwa permintaan tersebut tidak otomatis memberiku kewenangan untuk menentukan pembagian LO. Aku memilih menyampaikan situasinya kepada koordinator terlebih dahulu dan menunggu keputusan dari pihak yang berwenang. Setelah koordinator menentukan bahwa wisudawan tersebut ditangani oleh Kak Kenzie, aku menerima penugasan untuk mendampingi wisudawan lain. Adaptasi ini menunjukkan bahwa aku mempertimbangkan preferensi stakeholder sekaligus menjaga kejelasan pembagian tanggung jawab.
 
-**Evaluasi performa:**
+Dari situasi ini, aku belajar bahwa komunikasi yang baik tidak selalu berarti memenuhi permintaan pihak yang menghubungi secara langsung. Aku juga perlu memahami batas kewenangan dan memastikan keputusan dibuat oleh pihak yang bertanggung jawab. Dengan menyampaikan situasi terlebih dahulu, pembagian tugas dapat diselesaikan melalui koordinasi.
 
-| Aspek | Evaluasi dari pengalaman | Hal yang perlu diperbaiki |
+### 4. AMI Tour Kampus ITB
+
+Dalam kegiatan AMI Tour Kampus ITB, aku bertugas sebagai ketua kelompok. Anggota kelompok memiliki tingkat keaktifan dan kenyamanan berkomunikasi yang berbeda. Ada anggota yang mudah menyampaikan pendapat, tetapi ada juga yang cenderung lebih diam ketika komunikasi dilakukan bersama seluruh kelompok.
+
+Untuk menjaga komunikasi, aku menggunakan dua pendekatan. Pertama, komunikasi melalui grup untuk menyampaikan informasi yang perlu diketahui semua anggota. Kedua, komunikasi secara personal untuk membuka percakapan dengan anggota yang belum terlalu aktif.
+
+Aku berusaha memulai interaksi melalui sapaan dan obrolan ringan agar anggota merasa lebih nyaman untuk ikut berkomunikasi. Dari pengalaman ini, aku memahami bahwa pendekatan yang sama belum tentu efektif untuk semua orang. Sebagai ketua kelompok, aku perlu memperhatikan kondisi anggota dan menciptakan suasana yang membuat mereka lebih mudah berpartisipasi.
+
+## Rekonstruksi Alur Komunikasi HMIF
+
+Bagian ini merupakan rekonstruksi berdasarkan pengalaman dan ingatan terhadap alur kejadian, bukan transkrip percakapan verbatim.
+
+| Tahap | Isi komunikasi | Tujuan |
 |---|---|---|
-| Memahami stakeholder | Mulai mempertimbangkan kebutuhan dan kewenangan pihak lain sebelum mengambil tindakan | Lebih sistematis mengidentifikasi pihak yang terdampak |
-| Kejelasan informasi | Menyesuaikan informasi berdasarkan kebutuhan peserta KSEP | Memastikan penerima memahami langkah yang harus dilakukan |
-| Batas kewenangan | Mengomunikasikan persoalan penugasan kepada koordinator HMIF | Lebih jelas membedakan keputusan yang dapat diambil sendiri dan yang membutuhkan persetujuan |
-| Adaptasi pendekatan | Menggabungkan komunikasi grup dan personal dalam AMI Tour Kampus | Lebih konsisten mengevaluasi respons anggota setelah pendekatan dilakukan |
-| Hubungan kerja | Berusaha menjaga komunikasi tetap terbuka meskipun terdapat perbedaan kebutuhan | Lebih aktif meminta klarifikasi ketika terdapat potensi kesalahpahaman |
+| Permintaan wisudawan | Wisudawan menghubungiku dan menyampaikan keinginan agar aku menjadi LO-nya. | Memahami preferensi wisudawan. |
+| Identifikasi situasi | Aku menyadari bahwa wisudawan tersebut tidak memilihku melalui formulir dan Kak Kenzie juga bersedia menjadi LO-nya. | Memahami kondisi pembagian tugas. |
+| Koordinasi | Aku menyampaikan situasi tersebut kepada koordinator LO. | Meminta arahan dari pihak yang memiliki kewenangan. |
+| Keputusan | Koordinator menentukan bahwa wisudawan tersebut ditangani oleh Kak Kenzie. | Memastikan pembagian LO memiliki keputusan yang jelas. |
+| Tindak lanjut | Aku menerima penugasan untuk mendampingi wisudawan lain. | Menjalankan pembagian tugas yang telah ditentukan. |
 
-**Replay dan perbaikan pendekatan:**
+Rekonstruksi ini menggambarkan urutan kejadian berdasarkan ingatanku. Kalimat di dalam tabel merupakan ringkasan, bukan kutipan langsung dari percakapan.
 
-Jika menghadapi kembali situasi penugasan LO dalam HMIF, aku ingin menggunakan pendekatan yang lebih terstruktur.
+## Analisis Komunikasi
 
-| Tahap | Pendekatan yang perlu dihindari | Pendekatan hasil replay |
-|---|---|---|
-| Menerima permintaan | Langsung menyetujui atau menolak | Mendengarkan permintaan dan memahami alasan pihak yang menghubungi |
-| Mempertimbangkan pihak lain | Hanya berfokus pada permintaan wisudawan | Mempertimbangkan pembagian awal dan kesediaan Kak Kenzie |
-| Mengomunikasikan masalah | Mengubah penugasan sendiri | Menyampaikan situasi kepada koordinator dan meminta arahan |
-| Memberikan respons | Menjanjikan hasil sebelum keputusan dibuat | Menjelaskan bahwa permintaan akan dikoordinasikan terlebih dahulu |
+| Aspek | Analisis |
+|---|---|
+| Person & Character | Aku mengidentifikasi peran wisudawan, Kak Kenzie sebagai calon LO lain, dan koordinator sebagai pengambil keputusan. |
+| Objective & State | Tujuanku adalah menyampaikan perubahan situasi dan mendapatkan kejelasan pembagian tugas. |
+| Repertoire & Language | Aku menggunakan koordinasi langsung dengan koordinator karena situasi berkaitan dengan pembagian tugas. |
+| Response & Adaptation | Aku tidak langsung mengubah penugasan, tetapi menyampaikan kondisi dan menunggu arahan. |
+| Agreement & Action | Koordinator menentukan pembagian LO dan aku menerima penugasan baru. |
+| Relationship Outcome | Koordinasi dilakukan melalui pihak yang berwenang sehingga pembagian tugas dapat ditindaklanjuti tanpa keputusan sepihak. |
 
-Contoh respons yang dapat digunakan dalam situasi serupa:
+## Rekonstruksi Kronologi dan Replay Reflektif
 
-> "aku paham kamu penginnya aku yang jadi LO kamu. tapi karena pembagian awalnya udah dibuat dan ada kak kenzie yang juga bersedia, aku koordinasiin dulu ke koordinator ya supaya keputusannya tetap sesuai pembagian."
+### Kronologi kasus HMIF berdasarkan ingatan
 
-Dari replay reflektif tersebut, aku mengidentifikasi tiga perbaikan utama:
+Kasus ini terjadi sekitar 29 Oktober 2026. Seorang wisudawan menghubungiku secara langsung dan meminta agar aku menjadi LO-nya meskipun tidak memilihku melalui formulir. Kak Kenzie juga bersedia menangani wisudawan tersebut. Aku menyampaikan situasi itu kepada koordinator untuk meminta arahan. Koordinator memutuskan bahwa wisudawan tersebut ditangani oleh Kak Kenzie, dan aku mendapatkan penugasan untuk mendampingi wisudawan lain.
 
-1. **Memperjelas batas kewenangan:** menjelaskan hal yang bisa langsung ditangani dan hal yang membutuhkan persetujuan pihak lain.
-2. **Memperhatikan stakeholder:** mempertimbangkan dampak keputusan terhadap pihak lain, bukan hanya pihak yang sedang berkomunikasi.
-3. **Memberikan respons yang terarah:** menyampaikan langkah selanjutnya tanpa menjanjikan sesuatu yang belum menjadi kewenanganku.
+Bagian ini merupakan rekonstruksi berdasarkan ingatanku, bukan kutipan atau konfirmasi tertulis dari koordinator, sehingga tidak diklaim sebagai verifikasi eksternal.
 
-Replay ini merupakan latihan reflektif untuk mengevaluasi alternatif respons, bukan rekaman percakapan atau sesi observasi eksternal yang telah dilakukan.
+### Replay reflektif
 
-## AI critique dan reflection
+Jika menghadapi situasi serupa, aku akan tetap menyampaikan kondisi kepada koordinator sebelum mengambil tindakan. Aku juga akan berusaha menyampaikan informasi secara lebih terstruktur, misalnya dengan menjelaskan penugasan awalku, permintaan wisudawan, dan kesediaan calon LO lain.
 
-AI digunakan sebagai alat bantu untuk mengevaluasi kualitas refleksi dan pendekatan komunikasi. Penggunaan AI membantu mengorganisasi pengalaman berdasarkan pihak yang terlibat, mengidentifikasi bagian analisis yang masih terlalu umum, serta membandingkan alternatif pendekatan komunikasi.
+Contoh respons kepada koordinator berikut merupakan latihan reflektif, bukan kutipan percakapan yang benar-benar terjadi:
 
-**AI critique:**
+> Kak, aku mau konfirmasi terkait pembagian LO. Aku sudah mendapatkan penugasan dari plotting, tetapi ada wisudawan yang menghubungiku dan meminta aku menjadi LO-nya. Di sisi lain, Kak Kenzie juga bersedia menangani wisudawan tersebut. Untuk pembagiannya sebaiknya bagaimana ya, Kak? Aku mengikuti keputusan koordinator supaya penugasannya tetap jelas.
 
-| Aspek yang dievaluasi | Masukan AI | Perbaikan yang dilakukan |
-|---|---|---|
-| Person dan character | Pihak yang terlibat belum selalu dijelaskan berdasarkan kepentingan dan kewenangannya | Memperjelas peran stakeholder dalam pengalaman HMIF dan kegiatan lainnya |
-| Objective dan state | Tujuan komunikasi masih terlalu umum | Menghubungkan tujuan dengan kondisi spesifik pada setiap kegiatan |
-| Repertoire dan language | Perbedaan pendekatan komunikasi belum terlihat jelas | Menjelaskan penggunaan koordinasi, penyampaian informasi, dan komunikasi personal |
-| Response dan adaptation | Adaptasi masih dijelaskan sebagai prinsip umum | Menambahkan tindakan konkret yang dilakukan dalam HMIF dan AMI Tour Kampus |
-| Agreement dan action | Tindakan dan hasil komunikasi belum dibedakan | Memisahkan tindakan yang dilakukan dari outcome yang dapat diidentifikasi |
-| Observer dan replay | Refleksi pribadi berpotensi dianggap sebagai feedback eksternal | Menjelaskan bahwa replay merupakan evaluasi alternatif respons, bukan observasi nyata |
+Jika perlu merespons wisudawan sebelum keputusan pembagian LO ditetapkan, aku juga dapat menyampaikan:
 
-Berdasarkan masukan tersebut, aku memperbaiki portofolio dengan menghubungkan situasi, pihak yang terlibat, tujuan komunikasi, tindakan, dan hasilnya. Aku juga membedakan tindakan yang benar-benar dilakukan dari alternatif pendekatan yang masih berupa latihan reflektif.
+> Baik, aku sudah menerima informasinya. Aku koordinasikan dulu dengan koordinator terkait pembagian LO-nya supaya penugasannya jelas, ya.
 
-**Batas penggunaan AI:**
+Contoh respons kepada wisudawan tersebut juga merupakan latihan reflektif, bukan kutipan percakapan asli.
 
-AI berperan sebagai alat bantu evaluasi, bukan pengambil keputusan. AI dapat membantu mengidentifikasi kalimat yang berpotensi menimbulkan salah tafsir, menyarankan alternatif penyampaian pesan, dan menunjukkan bagian refleksi yang masih kurang spesifik.
+## AI Critique dan Reflection
 
-Namun, AI tidak sepenuhnya memahami hubungan antaranggota, kondisi pekerjaan, respons lawan bicara, maupun kewenangan setiap pihak. Dalam kasus HMIF, misalnya, keputusan mengenai perubahan pembagian LO tetap membutuhkan pertimbangan koordinator, bukan rekomendasi AI.
+AI digunakan sebagai alat bantu untuk mengevaluasi cara komunikasi dan melihat situasi dari sudut pandang yang mungkin belum aku pertimbangkan. Salah satu hal yang dibahas dalam evaluasi kasus HMIF adalah perbedaan antara preferensi stakeholder dan kewenangan pengambilan keputusan.
 
-Aku juga perlu memeriksa setiap saran AI berdasarkan pengalaman dan konteks sebenarnya. Tidak semua alternatif yang dihasilkan AI sesuai untuk diterapkan karena komunikasi melibatkan hubungan dan pertimbangan manusia yang tidak selalu dapat dipahami hanya dari deskripsi situasi.
+| Masukan AI | Keputusan dan refleksiku |
+|---|---|
+| Permintaan langsung dari wisudawan perlu dibedakan dari kewenangan untuk menentukan pembagian LO. Preferensi wisudawan perlu dipertimbangkan, tetapi keputusan pembagian tetap berada pada koordinator. | Aku menerima analisis tersebut karena sesuai dengan situasi yang aku alami. Aku tidak langsung menerima permintaan wisudawan sebagai perubahan penugasan, tetapi memilih berkoordinasi dengan koordinator terlebih dahulu. |
+| Situasi komunikasi perlu dilihat berdasarkan peran setiap stakeholder, bukan hanya berdasarkan siapa yang menghubungi lebih dulu. | Aku menggunakan sudut pandang ini untuk memahami posisi wisudawan, Kak Kenzie, diriku sendiri, dan koordinator dalam kasus tersebut. |
+| Hasil komunikasi perlu dilihat dari kejelasan keputusan dan tindak lanjut, bukan hanya dari tersampaikannya informasi. | Aku menyadari bahwa setelah koordinasi, keputusan perlu diikuti dengan pelaksanaan pembagian tugas yang baru. |
 
-Penggunaan AI juga perlu memperhatikan privasi dengan tidak memasukkan informasi internal atau data pribadi orang lain secara sembarangan ke dalam prompt.
+Keputusan untuk berkoordinasi pada kasus HMIF kuambil sebelum aku menggunakan AI. AI baru digunakan setelahnya sebagai alat evaluasi untuk memeriksa dan memperjelas analisis keputusan tersebut. Dengan demikian, AI tidak menjadi dasar keputusan yang aku ambil saat kejadian berlangsung, tetapi membantu proses refleksi setelah kegiatan selesai.
 
-Dari proses ini, aku memahami bahwa AI paling bermanfaat ketika digunakan untuk membantu mengevaluasi proses berpikir dan memperbaiki kejelasan komunikasi. Sementara itu, pemahaman terhadap orang lain, pengambilan keputusan, dan tanggung jawab atas tindakan tetap berada pada manusia.
+Masukan AI tersebut membantuku melihat bahwa keputusan komunikasi perlu mempertimbangkan hubungan antara preferensi, tanggung jawab, dan kewenangan. Namun, AI hanya membantu memberikan sudut pandang evaluasi. Keputusan untuk berkoordinasi terlebih dahulu merupakan tindakan yang aku ambil berdasarkan situasi dan struktur kepanitiaan yang ada.
 
-## Refleksi satu semester (Minggu 1 → Minggu 15)
+Aku juga memahami bahwa AI tidak dapat memverifikasi kejadian hanya berdasarkan narasi yang diberikan. Karena itu, rekonstruksi yang dibuat dengan bantuan AI tetap harus dibandingkan dengan ingatan dan pengalaman asli. AI digunakan untuk membantu proses evaluasi, bukan menggantikan konfirmasi pihak lain atau menjadi pengambil keputusan.
 
-**1. Default lama saya:**
+## Refleksi Perkembangan Kompetensi
 
-Pada awal semester, aku cenderung berfokus pada penyelesaian tugas dan penyampaian informasi. Ketika menghadapi situasi yang membutuhkan koordinasi, aku lebih mudah melihat persoalan dari sisi pekerjaan yang harus diselesaikan daripada memahami alasan dan kebutuhan setiap orang yang terlibat.
+Selama mengikuti berbagai kegiatan, aku menyadari bahwa kemampuan komunikasi tidak hanya bergantung pada keberanian untuk berbicara. Aku juga perlu memahami siapa yang diajak berkomunikasi, apa yang mereka butuhkan, dan bagaimana menyampaikan informasi dengan cara yang sesuai.
 
-**2. Perubahan yang mulai terlihat:**
+Pengalaman sebagai Staff Humas PTD KSEP melatihku untuk menyampaikan informasi secara konsisten dan memastikan kebenarannya sebelum diberikan kepada peserta. Pengalaman sebagai ketua kelompok AMI Tour Kampus mengajarkanku untuk menyesuaikan pendekatan terhadap anggota dengan karakter yang berbeda. Sementara itu, pengalaman LO Wisuda HMIF mengajarkanku untuk memahami batas kewenangan dan melakukan koordinasi ketika terdapat perubahan situasi.
 
-Seiring mengikuti kegiatan perkuliahan dan organisasi, aku mulai memahami pentingnya menunda asumsi dan memperhatikan kondisi pihak lain. Dalam KSEP, aku belajar menyesuaikan informasi dengan kebutuhan peserta. Dalam HMIF, aku belajar mempertimbangkan kewenangan sebelum mengambil keputusan. Dalam AMI Tour Kampus, aku mencoba pendekatan personal untuk membangun keterlibatan anggota.
+Aku masih perlu meningkatkan kemampuan dalam memastikan kesepakatan dan tindak lanjut secara lebih eksplisit. Selain itu, aku juga perlu membiasakan diri melakukan evaluasi setelah komunikasi berlangsung agar dapat mengetahui apakah informasi yang disampaikan sudah dipahami dengan benar.
 
-**3. Character communicator yang ingin dibangun:**
+## Rencana Pengembangan Selanjutnya
 
-Aku ingin menjadi komunikator yang terbuka, adaptif, dan bertanggung jawab. Aku perlu memiliki keberanian untuk menyampaikan pendapat, tetapi juga kerendahan hati untuk menerima masukan dan mengakui ketika pendekatan awal belum tepat. Selain itu, aku ingin lebih peka terhadap kebutuhan pihak lain tanpa mengabaikan tujuan bersama.
+| Kompetensi | Hal yang akan dilakukan |
+|---|---|
+| Person & Character | Lebih aktif mengenali kebutuhan, karakter, dan kewenangan pihak yang terlibat sebelum menentukan pendekatan komunikasi. |
+| Objective & State | Memastikan tujuan komunikasi sejak awal agar pembicaraan tetap terarah. |
+| Repertoire & Language | Melatih penggunaan bahasa yang lebih ringkas dan sesuai dengan situasi. |
+| Response & Adaptation | Membiasakan diri mengklarifikasi perubahan situasi sebelum menentukan tindakan. |
+| Agreement, Action & Relationship | Memastikan hasil koordinasi memiliki tindak lanjut dan pembagian tanggung jawab yang jelas. |
 
-**4. Relationship habit:**
+## Self-Assessment
 
-Sebelum menyimpulkan alasan di balik sikap atau respons seseorang, aku ingin membiasakan diri untuk bertanya dan memastikan pemahamanku terlebih dahulu. Aku juga ingin memberikan ruang bagi orang lain untuk menyampaikan pendapat, terutama ketika mereka belum banyak terlibat dalam diskusi.
-
-**5. Aturan pribadi untuk AI:**
-
-AI boleh digunakan untuk membantu menyusun ide, mengevaluasi kejelasan komunikasi, dan memberikan alternatif pendekatan. Namun, AI tidak boleh menjadi dasar tunggal dalam memahami perasaan orang lain atau menentukan keputusan yang berdampak pada hubungan dan tanggung jawab organisasi. Setiap hasil AI perlu diperiksa kembali berdasarkan konteks dan pengalaman nyata.
-
-**Next practice:**
-
-Pada kegiatan organisasi dan proyek perkuliahan berikutnya, aku akan menerapkan kebiasaan memahami stakeholder sebelum mengambil tindakan, memastikan informasi dipahami oleh penerima, serta mengevaluasi respons setelah komunikasi dilakukan. Aku juga akan lebih memperhatikan apakah kesepakatan yang dibuat sudah memiliki tindak lanjut yang jelas.
-
-## Self-assessment
-
-| Dimensi | Skor 1–4 | Evidence singkat |
+| Dimensi | Skor | Alasan |
 |---|---:|---|
-| Person & Character | 4 | Memahami perbedaan kebutuhan, karakter, dan kewenangan stakeholder melalui pengalaman HMIF, KSEP, dan AMI Tour Kampus |
-| Objective & State | 3 | Mampu menentukan tujuan komunikasi berdasarkan situasi, tetapi pemetaan perubahan state belum dilakukan secara konsisten |
-| Repertoire, Language & AI | 3 | Menggunakan pendekatan komunikasi yang berbeda dan AI sebagai alat bantu evaluasi, tetapi masih perlu meningkatkan evaluasi efektivitas setiap pendekatan |
-| Response & Adaptation | 4 | Menyesuaikan tindakan berdasarkan situasi, seperti berkoordinasi dengan koordinator HMIF dan menggunakan komunikasi personal dalam AMI Tour Kampus |
-| Agreement, Action & Relationship | 3 | Memperhatikan tindak lanjut dan hubungan kerja, tetapi belum semua pengalaman memiliki evaluasi outcome dan feedback formal |
+| Person & Character | 4 | Aku dapat mengidentifikasi stakeholder serta membaca perubahan posisi, peran, dan kewenangan dalam kasus HMIF. |
+| Objective & State | 3 | Aku dapat memahami tujuan komunikasi, tetapi masih perlu meningkatkan konsistensi dalam memastikan kebutuhan dan hasil yang diharapkan sejak awal. |
+| Repertoire, Language & AI | 3 | Aku menggunakan pendekatan komunikasi yang berbeda sesuai situasi dan memanfaatkan AI sebagai alat bantu evaluasi, tetapi masih perlu mengembangkan variasi cara penyampaian dan menguji masukan AI secara lebih konkret. |
+| Response & Adaptation | 4 | Aku dapat menyesuaikan tindakan ketika menghadapi perubahan situasi, terutama dengan melakukan koordinasi sebelum mengambil keputusan. |
+| Agreement, Action & Relationship | 3 | Aku dapat mengikuti keputusan dan menjalankan tindak lanjut, tetapi dokumentasi kesepakatan dan verifikasi hasil dari pihak lain masih perlu ditingkatkan. |
 
-**Catatan evidence:** Portofolio ini disusun berdasarkan pengalaman pribadi dalam kegiatan Elektrikal, PTD KSEP, HMIF, dan AMI Tour Kampus. Feedback observer tertulis dan rekaman observasi eksternal belum tersedia. Bagian replay merupakan latihan reflektif berdasarkan situasi yang pernah dihadapi, bukan klaim bahwa sesi observasi eksternal telah dilakukan.
-
-**Total: 17 / 20 — Lanjut.**
-
-::: {.assessor-only}
-## Assessment dosen
-
-**Skor:** — / 20
-
-**Evidence yang mendukung:** —
-
-**Prioritas perbaikan:** —
-
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
+**Total:** 17 / 20 — Lanjut.
