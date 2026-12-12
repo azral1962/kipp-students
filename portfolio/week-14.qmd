@@ -1,25 +1,105 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
+status: "Siap ditinjau"
 self_score: "—"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
 
-## Kompetensi target
+## Communication design
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+Dalam kepanitiaan Wisuda HMIF 2026, aku bertugas sebagai LO yang mendampingi wisudawan. Pada awalnya, pembagian LO sudah dilakukan berdasarkan data dari form. Namun, setelah pembagian tersebut, ada wisudawan yang menghubungiku secara langsung dan meminta agar aku menjadi LO-nya, meskipun sebelumnya tidak mengajukan permintaan tersebut melalui form.
 
-## Evidence wajib
+Situasi ini melibatkan beberapa pihak dengan kebutuhan dan kewenangan yang berbeda.
 
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+- **Aku sebagai LO:** ingin menjalankan tanggung jawab sesuai pembagian awal, tetapi tetap terbuka terhadap perubahan penugasan.
+- **Kak Kenzie:** bersedia menjadi LO untuk wisudawan yang menghubungiku.
+- **Pihak yang mengoordinasikan pembagian LO:** bertanggung jawab mempertimbangkan perubahan pembagian tugas.
+- **Wisudawan:** memiliki harapan untuk didampingi oleh LO tertentu.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Objective komunikasiku adalah menjelaskan situasi yang terjadi, menawarkan alternatif pembagian tugas, dan memperoleh arahan agar perubahan tidak dilakukan secara sepihak.
 
-{{< include ../includes/evidence-template.md >}}
+Dalam konteks ini, AI ditempatkan sebagai communication assistant untuk membantu mengevaluasi struktur pesan, mengidentifikasi alternatif, dan mempertimbangkan kemungkinan salah tafsir. AI tidak memiliki kewenangan menentukan pembagian LO karena keputusan tersebut membutuhkan pertimbangan kesediaan orang yang terlibat, kebutuhan wisudawan, dan koordinasi kepanitiaan.
+
+| Tugas | Peran AI | Tanggung jawab manusia |
+|---|---|---|
+| Merangkum situasi | Membantu menyusun inti masalah | Memastikan kronologi sesuai kejadian |
+| Menyusun alternatif | Membantu membandingkan pilihan dan trade-off | Menentukan alternatif yang realistis |
+| Mengevaluasi pesan koordinasi | Membantu menilai kejelasan dan kesesuaian bahasa | Menyesuaikan pesan dengan hubungan antaranggota |
+| Merespons arahan | Memberikan sudut pandang tambahan jika diperlukan | Mempertimbangkan arahan dan menyampaikan kesediaan |
+| Menentukan pembagian LO | Tidak digunakan untuk mengambil keputusan | Keputusan melalui koordinasi pihak terkait |
+
+## Prompt dan output
+
+AI digunakan secara retrospektif untuk mengevaluasi rancangan komunikasi dalam situasi tersebut. Contoh prompt yang digunakan:
+
+> "Aku merupakan panitia yang bertugas sebagai LO wisuda. Pembagian LO sudah dilakukan berdasarkan form, tetapi ada wisudawan yang menghubungiku secara langsung dan meminta aku menjadi LO-nya. Ada anggota lain yang bersedia menjadi LO untuk wisudawan tersebut. Bantu evaluasi cara menyampaikan situasi ini kepada pihak yang mengoordinasikan pembagian tugas. Identifikasi alternatif pembagian tugas beserta trade-off-nya. Gunakan bahasa yang sopan, jelas, dan tidak terkesan memaksakan keputusan. Jangan mengasumsikan bahwa perubahan sudah disetujui."
+
+Hasil evaluasi AI membantu mengidentifikasi dua alternatif yang dapat dipertimbangkan:
+1. Kak Kenzie menjadi LO untuk wisudawan tersebut.
+2. Aku tetap menjadi LO, sementara Kak Kenzie membantu proses pendampingan.
+
+Alternatif tersebut kemudian dapat dibandingkan berdasarkan kesediaan masing-masing LO, kebutuhan wisudawan, dan pembagian tugas yang sudah ditetapkan.
+
+Namun, hasil AI belum tentu memahami kondisi pembagian tugas dan hubungan antaranggota secara keseluruhan. AI juga tidak dapat memastikan apakah setiap alternatif dapat diterima oleh pihak terkait.
+
+Karena itu, output hanya digunakan sebagai bahan refleksi dan evaluasi, bukan sebagai keputusan atau pesan yang otomatis dikirim. Kesesuaian alternatif tetap perlu dinilai berdasarkan situasi yang sebenarnya.
+
+## Human revision
+
+Dalam komunikasi yang benar-benar dilakukan, aku menyampaikan situasi tersebut dan menawarkan dua alternatif pembagian tugas. Aku tidak langsung memutuskan perubahan sendiri, tetapi meminta arahan melalui koordinasi.
+
+Proses komunikasi tersebut menunjukkan adanya penyesuaian respons dalam beberapa tahap.
+
+**1. Menyampaikan situasi dan menawarkan alternatif**
+
+Aku menjelaskan bahwa ada wisudawan yang menghubungiku secara langsung dan menyampaikan bahwa Kak Kenzie bersedia menjadi LO. Aku kemudian menawarkan dua alternatif, yaitu Kak Kenzie menjadi LO atau aku tetap menjadi LO dengan bantuan Kak Kenzie.
+
+**2. Menyesuaikan respons terhadap arahan**
+
+Pihak yang mengoordinasikan pembagian LO memberikan arahan agar Kak Kenzie menjadi LO untuk wisudawan tersebut, kemudian menanyakan apakah aku bersedia menerima wisudawan lain.
+
+Aku menyesuaikan respons dengan menyetujui perubahan tersebut. Artinya, komunikasi tidak berhenti pada penyampaian alternatif, tetapi berlanjut hingga ada arahan dan konfirmasi kesediaan.
+
+| Situasi | Respons dan penyesuaian | Alasan |
+|---|---|---|
+| Ada permintaan baru dari wisudawan | Menjelaskan situasi dan menawarkan dua alternatif | Menghindari keputusan sepihak |
+| Ada arahan agar Kak Kenzie menjadi LO | Menerima arahan dan mempertimbangkan penugasan baru | Menyesuaikan pembagian dengan hasil koordinasi |
+| Ditanya kesediaan menerima wisudawan lain | Menyetujui perubahan penugasan | Menunjukkan kesediaan menjalankan tanggung jawab baru |
+
+Dari proses tersebut, aku memahami bahwa komunikasi yang baik tidak hanya bergantung pada pesan awal, tetapi juga kemampuan menyesuaikan respons setelah menerima masukan atau arahan dari pihak lain.
+
+AI membantu mengevaluasi struktur pesan dan alternatif yang tersedia secara retrospektif, sedangkan respons aktual tetap disusun berdasarkan situasi dan arahan yang diterima secara langsung.
+
+Aku juga menyadari bahwa menawarkan alternatif tidak berarti aku harus mempertahankan semua pilihan yang diajukan. Ketika pihak yang mengoordinasikan pembagian tugas memberikan arahan, aku perlu mempertimbangkan arahan tersebut dan menyesuaikan tindakan selama masih sesuai dengan kesanggupanku.
+
+## Privacy, authority, dan alasan berhenti
+
+Penggunaan AI dalam komunikasi kepanitiaan memiliki beberapa batasan yang perlu diperhatikan.
+
+- **Privacy:** nama wisudawan, nomor kontak, dan informasi pribadi lainnya tidak perlu dimasukkan ke prompt. Situasi dapat dijelaskan menggunakan peran umum tanpa menyertakan identitas pihak terkait.
+- **Authority:** AI tidak memiliki kewenangan untuk mengubah pembagian LO, menyetujui penugasan, atau mewakili keputusan koordinator.
+- **Accuracy:** kronologi, kesediaan anggota, dan hasil koordinasi harus diperiksa berdasarkan komunikasi yang sebenarnya, bukan asumsi AI.
+- **Relationship:** pesan perlu disesuaikan dengan hubungan antaranggota agar tidak terdengar memaksa, terlalu kaku, atau menyalahkan pihak tertentu.
+
+AI tidak digunakan untuk mengirim pesan secara otomatis atau mengambil alih percakapan. Komunikasi langsung lebih tepat untuk situasi yang membutuhkan pertimbangan hubungan personal dan respons terhadap arahan secara langsung.
+
+Penggunaan AI juga dibatasi karena terlalu banyak mengandalkan rekomendasi AI dapat membuat komunikasi terasa tidak personal. Dalam situasi interpersonal, aku tetap perlu bertanggung jawab terhadap pilihan kata, keputusan, dan konsekuensi dari respons yang diberikan.
+
+Dengan demikian, AI digunakan untuk membantu mengevaluasi rancangan komunikasi dan pilihan tindakan, tetapi keputusan, adaptasi respons, serta hubungan dengan pihak lain tetap menjadi tanggung jawab manusia.
+
+## Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4 | Memetakan peran LO, Kak Kenzie, wisudawan, dan pihak koordinator beserta batas kewenangannya. |
+| Objective & State | 4 | Tujuan komunikasi, kondisi perubahan penugasan, dan kebutuhan koordinasi dijelaskan dengan jelas. |
+| Repertoire, Language & AI | 3 | Menggunakan AI secara retrospektif untuk mengevaluasi rancangan komunikasi dan alternatif tindakan, dengan human review serta batas penggunaan yang jelas. |
+| Response & Adaptation | 4 | Menawarkan alternatif, menerima arahan, dan menyesuaikan respons terhadap perubahan situasi. |
+| Agreement, Action & Relationship | 4 | Menyetujui perubahan penugasan melalui koordinasi dan menjaga hubungan antaranggota. |
+
+Dari pengalaman ini, aku belajar bahwa AI dapat membantu mengevaluasi cara berkomunikasi, tetapi tidak dapat menggantikan pertimbangan manusia dalam situasi yang melibatkan hubungan interpersonal dan kewenangan. Ke depannya, aku ingin memanfaatkan AI secara proporsional sebagai alat bantu tanpa mengurangi tanggung jawabku dalam mengambil keputusan dan berkomunikasi secara langsung.
+
+**Total: 19/20 — Lanjut.**

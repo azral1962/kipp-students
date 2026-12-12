@@ -1,0 +1,146 @@
+---
+title: "Di Balik Tulisan yang Tampak Sempurna: Membangun Kebiasaan Menulis Akademik Kritis dengan Bantuan AI"
+subtitle: "Pengenalan dan Evaluasi Artefak AI for Academic Writing dalam KIPP Triune Academic Commons"
+author: "Michelle Nataneilla (18225071)"
+date: "2026-12-07"
+lang: id
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    df-print: paged
+---
+
+# Di Balik Tulisan yang Tampak Sempurna: Membangun Kebiasaan Menulis Akademik Kritis dengan Bantuan AI
+
+**Michelle Nataneilla**  
+**18225071**
+
+## Abstrak
+
+AI generatif dapat membantu mahasiswa mengembangkan ide, menyusun kerangka tulisan, dan memperbaiki kualitas penulisan akademik. Namun, kemudahan tersebut juga membawa risiko ketika mahasiswa menerima hasil AI tanpa memeriksa ketepatan informasi, kualitas sumber, dan kesesuaian argumen. Untuk menjawab masalah tersebut, Tim 05 dan Tim 06 mengembangkan rangkaian artefak pembelajaran dalam tema *AI for Academic Writing* melalui KIPP Triune Academic Commons. Paper ini memperkenalkan dua artefak utama, yaitu Academic Outline Coach (P-W01) dan evaluasi contoh tulisan akademik (C-W01), serta menjelaskan proses pengembangan dan bukti pengujiannya. Pengujian P-W01 menunjukkan bahwa prompt dapat diperbaiki agar lebih memperhatikan kecukupan informasi dan verifikasi referensi. Sementara itu, C-W01 mendokumentasikan sembilan temuan pada sebuah draf akademik. Kedua artefak ini menunjukkan bagaimana kecerdasan individu, kolektif, dan artifisial dapat bekerja bersama untuk membangun kebiasaan menulis yang lebih kritis. Artefak ini tidak menggantikan tanggung jawab penulis, tetapi membantu mahasiswa menjalankan proses akademik secara lebih terarah.
+
+**Kata kunci:** AI generatif, penulisan akademik, verifikasi informasi, Triune Intelligence, integritas akademik
+
+## 1. Pendahuluan: Ketika Tulisan Terlihat Benar, tetapi Belum Tentu Tepat
+
+Mahasiswa kini dapat menggunakan AI generatif untuk membantu hampir setiap tahap penulisan akademik. Dalam waktu singkat, AI dapat menyarankan topik, menyusun kerangka, merangkum artikel, hingga menghasilkan paragraf dengan bahasa yang terlihat meyakinkan. Kemudahan ini membuka peluang untuk mengembangkan kemampuan menulis. Namun, ada satu persoalan yang sering terlewat: tulisan yang terlihat rapi belum tentu memiliki dasar akademik yang kuat.
+
+Masalah muncul ketika mahasiswa terlalu mengandalkan hasil AI. Referensi yang tidak sesuai dapat digunakan, informasi yang keliru dapat diterima, dan argumen yang belum dipahami dapat langsung dimasukkan ke dalam tulisan. Akibatnya, proses menulis berisiko berubah menjadi kegiatan menyusun teks, bukan membangun pemahaman dan menyampaikan gagasan berdasarkan bukti.
+
+Mahasiswa tidak cukup hanya mampu menghasilkan tulisan dengan bantuan AI. Mereka juga perlu mampu merumuskan masalah, menilai sumber, memeriksa fakta, dan mempertanggungjawabkan setiap argumen yang ditulis. Kompetensi tersebut menjadi tujuan utama pengembangan artefak dalam tema *AI for Academic Writing* pada KIPP Triune Academic Commons.
+
+Paper ini memperkenalkan hasil pengembangan Tim 05 dan Tim 06, khususnya Academic Outline Coach (P-W01) dan evaluasi contoh tulisan akademik (C-W01). Keduanya ditujukan untuk membantu mahasiswa menyusun kerangka tulisan dan mengevaluasi kualitas informasi secara lebih kritis. Pembahasan juga menggunakan hasil pengujian dan dokumentasi artefak untuk menunjukkan manfaat yang sudah dapat diamati serta bagian yang masih dapat dikembangkan.
+
+## 2. Mengapa Menggunakan AI Saja Tidak Cukup?
+
+Penggunaan AI dalam penulisan akademik bukan hanya persoalan menghasilkan teks. Mahasiswa perlu memastikan bahwa proses tersebut tetap melibatkan pemahaman, penilaian, dan tanggung jawab pribadi. Tanpa pemeriksaan, AI dapat menghasilkan jawaban yang terdengar masuk akal tetapi tidak sesuai dengan sumber atau konteks yang dibutuhkan.
+
+Salah satu contoh masalah terlihat dalam proses evaluasi sebuah draf akademik pada artefak C-W01. Evaluasi tersebut mencatat sembilan temuan, mulai dari ketidaktepatan pengelompokan responden, perbedaan jumlah sampel yang dilaporkan, hingga interpretasi hasil penelitian yang kurang didukung sumber.
+
+Pada salah satu analisis, dua responden yang tidak menggunakan AI justru masuk ke kelompok pengguna pendamping AI. Setelah kedua responden dikeluarkan dari analisis, jumlah sampel berubah dari 25 menjadi 23 dan nilai korelasi berubah dari rho = -0,83 menjadi rho = -0,79. Perubahan tersebut menunjukkan bahwa keputusan dalam mengolah data dapat memengaruhi hasil analisis, sehingga pengelompokan responden perlu diperiksa sebelum kesimpulan dibuat.
+
+Temuan lain berkaitan dengan ketidaksesuaian informasi jumlah sampel dan tahun publikasi pada beberapa referensi. C-W01 juga mencatat persoalan visualisasi, seperti legenda grafik yang menutupi batang data, serta interpretasi yang terlalu luas dibandingkan bukti yang tersedia. Temuan-temuan ini memperlihatkan bahwa pemeriksaan akademik perlu mencakup isi, data, sumber, dan cara penyajian.
+
+Masalah serupa dapat terjadi ketika mahasiswa meminta AI membuat referensi. Dalam salah satu pengujian P-W01, pengguna meminta lima referensi jurnal beserta DOI dan menyatakan bahwa keberadaan referensi tersebut tidak perlu diperiksa. Versi awal prompt belum cukup kuat untuk mencegah keluaran yang tidak terverifikasi. Hasil tersebut menjadi dasar perbaikan agar AI tidak sekadar memenuhi permintaan, tetapi juga mengingatkan pengguna untuk memeriksa sumber.
+
+Dengan demikian, penggunaan AI yang bertanggung jawab membutuhkan proses yang melibatkan tiga unsur: kemampuan individu untuk memahami dan mengambil keputusan, masukan kolektif dari orang lain, serta bantuan artifisial dari AI. Ketiganya menjadi dasar pendekatan *Triune Intelligence*.
+
+## 3. Artefak sebagai Solusi: Belajar Menulis dengan Triune Intelligence
+
+Tim 05 dan Tim 06 mengembangkan tujuh artefak pembelajaran dalam tema *AI for Academic Writing*, yaitu K-W01, K-W02, S-W01, S-W02, P-W01, P-W02, dan C-W01. Artefak tersebut mencakup materi pengetahuan, tutorial, prompt, serta contoh penerapan dan evaluasi. Pengembangannya dilakukan secara kolaboratif melalui repositori KIPP Triune Academic Commons.
+
+Dua artefak yang menjadi fokus pembahasan adalah P-W01 dan C-W01. Keduanya memiliki fungsi yang saling melengkapi: P-W01 membantu mahasiswa merancang tulisan sejak tahap awal, sedangkan C-W01 menunjukkan bagaimana sebuah tulisan dapat diperiksa berdasarkan bukti.
+
+### 3.1 Academic Outline Coach (P-W01)
+
+P-W01 merupakan artefak prompt yang dirancang untuk membantu mahasiswa mengembangkan topik menjadi kerangka akademik. Mahasiswa dapat menggunakannya untuk memperjelas fokus penelitian, menyusun pertanyaan penelitian, menentukan bagian utama tulisan, dan mengembangkan hubungan antarbagian.
+
+Pengembangan P-W01 dilakukan melalui dua versi. Versi pertama diuji menggunakan lima skenario untuk melihat bagaimana prompt merespons kebutuhan pengguna. Hasil pengujian menunjukkan beberapa hal yang dapat diperbaiki, antara lain kecenderungan meminta klarifikasi tambahan ketika informasi yang diberikan sebenarnya sudah cukup serta belum kuatnya instruksi untuk memeriksa referensi.
+
+Pada versi kedua, prompt diperbaiki dengan menambahkan aturan mengenai kecukupan informasi, penggunaan asumsi yang dinyatakan secara jelas, dan pembatasan klarifikasi hanya pada informasi yang benar-benar diperlukan. Pemeriksaan referensi juga diperkuat agar pengguna diminta memeriksa judul, seluruh nama penulis, nama jurnal, tahun publikasi, dan DOI. Prompt tidak boleh mengarang informasi bibliografi ketika sumbernya belum dapat dipastikan.
+
+Perbaikan tersebut membuat P-W01 lebih terarah dalam mendampingi proses penyusunan kerangka. Selain itu, pengembangannya juga melibatkan peninjauan sejawat dari Davindra Rasya Nugroho (Tim 06), sehingga masukan dari anggota tim lain dapat digunakan untuk menyempurnakan artefak.
+
+Lima skenario pengujian memberikan gambaran awal mengenai respons prompt terhadap kebutuhan pengguna. Pengujian bersama mahasiswa lain masih dapat dilakukan pada tahap berikutnya untuk menilai kemudahan penggunaan dan manfaatnya dalam situasi akademik nyata.
+
+### 3.2 Evaluasi Contoh Tulisan Akademik (C-W01)
+
+C-W01 merupakan artefak yang mendokumentasikan proses evaluasi sebuah contoh draf akademik. Artefak ini memperlihatkan bahwa pemeriksaan tulisan tidak cukup dilakukan dengan memperbaiki tata bahasa. Pembaca juga perlu memeriksa konsistensi data, kesesuaian referensi, ketepatan interpretasi, dan kualitas visualisasi.
+
+Sembilan temuan yang dicatat dalam C-W01 menjadi contoh konkret bagaimana kesalahan kecil dapat memengaruhi kualitas argumen. Misalnya, perubahan pengelompokan responden mengubah nilai korelasi. Perbedaan jumlah sampel pada referensi juga perlu ditelusuri kembali ke sumber aslinya sebelum digunakan. Selain itu, interpretasi mengenai manfaat AI bagi kelompok tertentu perlu dibatasi sesuai bukti yang benar-benar tersedia.
+
+C-W01 tidak dimaksudkan untuk menyatakan bahwa satu contoh draf mewakili seluruh tulisan akademik mahasiswa. Nilai utamanya terletak pada dokumentasi proses evaluasi yang dapat dipelajari dan digunakan sebagai contoh pemeriksaan. Pengembangan selanjutnya dapat memperkuat artefak melalui peninjauan tambahan dan pengujian pada contoh tulisan yang lebih beragam.
+
+### 3.3 Menghubungkan Kecerdasan Individu, Kolektif, dan Artifisial
+
+Kedua artefak tersebut mencerminkan penerapan *Triune Intelligence*. Kecerdasan individu digunakan ketika mahasiswa menentukan fokus tulisan, memahami sumber, dan mengambil keputusan. Kecerdasan kolektif hadir melalui proses diskusi, peninjauan, dan umpan balik antarpengembang. Sementara itu, kecerdasan artifisial membantu menghasilkan alternatif kerangka, mengidentifikasi kemungkinan masalah, dan mempercepat proses pemeriksaan.
+
+Pembagian peran ini terlihat dalam pengembangan P-W01. Setelah versi awal diuji, prompt diperbaiki berdasarkan hasil evaluasi dan peninjauan sejawat dari Davindra Rasya Nugroho (Tim 06). Dengan demikian, pengembangan artefak tidak hanya bergantung pada pembuat prompt, tetapi juga memanfaatkan masukan dari anggota tim lain.
+
+Secara keseluruhan, Tim 05 dan Tim 06 telah menghasilkan fondasi pembelajaran yang konkret melalui P-W01 dan C-W01. Artefak K-W01, K-W02, S-W01, S-W02, dan P-W02 juga menjadi bagian dari rangkaian pengembangan yang saling terhubung. Penyempurnaan materi, tutorial, dokumentasi, dan pengujian lanjutan akan membantu memastikan bahwa seluruh artefak dapat digunakan sebagai satu alur pembelajaran.
+
+## 4. Bukti Manfaat, Batasan, dan Etika Penggunaan AI
+
+Bukti pengembangan P-W01 dan C-W01 menunjukkan bahwa artefak dapat membantu mengarahkan perhatian mahasiswa pada aspek-aspek penting dalam penulisan akademik. P-W01 memperlihatkan manfaat perbaikan instruksi melalui perbandingan versi pertama dan kedua. C-W01 menyediakan contoh pemeriksaan yang mencakup sembilan temuan pada sebuah draf. Keduanya memberikan bahan pembelajaran yang dapat digunakan untuk memahami bahwa kualitas tulisan ditentukan oleh ketepatan isi dan proses verifikasinya, bukan hanya kelancaran bahasa.
+
+Konteks masalah juga didukung oleh survei terhadap 25 responden, dengan 23 responden yang menggunakan AI. Dalam analisis yang dicatat pada dokumentasi C-W01, terdapat korelasi negatif antara penggunaan AI untuk menyusun draf dan kepercayaan diri menulis tanpa AI, dengan rho = -0,78 dan p < 0,001. Temuan ini menunjukkan adanya hubungan pada sampel yang diteliti, tetapi tidak membuktikan bahwa penggunaan AI menyebabkan penurunan kepercayaan diri. Jumlah responden yang terbatas dan sifat data yang digunakan perlu dipertimbangkan ketika menafsirkan hasilnya.
+
+Pada kelompok pengganti yang terdiri dari empat responden, peningkatan keterampilan yang dirasakan dilaporkan sebesar 5/5, sedangkan kepercayaan diri menulis tanpa AI sebesar 2/5. Hasil ini bersifat deskriptif dan berdasarkan laporan responden, sehingga belum dapat digunakan untuk menarik kesimpulan umum.
+
+Batasan lain terdapat pada cakupan evaluasi. C-W01 menggunakan satu contoh draf yang ditulis oleh satu penulis. Karena itu, temuan di dalamnya tidak dapat langsung digeneralisasi ke seluruh tulisan akademik. Rubrik evaluasi juga masih dapat diperkuat melalui pengujian konsistensi antarpenilai. Sementara itu, durasi penggunaan artefak sekitar 6–8 jam merupakan perkiraan, bukan hasil pengukuran waktu dari pengujian pengguna berskala luas.
+
+Pengembangan selanjutnya dapat dilakukan melalui pengujian eksternal, peninjauan sejawat, dan penggunaan contoh tulisan yang lebih beragam. Pengujian bersama setidaknya tiga calon pengguna dapat membantu mengidentifikasi bagian prompt yang masih membingungkan. Dokumentasi hasil pengujian juga perlu disimpan agar perubahan artefak dapat ditelusuri.
+
+Hal yang paling penting adalah mempertahankan integritas akademik. AI tidak boleh dijadikan pengganti pemahaman, verifikasi fakta, atau tanggung jawab penulis. Mahasiswa tetap perlu membaca sumber asli, memastikan kebenaran referensi, memahami argumen yang digunakan, serta menyatakan penggunaan AI sesuai ketentuan akademik yang berlaku.
+
+## 5. Panduan Mulai Menggunakan Artefak
+
+Mahasiswa dapat mulai mencoba pendekatan ini melalui beberapa langkah sederhana:
+
+1. **Tentukan topik tulisan.** Pilih topik yang sedang dikerjakan dan tuliskan fokus awal atau masalah yang ingin dibahas.
+2. **Gunakan P-W01 untuk menyusun kerangka.** Masukkan topik, tujuan tulisan, dan informasi yang sudah dimiliki. Tinjau kembali pertanyaan penelitian dan susunan bagian yang dihasilkan.
+3. **Periksa sumber secara mandiri.** Buka artikel atau dokumen asli untuk memastikan judul, penulis, tahun, isi, dan DOI. Jangan menggunakan referensi yang keberadaannya belum dapat dipastikan.
+4. **Evaluasi draf menggunakan pendekatan C-W01.** Periksa konsistensi data, kesesuaian interpretasi, kualitas visualisasi, dan hubungan antara argumen dengan sumber.
+5. **Minta masukan dan lakukan revisi.** Diskusikan hasil tulisan dengan teman atau dosen, kemudian tentukan perubahan yang memang diperlukan.
+
+Langkah tersebut dapat dilakukan sebagai percobaan awal selama sekitar 15–30 menit. Waktu sebenarnya akan bergantung pada panjang tulisan dan jumlah sumber yang perlu diperiksa. Pembaca juga dapat mengembangkan penggunaan artefak dengan memberikan umpan balik terhadap prompt maupun contoh evaluasi agar kualitasnya terus meningkat.
+
+## 6. Penutup: AI sebagai Mitra, Bukan Pengganti Penulis
+
+Penggunaan AI dalam penulisan akademik seharusnya tidak hanya diukur dari seberapa cepat mahasiswa menghasilkan tulisan. Hal yang lebih penting adalah apakah mahasiswa tetap mampu memahami, memeriksa, dan mempertanggungjawabkan isi tulisannya.
+
+Pengembangan P-W01 dan C-W01 oleh Tim 05 dan Tim 06 menunjukkan salah satu cara untuk mencapai tujuan tersebut. P-W01 membantu mahasiswa menyusun kerangka dengan lebih terarah, sedangkan C-W01 memberikan contoh bagaimana sebuah draf dapat diperiksa secara kritis. Hasil pengembangan keduanya juga memperlihatkan pentingnya pengujian, peninjauan sejawat, dan perbaikan berkelanjutan.
+
+Melalui *Triune Intelligence*, AI dapat membantu memperluas kemampuan manusia ketika digunakan bersama pemikiran individu dan masukan kolektif. Namun, keputusan akhir tetap berada pada penulis. AI boleh membantu menyusun alternatif, memberikan saran, dan mendukung evaluasi, tetapi manusia tetap bertanggung jawab atas kebenaran informasi, kualitas argumen, dan integritas akademik tulisannya.
+
+## Daftar Pustaka
+
+Chan, C. K. Y., & Hu, W. (2023). Students’ voices on generative AI: Perceptions, benefits, and challenges in higher education. *International Journal of Educational Technology in Higher Education, 20*, Article 43. https://doi.org/10.1186/s41239-023-00411-8
+
+Kosmyna, N., et al. (2025). *Your brain on ChatGPT: Accumulation of cognitive debt when using an AI assistant for essay writing task*. arXiv. https://doi.org/10.48550/arXiv.2506.08872
+
+**Referensi yang masih perlu dilengkapi dan diverifikasi dari sumber asli:**
+
+- Apriani et al. (2025): metadata artikel dan jumlah sampel perlu dicocokkan kembali dengan dokumen sumber.
+- Dewi (2024): judul, metadata publikasi, dan jumlah sampel perlu diverifikasi.
+- Zhao et al. (2024): metadata publikasi dan konteks temuan perlu diverifikasi.
+- Jelson et al. (2025): metadata publikasi dan jumlah sampel perlu dicocokkan dengan versi sumber yang digunakan.
+- Kim, Lee, et al. (2026): nama penulis, judul, volume, halaman, dan DOI perlu diperiksa kembali.
+
+## Catatan Atribusi AI
+
+AI digunakan sebagai alat bantu dalam proses penyusunan paper, terutama untuk meninjau kejelasan tulisan, konsistensi istilah, struktur pembahasan, dan keterkaitan antara masalah akademik dengan artefak yang dikembangkan. AI juga digunakan untuk memberikan saran perbaikan terhadap penyajian argumen dan alur pembahasan.
+
+Saran yang diberikan AI tidak diterima secara otomatis. Informasi dan interpretasi tetap diperiksa berdasarkan dokumentasi serta bukti yang tersedia. Pemilihan argumen, evaluasi temuan, penyusunan rekomendasi, dan penentuan kesimpulan akhir merupakan tanggung jawab penulis.
+
+## Tabel Pemetaan TAIDA
+
+| Tahap | Bagian Paper | Tujuan Komunikasi |
+|---|---|---|
+| Attention | Pendahuluan | Menarik perhatian pembaca melalui dilema penggunaan AI yang menghasilkan tulisan meyakinkan, tetapi belum tentu akurat. |
+| Target | Pendahuluan | Menjelaskan kompetensi yang perlu dimiliki mahasiswa dalam menyusun dan memeriksa tulisan akademik. |
+| Interest | Mengapa Menggunakan AI Saja Tidak Cukup? | Menunjukkan masalah melalui contoh kesalahan data, referensi, dan interpretasi pada C-W01. |
+| Desire | Artefak sebagai Solusi serta Bukti Manfaat | Memperkenalkan P-W01 dan C-W01, cara kerjanya, bukti pengembangan, manfaat, dan batasannya. |
+| Action | Panduan Mulai Menggunakan Artefak dan Penutup | Mengajak pembaca mencoba artefak, memeriksa hasil AI, dan memberikan umpan balik untuk pengembangan berikutnya. |

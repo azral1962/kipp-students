@@ -1,25 +1,89 @@
 ---
-title: "Desire-State Communication"
+title: "Desire-State Communication Challenge"
 week: 9
-status: "Belum dimulai"
+status: "Siap ditinjau"
 self_score: "—"
 assessor_score: "—"
-description: "Current state, desired state, value, evidence, dan risk."
-categories: [TAIDA, Desire]
+description: "Current state, desired state, communication repertoire, dan AI reflection."
+categories: [TAIDA, Communication]
 ---
 
-## Kompetensi target
+## Current dan desired state
 
-Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
+Dalam kegiatan ITB Day AMI Tour Kampus, aku berperan sebagai ketua kelompok yang bertanggung jawab mengarahkan anggota selama kegiatan. Salah satu hal yang perlu diperhatikan adalah memastikan anggota mendapatkan informasi dan merasa nyaman untuk berkomunikasi selama kegiatan berlangsung.
 
-## Evidence wajib
+| Elemen | Kondisi dan target |
+|---|---|
+| Current state | Komunikasi melalui grup belum terlalu aktif. Aku masih perlu memulai percakapan terlebih dahulu agar interaksi terjadi. |
+| Desired state | Anggota merasa nyaman dan menjadi bagian dari kelompok, sehingga berani bertanya, menyampaikan pendapat, dan memulai komunikasi secara mandiri. |
+| Value | Anggota mendapatkan pengalaman kelompok yang lebih nyaman, sedangkan komunikasi dan koordinasi selama kegiatan menjadi lebih mudah. |
+| Acceptable risk | Tidak semua anggota langsung aktif. Pendekatan dilakukan secara bertahap tanpa memaksa anggota untuk merespons atau berpartisipasi. |
+| Evidence threshold | Terdapat respons yang menunjukkan komunikasi mulai terbuka, kemudian diamati apakah anggota juga mulai berinisiatif berkomunikasi tanpa harus selalu dihubungi terlebih dahulu. |
 
-- Current dan desired state milik person.
-- Feature–benefit–value–outcome chain.
-- Risk, evidence threshold, response, dan adaptation.
+Aku membedakan antara respons awal dan desired state. Anggota yang membalas personal chat menunjukkan bahwa komunikasi mulai terbuka, tetapi belum otomatis berarti mereka sudah nyaman untuk berinisiatif di grup.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Dengan demikian, tujuan komunikasiku bukan sekadar mendapatkan balasan pesan, melainkan membangun kondisi ketika anggota merasa cukup nyaman untuk terlibat secara mandiri.
 
-{{< include ../includes/evidence-template.md >}}
+## Feature–benefit–value–outcome chain
+
+Pendekatan yang aku gunakan adalah menghubungi anggota secara personal melalui personal chat. Aku memulai dengan sapaan dan obrolan ringan sebelum mengajak mereka terlibat dalam kegiatan.
+
+Rangkaian manfaat yang diharapkan adalah:
+
+`Personal chat` → anggota mendapatkan perhatian secara langsung → anggota lebih terbuka untuk merespons → komunikasi antara PJ dan anggota mulai terbangun → anggota diharapkan semakin nyaman untuk berpartisipasi dalam kelompok.
+
+Setiap tahap dalam rangkaian tersebut merupakan hubungan yang perlu diamati, bukan hasil yang otomatis terjadi. Personal chat dapat membantu membuka komunikasi, tetapi belum tentu langsung menghasilkan inisiatif anggota untuk berkomunikasi di grup.
+
+Aku juga tidak ingin menjadikan pendekatan personal sebagai satu-satunya cara komunikasi. Setelah interaksi awal terbangun, grup tetap menjadi tempat utama untuk menyampaikan informasi bersama dan mendorong keterlibatan seluruh anggota.
+
+Dengan begitu, manfaat pendekatan personal tidak hanya diukur dari jumlah anggota yang membalas pesan, tetapi juga dari apakah komunikasi tersebut dapat membantu membangun keterlibatan dalam kelompok.
+
+## Percakapan dan response
+
+Sebagai ketua kelompok, aku mencoba menghubungi anggota satu per satu melalui personal chat. Aku tidak langsung membuka percakapan dengan instruksi mengenai kegiatan, tetapi memulai dengan sapaan dan obrolan ringan terlebih dahulu.
+
+Setelah percakapan mulai berjalan, aku mengajak mereka untuk ikut terlibat dalam kegiatan. Pendekatan ini dipilih karena komunikasi personal terasa lebih mudah membuka interaksi dibandingkan hanya mengandalkan pesan di grup.
+
+Respons anggota menunjukkan bahwa mereka terlihat lebih terbuka ketika diajak berbicara secara personal. Hal tersebut menjadi pertimbangan bagiku untuk tidak langsung menuntut semua anggota aktif di grup, tetapi membangun komunikasi secara bertahap.
+
+Perubahan pendekatan yang aku lakukan adalah:
+- Tidak hanya mengandalkan pengumuman di grup untuk membangun interaksi.
+- Menghubungi anggota secara personal untuk membuka percakapan.
+- Menggunakan sapaan dan obrolan ringan sebelum menyampaikan ajakan.
+- Tetap mengarahkan komunikasi kembali ke grup agar informasi dapat diterima bersama.
+
+Aku juga menyadari bahwa respons personal belum membuktikan desired state sepenuhnya. Belum ada dasar yang cukup untuk menyatakan bahwa anggota yang sebelumnya pasif sudah mulai berinisiatif bertanya atau menyampaikan pendapat di grup.
+
+Karena itu, langkah berikutnya adalah mengamati apakah anggota mulai melakukan tindakan tersebut tanpa harus selalu dihubungi terlebih dahulu. Jika belum, aku perlu mengevaluasi kembali pendekatan yang digunakan dan mencari tahu apakah ada hal yang membuat mereka masih ragu untuk berpartisipasi.
+
+## Risk dan evidence
+
+Risiko utama dari pendekatan ini adalah menganggap respons personal sebagai bukti bahwa hubungan dan keterlibatan kelompok sudah terbentuk. Padahal, seseorang dapat membalas pesan karena merasa perlu merespons PJ, bukan karena sudah nyaman untuk berkomunikasi secara mandiri.
+
+Risiko lainnya adalah pendekatan personal membutuhkan waktu dan tenaga lebih banyak dibandingkan menyampaikan informasi melalui grup. Jika terlalu bergantung pada personal chat, komunikasi kelompok justru dapat menjadi tidak efisien dan anggota tidak terbiasa berinisiatif.
+
+Untuk mengurangi risiko tersebut, aku perlu:
+- Tidak menyimpulkan perasaan anggota hanya berdasarkan balasan pesan.
+- Memberikan kesempatan kepada anggota untuk memulai komunikasi sendiri.
+- Menggunakan grup sebagai ruang komunikasi bersama, bukan hanya sebagai tempat pengumuman.
+- Mengevaluasi keterlibatan berdasarkan tindakan yang terlihat, bukan asumsi.
+
+AI digunakan secara retrospektif sebagai alat bantu refleksi dan evaluasi. Aku memanfaatkannya untuk membantu memetakan current state dan desired state, mengevaluasi hubungan antara pendekatan personal dengan keterlibatan anggota, serta mengidentifikasi kemungkinan lompatan kesimpulan.
+
+Salah satu hal yang dievaluasi adalah apakah respons anggota melalui personal chat cukup untuk membuktikan bahwa desired state sudah tercapai. Dari proses refleksi tersebut, aku dapat membedakan respons awal dengan inisiatif mandiri sebagai dua indikator yang berbeda.
+
+AI juga membantu memberikan sudut pandang tambahan mengenai risiko pendekatan yang digunakan dan alternatif tindakan yang dapat dipertimbangkan apabila anggota masih belum aktif. Namun, AI tidak digunakan secara langsung selama kegiatan berlangsung, tidak menentukan pendekatan komunikasi, dan tidak menyimpulkan perasaan anggota. Pemilihan pendekatan serta keputusan tetap berasal dariku berdasarkan interaksi dan pemahamanku terhadap kondisi kelompok.
+
+Dengan demikian, penggunaan AI masih terbatas sebagai alat bantu evaluasi setelah kegiatan, bukan sebagai bagian langsung dari proses komunikasi atau pengambilan keputusan saat kegiatan berlangsung.
+
+## Self-assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4 | Memahami perbedaan karakter dan kenyamanan komunikasi anggota serta menyesuaikan pendekatan sebagai PJ. |
+| Objective & State | 4 | Current state, desired state, value, acceptable risk, dan indikator keberhasilan dirumuskan secara jelas. |
+| Repertoire, Language & AI | 3 | Menggunakan pendekatan personal dan bahasa informal sesuai kondisi anggota. AI digunakan secara retrospektif sebagai alat bantu refleksi dan evaluasi, tetapi belum dimanfaatkan secara langsung dalam proses komunikasi. |
+| Response & Adaptation | 4 | Menyesuaikan pendekatan dari komunikasi grup ke personal chat berdasarkan respons anggota dan menyadari bahwa setiap respons perlu dievaluasi sebelum dianggap sebagai perubahan perilaku. |
+| Agreement, Action & Relationship | 4 | Mengambil tindakan untuk membuka komunikasi, menjaga agar ajakan tidak memaksa, dan merencanakan keterlibatan kelompok secara bertahap. |
+
+**Total: 19/20 — Lanjut.**

@@ -1,25 +1,140 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17"
 assessor_score: "—"
-description: "Barrier, authority, negotiation, agreement, dan action evidence."
+description: "Menyelesaikan perbedaan antara permintaan wisudawan dan hasil plotting LO Wisuda HMIF 2026 melalui koordinasi dengan koordinator, tanpa mengubah penugasan secara sepihak."
 categories: [TAIDA, Action]
 ---
 
 ## Kompetensi target
 
-Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
+Mampu memahami perbedaan kepentingan dan kewenangan dalam suatu situasi, mempertimbangkan beberapa alternatif tindakan, berkomunikasi dengan pihak terkait, serta mencapai kesepakatan yang dapat dijalankan.
 
 ## Evidence wajib
 
-- Barrier dan authority map.
-- Options dan trade-off yang dibahas.
-- Agreement dengan owner/deadline serta bukti action atau review.
+- Mengidentifikasi pihak yang terlibat, kepentingan, dan kewenangannya.
+- Membandingkan beberapa alternatif tindakan beserta konsekuensinya.
+- Menentukan batas keputusan pribadi dan hal yang perlu dikoordinasikan.
+- Menunjukkan komunikasi, tindakan nyata, dan hasil kesepakatan.
+- Melakukan evaluasi terhadap proses komunikasi dan tindakan yang dilakukan.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Saat menjalankan tugas sebagai staff LO Wisuda HMIF 2026.
+
+**Persons dan relationship:**
+- Saya: staff LO yang sudah mendapatkan penugasan wisudawan melalui plotting awal.
+- Wisudawan: menghubungi saya secara langsung dan meminta saya menjadi LO-nya.
+- Kak Kenzie: bersedia untuk menjadi LO bagi wisudawan tersebut.
+- Koordinator: pihak yang memiliki kewenangan untuk mengatur dan menentukan pembagian tugas LO.
+
+**Objective dan initial state:**
+
+Saya perlu memastikan pembagian tugas LO tetap berjalan sesuai arahan koordinator, sekaligus merespons permintaan wisudawan yang menghubungi saya secara langsung. Awalnya, saya sudah mendapatkan penugasan wisudawan dari plotting. Namun, muncul permintaan dari wisudawan lain yang ingin saya menjadi LO-nya, sementara Kak Kenzie juga bersedia menangani wisudawan tersebut. Saya tidak bisa langsung mengubah penugasan karena pembagian tugas perlu dikoordinasikan dengan koordinator.
+
+## Evidence
+
+::: {.evidence-block}
+
+### Barrier and Authority Map
+
+Ada beberapa hal yang perlu dipertimbangkan dalam situasi ini:
+
+- Wisudawan memiliki preferensi untuk didampingi oleh saya, tetapi permintaannya tidak otomatis mengubah hasil plotting.
+- Kak Kenzie juga bersedia menjadi LO bagi wisudawan tersebut sehingga terdapat alternatif pembagian tugas.
+- Koordinator memiliki kewenangan untuk menentukan pembagian tugas, sedangkan saya bertanggung jawab menjalankan penugasan yang diberikan.
+
+Saya membaca bahwa situasi ini melibatkan permintaan wisudawan, kesediaan Kak Kenzie, dan kewenangan koordinator. Karena itu, keputusan tidak cukup didasarkan pada preferensi pribadi, tetapi perlu mengikuti arahan koordinator.
+
+### Options and Trade-Off
+
+Beberapa alternatif yang dapat dipertimbangkan:
+
+- Menerima permintaan wisudawan secara langsung. Namun, tindakan ini berisiko membuat pembagian tugas berubah tanpa persetujuan koordinator.
+- Menyerahkan wisudawan tersebut kepada Kak Kenzie. Alternatif ini memungkinkan permintaan wisudawan tetap ditangani, tetapi perlu disetujui oleh koordinator.
+- Mengomunikasikan situasi kepada koordinator terlebih dahulu. Cara ini membutuhkan koordinasi tambahan, tetapi memastikan keputusan tetap sesuai dengan pembagian tugas yang berlaku.
+
+### Decision Rule dan Batas Koordinasi
+
+Saya memutuskan untuk tidak mengubah penugasan secara sepihak. Perubahan pembagian LO perlu dikomunikasikan dan disetujui oleh koordinator karena koordinator memiliki kewenangan untuk menentukan plotting. Dengan begitu, keputusan yang diambil tidak hanya mempertimbangkan permintaan wisudawan, tetapi juga pembagian tanggung jawab dalam kepanitiaan.
+
+### Agreement dan Hasil Pembagian Tugas
+
+Setelah situasi tersebut dikoordinasikan, koordinator mengarahkan agar wisudawan yang meminta saya menjadi LO diberikan kepada Kak Kenzie. Saya kemudian mendapatkan plotting wisudawan baru sebagai pengganti penugasan sebelumnya. Dengan keputusan tersebut, pembagian tugas tetap ditentukan melalui koordinasi dengan koordinator dan tidak saya ubah sendiri.
+
+### Bukti Action Nyata
+
+Tindakan yang saya lakukan dalam situasi ini adalah:
+- Tidak langsung menerima permintaan wisudawan dengan mengubah plotting awal.
+- Mengomunikasikan situasi kepada koordinator.
+- Mengikuti arahan koordinator untuk menyerahkan penugasan wisudawan tersebut kepada Kak Kenzie.
+- Menerima plotting wisudawan baru sebagai pengganti.
+
+:::
+
+## Analisis komunikasi
+
+| Aspek | Analisis |
+|---|---|
+| Tujuan komunikasi | Memastikan permintaan wisudawan dapat ditanggapi tanpa mengubah pembagian tugas secara sepihak. |
+| Pihak yang diajak berkomunikasi | Koordinator sebagai pihak yang memiliki kewenangan menentukan plotting. |
+| Pendekatan | Mengomunikasikan situasi dan mengikuti arahan koordinator sebelum melakukan perubahan penugasan. |
+| Hasil komunikasi | Wisudawan tersebut diberikan kepada Kak Kenzie dan saya mendapatkan plotting wisudawan baru. |
+| Hal yang perlu diperhatikan | Permintaan dari pihak lain perlu ditanggapi, tetapi tetap harus mempertimbangkan kewenangan dan tanggung jawab masing-masing pihak. |
+
+## Penggunaan AI
+
+AI digunakan sebagai alat bantu untuk menyusun dan mengevaluasi refleksi setelah kejadian, bukan untuk menentukan pembagian tugas.
+
+- **Instruksi penting:** Meminta AI membantu menyusun refleksi berdasarkan situasi yang terjadi, mengidentifikasi pihak yang terlibat, serta merapikan hubungan antara masalah, tindakan, dan hasil.
+- **Output yang digunakan/diubah/ditolak:** Hasil AI digunakan sebagai bantuan untuk menyusun struktur analisis. Isi akhirnya disesuaikan dengan kejadian sebenarnya agar tidak menambahkan tindakan atau percakapan yang tidak dilakukan.
+- **Accuracy/privacy/authority checks:** Saya memeriksa kembali kesesuaian hasil AI dengan pengalaman yang terjadi. AI tidak dijadikan sumber keputusan karena kewenangan pembagian tugas tetap berada pada koordinator. Informasi pribadi pihak yang terlibat juga tidak perlu dicantumkan.
+- **What human still needs to learn/do:** Saya tetap perlu memahami situasi secara langsung, mengomunikasikan masalah kepada pihak yang berwenang, dan bertanggung jawab menjalankan keputusan. AI hanya membantu proses penyusunan dan evaluasi refleksi.
+
+## Feedback dan tindak lanjut
+
+**Received response:**
+
+Koordinator memberikan arahan agar wisudawan yang meminta saya menjadi LO diberikan kepada Kak Kenzie. Saya kemudian mendapatkan plotting wisudawan baru.
+
+**What went well:**
+
+Saya tidak langsung mengubah penugasan berdasarkan permintaan pribadi wisudawan. Saya memilih untuk berkoordinasi terlebih dahulu sehingga keputusan pembagian tugas tetap mengikuti arahan koordinator.
+
+**Adaptation/replay:**
+
+Jika menghadapi situasi serupa, saya akan tetap mengomunikasikan perubahan permintaan kepada koordinator sebelum menyepakati perubahan penugasan. Saya juga akan memastikan pihak yang terlibat memahami hasil pembagian tugas yang sudah ditentukan.
+
+**Hal yang masih perlu diperbaiki:**
+
+Saya masih perlu meningkatkan inisiatif dalam mengantisipasi kemungkinan perubahan penugasan dan memastikan komunikasi mengenai perubahan tersebut dilakukan dengan jelas. Selain itu, saya belum menetapkan batas waktu atau mekanisme tindak lanjut khusus apabila koordinasi belum mendapatkan keputusan.
+
+**Next practice:**
+
+Pada kegiatan berikutnya, saya akan lebih aktif mengonfirmasi perubahan penugasan sejak awal dan memastikan keputusan dari koordinator sudah jelas sebelum menjalankan pembagian tugas yang baru.
+
+## Self-assessment
+
+| Kompetensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4 | Mempertimbangkan permintaan wisudawan, kesediaan Kak Kenzie, serta kewenangan koordinator sebelum bertindak. |
+| Objective & State | 4 | Memahami masalah utama dan tujuan untuk menjaga pembagian tugas tetap terkoordinasi. |
+| Repertoire, Language & AI | 3 | Menggunakan koordinasi sebagai pendekatan penyelesaian dan AI sebagai alat bantu refleksi, tetapi belum menunjukkan variasi strategi komunikasi yang lebih luas. |
+| Response & Adaptation | 3 | Mengikuti arahan koordinator dan menerima perubahan plotting, tetapi belum memiliki mekanisme tindak lanjut yang lebih terstruktur. |
+| Agreement, Action & Relationship | 3 | Menghasilkan pembagian tugas baru melalui koordinasi, tetapi belum memiliki bukti evaluasi atau konfirmasi lanjutan setelah perubahan dilakukan. |
+
+**Total:** 17 / 20 — Lanjut.
+
+::: {.assessor-only}
+## Penilaian assessor
+
+- Skor assessor:
+- Catatan:
+- Rekomendasi tindak lanjut:
+:::
