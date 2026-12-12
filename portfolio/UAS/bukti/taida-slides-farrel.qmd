@@ -1,0 +1,123 @@
+---
+title: "Belajar dengan AI tanpa Paham Semu"
+subtitle: "Pesan TAIDA dari kontribusi K-L01"
+author: "Farrel (Tim 01)"
+date: "2026-12-07"
+lang: id
+format:
+  revealjs:
+    slide-number: true
+    theme: simple
+    transition: fade
+---
+
+## Tiga masalah
+
+::: {.incremental}
+- **Penting:** AI membuat jawaban mudah didapat, tetapi belajar bisa melemah jika AI menggantikan usaha berpikir kita.
+- **Akademik:** *paham semu*, yaitu merasa paham padahal belum bisa mengerjakan sendiri.
+- **Kontribusi:** bagaimana mengubah pengetahuan ini menjadi materi yang dipakai teman, diperiksa tim lain, dan dapat dipercaya.
+:::
+
+::: notes
+Buka dengan tiga masalah ini. Tiap masalah akan dijawab oleh pesan TAIDA dan artefak K-L01.
+:::
+
+## Pesan TAIDA dalam satu slide
+
+| | |
+|---|---|
+| **T**arget | Belajar dengan AI tanpa paham semu |
+| **A**ttention | AI tanpa pengaman: skor latihan naik, hasil turun saat AI dicabut |
+| **I**nterest | Soal Bayes: jawaban naluriah 90%, sebenarnya sekitar 8,3% |
+| **D**esire | Pemahaman yang benar-benar milik kita |
+| **A**ction | Coba sendiri dulu, tarik ingatan, jelaskan, minta AI membimbing, cek |
+
+## Target
+
+Setelah belajar K-L01, peserta mampu:
+
+1. Menjelaskan **paham semu**.
+2. Menerapkan **empat prinsip** belajar dengan AI.
+3. Membedakan **AI pemberi jawaban** dari **AI tutor**.
+4. **Memeriksa** jawaban dan sumber dari AI.
+
+## Attention
+
+> Akses ke chatbot tanpa pengaman menaikkan performa saat berlatih, tetapi performa lebih rendah daripada kelompok kontrol saat AI dicabut.
+
+Bastani dkk. (2025), eksperimen lapangan, siswa SMA, matematika.
+
+*Versi tutor dengan pengaman sebagian besar mengurangi efek negatif itu.*
+
+::: notes
+Sebut batas: subjeknya siswa SMA pada pelajaran matematika, jadi belum tentu sama untuk mahasiswa.
+:::
+
+## Interest: coba dulu!
+
+Penyakit diderita **1%** populasi. Tes mendeteksi **90%** orang sakit, tetapi juga positif pada **10%** orang sehat.
+
+Seseorang dites **positif**. Berapa peluang ia sakit?
+
+*Tulis jawabanmu dulu sebelum slide berikutnya.*
+
+## Interest: jawabannya
+
+Dari 1.000 orang:
+
+| | Positif | Negatif | Jumlah |
+|---|---:|---:|---:|
+| Sakit | 9 | 1 | 10 |
+| Sehat | 99 | 891 | 990 |
+| **Jumlah** | **108** | 892 | 1.000 |
+
+Peluang sakit jika positif = 9 / 108 ≈ **8,3%**, bukan 90%.
+
+::: notes
+Kesalahan umum: menukar "positif jika sakit" dengan "sakit jika positif", dan melupakan penyebut (seluruh yang positif). Format frekuensi alami membantu (Gigerenzer & Hoffrage, 1995).
+:::
+
+## Desire: AI jawaban vs AI tutor
+
+| | AI pemberi jawaban | AI tutor |
+|---|---|---|
+| Permintaan | "Jawab soal ini." | "Bimbing aku, jangan beri jawaban akhir." |
+| Peran AI | Memberi hasil jadi | Bertanya, memberi petunjuk bertahap |
+| Peran kita | Membaca | Berpikir dan memperbaiki |
+| Risiko | Paham semu | Lebih lambat, perlu disiplin |
+
+## Action: lima langkah
+
+1. **Coba sendiri** dulu, walau macet.
+2. Jika macet, minta AI **membimbing**.
+3. **Tutup catatan**, susun ulang dari ingatan.
+4. **Jelaskan** dengan kata sendiri.
+5. **Cek** jawaban AI dan sumbernya.
+
+## Bukti kontribusi
+
+- Artefak **K-L01**, diajukan sebagai **PR #23**.
+- Review silang oleh Tim 02: angka Bayes dihitung ulang, hasilnya sama (9/108 ≈ 8,3%; 40/135 ≈ 29,6%).
+- Saran review diterapkan: kunci latihan dilipat, mahasiswa menulis jawaban dulu.
+- Saya meninjau **K-P02** (Tim 12) di **PR #28**.
+
+## Batasan
+
+- Contoh "AI jawaban vs AI tutor" masih ilustrasi, belum transkrip uji asli.
+- Bukti Bastani dkk. dari siswa SMA, bukan mahasiswa.
+- K-L01 belum diuji pada mahasiswa lain.
+
+## Terima kasih
+
+**Pertanyaan?**
+
+Penggunaan AI: draf slide ini disusun dengan bantuan Claude (Anthropic) dan diperiksa penulis.
+
+## Referensi {.smaller}
+
+- Bastani, H., dkk. (2025). Generative AI without guardrails can harm learning. *PNAS, 122*(26), e2422633122. <https://doi.org/10.1073/pnas.2422633122>
+- Dunlosky, J., dkk. (2013). Improving students' learning with effective learning techniques. *Psychological Science in the Public Interest, 14*(1), 4–58. <https://doi.org/10.1177/1529100612453266>
+- Gigerenzer, G., & Hoffrage, U. (1995). How to improve Bayesian reasoning without instruction: Frequency formats. *Psychological Review, 102*(4), 684–704. <https://doi.org/10.1037/0033-295X.102.4.684>
+- Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning. *Psychological Science, 17*(3), 249–255. <https://doi.org/10.1111/j.1467-9280.2006.01693.x>
+- Rozenblit, L., & Keil, F. (2002). The misunderstood limits of folk science. *Cognitive Science, 26*(5), 521–562. <https://doi.org/10.1207/s15516709cog2605_1>

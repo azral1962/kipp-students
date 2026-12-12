@@ -5,10 +5,19 @@ title: "Penugasan dan Kontribusi"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
 
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**Tim, tema, periode dan tautan repo resmi:** Tim 01, tema 01 *AI for Learning*, proyek 21 hari (Minggu 1–3); kontribusi K-L01 saya dikerjakan 5–7 Des 2026. Repo resmi: [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons).
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| K-L01 *Prinsip belajar efektif menggunakan AI* (tema 01, alur belajar AI untuk belajar) | Mahasiswa yang memakai chatbot untuk mengambil jawaban sering merasa paham padahal belum bisa mengerjakan sendiri (paham semu). Wawancara singkat dengan 3 responden anonim (R01–R03) pada 6 Des 2026 oleh Tirta, Athaillah, dan Rosianna, dicatat di kasus [C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61). Temuan: responden belum pernah belajar probabilitas dan statistika secara formal (rata-rata pre-test 3 dari 10), cenderung menganggap persentase yang diberikan sistem sebagai peluang langsung kejadian benar-benar terjadi, dan membutuhkan contoh konkret. Ini sejalan dengan K-L01 yang memakai contoh tes penyakit dan tabel 1.000 orang | | **Farrel Garuda Haryono (18225121):** penulis artefak Knowledge K-L01. Anggota lain Tim 01: Agastya (S-L01 Skill), Banu (P-L01 Prompt), Rosi (C-L01 Kasus dan koordinasi), Tirta dan Athaillah (catatan pilot dan data kasus) | [PR #23 K-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/23); [K-L01 dipakai di kasus C-L01 (PR #61)](https://github.com/azral1962/kipp-triune-academic-commons/pull/61); [review K-P02 di PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28#pullrequestreview-6210411052) | PR #23: **sudah di-merge ke `main`** setelah direview Tim 02 dan direvisi. Review K-P02 sudah dikirim |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+**Bagian yang saya kerjakan dan perubahan yang dapat diperiksa:**
+
+- Menulis K-L01: sasaran belajar, konsep inti (paham semu, *retrieval practice*, menjelaskan dengan kata sendiri, AI sebagai tutor, batas AI), miskonsepsi umum, contoh Bayes dengan tabel 1.000 orang, dua soal latihan beserta kunci, lima referensi, dan catatan penggunaan AI.
+- Memverifikasi lima referensi dengan membuka DOI ke halaman aslinya dan menghitung ulang angka contoh (9/108 ≈ 8,3% dan 40/135 ≈ 29,6%).
+- Merevisi soal latihan 2 agar angkanya tidak sama dengan soal pre-test Form A.
+- Merevisi latihan setelah review Tim 02: kunci jawaban dilipat dan mahasiswa diminta menulis jawaban serta alasannya dulu.
+- Meninjau artefak Tim 12 (K-P02) di PR #28 sebagai reviewer silang ([tautan review](https://github.com/azral1962/kipp-triune-academic-commons/pull/28#pullrequestreview-6210411052)).
+- Menyusun pesan TAIDA dalam bentuk paper dan slide deck (lihat [Showcase](03-showcase.qmd)).
+
+Status PR dan status review di atas ditulis sesuai keadaan per 7 Des 2026.

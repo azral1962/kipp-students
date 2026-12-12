@@ -1,0 +1,97 @@
+---
+title: "Belajar dengan AI tanpa Paham Semu: Pesan TAIDA dari Kontribusi K-L01"
+author: "Farrel (Tim 01)"
+date: "2026-12-07"
+lang: id
+format:
+  html:
+    toc: true
+    number-sections: true
+---
+
+## Abstrak
+
+Chatbot membuat jawaban terasa mudah didapat, tetapi rasa "paham" setelah membaca jawaban AI belum tentu berarti mampu mengerjakannya sendiri. Paper singkat ini menyusun satu pesan dengan kerangka TAIDA (Target, Attention, Interest, Desire, Action) dari kontribusi saya di KIPP Triune Academic Commons, yaitu artefak **K-L01: Prinsip belajar efektif menggunakan AI**. Pesan intinya: pakai AI untuk mendukung usaha berpikir sendiri, bukan menggantikannya, dan buktikan pemahaman dengan mengerjakan ulang tanpa AI. Paper ini juga memaparkan tiga masalah yang melatarinya (penting, akademik, dan kontribusi), bukti kontribusi, serta batasannya.
+
+## Tiga masalah
+
+### Masalah yang penting
+
+Mahasiswa kini sering menempelkan soal ke chatbot lalu membaca jawabannya. Penjelasan AI biasanya rapi, sehingga muncul rasa sudah mengerti. Jika kebiasaan ini menggantikan latihan berpikir, kemampuan yang sebenarnya dibutuhkan saat ujian, penelitian, dan bekerja tidak terbentuk. Bastani dkk. (2025), dalam eksperimen lapangan pada siswa SMA, menemukan bahwa akses ke chatbot tanpa pengaman menaikkan performa saat berlatih, tetapi performa lebih rendah daripada kelompok kontrol ketika akses AI dicabut. Versi tutor dengan pengaman sebagian besar mengurangi efek negatif itu. Artinya, **cara memakai AI** menentukan apakah kita belajar atau hanya merasa belajar.
+
+### Masalah akademik
+
+Secara akademik, masalahnya adalah **paham semu**: merasa paham padahal belum bisa menjelaskan atau mengerjakan ulang. Beberapa temuan psikologi belajar relevan:
+
+- Menarik informasi dari ingatan (*retrieval practice*) menghasilkan ingatan jangka panjang yang lebih baik daripada membaca ulang (Roediger & Karpicke, 2006). Dunlosky dkk. (2013) juga menilai *practice testing* berutilitas tinggi, sedangkan membaca ulang dan menyorot berutilitas rendah.
+- Orang cenderung melebih-lebihkan pemahamannya tentang cara kerja sesuatu sampai diminta menjelaskan langkah demi langkah (Rozenblit & Keil, 2002).
+- Pada penalaran probabilitas, kesalahan umum adalah mengabaikan seberapa langka suatu kejadian (*base-rate neglect*). Format frekuensi alami (misalnya "dari 1.000 orang") membantu orang bernalar dengan benar (Gigerenzer & Hoffrage, 1995).
+
+### Masalah kontribusi
+
+Masalah ketiga bersifat praktis: bagaimana mengubah pengetahuan di atas menjadi **materi yang bisa dipakai teman**, diperiksa tim lain, dan dapat dipercaya. Dalam proyek ini, artefak harus punya sumber yang benar-benar dicek, contoh dan latihan yang kuncinya benar, catatan penggunaan AI yang jujur, dan lolos review silang sebelum masuk portal. Kontribusi yang hanya "terlihat selesai" tidak cukup.
+
+## Pesan TAIDA
+
+| TAIDA | Isi pesan |
+|---|---|
+| **Target** | Mahasiswa memakai AI untuk belajar tanpa jatuh ke paham semu, dan mampu membuktikan pemahamannya tanpa AI. |
+| **Attention** | Akses AI tanpa pengaman bisa menaikkan skor latihan tetapi menurunkan hasil saat AI dicabut (Bastani dkk., 2025). |
+| **Interest** | Soal tes penyakit: jawaban naluriah "90%" ternyata hanya sekitar 8,3%. Rasa paham dari membaca jawaban bisa menipu. |
+| **Desire** | Dengan AI sebagai tutor, kita sendiri yang menghitung dan menjelaskan, sehingga pemahaman benar-benar milik kita. |
+| **Action** | Coba sendiri dulu, tarik ingatan, jelaskan dengan kata sendiri, minta AI membimbing, lalu cek jawaban dan sumbernya. |
+
+### Target
+
+Sasaran belajarnya terukur: setelah mempelajari K-L01, peserta mampu menjelaskan paham semu, menerapkan empat prinsip (coba sendiri dulu, *retrieval practice*, jelaskan dengan kata sendiri, AI sebagai tutor), membedakan AI pemberi jawaban dari AI tutor, dan memeriksa jawaban serta sumber dari AI.
+
+### Attention
+
+Perhatian ditarik dengan temuan yang berlawanan dengan intuisi: alat yang membuat latihan terasa lebih lancar justru bisa melemahkan hasil belajar jika dipakai tanpa pengaman (Bastani dkk., 2025). Catatan batas: subjek studi itu siswa SMA pada pelajaran matematika, jadi hasilnya tidak otomatis berlaku untuk mahasiswa.
+
+### Interest
+
+Minat dijaga dengan contoh yang bisa langsung dicoba. Suatu penyakit diderita 1% populasi. Tes mendeteksi 90% orang sakit, tetapi juga memberi hasil positif pada 10% orang sehat. Seseorang dites positif. Berapa peluang ia sakit? Dari 1.000 orang, 10 sakit dan 9 di antaranya positif; dari 990 orang sehat, 99 positif. Total positif 108, sehingga peluang sakit jika positif adalah 9/108 ≈ **8,3%**, bukan 90%. Pelajarannya: kita keliru bukan karena AI, tetapi karena menukar arah peluang dan melupakan penyebutnya.
+
+### Desire
+
+Keinginan muncul dari manfaat yang realistis: belajar dengan AI sebagai tutor memang lebih lambat dan menuntut disiplin, tetapi hasilnya dapat dibawa ke ujian dan pekerjaan tanpa AI. Perbedaannya: AI pemberi jawaban memberi hasil jadi, sedangkan AI tutor bertanya dan memberi petunjuk bertahap sehingga kitalah yang menghasilkan jawabannya.
+
+### Action
+
+Ajakan bertindak dibuat konkret dalam lima langkah yang bisa dilakukan hari ini:
+
+1. Kerjakan soal atau jelaskan konsepnya sendiri dulu, walau macet.
+2. Jika macet, minta AI membimbing dengan pertanyaan dan petunjuk, bukan jawaban akhir.
+3. Tutup catatan dan susun ulang jawaban dari ingatan.
+4. Jelaskan dengan kata sendiri ke diri sendiri atau teman.
+5. Cek jawaban AI dan sumbernya ke halaman aslinya.
+
+Latihan di K-L01 mendukung langkah ini: kunci dilipat, dan mahasiswa diminta menuliskan jawaban serta alasannya sebelum membuka kunci.
+
+## Bukti kontribusi
+
+- **Artefak:** K-L01 "Prinsip belajar efektif menggunakan AI", diajukan sebagai Pull Request #23 di repositori `azral1962/kipp-triune-academic-commons`. Isinya sasaran belajar, konsep inti, miskonsepsi, contoh Bayes, dua soal latihan beserta kunci, lima referensi, dan catatan penggunaan AI.
+- **Review silang:** reviewer dari Tim 02 (akun `vescentongit`) menghitung ulang tabel Bayes dan mendapat hasil yang sama (9/108 ≈ 8,3% pada contoh dan 40/135 ≈ 29,6% pada latihan). Ia menyarankan kunci latihan dilipat dengan `<details>` dan mahasiswa diminta menulis jawaban serta alasannya terlebih dahulu. Saran itu saya terapkan pada revisi di branch yang sama.
+- **Revisi sebelum review:** soal latihan kedua saya ganti angkanya agar tidak sama dengan soal pre-test, dan referensi diperiksa ulang satu per satu sampai semuanya bertanda terverifikasi.
+- **Review untuk tim lain:** saya meninjau K-P02 (Tim 12) di PR #28, dengan memeriksa ulang hitungan tabel bobot dan uji sensitivitas serta mencatat sisa penanda `[ISI]` dan `[TODO]` yang perlu dibersihkan. [Farrel: tambahkan tautan komentar review setelah dikirim.]
+- **Tautan bukti:** PR #23 (K-L01) dan PR #28 (review K-P02). [Farrel: tambahkan status terbaru PR #23, misalnya sudah di-merge.]
+
+## Batasan
+
+- Contoh perbandingan "AI pemberi jawaban vs AI tutor" di K-L01 masih ilustrasi alur, belum transkrip uji asli. Transkrip dari prompt tutor tim (P-L01) akan menggantikannya.
+- Bukti dari Bastani dkk. (2025) berasal dari siswa SMA pada pelajaran matematika, bukan mahasiswa.
+- K-L01 belum diuji pada mahasiswa lain, jadi klaim bahwa materinya efektif belum terbukti. Yang sudah ada baru pemeriksaan angka, sumber, dan review silang.
+- Hitungan contoh (1%, 90%, 10%) adalah contoh pedagogis, bukan data medis.
+
+## Catatan penggunaan AI dan etika
+
+Draf paper ini disusun dengan bantuan Claude (Anthropic): kerangka, perumusan teks, dan penyusunan tabel TAIDA. Isi artefak K-L01 yang dirujuk, angka contoh, dan referensi diperiksa oleh penulis. Rujukan di bawah dibuka ke halaman aslinya saat K-L01 disusun, dan penulis bertanggung jawab atas isi akhir. Tidak ada data pribadi yang dibagikan ke AI.
+
+## Referensi
+
+- Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), e2422633122. <https://doi.org/10.1073/pnas.2422633122>
+- Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology. *Psychological Science in the Public Interest, 14*(1), 4–58. <https://doi.org/10.1177/1529100612453266>
+- Gigerenzer, G., & Hoffrage, U. (1995). How to improve Bayesian reasoning without instruction: Frequency formats. *Psychological Review, 102*(4), 684–704. <https://doi.org/10.1037/0033-295X.102.4.684>
+- Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255. <https://doi.org/10.1111/j.1467-9280.2006.01693.x>
+- Rozenblit, L., & Keil, F. (2002). The misunderstood limits of folk science: An illusion of explanatory depth. *Cognitive Science, 26*(5), 521–562. <https://doi.org/10.1207/s15516709cog2605_1>

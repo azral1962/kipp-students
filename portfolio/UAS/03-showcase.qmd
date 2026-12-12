@@ -5,6 +5,35 @@ title: "Showcase dan Hasil"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+**Tautan artefak/katalog dan bahan atau bukti showcase:**
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+- Artefak: K-L01 *Prinsip belajar efektif menggunakan AI*, [PR #23](https://github.com/azral1962/kipp-triune-academic-commons/pull/23).
+- Paper TAIDA: [taida-paper-farrel.qmd](bukti/taida-paper-farrel.qmd)
+- Slide deck TAIDA: [taida-slides-farrel.qmd](bukti/taida-slides-farrel.qmd)
+
+**Kebutuhan pengguna.** Mahasiswa yang memakai chatbot hanya untuk mengambil jawaban sering merasa paham padahal belum bisa mengerjakan sendiri. Bastani dkk. (2025) menemukan bahwa akses AI tanpa pengaman menaikkan performa latihan tetapi menurunkan hasil saat AI dicabut (subjek siswa SMA, matematika).
+
+**Peragaan penggunaan artefak.** Peserta mengerjakan soal tes penyakit: prevalensi 1%, sensitivitas 90%, positif palsu 10%, hasil tes positif. Jawaban naluriah "90%" dibandingkan dengan tabel 1.000 orang (10 sakit, 9 positif; 990 sehat, 99 positif) sehingga peluang sakit jika positif = 9/108 ≈ 8,3%. Peserta lalu mencoba soal latihan K-L01 dengan menulis jawabannya dulu sebelum membuka kunci.
+
+**Pesan TAIDA.**
+
+| TAIDA | Isi |
+|---|---|
+| **Target** | Belajar dengan AI tanpa paham semu, dan mampu membuktikan pemahaman tanpa AI |
+| **Attention** | AI tanpa pengaman: skor latihan naik, hasil turun saat AI dicabut |
+| **Interest** | Soal Bayes: 90% terasa benar, hasil sebenarnya sekitar 8,3% |
+| **Desire** | Pemahaman yang benar-benar milik sendiri lewat AI sebagai tutor |
+| **Action** | Coba sendiri dulu, tarik ingatan, jelaskan dengan kata sendiri, minta AI membimbing, cek jawaban dan sumber |
+
+Tiga masalah yang diangkat: **masalah yang penting** (AI bisa melemahkan belajar bila menggantikan usaha berpikir), **masalah akademik** (paham semu dan kesalahan seperti *base-rate neglect*), dan **masalah kontribusi** (mengubah pengetahuan menjadi materi yang bisa dipakai teman, diperiksa tim lain, dan terpercaya).
+
+**Peran II, CI, dan AI.** **II (kecerdasan individu):** saya menulis, menghitung ulang angka Bayes, dan memeriksa lima referensi satu per satu sampai paham alasannya. **CI (kecerdasan kolektif):** review silang Tim 02 mengubah format latihan, dan saya ikut meninjau Tim 12; kualitas artefak naik karena dilihat orang lain. **AI (kecerdasan artifisial):** Claude membantu menyusun kerangka dan draf serta mencari referensi, tetapi kebenaran isi, angka, dan keputusan akhir ada pada saya dan reviewer. (Istilah mengikuti visi charter proyek: kecerdasan individu, kolektif, dan artifisial.)
+
+**Hasil uji dan perubahan.** Review silang Tim 02 menghasilkan perbaikan format latihan (kunci dilipat dan menulis jawaban dulu). Angka Bayes dihitung ulang oleh reviewer dengan hasil sama. Soal latihan 2 diganti agar tidak sama dengan pre-test. Pada sesi uji kasus C-L01 (6 Des 2026, 4 mahasiswa dari luar tim; K-L01 menjadi bagian Learning Path), skor rata-rata naik dari 3 menjadi 7,5 dari 10, *normalized gain* rata-rata 0,64 dan 4 dari 4 peserta ≥ 0,5, tetapi hanya 2 dari 4 peserta memenuhi semua kriteria. Soal mengenali kesalahan chatbot paling sulit. Rincian ada di [Review dan Uji](02-review-dan-uji.qmd) dan [PR #61 C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61).
+
+**Dampak dan keterbatasan.** K-L01 memberi mahasiswa cara belajar dengan AI yang konkret dan bisa diperiksa. Keterbatasannya: contoh "AI jawaban vs AI tutor" masih ilustrasi, belum transkrip uji asli; bukti Bastani dkk. berasal dari siswa SMA; dan K-L01 belum diuji sendirian: hasil uji berasal dari seluruh Learning Path pada 4 peserta, sehingga tidak bisa digeneralisasi.
+
+**Pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut:** Saat berkas ini ditulis belum ada pertanyaan atau saran resmi dari tim lain yang saya terima untuk showcase, jadi tidak saya isi dengan karangan. Persiapan saya (bukan catatan dari tim lain):
+
+- *Pertanyaan yang mungkin muncul:* "Apa buktinya K-L01 membuat mahasiswa benar-benar belajar?" Jawaban saya: belum ada uji khusus K-L01. Yang ada: pemeriksaan angka, sumber, dan review silang, serta uji kasus C-L01 pada 4 mahasiswa untuk seluruh Learning Path (skor rata-rata 3 → 7,5, gain rata-rata 0,64, tetapi hanya 2 dari 4 memenuhi semua kriteria). Temuan Bastani dkk. (2025) berasal dari siswa SMA.
+- *Tindak lanjut yang saya rencanakan:* menambah latihan "temukan kesalahan di jawaban chatbot" di K-L01 karena soal itu paling sulit bagi peserta uji, dan mengganti contoh ilustrasi "AI jawaban vs AI tutor" dengan transkrip uji asli dari prompt tutor tim (P-L01 v0.4).
