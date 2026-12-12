@@ -1,4 +1,5 @@
 ---
+aliases: ["/portfolio/UAS/04-refleksi-individual.html"]
 title: "Refleksi Individual"
 ---
 
@@ -11,7 +12,7 @@ Nama dan NIM mengikuti [daftar anggota](index.qmd). Ringkasan refleksi di bawah 
 
 **Kontribusi tercatat.** Orkhan mengisi kerangka K-L02 dengan langkah menjawab, mencatat keyakinan, memeriksa alasan, dan mencoba soal baru. Contoh tabel 2×2 menunjukkan mengapa peluang komponen cacat setelah ditandai memakai penyebut 26. Dua latihan meminta mahasiswa membetulkan penyebut dan menjelaskan dampak perubahan prevalensi. [PR #53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files) · [Commit bef60c6](https://github.com/azral1962/kipp-triune-academic-commons/commit/bef60c6309822e419d3a8131f7e1ca77cce0ecdd)
 
-**Bahan diseminasi K-L02.** [Paper TAIDA · 2 halaman](paper-k-l02.qmd) · [Deck RevealJS · 5 slide](deck-k-l02.qmd)
+**Bahan diseminasi K-L02.** [Paper TAIDA · 2 halaman](../UAS/paper.qmd) · [Deck RevealJS · 5 slide](../UAS/slides.qmd)
 
 **Keputusan penyusunan.** Saya memilih contoh inspeksi komponen untuk menjelaskan Teorema Bayes. Saya meminta mahasiswa menuliskan alasan memilih penyebut supaya terlihat apakah mereka memahami peluang bersyarat.
 

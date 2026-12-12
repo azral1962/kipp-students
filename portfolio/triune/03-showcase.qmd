@@ -1,4 +1,5 @@
 ---
+aliases: ["/portfolio/UAS/03-showcase.html"]
 title: "Showcase dan Hasil"
 ---
 
@@ -9,7 +10,7 @@ title: "Showcase dan Hasil"
 
 | Artefak | Paper | Bahan showcase 5 menit |
 |---|---|---|
-| K-L02 | [Paper metakognisi](paper-k-l02.qmd) | [Deck K-L02](deck-k-l02.qmd) |
+| K-L02 | [Paper metakognisi](../UAS/paper.qmd) | [Deck K-L02](../UAS/slides.qmd) |
 | S-L02 | [Paper kuis formatif](paper-s-l02.qmd) | [Deck S-L02](deck-s-l02.qmd) |
 | P-L02 | [Paper prompt penguji](paper-p-l02.qmd) | [Deck P-L02](deck-p-l02.qmd) |
 

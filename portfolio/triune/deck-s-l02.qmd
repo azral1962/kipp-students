@@ -1,4 +1,5 @@
 ---
+aliases: ["/portfolio/UAS/deck-s-l02.html"]
 title: ""
 lang: id
 pagetitle: "Kuis yang menunjukkan letak salah paham"

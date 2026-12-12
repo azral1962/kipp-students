@@ -1,7 +1,10 @@
 ---
+aliases: ["/portfolio/UAS/index.html"]
 title: "Portfolio UAS — Tim 02 · AI for Learning"
 status: "Siap dinilai"
 ---
+
+**Muhammad Orkhan · 18225091** · [Paper K-L02](../UAS/paper.qmd) · [Slide K-L02](../UAS/slides.qmd)
 
 Tim 02 mengembangkan modul metakognisi, tutorial penilaian formatif, dan prompt penguji pemahaman. Bersama Tim 01, tim menyusun C-L01 dan alur belajar probabilitas bersyarat dan Teorema Bayes. [Repositori resmi Triune](https://github.com/azral1962/kipp-triune-academic-commons) · [Register artefak](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/ARTIFACT_REGISTER.csv)
 
@@ -15,7 +18,7 @@ Tim 02 mengembangkan modul metakognisi, tutorial penilaian formatif, dan prompt 
 
 | Artefak | Paper | Deck RevealJS |
 |---|---|---|
-| K-L02 · Metakognisi | [Dari merasa paham ke mampu menjelaskan](paper-k-l02.qmd) | [Deck K-L02](deck-k-l02.qmd) |
+| K-L02 · Metakognisi | [Dari merasa paham ke mampu menjelaskan](../UAS/paper.qmd) | [Deck K-L02](../UAS/slides.qmd) |
 | S-L02 · Latihan formatif | [Kuis yang menunjukkan letak salah paham](paper-s-l02.qmd) | [Deck S-L02](deck-s-l02.qmd) |
 | P-L02 · Prompt penguji | [Prompt penguji yang meminta alasan](paper-p-l02.qmd) | [Deck P-L02](deck-p-l02.qmd) |
 
@@ -36,6 +39,6 @@ Ketiga pasangan merupakan bahan diseminasi untuk ditinjau penulis. C-L01 dan Lea
 - [x] Draf paper dan deck untuk K-L02, S-L02, dan P-L02 sudah tertaut.
 - [ ] Konfirmasi paket diseminasi bersama Tim 01, tautkan aktivitas GitHub Discussions dan bukti showcase, serta lengkapi refleksi individual.
 - [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [ ] Kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

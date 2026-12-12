@@ -1,4 +1,5 @@
 ---
+aliases: ["/portfolio/UAS/deck-p-l02.html"]
 title: ""
 lang: id
 pagetitle: "Prompt penguji yang meminta alasan"

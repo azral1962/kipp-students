@@ -1,4 +1,5 @@
 ---
+aliases: ["/portfolio/UAS/paper-s-l02.html"]
 title: "Kuis yang menunjukkan letak salah paham"
 lang: id
 format:

@@ -1,6 +1,9 @@
 ---
 title: "Dari merasa paham ke mampu menjelaskan"
+author: "Muhammad Orkhan (18225091)"
 lang: id
+status: "Siap dinilai"
+aliases: ["/portfolio/UAS/paper-k-l02.html"]
 format:
   html:
     toc: false
@@ -13,7 +16,11 @@ format:
 ---
 
 **K-L02 · Modul metakognisi, belajar aktif, dan uji pemahaman**
-Tim 02 · AI for Learning · Artefak oleh Muhammad Orkhan. [Baca modul K-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files)
+Tim 02 · AI for Learning. [Baca modul K-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files)
+
+::: {.content-visible when-format="html"}
+[Slide presentasi](slides.qmd) · [Bukti kontribusi dan refleksi](../triune/index.qmd)
+:::
 
 ## Abstrak
 
@@ -31,7 +38,7 @@ Satu jawaban benar bisa muncul dari tebakan atau pola yang dihafal. K-L02 memint
 
 ## Desire · Modul dan bukti yang tersedia
 
-Pada contoh modul, 8 komponen cacat termasuk dalam 26 komponen yang ditandai. Menggunakan 8/100 menunjukkan bahwa pengguna masih membandingkan dengan seluruh populasi. Tabel 2×2 membuat penyebut 26 terlihat. Sesudah memeriksa kunci, pengguna mengubah prevalensi dan menjelaskan dampaknya. Pengguna mengerjakan dan memeriksa hitungan, tim menyusun serta mengulas bahan, dan AI dapat memberi pertanyaan penuntun.
+Pada contoh inspeksi, 8 komponen cacat dan 18 komponen baik ditandai. Jawaban 8/10 membalik arah pertanyaan. Jawaban 8/100 memasukkan 74 komponen tanpa tanda. Menulis alasan sebelum membuka kunci memerlukan waktu, tetapi menunjukkan langkah mana yang harus diperbaiki. Setelah mendapatkan 8/26, mahasiswa mengubah proporsi awal dan menguji apakah alasannya masih berlaku.
 
 Dalam C-L01, tiga wawancara bersama memberi konteks. Setelah pilot instrumen pada lima orang, uji alur ringkas pada empat pengguna luar tim mencatat kenaikan rata-rata **3 → 7,5/10**. Dua pengguna memenuhi seluruh kriteria. Belum ada peserta yang mendapat skor penuh pada soal kritik chatbot. K-L02 menjadi salah satu acuan dalam paket dan hasil tersebut belum menunjukkan efek K-L02 secara tersendiri. [PR kasus bersama](https://github.com/azral1962/kipp-triune-academic-commons/pull/61)
 
