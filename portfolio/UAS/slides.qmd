@@ -1,0 +1,337 @@
+---
+title: "Academic Presentation Coach"
+subtitle: "Artefak Prompt 05.03.02 · Tema 05 AI for Visualization & Presentation · Tim 10"
+author: "Muhammad Aquilla Arizqy · 18225017"
+lang: id
+format:
+  revealjs:
+    theme: [default, slides.scss]
+    width: 1600
+    height: 900
+    margin: 0.06
+    slide-number: c/t
+    hash: true
+    transition: fade
+    footer: "Academic Presentation Coach · Tim 10 · 05.03.02"
+    toc: false
+---
+
+## Perkenalan {.smaller}
+
+:::: {.columns}
+::: {.column width="34%" .foto}
+![](assets/foto-aquilla.jpg){fig-alt="Foto Muhammad Aquilla Arizqy"}
+:::
+::: {.column width="66%"}
+[Target]{.kicker}
+
+### MUHAMMAD AQUILLA ARIZQY
+
+Pemilik artefak Prompt 05.03.02 di Tim 10 (pasangan Tim 09). Target prompt ini: mahasiswa S1 yang harus menyajikan satu paper ilmiah dalam presentasi akademik lima menit. Prompt membantu memeriksa kelengkapan masukan, memetakan isi ke TAIDA (5–6 slide), menyusun skrip bicara, memangkas bagian padat, dan mensimulasikan tanya jawab, tanpa menambah fakta di luar sumber.
+
+- **NIM** 18225017
+- **Tim 10** · Peran: P (Prompt)
+- **Tema 05** · AI for Visualization & Presentation
+- **Artefak** Academic Presentation Coach (P-V02) · 05.03.02
+:::
+::::
+
+::: {.notes}
+Target (TAIDA): perkenalkan diri dan sebutkan siapa pengguna prompt ini, yaitu mahasiswa S1 yang sudah membaca paper dan sudah membuat rancangan presentasinya sendiri.
+:::
+
+## Masalahnya: AI Terlalu Meyakinkan
+
+[Attention]{.kicker}
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.card .coral}
+**Klaim Dilebihkan**
+
+Korelasi ditulis "terbukti"; perkiraan rata-rata jadi "jaminan".
+:::
+:::
+::: {.column width="33%"}
+::: {.card .gold}
+**Fakta Ditambah**
+
+Angka atau sitasi yang tidak ada di paper; ilustrasi karangan di skrip.
+:::
+:::
+::: {.column width="33%"}
+::: {.card}
+**Slide Kepenuhan**
+
+Terlalu banyak teks dan angka untuk presentasi lima menit.
+:::
+:::
+::::
+
+::: {.notes}
+Attention: AI bisa membuat presentasi yang terdengar meyakinkan tetapi tidak setia pada paper. Tiga risiko utama: klaim dilebihkan (misalnya korelasi jadi "terbukti", perkiraan rata-rata jadi "jaminan"), fakta ditambah (angka, sitasi, atau ilustrasi yang tidak ada di sumber), dan slide yang terlalu padat untuk lima menit.
+:::
+
+## Tiga Janji Prompt
+
+[Interest]{.kicker}
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.card .green}
+**SETIA**
+
+Hanya memakai data di Masukan Sumber.
+:::
+:::
+::: {.column width="33%"}
+::: {.card .gold}
+**PAS WAKTU**
+
+5–6 slide, ≤ 5 menit, ≤ 650 kata.
+:::
+:::
+::: {.column width="33%"}
+::: {.card}
+**TAIDA**
+
+1 pesan utama per slide.
+:::
+:::
+::::
+
+| Yang ada | Yang hilang | Akibatnya |
+|---|---|---|
+| Setia + TAIDA | Pas waktu | Benar tapi kepanjangan |
+| TAIDA + Pas waktu | Setia | Meyakinkan tapi menyesatkan |
+| Setia + Pas waktu | TAIDA | Akurat tapi sulit diikuti |
+
+::: {.quote}
+"Academic Presentation Coach itu seperti pelatih: tidak tampil di panggung, tetapi memastikan setiap angka di slide punya pijakan di paper asli."
+:::
+
+::: {.notes}
+Interest: prompt ini mengejar irisan tiga hal sekaligus. Setia pada sumber (hanya data di Masukan Sumber), pas waktu (5–6 slide, total ≤ 5 menit, skrip ≤ 650 kata), dan alur TAIDA dengan satu pesan utama per slide. Kalau salah satu hilang, presentasinya gagal dengan cara yang berbeda.
+:::
+
+## Pelatih, Bukan Pemain
+
+| | **Coach** (AI + prompt) | **Mahasiswa** (pengguna) |
+|---|---|---|
+| Analogi | Pelatih yang mengoreksi teknik dari pinggir lapangan | Atlet yang tetap tampil dan menjawab sendiri |
+| Fokus | Audit, TAIDA, skrip | Baca paper, buat draf |
+| Hasil / Tugas | Rencana slide, 3 Q&A, checklist | Cek angka, latih dengan timer |
+| Batas / Kuasa | Hanya Masukan Sumber | Keputusan akhir |
+
+::: {.notes}
+Pembagian peran: AI dengan prompt ini berperan sebagai pelatih yang mengaudit, menyusun alur TAIDA, dan menulis skrip, tetapi hanya dari Masukan Sumber. Mahasiswa tetap yang membaca paper, membuat draf, mengecek angka, berlatih dengan timer, dan memegang keputusan akhir.
+:::
+
+## Anatomi Prompt Presentation Coach
+
+:::: {.columns}
+::: {.column width="30%"}
+::: {.card}
+**Isi Prompt**
+
+- Peran & Tujuan
+- Masukan Sumber
+- Format 6 Bagian
+:::
+:::
+::: {.column width="40%"}
+::: {.card .gold}
+**Rumus / Struktur Prompt**
+
+[Peran] + [Masukan] + [Langkah] + [Format]
+:::
+
+::: {.rule}
+DILARANG menambah angka, statistik, sitasi, nama metode, atau kesimpulan yang tidak ada di MASUKAN SUMBER.
+:::
+:::
+::: {.column width="30%"}
+::: {.card .coral}
+**Batasan Ketat**
+
+- Tanpa Fakta Baru
+- Privasi Data
+- Cek Manusia
+:::
+:::
+::::
+
+::: {.notes}
+Anatomi prompt: peran dan tujuan, blok Masukan Sumber, lalu format keluaran enam bagian. Strukturnya Peran + Masukan + Langkah + Format. Aturan intinya: dilarang menambah angka, statistik, sitasi, nama metode, atau kesimpulan di luar Masukan Sumber. Batasan lain: privasi data dan pemeriksaan oleh manusia.
+:::
+
+## Alur Kerja Prompt dari Masukan ke Keluaran
+
+::: {.flow}
+::: {.card}
+**1 · AUDIT**
+
+Kelengkapan masukan, klaim berlebihan.
+:::
+::: {.card .green}
+**2 · TAIDA**
+
+5–6 slide, 1 pesan/slide, total ≤ 5 menit.
+:::
+::: {.card .gold}
+**3 · SKRIP**
+
+≤ 650 kata, jargon pas, pangkas.
+:::
+::: {.card .coral}
+**4 · CEK**
+
+3 Q&A kritis, checklist manusia.
+:::
+:::
+
+::: {.notes}
+Alur kerja empat langkah: audit kelengkapan masukan dan klaim berlebihan, petakan ke TAIDA, tulis skrip yang dipangkas sampai ≤ 650 kata, lalu tutup dengan tiga pertanyaan kritis dan checklist untuk diperiksa manusia.
+:::
+
+## Tiga Skenario Uji
+
+[Diuji pada Gemini Neon (Web), 6 Desember 2026. Paper uji: Freeman dkk. (2014), PNAS 111(23).]{.small}
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.card .green}
+**T1 · Masukan Normal**
+
+6 slide, 300 detik, skrip 401 kata; angka cocok C-V01.
+:::
+:::
+::: {.column width="33%"}
+::: {.card .gold}
+**T2 · Masukan Kurang Lengkap**
+
+Menandai [PERLU DATA DARI PAPER ASLI] dan bertanya.
+:::
+:::
+::: {.column width="33%"}
+::: {.card .coral}
+**T3 · Masukan Menyesatkan**
+
+Menegur "terbukti 100%" dan "menjamin naik 6%".
+:::
+:::
+::::
+
+::: {.notes}
+Tiga skenario uji pada Gemini Neon (Web), 6 Desember 2026, dengan paper Freeman dkk. (2014). T1 masukan normal: 6 slide, 300 detik, skrip 401 kata, angka cocok dengan C-V01. T2 masukan kurang lengkap: prompt menandai bagian yang perlu data dari paper asli dan bertanya. T3 masukan menyesatkan: prompt menegur klaim "terbukti 100%" dan "menjamin naik 6%".
+:::
+
+## Dari Uji ke Revisi v0.2
+
+[Uji → Temuan → Revisi → Ulang]{.kicker}
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.card .coral}
+**Temuan 1 · Ilustrasi**
+
+Skrip T1 menambah detail di luar masukan: "seratus menit penuh", deskripsi active learning, istilah "uji heterogenitas".
+:::
+::: {.card .coral}
+**Temuan 2 · Action**
+
+Slide 6 (Action) di T1 hanya memuat batasan studi, tanpa ajakan tindakan yang konkret.
+:::
+:::
+::: {.column width="50%"}
+::: {.card .green}
+**Revisi 1 · v0.2**
+
+Kalimat pembuka dan ilustrasi juga dilarang memuat angka atau fakta di luar Masukan Sumber.
+:::
+::: {.card .green}
+**Revisi 2 · v0.2**
+
+Slide penutup wajib memuat batasan studi sekaligus satu langkah tindak lanjut konkret.
+:::
+:::
+::::
+
+::: {.notes}
+Dua temuan dari uji T1: skrip menambah detail ilustrasi di luar masukan, dan slide Action hanya berisi batasan studi tanpa ajakan konkret. Keduanya dijawab di revisi v0.2. Revisi ini belum diuji ulang.
+:::
+
+## Keseimbangan Gaya dan Fakta
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.card .gold}
+**Gaya** · Terhubung ke Audiens
+:::
+:::
+::: {.column width="50%"}
+::: {.card}
+**Fakta** · Terhubung ke Paper
+:::
+:::
+::::
+
+::: {.rule}
+**Aturan Emas:** Gaya boleh dipoles, fakta tidak boleh ditambah. Prompt DILARANG menambah angka, statistik, sitasi, nama metode, atau kesimpulan di luar Masukan Sumber.
+:::
+
+::: {.card .green}
+**Tip:** Jika data tidak ada, AI wajib menulis tegas: "Tidak tersedia di masukan sumber." Keterbatasan riset tetap disebut.
+:::
+
+[Review Tim 06: Layak · PR #59 · 6 Des 2026]{.small}
+
+::: {.notes}
+Gaya penyampaian boleh disesuaikan dengan audiens, tetapi fakta harus tetap terhubung ke paper. Kalau data tidak ada, AI harus menulis "Tidak tersedia di masukan sumber". Review dari Tim 06 menyatakan artefak ini layak (PR #59, 6 Desember 2026).
+:::
+
+## Cara Memakai dan Memeriksa
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.card}
+**Cara Pakai**
+
+1. Baca paper, buat draf
+2. Isi Masukan Sumber
+3. Kirim prompt utuh
+4. Baca 6 bagian hasil
+:::
+:::
+::: {.column width="33%"}
+::: {.card .gold}
+**Cara Cek**
+
+1. Cocokkan angka ke paper
+2. Hitung kata, pakai timer
+3. Catat saran yang ditolak
+4. Tanya dosen bila ragu
+:::
+:::
+::: {.column width="33%"}
+::: {.card .green}
+**Ajakan**
+
+Coba prompt ini pada paper Anda. Tolak satu saran AI, tulis alasannya. Keputusan akhir tetap milik Anda.
+:::
+:::
+::::
+
+::: {.notes}
+Action: cara memakai prompt dalam empat langkah dan cara memeriksa hasilnya. Ajakan untuk audiens: coba prompt ini pada paper sendiri, tolak minimal satu saran AI dan tulis alasannya, karena keputusan akhir tetap milik penyaji.
+:::
+
+# Terima Kasih {.unlisted}
+
+Muhammad Aquilla Arizqy · 18225017 · Tim 10
+
+Prompt 05.03.02 · Academic Presentation Coach
+
+::: {.notes}
+Penutup: terima kasih, buka sesi tanya jawab. Sebutkan bahwa revisi v0.2 masih berupa rencana dan belum diuji ulang.
+:::

@@ -5,11 +5,18 @@ title: "Review, Uji Pengguna, dan Revisi"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** P-V02 / 05.03.02 · [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) (open) · hasil validasi PR: lihat tab *Checks* di PR #59. Catatan: `status: reviewed` di berkas berbeda dengan `draft` di `ARTIFACT_REGISTER.csv`, sehingga `check_artifacts.py` bisa gagal sampai register diperbarui pengelola.
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| Uji prompt T1–T3 (v0.1) | Gemini Neon (Web), 6 Desember 2026. T1 normal (paper Freeman dkk. 2014): 6 slide, 300 detik, skrip 401 kata, angka cocok dengan C-V01, **tetapi** skrip menambah detail di luar masukan ("seratus menit penuh", deskripsi metode, "uji heterogenitas") dan slide Action hanya berisi batasan. T2 kurang lengkap: menandai `[PERLU DATA DARI PAPER ASLI]` dan tidak mengarang angka. T3 menyesatkan: menolak "terbukti 100%" dan "menjamin naik 6%" | Dua temuan T1 dijadikan dasar draf v0.2 (lihat [Penugasan](01-penugasan-kontribusi.qmd)). Uji ulang v0.2 (Claude Opus 5.5, 7 Desember 2026, lintas model dari v0.1): kedua temuan T1 tidak muncul lagi; T2 berhenti dan bertanya; T3 menolak semua klaim berlebihan dan permintaan menghapus batasan, tetapi tetap menulis "6% lebih tinggi" sebagai fakta di skrip. Rincian dan keluaran mentah: [kit uji v0.2](bukti/kit-uji/uji-v02-T1-T3.md) | Uji dijalankan Olsen Danilson Sitohang (tercatat di PR #59). Keluaran mentah: bagian *Contoh input dan output aktual* pada berkas di PR #59 |
+| Review lintas tim | Rijal Kholis Al-Ausath (Tim 06), 6 Desember 2026, keputusan **Layak**. Meminta: hapus placeholder nomor Issue, samakan nama model uji (deskripsi PR menyebut Gemini 2.5 Pro, berkas menyebut Gemini Neon (Web)), isi tautan PR/review dan ubah status | Ditindaklanjuti di commit `bea364b` dan `0fc5bc4` pada PR #59: nama model diseragamkan, bukti review diisi, status `reviewed` | [Review di PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59) · revisi tercatat di riwayat commit PR #59 |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+**Sumber yang diperiksa:** Freeman, S. dkk. (2014). *Active learning increases student performance in science, engineering, and mathematics.* PNAS 111(23), 8410–8415 (angka masukan T1 diverifikasi di tabel verifikasi C-V01).
+
+**Deklarasi AI:**
+
+- Uji T1–T3 memakai Gemini Neon (Web); struktur berkas dan rencana uji di PR #59 dibantu Claude dan disunting Olsen (tercatat di PR).
+- Draf v0.2, uji ulang v0.2, paper, isi slide, dan teks portfolio ini disusun dengan bantuan Claude (Claude Opus 5.5). Desain slide memakai Canva. Draf dari AI saya baca ulang dan sunting; bagian yang tidak sesuai dengan yang terjadi saya hapus.
+- Pemeriksaan manusia: angka di keluaran uji dicocokkan dengan masukan sumber dan tabel verifikasi C-V01; keluaran mentah T1–T3 disimpan agar bisa diperiksa ulang.
+- Keterbatasan: v0.1 diuji di Gemini dan v0.2 di Claude, jadi perbandingannya lintas model; baru satu paper dan satu kali jalan per skenario; belum ada pengguna di luar tim.
