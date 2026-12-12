@@ -1,8 +1,8 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -18,8 +18,98 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 - Position–interest analysis, common ground, dan options.
 - Negotiation evidence, agreement/dissent, dan relationship review.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 2 Desember 2026, rapat koordinasi daring 30 menit melalui Discord *voice channel* untuk menyepakati struktur rundown dan mekanisme praktik langsung (*hands-on*) pada Sesi 6 seminar UI/UX (*Interactive Prototyping & Design Handoff*, 19 Desember 2026).
+
+**Persons dan relationship:** Saya (koordinator *outreach* & logistik teknis) memfasilitasi diskusi antara Project Officer (ketua pelaksana), Koordinator Divisi Acara (rekan sejajar penyusun alur materi), dan Koordinator Komunitas & Peserta (rekan sejajar yang menghimpun ekspektasi pendaftar). Identitas personal disamarkan menjadi peran fungsional untuk menjaga privasi.
+
+**Objective dan initial state:** Menghasilkan kesepakatan alokasi durasi dan format praktik Sesi 6 yang menyeimbangkan batas waktu acara dengan kebutuhan praktik peserta. Pada *initial state*, setiap pihak memiliki *position* dan *state TAIDA* yang berbeda sehingga diskusi sempat menemui jalan buntu pada pembagian menit rundown.
+
+## Evidence
+
+::: {.evidence-block}
+### 1. Stakeholder Person Map & Multi-State TAIDA
+
+| Person | Position | Interest / Constraint | Authority | State |
+|---|---|---|---|---|
+| Project Officer | “Total durasi acara tidak boleh lebih dari 120 menit” | Menjaga ketepatan waktu dan mencegah *drop-off* peserta di akhir sesi | *Final approval* rundown resmi | Desire |
+| Koordinator Divisi Acara | “Sesi praktik Figma butuh minimal 60 menit” | Kedalaman pemahaman teknis *prototyping* dan *design handoff* | Mengatur pembagian segmen materi & praktik | Desire |
+| Koordinator Komunitas & Peserta | “Harus ada 30 menit Q&A dan bedah karya peserta” | Kepuasan pendaftar dan interaksi dua arah dengan pembicara | Mengelola ekspektasi & saluran umpan balik peserta | Interest |
+| Faiq (Koordinator Outreach & Logistik) | “Aset latihan wajib dibagikan H-1 agar tidak habis waktu di setup” | Kelancaran teknis ruang daring tanpa hambatan instalasi saat acara | Distribusi aset pra-acara & manajemen ruang Zoom | Action |
+
+**Common ground:** Seluruh pihak sepakat bahwa Sesi 6 harus selesai tepat waktu dalam batas 120 menit tanpa mengorbankan pengalaman praktik nyata yang menjadi nilai jual utama sesi penutup.
+
+### 2. Options dan Trade-off yang Dibahas
+
+- **Opsi 1 — Rundown Terstruktur 120 Menit dengan *Starter Kit* H-1:** 35 menit pemaparan & demo inti, 50 menit praktik terpandu menggunakan *starter kit* Figma yang sudah dibagikan H-1, 25 menit Q&A + bedah 2 prototipe peserta, dan 10 menit pembukaan/penutupan. *Trade-off:* Durasi praktik lebih padat, tetapi seluruh segmen terpenuhi tanpa molor.
+- **Opsi 2 — Memperpanjang Durasi Acara Menjadi 150 Menit:** Memberi ruang penuh untuk praktik 60 menit dan Q&A 30 menit. *Trade-off:* Berisiko menurunkan tingkat kehadiran peserta hingga akhir dan melampaui kesepakatan waktu dengan pembicara.
+- **Opsi 3 — Mengganti Praktik Langsung dengan Demo Satu Arah:** Menghemat waktu koordinasi teknis. *Trade-off:* Tidak memenuhi ekspektasi peserta terhadap tema *interactive prototyping*.
+
+### 3. Transkrip Negosiasi, Agreement, dan Specific Dissent
+
+> **Project Officer:** "Saya tidak bisa menyetujui rundown 150 menit karena komitmen awal ke pembicara adalah 2 jam, dan di sesi sebelumnya peserta mulai turun setelah lewat 2 jam."  
+> **Koordinator Acara:** "Kalau dipotong jadi 2 jam dan Q&A tetap 30 menit, waktu praktik Figma tinggal 40 menit. Peserta pemula baru buka file saja sudah habis 10 menit."  
+> **Koordinator Komunitas:** "Tapi dari survei pendaftaran, 70% peserta justru menunggu sesi bedah..." *(terpotong oleh saya)*  
+> **Faiq (Repair):** "Maaf memotong tadi, silakan lanjutkan dulu poin soal survei pendaftarnya."  
+> **Koordinator Komunitas:** "Terima kasih. Poin saya, 70% pendaftar memilih Sesi 6 karena ingin ada bedah karya dan Q&A langsung, bukan hanya menonton."  
+> **Faiq (Reframing & Options):** "Keduanya sama-sama menghindari sesi yang terasa terburu-buru. Masalahnya bukan pada durasi 50 menit praktiknya, melainkan 10 menit pertama yang habis untuk menyiapkan file kerja. Bagaimana jika kita pilih Opsi 1 (total 120 menit): *starter kit* Figma dan panduan duplikasi kita kirim ke email peserta pada H-1, sehingga 50 menit saat acara murni dipakai praktik, dan Q&A + bedah 2 karya tetap mendapat 25 menit?"  
+> **Project Officer:** "Kalau totalnya tetap 120 menit dan aset dikirim H-1, saya setuju."  
+> **Koordinator Komunitas:** "25 menit untuk Q&A dan bedah 2 karya sudah cukup mewakili kebutuhan peserta."  
+> **Koordinator Acara:** "Saya setuju menjalankan Opsi 1, tapi saya minta dicatat satu keberatan: menggabungkan *prototyping* dan *design handoff* dalam 50 menit masih berisiko terlalu padat bagi peserta pemula."
+
+**Agreement & Specific Dissent:**
+- **Keputusan yang disepakati:** Menjalankan **Opsi 1** (total 120 menit: 10' pembukaan/penutupan, 35' materi & demo, 50' praktik terpandu, 25' Q&A & bedah 2 karya) dengan distribusi *starter kit* Figma oleh tim logistik maksimal pada 18 Desember 2026 pukul 18.00 WIB (H-1).
+- **Catatan *specific disagreement* (dissent):** Keberatan Koordinator Acara mengenai kepadatan materi *design handoff* dalam blok 50 menit dicatat secara eksplisit dalam notulensi keputusan (tidak dihapus demi konsensus semu).
+- **Threshold & Review:** Tim akan melakukan *dry-run* simulasi praktik bersama pembicara pada 17 Desember 2026 (H-2). Jika simulasi praktik memakan waktu lebih dari 55 menit, maka bagian *design handoff* akan dipadatkan menjadi studi kasus *walkthrough* 15 menit agar tidak mengorbankan sesi Q&A.
+
+**Kontribusi saya:** Memetakan posisi, kepentingan, otoritas, dan *state* keempat pemangku kepentingan; membingkai ulang konflik durasi menjadi masalah persiapan pra-acara (*setup time*); menawarkan Opsi 1 sebagai titik temu; melakukan *communication repair* saat memotong pembicaraan; serta mendokumentasikan *specific dissent* dan *threshold* evaluasi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Mengenali perbedaan orientasi tiap peran: Project Officer fokus pada kepatuhan waktu, Koordinator Acara pada ketuntasan materi teknis, dan Koordinator Komunitas pada kepuasan interaksi peserta. |
+| Objective & state | Mengelola multi-state TAIDA secara simultan (dari *Interest* dan *Desire* yang saling bertentangan menuju *Action* bersama) tanpa memaksakan kesepakatan tunggal yang mengabaikan kekhawatiran teknis. |
+| Repertoire & language | Menggunakan teknik *reframing* ("Masalahnya bukan pada durasi 50 menit praktiknya, melainkan 10 menit pertama yang habis untuk menyiapkan file..."), penyajian *options & trade-off*, serta pencatatan *specific dissent*. |
+| Response & adaptation | Saat Koordinator Acara menyatakan keraguan atas kepadatan materi *design handoff* dalam 50 menit, saya tidak memaksa ia mengubah pendapatnya, melainkan memasukkan keberatan tersebut ke dalam aturan *threshold* saat *dry-run* H-2. |
+| Agreement/action | Kesepakatan lengkap mencakup pembagian menit rundown, tenggat distribusi *starter kit* H-1 (18 Desember 2026), pencatatan *dissent*, dan ambang batas evaluasi *dry-run* H-2 (17 Desember 2026). |
+| Relationship outcome | Seluruh pemangku kepentingan mengonfirmasi bahwa keputusan rapat tercatat akurat. Momen *repair* langsung saat memotong pembicaraan menjaga rasa dihargai pada perwakilan komunitas peserta. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Menggunakan Gemini sebelum rapat untuk menyusun matriks *position–interest* dan merumuskan tiga alternatif pembagian waktu beserta *trade-off*-nya sebagai bahan diskusi.
+- **Prompt atau instruksi penting:** Meminta alternatif solusi untuk mengatasi benturan antara batas waktu acara 120 menit dengan kebutuhan sesi praktik langsung (*hands-on*) dan Q&A.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Kerangka tabel pemetaan pemangku kepentingan dan gagasan distribusi *starter kit* pra-acara digunakan; usulan AI untuk membagi peserta ke dalam *breakout room* terpisah ditolak karena tidak sesuai dengan kapasitas moderator dan otoritas teknis pembicara pada sesi pleno.
+- **Pemeriksaan accuracy, privacy, dan authority:** Hasil survei pendaftar (70% minat bedah karya) dan jadwal *dry-run* H-2 diverifikasi bersama Koordinator Komunitas dan Project Officer. Keputusan final lahir dari kesepakatan para pemegang otoritas, bukan dipilih oleh AI.
+- **Apa yang tetap Anda pelajari sebagai manusia:** Menjaga dinamika rapat multi-pihak tetap setara, menyadari secara langsung ketika memotong pembicaraan orang lain dan memperbaikinya (*repair*), serta merawat perbedaan pendapat (*dissent*) menjadi mekanisme pengaman proyek.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Pasca-rapat, Koordinator Komunitas mengapresiasi kesempatan menyelesaikan penjelasan survei pendaftar setelah sempat terpotong, sementara Koordinator Acara menilai pencatatan *dissent* dan *threshold dry-run* H-2 membuat keputusannya lebih adil dan terukur.
+
+**Adaptation/replay:** Menghentikan interupsi secara langsung di tengah rapat dengan meminta maaf dan mempersilakan Koordinator Komunitas menyelesaikan argumennya sebelum mengajukan opsi kompromi.
+
+**Next practice:** Menahan diri untuk tidak langsung menawarkan solusi sebelum seluruh pemangku kepentingan selesai menyampaikan *interest* dan kendala masing-masing secara utuh.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Posisi, kepentingan, otoritas, dan *state* keempat pihak dipetakan dan dihormati sepanjang negosiasi. |
+| Objective & State | 4 | Berhasil menyelaraskan multi-state (*Interest*, *Desire*, *Action*) ke dalam satu kerangka eksekusi 120 menit. |
+| Repertoire, Language & AI | 4 | Menggunakan *reframing*, perbandingan opsi-*trade-off*, dan membatasi peran AI hanya pada persiapan alternatif. |
+| Response & Adaptation | 4 | Keberatan kepadatan materi diakomodasi melalui mekanisme *specific dissent* dan *threshold* evaluasi *dry-run* H-2. |
+| Agreement, Action & Relationship | 3 | *Agreement*, tenggat H-1, *dissent*, dan momen *communication repair* terdokumentasi lengkap dan disetujui semua pihak. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

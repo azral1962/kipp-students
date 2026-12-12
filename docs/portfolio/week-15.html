@@ -49,7 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-203915e38f321827cd61918772c1e604.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,6 +79,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -173,7 +202,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../portfolio/week-01.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Character Map</span></a>
+ <span class="menu-text">Character Map — Minggu 1</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -185,19 +214,19 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../portfolio/week-03.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Relationship Conversation</span></a>
+ <span class="menu-text">Relationship Conversation: Mendengarkan Tanpa Memperbaiki</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../portfolio/week-04.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Five-Language Translation Portfolio</span></a>
+ <span class="menu-text">Portofolio Terjemahan Lima Bahasa: Public Key Cryptography</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../portfolio/week-05.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Professional Discovery Interview</span></a>
+ <span class="menu-text">Portofolio Wawancara Penemuan Kebutuhan: Discovery &amp; Problem Statement</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -263,7 +292,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+ <span class="menu-text">Portofolio UAS: KIPP Triune Academic Commons</span></a>
   </div>
 </li>
     </ul>
@@ -281,7 +310,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
   <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
-  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
+  <li><a href="#penggunaan-ai-ai-critique-reflection" id="toc-penggunaan-ai-ai-critique-reflection" class="nav-link" data-scroll-target="#penggunaan-ai-ai-critique-reflection">Penggunaan AI (AI Critique &amp; Reflection)</a></li>
   <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
   <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
   <ul class="collapse">
@@ -333,35 +362,80 @@ ul.task-list li input[type="checkbox"] {
 <li>Rekaman/transcript, observer feedback, serta decisive adaptation.</li>
 <li>Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled" title="Lihat contoh pengisian">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-15.html">Buka contoh fiktif Minggu 15</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
 </section>
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<p><strong>Tanggal dan setting:</strong> 21 Desember 2026, rapat evaluasi akhir dan serah-terima tata kelola daring melalui Discord <em>voice channel</em> pasca-pelaksanaan Sesi 6 rangkaian seminar UI/UX (<em>Interactive Prototyping &amp; Design Handoff</em>, 19 Desember 2026).</p>
+<p><strong>Persons dan relationship:</strong> Saya berperan sebagai <strong>student coordinator &amp; facilitator</strong> (perancang templat <em>Poster Brief</em> dan alur <em>starter kit</em> H-1) yang memfasilitasi evaluasi bersama Project Officer (pemegang otoritas SOP kepanitiaan), Koordinator Divisi Acara (pemilik substansi ToR), Koordinator Divisi Publikasi &amp; Desain (pengguna hilir materi promosi), dan Koordinator Komunitas &amp; Peserta (pengelola umpan balik pendaftar). Identitas personal disamarkan untuk menjaga privasi.</p>
+<p><strong>Objective dan initial state:</strong> Mengintegrasikan evaluasi seluruh alur koordinasi dari Minggu 6–14 untuk menghasilkan keputusan berbasis <em>evidence</em>—melanjutkan, memodifikasi, atau menghentikan standar <em>Poster Brief</em> berlabel <code>DRAFT</code>/<code>FINAL</code> dan paket <em>starter kit</em> H-1—sekaligus mengalihkan kepemilikan operasional (<em>handover</em>) agar sistem berjalan mandiri tanpa bergantung pada peran saya. Pada <em>initial state</em>, masing-masing pihak membawa penilaian yang berbeda: Publikasi dan Komunitas melihat peningkatan kelancaran Sesi 6, Koordinator Acara masih menyoroti beban disiplin pembaruan status, dan Project Officer belum memutuskan apakah mekanisme ini layak dijadikan SOP resmi program kerja berikutnya.</p>
 </section>
 <section id="evidence" class="level2">
 <h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
 <div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
+<section id="person-character-state-map-dan-performance-plan" class="level3">
+<h3 class="anchored" data-anchor-id="person-character-state-map-dan-performance-plan">1. Person, Character, State Map, dan Performance Plan</h3>
+<ul>
+<li><strong>Character &amp; posisi:</strong> Fasilitator evaluasi dan inisiator perbaikan alur kerja; bukan pemegang otoritas penetapan SOP resmi kepanitiaan.</li>
+<li><strong>Initial states:</strong>
+<ul>
+<li><em>Project Officer:</em> Netral / mempertimbangkan adopsi SOP, berhati-hati terhadap aturan yang sulit ditegakkan.</li>
+<li><em>Koordinator Divisi Publikasi:</em> <strong>Desire</strong> tinggi untuk mempertahankan blok <em>Poster Brief</em> berstatus <code>FINAL</code> H-7 karena poster Sesi 6 rilis tepat waktu di H-5 tanpa revisi teks.</li>
+<li><em>Koordinator Divisi Acara:</em> <strong>Interest dengan reservasi</strong>; mengakui pemisahan kontak pribadi aman, tetapi merasa pembaruan <em>timestamp</em> manual di dokumen ToR masih bergantung pada pengingat.</li>
+<li><em>Koordinator Komunitas:</em> <strong>Desire</strong> mempertahankan distribusi <em>starter kit</em> H-1 karena sesi praktik 50 menit berjalan tanpa kendala instalasi file peserta.</li>
+</ul></li>
+<li><strong>Performance plan:</strong> (1) Presentasi ringkasan data 2 menit tanpa klaim berlebihan, (2) verifikasi interpretasi dan hambatan bersama tiap koordinator, (3) perumusan opsi keberlanjutan dan <em>ownership</em>, (4) negosiasi batas tanggung jawab serta pencatatan <em>specific disagreement</em>, dan (5) penutupan eksplisit dengan jadwal masa transisi.</li>
+</ul>
+</section>
+<section id="transkrip-capstone-performance-decisive-adaptation" class="level3">
+<h3 class="anchored" data-anchor-id="transkrip-capstone-performance-decisive-adaptation">2. Transkrip Capstone Performance &amp; Decisive Adaptation</h3>
+<p><strong>Ringkasan data yang dipaparkan (2 menit):</strong> Pada Sesi 6 (19 Desember 2026), poster utama berhasil terbit pada H-5 tanpa revisi jadwal/judul, <em>starter kit</em> Figma terkirim pada H-1 pukul 17.30 WIB, dan seluruh segmen 120 menit selesai tepat waktu. Namun, tercatat satu kali keterlambatan perubahan status dari <code>DRAFT</code> ke <code>FINAL</code> (baru diubah pada H-6 pagi sehingga memerlukan pengingat langsung) serta jumlah sampel pengujian baru mencakup satu rangkaian penuh pada Sesi 6.</p>
+<blockquote class="blockquote">
+<p><strong>Faiq (Pernyataan Awal):</strong><br>
+“Data Sesi 6 mendukung penetapan templat <em>Poster Brief</em> dan paket <em>starter kit</em> H-1 sebagai SOP wajib seluruh acara divisi semester depan.”</p>
+<p><strong>Koordinator Acara (Objection):</strong><br>
+“Saya kurang setuju kalau langsung diwajibkan sebagai SOP semua acara tanpa penyesuaian. Di Sesi 6 kemarin, status ToR tetap baru berubah ke <code>FINAL</code> setelah kamu ingatkan di H-6. Kalau tidak ada yang memantau seperti kamu, aturan H-7 bisa macet lagi.”</p>
+<p><strong>Faiq (Decisive Adaptation):</strong><br>
+“Koreksi yang tepat—saya terlalu cepat menyebut data satu sesi mendukung kewajiban SOP penuh. Berarti hambatan utamanya bukan pada format templatnya, melainkan siapa pemilik pengingat (<em>reminder ownership</em>) ketika saya selesai bertugas di kepanitiaan ini. Bagaimana jika kita batalkan usulan SOP wajib penuh, dan fokus membahas dua hal: apakah templat ini cukup dijadikan <em>opsional terstandar</em> untuk acara berseri, serta siapa yang memegang kendali audit H-7?”</p>
+<p><strong>Project Officer:</strong><br>
+“Saya setuju kalau statusnya <em>standar opsional</em> untuk acara berseri, bukan kewajiban kaku bagi semua divisi. Tapi saya tidak ingin menambah jabatan baru khusus pengingat.”</p>
+<p><strong>Koordinator Publikasi:</strong><br>
+“Karena tim desain yang paling membutuhkan bahan di H-7, tim Publikasi bersedia menjadi <em>owner</em> pengecekan status <code>FINAL</code> di kalender produksi kami, asalkan Koordinator Acara tetap bertanggung jawab atas akurasi isi blok ringkasannya.”</p>
+<p><strong>Koordinator Komunitas:</strong><br>
+“Untuk distribusi <em>starter kit</em> H-1, saya setuju tetap dipakai kalau ada sesi praktik, tapi saya mencatat keberatan: format FAQ satu halaman kemarin masih terlalu teks-berat untuk peserta pemula, sebaiknya ditambah panduan visual singkat.”</p>
+</blockquote>
+</section>
+<section id="outcome-agreement-specific-disagreement-relationship-outcome" class="level3">
+<h3 class="anchored" data-anchor-id="outcome-agreement-specific-disagreement-relationship-outcome">3. Outcome (Agreement, Specific Disagreement, &amp; Relationship Outcome)</h3>
+<ul>
+<li><strong>Explicit Agreement:</strong>
+<ol type="1">
+<li><strong>Status sistem:</strong> Blok <em>Poster Brief</em> berlabel <code>DRAFT</code>/<code>FINAL</code> dan <em>starter kit</em> H-1 ditetapkan sebagai <strong>templat standar yang direkomendasikan</strong> untuk kegiatan berseri/lokakarya praktik (bukan SOP wajib seluruh kepanitiaan).</li>
+<li><strong>Pembagian <em>ownership</em> baru:</strong> Koordinator Divisi Acara menjadi <em>owner</em> substansi dan pembaruan status <code>FINAL</code>; Koordinator Divisi Publikasi menjadi <em>owner</em> pengecekan jadwal tarik data pada H-7 di kalender produksi desain; Project Officer memegang otoritas eskalasi bila melewati H-6.</li>
+<li><strong>Transisi peran (<em>handover</em>):</strong> Saya menyerahkan seluruh templat dokumen ToR, panduan anonimisasi data kontak, dan log evaluasi ke arsip bersama paling lambat 28 Desember 2026, serta resmi mengakhiri peran sebagai operator audit harian.</li>
+<li><strong>Review plan:</strong> Evaluasi lintas kepengurusan dijadwalkan pada awal periode program kerja berikutnya setelah dua kali penggunaan mandiri tanpa keterlibatan saya.</li>
+</ol></li>
+<li><strong>Specific Disagreement (Dissent):</strong> Koordinator Komunitas mencatat ketidaksepakatan spesifik bahwa panduan pra-sesi (<em>Onboarding &amp; FAQ</em>) perlu dilengkapi tangkapan layar visual langkah duplikasi file, bukan hanya teks ringkas. Disepakati bahwa revisi visual FAQ menjadi syarat sebelum templat panduan dipakai ulang.</li>
+<li><strong>Relationship Outcome:</strong> Seluruh koordinator mengonfirmasi bahwa keberatan mereka terakomodasi dalam keputusan akhir. Koordinator Acara merasa terbebas dari tekanan aturan kaku, Publikasi memperoleh kejelasan hak akses produksi, dan transisi keluar saya dari peran operator berjalan tanpa meninggalkan ketergantungan.</li>
+</ul>
+</section>
+<section id="observer-feedback-dan-replay" class="level3">
+<h3 class="anchored" data-anchor-id="observer-feedback-dan-replay">4. Observer Feedback dan Replay</h3>
+<ul>
+<li><strong>Observer feedback:</strong> Rekan pengamat (Project Officer dalam sesi refleksi singkat pasca-rapat) menilai momen penghentian usulan SOP wajib setelah keberatan Koordinator Acara merupakan adaptasi yang matang. Namun, ia mencatat kalimat pembuka <em>“Data Sesi 6 mendukung penetapan SOP wajib”</em> terdengar terlalu absolut untuk ukuran sampel satu sesi.</li>
+<li><strong>Replay (Perbaikan rumusan pembuka):</strong><br>
+&gt; <em>“Data Sesi 6 menunjukkan rilis poster H-5 dan sesi praktik 120 menit dapat tercapai, sementara satu keterlambatan status di H-6 membuka risiko ketergantungan pada pengingat manual. Mari kita uji bersama apakah mekanisme ini layak dilanjutkan dan siapa pemilik prosesnya.”</em></li>
+</ul>
+<p><strong>Kontribusi saya:</strong> Menyusun peta karakter dan <em>state</em> lintas minggu, mempresentasikan data hasil pelaksanaan Sesi 6 secara transparan beserta keterbatasannya, melakukan <em>decisive adaptation</em> dengan menarik usulan SOP kaku ketika muncul keberatan <em>ownership</em>, memfasilitasi pembagian tanggung jawab permanen antar-divisi, mendokumentasikan <em>dissent</em>, serta melakukan <em>replay</em> rumusan klaim berbasis bukti.</p>
+</section>
 </div>
 </section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Elemen</th>
@@ -371,51 +445,55 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Memahami pergeseran karakter diri dari inisiator/operator aktif (Minggu 6–14) menjadi fasilitator transisi yang melepaskan kendali operasional agar otoritas tetap berada pada divisi fungsional.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Mengelola empat <em>state</em> berbeda (<em>netral</em>, <em>interest dengan reservasi</em>, dan dua <em>desire</em>) serta ketidakpastian data satu sesi dengan menurunkan target dari “wajib SOP penuh” menjadi “standar opsional dengan <em>owner</em> jelas”.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Memadukan paparan data ringkas, pengakuan terbuka atas klaim yang terlalu cepat (<em>self-correction</em>), pencatatan <em>specific disagreement</em>, serta <em>replay</em> bahasa berbasis bukti (<em>evidence-calibrated language</em>).</td>
 </tr>
 <tr class="even">
 <td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Keberatan Koordinator Acara mengenai ketergantungan pengingat manual langsung mengubah arah rapat dari pemaksaan aturan menjadi negosiasi <em>reminder ownership</em> dan perancangan <em>handover</em>.</td>
 </tr>
 <tr class="odd">
 <td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Menghasilkan kesepakatan lengkap mencakup ruang lingkup standar opsional, <em>owner</em> tiap tahapan (Acara, Publikasi, Project Officer), tenggat serah-terima arsip 28 Desember 2026, syarat revisi visual FAQ, dan jadwal review periode berikutnya.</td>
 </tr>
 <tr class="even">
 <td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Seluruh pemangku kepentingan menyetujui pembagian peran secara sukarela tanpa rasa terpaksa, dengan suara berbeda (<em>dissent</em>) tetap dihargai sebagai masukan perbaikan artefak.</td>
 </tr>
 </tbody>
 </table>
 </section>
-<section id="penggunaan-ai" class="level2">
-<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
+<section id="penggunaan-ai-ai-critique-reflection" class="level2">
+<h2 class="anchored" data-anchor-id="penggunaan-ai-ai-critique-reflection">Penggunaan AI (AI Critique &amp; Reflection)</h2>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Alat dan peran AI:</strong> Menggunakan Gemini sebelum rapat evaluasi untuk merangkum catatan kronologis Minggu 6–14 dan mengaudit potensi bias atau batasan data (<em>missing caveats</em>) dari hasil pelaksanaan Sesi 6.</li>
+<li><strong>Prompt atau instruksi penting:</strong> Meminta AI mengidentifikasi kelemahan argumen apabila hasil satu sesi seminar (Sesi 6) dijadikan dasar untuk merekomendasikan perubahan aturan di seluruh kepanitiaan.</li>
+<li><strong>Bagian output yang digunakan, diubah, atau ditolak:</strong> Daftar keterbatasan sampel (ukuran <span class="math inline">\(N=1\)</span> sesi dan ketergantungan pada pengingat manual) digunakan untuk menyeimbangkan paparan data; saran AI untuk mengusulkan <em>scale-up</em> otomatis ke seluruh divisi berdasarkan kelancaran Sesi 6 ditolak karena mengabaikan kesiapan sumber daya manusia tiap divisi.</li>
+<li><strong>Pemeriksaan accuracy, privacy, dan authority:</strong> Seluruh angka waktu rilis (H-5), pengiriman <em>starter kit</em> (18 Desember pukul 17.30 WIB), dan tenggat serah-terima arsip (28 Desember 2026) diverifikasi manual terhadap log koordinasi. Transkrip rapat internal tidak diunggah secara utuh ke AI, dan keputusan akhir sepenuhnya ditetapkan oleh pemegang otoritas di rapat.</li>
+<li><strong>Apa yang tetap Anda pelajari sebagai manusia:</strong> Pelajaran terpenting sepanjang semester ini bukan merancang kalimat yang paling persuasif, melainkan kesediaan membiarkan respons orang lain mengubah tujuan, desain solusi, hingga peran saya sendiri—termasuk keberanian melepas posisi operator agar sistem tetap hidup di tangan pemilik otoritas yang sah.</li>
 </ul>
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<p><strong>Feedback yang diterima:</strong> Observer mencatat bahwa meskipun adaptasi di tengah rapat berhasil membalikkan kebuntuan, klaim pembuka <em>“Data Sesi 6 mendukung…”</em> masih terlalu kuat untuk bukti dari satu kali uji coba penuh.</p>
+<p><strong>Adaptation/replay:</strong> Mengganti klaim kausal absolut menjadi rumusan tentatif berbasis observasi (<em>“Data Sesi 6 menunjukkan… sementara satu keterlambatan membuka risiko ownership…”</em>) pada catatan <em>replay</em> dan laporan serah-terima.</p>
+<p><strong>Next practice:</strong> Membiasakan memulai setiap presentasi evaluasi dengan menyatakan keterbatasan bukti (<em>caveat</em> dan ukuran sampel) di kalimat pertama sebelum menyampaikan capaian positif.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
@@ -426,32 +504,32 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Memetakan dinamika peran lintas divisi dan secara sadar melepaskan peran operator demi keberlanjutan otoritas tim.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Mengelola perbedaan <em>state</em> dan ketidakpastian bukti satu sesi ke dalam keputusan yang realistis dan terukur.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Memadukan paparan data, <em>self-correction</em>, <em>replay</em> bahasa proporsional, serta kritik tegas terhadap rekomendasi <em>scale-up</em> AI.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Keberatan soal ketergantungan pengingat manual langsung mengubah usulan SOP kaku menjadi negosiasi <em>ownership</em> dan <em>handover</em>.</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Pembagian <em>owner</em>, batas transisi 28 Desember 2026, <em>specific disagreement</em> soal visual FAQ, dan jadwal review tercatat lengkap.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total:</strong> 20 / 20</p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>
@@ -871,8 +949,8 @@ ul.task-list li input[type="checkbox"] {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../portfolio/UAS/index.html" class="pagination-link" aria-label="Portfolio UAS — KIPP Triune Academic Commons">
-        <span class="nav-page-text">Portfolio UAS — KIPP Triune Academic Commons</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../portfolio/UAS/index.html" class="pagination-link" aria-label="Portofolio UAS: KIPP Triune Academic Commons">
+        <span class="nav-page-text">Portofolio UAS: KIPP Triune Academic Commons</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -880,7 +958,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Faiq Fadhlul Bahri</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

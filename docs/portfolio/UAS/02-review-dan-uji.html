@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-203915e38f321827cd61918772c1e604.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -170,7 +170,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-01.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Character Map</span></a>
+ <span class="menu-text">Character Map — Minggu 1</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -182,19 +182,19 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-03.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Relationship Conversation</span></a>
+ <span class="menu-text">Relationship Conversation: Mendengarkan Tanpa Memperbaiki</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-04.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Five-Language Translation Portfolio</span></a>
+ <span class="menu-text">Portofolio Terjemahan Lima Bahasa: Public Key Cryptography</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-05.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Professional Discovery Interview</span></a>
+ <span class="menu-text">Portofolio Wawancara Penemuan Kebutuhan: Discovery &amp; Problem Statement</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -260,7 +260,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+ <span class="menu-text">Portofolio UAS: KIPP Triune Academic Commons</span></a>
   </div>
 </li>
     </ul>
@@ -268,8 +268,14 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#sumber-yang-diperiksa-deklarasi-penggunaan-ai" id="toc-sumber-yang-diperiksa-deklarasi-penggunaan-ai" class="nav-link active" data-scroll-target="#sumber-yang-diperiksa-deklarasi-penggunaan-ai">Sumber yang Diperiksa &amp; Deklarasi Penggunaan AI</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -294,7 +300,9 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong><br>
+- <strong>Tema 03 (<code>T03</code> — <em>AI for Academic Writing</em>):</strong> <code>03.01.01</code> (<code>K-W01</code>), <code>03.02.01</code> (<code>S-W01</code>), <code>03.03.01</code> (<code>P-W01</code>), <code>03.04.01</code> (<code>C-W01</code>), dan alur belajar <code>LP-03</code><br>
+- <strong>Jejak PR &amp; Validasi:</strong> <code>PR #38</code> (<code>K-W01</code>) — Status CI &amp; Merge: <strong>Lulus validasi otomatis dan telah di-merge ke <code>main</code></strong> setelah koreksi sitasi serta sinkronisasi <code>ARTIFACT_REGISTER.csv</code>; disertai <code>PR #41</code> (review <code>K-W02</code>), <code>PR #44</code> (<code>S-W01</code>), <code>PR #15</code> (<code>P-W01</code>), <code>PR #39</code> (<code>C-W01</code>), serta <code>PR #40</code> dan <code>PR #60</code> (<code>LP-03</code>).</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -307,27 +315,43 @@ ul.task-list li input[type="checkbox"] {
 <th>Bukti</th>
 <th>Temuan/masukan</th>
 <th>Tindakan dan hasil revisi</th>
-<th>Kontributor dan tautan</th>
+<th>Kontributor dan jejak PR</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Review lintas tim</strong></td>
+<td><strong>1. Audit <code>K-W01</code> (<code>03.01.01</code>) oleh Muhammad Rizqi Azhar (6 Desember 2026) pada <code>PR #38</code>:</strong> <br>(a) Rentang halaman rujukan primer Sollaci &amp; Pereira (2004) belum tepat dan perlu dikoreksi ke halaman <code>364–367</code>; <br>(b) Status pada <em>YAML frontmatter</em> belum sinkron dengan berkas <code>ARTIFACT_REGISTER.csv</code> sehingga memicu kegagalan skrip validasi CI. <br><strong>2. Review Timbal Balik <code>K-W02</code> (<code>03.01.02</code>) oleh Faiq pada <code>PR #41</code>:</strong> <br>Memeriksa keakuratan klaim rujukan, kelengkapan <em>heading</em> wajib, dan transparansi batasan AI pada modul pasangan tema. <br><strong>3. Pemeriksaan Silang Artefak Tim 05 Lainnya:</strong> <br>Penyelarasan format struktur dan <em>Quality Gate</em> lintas tim pada <code>S-W01</code> (<code>PR #44</code> / review <code>S-W02</code> di <code>PR #42</code>), <code>P-W01</code> (<code>PR #15</code> / review <code>P-W02</code> di <code>PR #37</code>), serta <code>C-W01</code> dan <code>LP-03</code> (<code>PR #39</code>, <code>PR #40</code>).</td>
+<td><strong>Tindakan pada <code>K-W01</code>:</strong> Memperbaiki rentang halaman sitasi Sollaci &amp; Pereira (2004) menjadi <code>364–367</code> serta menyelaraskan metadata <em>YAML frontmatter</em> dengan <code>ARTIFACT_REGISTER.csv</code>. <br><strong>Hasil:</strong> Skrip validasi CI pada <code>PR #38</code> lulus sepenuhnya (<em>pass</em>) dan seluruh artefak Tema 03 telah digabungkan (<em>merged</em>) ke cabang utama repositori.</td>
+<td><strong>Faiq Fadhlul Bahri (<code>18225033</code>)</strong> (<code>PR #38</code>, <code>PR #41</code>), <strong>Nathanael Louis Cahyono (<code>18225015</code>)</strong> (<code>PR #44</code>, <code>PR #42</code>), <strong>Michelle Nataneilla (<code>18225071</code>)</strong> (<code>PR #15</code>, <code>PR #37</code>), <strong>Grasella (<code>18225079</code>)</strong> &amp; <strong>Dimas Nurizki Falah (<code>18225055</code>)</strong> (<code>PR #39</code>, <code>PR #40</code>)</td>
 </tr>
 <tr class="even">
-<td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Uji pengguna di luar tim</strong></td>
+<td><strong>Tugas uji:</strong> Membaca modul <code>03.01.01</code> (<code>K-W01</code>) dan mengerjakan latihan identifikasi unsur klaim (<em>claim</em>), bukti (<em>grounds</em>), serta pembenaran (<em>warrant</em>) berdasarkan model Toulmin, dilanjutkan penelusuran alur belajar <code>LP-03</code>. <br><strong>Peserta &amp; temuan (identitas disamarkan):</strong> <br>- <em>Pengguna Uji <code>U03</code> (Mahasiswa Non-Tim):</em> Mampu mengenali dan memetakan fungsi bagian struktur IMRaD dengan baik, tetapi mengalami kesulitan membedakan definisi <em>warrant</em> (prinsip penghubung logis) dengan <em>backing</em> (dukungan teoretis/empiris) saat membedah paragraf pendek. <br>- <em>Uji Alur <code>LP-03</code> (<code>PR #60</code>):</em> Pengujian urutan perpindahan materi dari <code>K-W01</code> menuju <code>S-W01</code> hingga <code>C-W01</code> untuk memastikan keterbacaan instruksi antartahap. <br><strong>Batas uji:</strong> Sampel uji keterbacaan masih berskala kecil pada teks latihan pendek dan belum mengukur peningkatan kualitas penulisan karya ilmiah mahasiswa dalam jangka panjang.</td>
+<td><strong>Revisi pada <code>K-W01</code>:</strong> Menambahkan contoh kontras satu kalimat yang memisahkan secara eksplisit antara <em>warrant</em> dan <em>backing</em>, serta memperjelas indikator jawaban benar pada bagian latihan uji pemahaman <code>03-01-01-k-w01.qmd</code>. <br><strong>Hasil:</strong> Alur pemahaman dari konsep IMRaD menuju pembedahan paragraf Toulmin menjadi lebih terarah dan tidak multitafsir sebelum pengguna melangkah ke penyusunan <em>outline</em> pada <code>S-W01</code>.</td>
+<td><strong>Tim 05 (Tema 03 — Writing):</strong> Faiq, Nathanael, Michelle, Grasella, Dimas (<code>PR #38</code>, <code>PR #60</code>)</td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<section id="sumber-yang-diperiksa-deklarasi-penggunaan-ai" class="level3">
+<h3 class="anchored" data-anchor-id="sumber-yang-diperiksa-deklarasi-penggunaan-ai">Sumber yang Diperiksa &amp; Deklarasi Penggunaan AI</h3>
+<ul>
+<li><strong>Sumber primer yang diperiksa:</strong>
+<ol type="1">
+<li>Sollaci, L. B., &amp; Pereira, M. G. (2004). The introduction, methods, results, and discussion (IMRaD) structure: a fifty-year survey. <em>Journal of the Medical Library Association</em>, 92(3), 364–367. (Diverifikasi langsung rentang halaman artikel jurnal untuk klaim sejarah dan fungsi struktur IMRaD).<br>
+</li>
+<li>Booth, W. C., Colomb, G. G., &amp; Williams, J. M. (2008). <em>The Craft of Research</em> (3rd ed.). University of Chicago Press. (Rujukan lima komponen utama argumen penelitian).<br>
+</li>
+<li>Toulmin, S. E. (2003). <em>The Uses of Argument</em> (Updated ed.). Cambridge University Press. (Rujukan enam komponen struktur argumentasi: <em>Claim, Grounds, Warrant, Backing, Qualifier, Rebuttal</em>).<br>
+</li>
+<li>Alsena, S. D., Ameliya, N., Syarifuddin, M., &amp; Maulana, A. N. (2026). Pemanfaatan artificial intelligence dalam mendukung aktivitas akademik mahasiswa: Tinjauan literatur sistematis. <em>Kajian Multidisiplin Ilmu (KAMI)</em>, 1(2), 107–119. https://doi.org/10.67429/kami.v1i02.57 (Rujukan data empiris tingkat adopsi AI dan kesenjangan pelatihan literasi AI mahasiswa).</li>
+</ol></li>
+<li><strong>Deklarasi penggunaan AI:</strong><br>
+AI generatif (Gemini) digunakan secara terbatas sebagai mitra penyunting keterbacaan kalimat penjelasan konsep, perumus variasi ilustrasi latihan, dan pemeriksa kelengkapan struktur dokumen terhadap kriteria <em>Quality Gate</em>. Seluruh nomor halaman rujukan primer, metadata <em>YAML frontmatter</em>, serta catatan hasil uji pengguna dan <em>peer review</em> diverifikasi secara manual oleh penulis tanpa mengarang sitasi maupun data uji.</li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -734,7 +758,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Faiq Fadhlul Bahri</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

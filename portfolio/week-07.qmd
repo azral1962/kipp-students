@@ -1,8 +1,8 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
@@ -18,8 +18,89 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 - Interest pitch dengan evidence atau demonstration.
 - Response, state assessment, hidden concern, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 4 November 2026, sesi sinkronisasi daring 15 menit melalui Discord *voice channel* disertai *screen sharing* prototipe alur kerja untuk persiapan rangkaian seminar UI/UX.
+
+**Persons dan relationship:** Saya (koordinator *outreach* & logistik acara) berinteraksi dengan Koordinator Divisi Acara (rekan koordinator sejajar) dan perwakilan Divisi Publikasi & Desain. Nama personal disamarkan menjadi peran fungsional untuk menjaga privasi.
+
+**Objective dan initial state:** Memperoleh sinyal **Interest** untuk menguji coba templat *H-7 Poster Brief* terpadu pada dua sesi seminar berikutnya. Pada *initial state*, target berada pada posisi **attention dengan reservasi**: mengakui bahwa keterlambatan materi promosi perlu diperbaiki, tetapi belum melihat mekanisme serah-terima yang praktis tanpa menambah beban administrasi.
+
+## Evidence
+
+::: {.evidence-block}
+### 1. Attention Evidence & Problem–Solution Link
+
+Dari evaluasi tiga sesi sebelumnya dan kesepakatan awal di Minggu 6, tim menyepakati bahwa publikasi tidak perlu menunggu dokumen ToR utuh selesai. Namun, pengiriman 3 poin poster lewat chat berisiko tenggelam di antara diskusi lain dan tetap memicu revisi desain akibat format judul atau jadwal yang tidak seragam.
+
+**Solution hypothesis:** Sebuah tab khusus *Poster Brief H-7* di dalam lembar kerja (*spreadsheet*) tracking acara yang sudah ada—dengan 4 kolom wajib dan penanda status otomatis—dapat memastikan tim desain menerima data siap pakai tanpa meminta koordinator acara mengisi aplikasi baru.
+
+| Problem | Mechanism | Expected benefit | Value bagi target |
+|---|---|---|---|
+| Poin materi poster tersebar di riwayat chat | Satu baris ringkasan terstruktur per sesi di lembar tracking utama | Tim desain langsung menyalin teks tervalidasi tanpa bolak-balik bertanya | Koordinasi berulang via chat berkurang drastis |
+| Format judul & deskripsi pembicara sering berubah-ubah | Batas karakter dan format kolom terstandar sejak H-7 | Mengurangi revisi tata letak poster menjelang hari-H | Koordinator acara tidak perlu meninjau ulang poster berkali-kali |
+
+### 2. Transkrip Pitch, Demonstration, & Penanganan Hidden Concern
+
+> **Faiq (Interest Pitch & Demo 60 detik):**  
+> "Sesuai diskusi minggu lalu soal pengiriman 3 poin poster di H-7, saya sudah siapkan satu tab tambahan di *sheet* tracking acara yang biasa kita buka. Jadi tidak perlu pindah aplikasi. Begitu judul sesi, jadwal, dan 3 poin topik diisi di baris ini, kolom status langsung berubah menjadi *Siap Desain* dan tim publikasi bisa langsung tarik datanya. Bagaimana kalau kita uji coba mekanisme ini untuk Sesi 4 dan Sesi 5 dulu sebelum diterapkan ke seluruh rangkaian?"
+>
+> **Koordinator Acara (Response — Mengungkap Hidden Concern):**  
+> "Tampilannya rapi dan jelas sih untuk tim desain. Cuma jujur, kalau saya harus mengetik ulang poin-poin itu di *sheet* ini lalu menyalinnya lagi ke dokumen ToR Word/Docs untuk pembicara, jadinya kerja dua kali."
+>
+> **Faiq (Adaptation):**  
+> "Poin yang sangat valid—tujuannya memang memangkas kerja, bukan menggandakan input. Bagaimana kalau alurnya dibalik: kamu cukup isi di satu tempat saja (bagian ringkasan di dokumen ToR), lalu saya yang bantu salinkan ke *sheet* atau kita pakai tautan *bookmark* langsung ke tabel ringkasan di ToR tersebut? Untuk uji coba dua sesi ini, kita ukur keberhasilannya dari dua hal: apakah poster bisa rilis maksimal H-5 dan apakah kamu merasa tidak ada beban input ganda."
+>
+> **Koordinator Acara (Signal Interest):**  
+> "Kalau cukup isi di bagian atas dokumen ToR tanpa input ulang ke *sheet*, saya mau coba. Coba kirim contoh format blok ringkasan di ToR-nya, nanti saya pakai buat draf Sesi 4 besok."
+
+**Kontribusi saya:** Merancang pemetaan *problem–solution–value*, membuat prototipe mekanisme pelacakan ringan, mendemonstrasikan alur kerja selama 60 detik, menggali *hidden concern* terkait beban input ganda (*double-entry workload*), serta mengadaptasi mekanisme agar terintegrasi dengan dokumen ToR yang sudah digunakan target.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Target menghargai efisiensi kerja dan sensitif terhadap tambahan pekerjaan administratif (*double-entry*). Pendekatan demo singkat yang berfokus pada pengurangan beban koordinasi sesuai dengan kebutuhan praktisnya. |
+| Objective & state | *Initial state* target adalah **attention dengan reservasi**. Setelah demonstrasi dan penyesuaian alur input tunggal, target berpindah ke **Interest** (ditunjukkan dengan meminta format blok ringkasan untuk langsung diuji pada draf Sesi 4, meski belum ditetapkan sebagai SOP permanen seluruh divisi). |
+| Repertoire & language | Menggabungkan demonstrasi visual 60 detik (*screen share*), bahasa yang memvalidasi keberatan target ("Poin yang sangat valid..."), serta batasan uji coba yang terukur (*pilot* dua sesi). |
+| Response & adaptation | Saat target mengungkap *hidden concern* soal kerja dua kali antara *sheet* dan dokumen ToR, saya tidak memaksakan penggunaan *sheet*, melainkan memindahkan sumber data tunggal (*single source of truth*) ke bagian atas dokumen ToR. |
+| Agreement/action | Disepakati uji coba (*pilot*) format blok ringkasan 3 poin di bagian atas dokumen ToR untuk Sesi 4 dan Sesi 5, dengan indikator evaluasi berupa ketepatan waktu rilis poster (maksimal H-5) dan ketiadaan beban input ganda. |
+| Relationship outcome | Kepercayaan dan rasa memiliki target meningkat karena solusi disesuaikan dengan kebiasaan kerjanya, bukan memaksakan alat baru dari luar. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Menggunakan Gemini sebagai mitra perancangan untuk memetakan tabel *Problem–Mechanism–Benefit–Value* dan mensimulasikan potensi keberatan operasional sebelum sesi demonstrasi.
+- **Prompt atau instruksi penting:** Meminta evaluasi apakah proposisi nilai (*value*) dalam draf *pitch* sudah berfokus pada keuntungan bagi Koordinator Acara, bukan hanya menguntungkan tim publikasi.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Struktur tabel *problem–solution* digunakan untuk memperjelas hubungan sebab-akibat; usulan otomatisasi skrip tambahan ditolak karena terlalu kompleks untuk skala kepanitiaan dan diganti mekanisme *single-block* di dokumen ToR.
+- **Pemeriksaan accuracy, privacy, dan authority:** Seluruh tautan prototipe dan alur kerja diverifikasi langsung bersama perwakilan tim publikasi sebelum demo. Data pembicara dan informasi kontak pada lembar kerja disamarkan.
+- **Apa yang tetap Anda pelajari sebagai manusia:** Menangkap *hidden concern* di balik pujian awal target ("Tampilannya rapi... cuma jujur...") serta menegosiasikan perubahan mekanisme secara langsung saat demo berlangsung.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Koordinator Acara menilai format prototipe sudah jelas bagi tim desain, tetapi memberi masukan kritis bahwa pemisahan wadah antara *sheet* tracking dan dokumen ToR menimbulkan duplikasi pekerjaan.
+
+**Adaptation/replay:** Mengubah mekanisme dari "mengisi tab baru di *spreadsheet*" menjadi "mengisi blok ringkasan terstandar di halaman pertama dokumen ToR" serta mempersempit janji keberhasilan ke dalam uji coba 2 sesi dengan metrik konkret.
+
+**Next practice:** Menanyakan potensi hambatan atau *concern* alur kerja target terlebih dahulu sebelum memulai demonstrasi prototipe agar solusi dapat langsung disesuaikan sejak awal.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memahami sensitivitas target terhadap beban administrasi dan menyesuaikan solusi dengan alur kerja eksisting. |
+| Objective & State | 4 | Berhasil menggeser *state* dari *attention dengan reservasi* menjadi *Interest* aktif melalui uji coba terbatas dua sesi. |
+| Repertoire, Language & AI | 4 | Memadukan demo visual 60 detik, tabel *problem–solution–value*, serta pemanfaatan AI yang terukur dan terverifikasi. |
+| Response & Adaptation | 4 | *Hidden concern* mengenai *double-entry workload* langsung direspons dengan mengubah mekanisme menjadi *single source of truth* di ToR. |
+| Agreement, Action & Relationship | 3 | Ruang lingkup *pilot* Sesi 4–5 dan metrik evaluasinya disepakati jelas dengan menjaga kenyamanan kerja rekan tim. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

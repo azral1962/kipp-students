@@ -1,8 +1,8 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -18,8 +18,103 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 - Options dan trade-off yang dibahas.
 - Agreement dengan owner/deadline serta bukti action atau review.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 25 November 2026, rapat koordinasi daring melalui Discord *voice channel* dan kanal teks tim inti untuk menjembatani penerapan standar *Poster Brief H-7* berlabel `DRAFT`/`FINAL` menjelang Sesi 6 (19 Desember 2026).
+
+**Persons dan relationship:** Saya (koordinator *outreach* & logistik acara) berinteraksi dengan Project Officer (ketua pelaksana), Koordinator Divisi Acara (rekan sejajar penyusun ToR), dan Koordinator Divisi Publikasi & Desain (rekan sejajar eksekutor materi promosi). Identitas personal disamarkan menjadi peran fungsional untuk menjaga privasi.
+
+**Objective dan initial state:** Mengatasi *desire–action gap* agar kesepakatan penggunaan blok ringkasan ToR berlabel status tidak berhenti sebagai wacana antar-koordinator, melainkan disahkan menjadi alur kerja operasional dengan pembagian *owner*, tenggat, dan aturan berhenti (*stop rule*) yang jelas. Pada *initial state*, Koordinator Acara dan Publikasi sudah menyetujui konsepnya (**Desire**), tetapi eksekusi tertahan karena belum ada otorisasi formal untuk mengubah standar dokumen ToR dan jadwal antrean desain.
+
+## Evidence
+
+::: {.evidence-block}
+### 1. Pemetaan Desire–Action Gap (Barrier & Authority Map)
+
+| Barrier | Person dengan authority | Respons / Pembagian peran |
+|---|---|---|
+| Otorisasi perubahan templat dokumen ToR resmi panitia | Project Officer (Ketua Pelaksana) | Memberikan persetujuan formal penerapan standar baru pada Sesi 6 |
+| Pengisian blok ringkasan dan pembaruan status `DRAFT` / `FINAL` | Koordinator Divisi Acara | Menjadi *owner* substansi dan penentu status kesiapan teks |
+| Penyesuaian antrean desain agar hanya menarik status `FINAL` | Koordinator Divisi Publikasi & Desain | Mengunci aturan tim desain dan mengecek stempel waktu pembaruan |
+| Penyediaan blok templat & pengecekan kepatuhan H-7 | Faiq (Koordinator Outreach & Logistik) | Menyiapkan templat blok di dokumen ToR dan melakukan audit H-7 |
+
+*(Catatan: Pada diskusi awal, saya sempat keliru meminta Koordinator Acara langsung memberlakukan templat baru secara permanen tanpa melibatkan Project Officer, padahal otoritas perubahan SOP resmi lintas divisi berada pada Project Officer.)*
+
+### 2. Options dan Trade-off yang Dibahas
+
+1. **Opsi 1 — Penerapan penuh untuk Sesi 6 (19 Desember 2026) dengan aturan status `DRAFT`/`FINAL`:** Menguji alur lengkap dengan risiko operasional terukur; membutuhkan kedisiplinan pembaruan status di dokumen ToR.
+2. **Opsi 2 — Langsung dijadikan SOP wajib untuk seluruh sisa program kerja kepanitiaan:** Dampak lebih luas, tetapi berisiko menimbulkan resistensi divisi lain karena belum diuji dengan *guardrail* status `FINAL`.
+3. **Opsi 3 — Tetap menggunakan konfirmasi manual via grup chat:** Cepat tanpa perlu mengubah dokumen ToR, tetapi tidak menyelesaikan akar masalah miskomunikasi jadwal dan teks tentatif.
+
+Para pemangku kepentingan memilih **Opsi 1** dengan syarat pencantuman informasi kontak pribadi pembicara tetap dipisahkan dari blok publikasi demi privasi, serta mekanisme dapat dihentikan sewaktu-waktu jika terjadi perubahan jadwal mendadak.
+
+### 3. Explicit Agreement
+
+> **Scope:** Penerapan blok ringkasan *Poster Brief* berlabel status (`DRAFT` / `FINAL`) pada dokumen ToR untuk Sesi 6 (pelaksanaan 19 Desember 2026).  
+> **Owner:** Faiq menyiapkan blok templat di halaman 1 ToR; Koordinator Acara mengisi substansi dan memperbarui status serta *timestamp*; Koordinator Publikasi menugaskan desainer setelah status berubah menjadi `FINAL`; Project Officer mengesahkan alur koordinasi.  
+> **Deadline:** Blok templat siap di dokumen ToR pada 27 November 2026; pengisian dan penetapan status `FINAL` maksimal 12 Desember 2026 (H-7); rilis poster pertama maksimal 14 Desember 2026 (H-5).  
+> **Evidence:** *Timestamp* perubahan status menjadi `FINAL` pada riwayat versi dokumen ToR, draf poster perdana tanpa revisi judul/jadwal, dan catatan durasi koordinasi.  
+> **Stop rule:** Alur otomatis ini dihentikan dan dikembalikan ke konfirmasi langsung bersama Project Officer apabila status masih `DRAFT` melewati H-6 atau terjadi perubahan narasumber mendadak.  
+> **Review:** Evaluasi pasca-rilis poster pada 15 Desember 2026 pukul 20.00 WIB.
+
+### 4. Transkrip Action Evidence & Adaptation (Review Teknis Templat)
+
+> **Koordinator Publikasi (Review Teknis — 27 November 2026):**  
+> "Saya sudah cek templat blok ringkasan di halaman 1 dokumen ToR Sesi 6. Bagus, tapi di kolom paling bawah masih ada baris nomor WhatsApp dan email pribadi pembicara. Kalau desainer langsung menyalin satu blok itu, ada risiko data kontak pribadi ikut tersebar ke folder aset publik."
+>
+> **Faiq (Action & Adaptation):**  
+> "Tangkap, terima kasih sudah dicek sebelum dipakai. Saya hapus baris kontak pribadi dari blok *Poster Brief* halaman 1 dan memindahkannya ke tabel administrasi internal di halaman 3 yang hanya diakses tim *outreach* dan acara. Riwayat revisinya sudah saya simpan di dokumen ToR Sesi 6."
+>
+> **Project Officer (Approval):**  
+> "Sudah saya cek revisi templatnya. Pemisahan data kontaknya aman. Silakan jalankan sesuai tenggat H-7 untuk Sesi 6."
+
+**Kontribusi saya:** Memetakan hambatan dan otoritas tiap peran, memfasilitasi perbandingan tiga opsi beserta *trade-off*-nya, menyusun kesepakatan eksplisit lengkap dengan *stop rule*, membuat templat blok ringkasan di dokumen ToR Sesi 6, serta menghapus kolom data pribadi pembicara berdasarkan masukan review tim publikasi sebelum templat disahkan.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Membedakan dengan jelas peran eksekutor teknis (Koordinator Acara & Publikasi) dan pemegang otoritas pengesahan alur (Project Officer), serta menjaga sensitivitas privasi data narasumber. |
+| Objective & state | Berhasil menjembatani celah dari **Desire** menuju **Action** konkret melalui pemetaan *barrier* dan persetujuan bersama atas Opsi 1. |
+| Repertoire & language | Menyajikan tiga opsi beserta *trade-off* secara berimbang dan menuliskan kesepakatan dalam format operasional yang terukur (*scope*, *owner*, *deadline*, *evidence*, *stop rule*, dan *review*). |
+| Response & adaptation | Saat review tim publikasi menemukan risiko kebocoran kontak pribadi pembicara di dalam blok ringkasan, saya langsung memisahkan kolom tersebut sebelum meminta persetujuan akhir Project Officer. |
+| Agreement/action | Kesepakatan tertuang eksplisit dan langsung dibuktikan dengan tindakan nyata berupa pembaruan struktur dokumen ToR Sesi 6 serta pengesahan Project Officer. |
+| Relationship outcome | Kolaborasi lintas divisi (Outreach, Acara, Publikasi, dan Project Officer) berjalan selaras karena pembagian tanggung jawab dan batas risiko disepakati secara transparan. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Menggunakan Gemini untuk menyusun kerangka perbandingan *options & trade-off* serta memverifikasi kelengkapan komponen *explicit agreement* (*owner*, *deadline*, dan *stop rule*).
+- **Prompt atau instruksi penting:** Meminta pengecekan apakah rumusan kesepakatan sudah memiliki aturan berhenti (*stop rule*) yang objektif apabila terjadi keterlambatan konfirmasi pembicara.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Struktur enam elemen kesepakatan digunakan; usulan AI untuk memberikan sanksi keterlambatan antar-divisi ditolak karena tidak sesuai dengan budaya kerja sukarela di kepanitiaan mahasiswa, dan diganti dengan mekanisme eskalasi ke Project Officer pada H-6.
+- **Pemeriksaan accuracy, privacy, dan authority:** Tenggat waktu mundur dari 19 Desember 2026 (H-7 pada 12 Desember dan H-5 pada 14 Desember) diverifikasi ulang. Kebijakan pemisahan data kontak pembicara ditetapkan bersama Koordinator Publikasi dan disahkan oleh Project Officer, bukan diputuskan oleh AI.
+- **Apa yang tetap Anda pelajari sebagai manusia:** Menyelaraskan kepentingan tiga pihak dengan otoritas berbeda, menegosiasikan batas risiko yang realistis, dan menindaklanjuti temuan review teknis dengan perubahan dokumen yang nyata.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Koordinator Publikasi mengapresiasi kejelasan blok ringkasan, tetapi memberikan masukan kritis agar kontak pribadi pembicara dikeluarkan dari blok publikasi demi mencegah kebocoran data privasi.
+
+**Adaptation/replay:** Menghapus baris nomor telepon dan email pembicara dari blok *Poster Brief* di halaman 1 ToR dan memindahkannya ke bagian administrasi internal di halaman 3 sebelum Project Officer memberikan persetujuan akhir.
+
+**Next practice:** Melakukan pemeriksaan aspek privasi data (*privacy check*) secara mandiri sejak draf pertama templat dibuat sebelum diajukan untuk review tim lain.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Otoritas pengesahan (Project Officer) dan tanggung jawab eksekusi tiap koordinator dibedakan secara tepat. |
+| Objective & State | 4 | *Desire–action gap* dipetakan ke dalam empat *barrier* konkret hingga menghasilkan keputusan eksekusi Sesi 6. |
+| Repertoire, Language & AI | 4 | Tiga opsi beserta *trade-off* disajikan objektif; saran AI yang tidak sesuai konteks kepanitiaan ditolak. |
+| Response & Adaptation | 4 | Temuan risiko privasi dari tim publikasi langsung ditindaklanjuti dengan memisahkan data kontak sebelum persetujuan final. |
+| Agreement, Action & Relationship | 3 | *Scope*, *owner*, *deadline*, *evidence*, *stop rule*, dan jadwal *review* disepakati lengkap dengan bukti revisi dokumen. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

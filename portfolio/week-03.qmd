@@ -1,25 +1,84 @@
 ---
-title: "Relationship Conversation"
+title: "Relationship Conversation: Mendengarkan Tanpa Memperbaiki"
 week: 3
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
-description: "Evidence listening, boundary, request, atau repair."
+description: "Praktik mendengarkan aktif pada 3 tingkat, menahan diri dari memberikan solusi, dan mengklarifikasi kebutuhan mitra."
 categories: [Fondasi, Relationship]
 ---
 
-## Kompetensi target
+## Konteks dan Relationship State
 
-Melakukan personal conversation dengan listening, clarity, boundary, dan relationship awareness.
+Praktik latihan berpasangan ini dilakukan bersama **Rian** (mitra latihan). Rian membagikan kebingungan dan kelelahannya terkait pembagian tugas kelompok yang tidak seimbang di salah satu mata kuliah.
 
-## Evidence wajib
+**State Sebelum Percakapan:** 
+Kepercayaan antar teman cukup baik, namun Rian merasa kewalahan dan frustrasi (skor ketegangan/beban emosional: 8/10). Objective dari sesi ini adalah memberikan ruang aman bagi Rian untuk mengekspresikan kekecewaannya tanpa buru-buru menyodorkan pemecahan masalah atau menghakimi.
 
-- Transcript atau catatan percakapan.
-- Evidence listening dan response.
-- Analisis relationship state sebelum dan sesudah.
+---
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 3](../examples/week-03.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Potongan Transcript
 
-{{< include ../includes/evidence-template.md >}}
+> **Rian (Pembicara):** "Aku benar-benar lelah dengan kerja kelompok minggu ini. Anggota kelompokku susah diajak diskusi, dan akhirnya aku lagi yang harus menyelesaikan revisi format file serta pengumpulan tugas tadi malam."
+>
+> **Saya (Pendengar):** "Bagian mana dari situasi tersebut yang terasa paling berat dan menguras energimu?" *(Pertanyaan Terbuka 1)*
+>
+> **Rian (Pembicara):** "Bukan cuma soal teknis revisinya, tapi rasanya seperti aku berjuang sendirian. Merasa tidak dihargai, padahal ini tugas bersama."
+>
+> **Saya (Pendengar):** "Kalau aku tidak salah menangkap, yang membuatmu lelah sebenarnya bukan sekadar beban teknis revisiannya, melainkan rasa sendirian dan ketidakjelasan komitmen dari teman kelompokmu. Apakah benar begitu?" *(Parafrasa Makna)*
+>
+> **Rian (Pembicara):** "Iya, tepat sekali. Aku merasa dibiarkan menanggung semuanya di menit-menit terakhir."
+>
+> **Saya (Pendengar):** "Sepertinya kamu merasa cemas dan kecewa karena kamu sangat menghargai keadilan serta kerja sama yang setara dalam tim, ya?" *(Tebakan Emosi & Kebutuhan Tentatif)*
+>
+> **Rian (Pembicara):** "Iya benar, aku cuma butuh keadilan dan kejelasan pembagian tugas."
+>
+> **Saya (Pendengar):** "Terima kasih sudah membagikan hal itu. Apakah saat ini kamu hanya ingin didengarkan saja, dibantu memikirkan pilihan tindakan bersama, atau kamu memerlukan saran dariku?" *(Pertanyaan Emas)*
+>
+> **Rian (Pembicara):** "Saat ini aku cuma butuh didengarkan dan mengeluarkan rasa kesalku saja dulu, belum butuh saran apa-apa."
+
+---
+
+## Analisis Listening, Boundary, dan Repair
+
+### Penerapan Tiga Tingkat Mendengarkan
+1. **Tingkat 1 — Kata (Isi Literal):** Mengidentifikasi fakta objektif bahwa Rian mengerjakan revisi format file dan pengumpulan tugas sendirian hingga malam hari karena anggota kelompok sulit dihubungi.
+2. **Tingkat 2 — Makna (Parafrasa):** Mengkonfirmasi pemahaman bahwa sumber keletihan Rian bukan sekadar kuantitas tugas, melainkan persepsi ketidakjelasan komitmen anggota.
+3. **Tingkat 3 — Pribadi (Emosi & Kebutuhan):** Memvalidasi emosi kecewa/cemas Rian serta kebutuhan dasarnya akan **keadilan** dan **penghargaan**.
+
+### Menahan Diri dari *Fixing* (Memperbaiki)
+Selama 3 menit bercerita, saya berhasil menahan dorongan otomatis untuk memberikan saran instan (seperti "Coba kamu tegur mereka di grup" atau "Lain kali bagi tugas dari awal"). Menahan refleksi otomatis ini memberikan dorongan rasa aman penuh bagi Rian untuk mengeksplorasi perasaan terdalamnya tanpa perlu bersikap defensif.
+
+---
+
+## Umpan Balik & Outcome Relasi
+
+### Catatan Umpan Balik dari Mitra
+* **Momen Kehadiran Paling Berdampak:** Rian merasa sangat didengarkan ketika saya mengonfirmasi kebutuhan nilai keadilannya (*Tingkat 3*) dan mengajukan *Pertanyaan Emas*. Kontak mata yang hangat serta anggukan tanpa interupsi membuatnya merasa diterima sepenuhnya.
+* **Momen Asumsi / Terburu-buru:** Tidak ditemukan asumsi sepihak. Namun, Rian mencatat nada suara saya sempat terdengar agak ragu saat memprediksi emosinya, meskipun penggunaan kata tentatif (*"sepertinya"*) dinilai tepat untuk mengonfirmasi.
+
+### Outcome Relasi
+* Bebas dari dorongan solutif membuat Rian merasa lega; tingkat beban emosional turun dari **8/10 menjadi 3/10**.
+* **Otonomi Mitra:** Rian dengan jelas memilih opsi *"hanya ingin didengarkan"*, yang dihormati secara utuh tanpa pemaksaan saran.
+
+---
+
+## Jurnal Refleksi Pasca-Latihan
+
+* **Refleksi Kebiasaan Otomatis:** Di kehidupan nyata, saya memiliki kecenderungan reaktif untuk langsung bertindak sebagai pemecah masalah (*problem solver*). Saat dipaksa menahan diri selama latihan ini, muncul dorongan cemas di awal, namun akhirnya menyadari bahwa mendengarkan secara utuh jauh lebih menyembuhkan daripada memberikan solusi prematur.
+* **Memahami vs. Menyetujui:** Latihan ini memperjelas pemisahan antara memvalidasi pengalaman emosional orang lain dengan menyetujui seluruh tindakan mereka. Memahami alasan seseorang merasa kecewa tidak berarti kita harus membenarkan seluruh tindakan reaktifnya.
+* **Komitmen Langkah Pertumbuhan (14 Hari Ke Depan):** Dalam 14 hari ke depan, saya berkomitmen untuk menahan diri dari memberikan saran selama 5 menit pertama ketika anggota keluarga atau sahabat mulai membagikan keluhan atau masalah harian mereka.
+
+---
+
+## Self-Assessment
+
+| Dimensi | Skor | Evidence Singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Menangkap emosi kecewa dan kebutuhan nilai keadilan (Tingkat 3) secara presisi. |
+| **Objective & State** | 4 | Mengidentifikasi ketegangan emosional awal (8/10) dan mencapai tujuan mendengarkan tanpa interupsi. |
+| **Repertoire, Language & AI** | 3 | Menerapkan parafrasa makna, pertanyaan terbuka, tebakan tentatif, dan pertanyaan emas secara sistematis tanpa AI. |
+| **Response & Adaptation** | 4 | Berhasil menahan dorongan memberi solusi dan beradaptasi sepenuhnya pada kebutuhan mitra. |
+| **Agreement, Action & Relationship** | 4 | Menghormati penuh otonomi mitra, menerima umpan balik jujur, serta menetapkan komitmen pertumbuhan 14 hari. |
+
+**Total: 19/20 — Unggul.**

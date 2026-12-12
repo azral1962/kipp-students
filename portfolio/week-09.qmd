@@ -1,8 +1,8 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -18,8 +18,100 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 - Feature–benefit–value–outcome chain.
 - Risk, evidence threshold, response, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 18 November 2026, sesi evaluasi dan perencanaan daring 15 menit melalui Discord *voice channel* pasca-uji coba *H-7 Poster Brief* pada Sesi 4 dan Sesi 5 rangkaian seminar UI/UX.
+
+**Persons dan relationship:** Saya (koordinator *outreach* & logistik acara) berinteraksi dengan Koordinator Divisi Acara (rekan koordinator sejajar yang memimpin penyusunan ToR dan alur materi sesi). Nama personal disamarkan menjadi peran fungsional untuk menjaga privasi.
+
+**Objective dan initial state:** Merumuskan *desired state* bersama untuk menetapkan mekanisme standar blok ringkasan ToR pada sisa sesi (termasuk Sesi 6 pada 19 Desember 2026) tanpa memicu komitmen prematur. Pada *initial state*, target berada pada posisi **Interest**: sudah merasakan manfaat uji coba pada Sesi 4–5 (poster rilis tepat waktu di H-5), tetapi masih menganggap keberhasilannya bergantung pada pengingat manual dari saya.
+
+## Evidence
+
+::: {.evidence-block}
+### 1. Pemetaan Current State dan Desired State (Rumusan Target)
+
+| Elemen | Rumusan target, bukan asumsi saya |
+|---|---|
+| Current state | Ringkasan poster sudah ditaruh di bagian atas dokumen ToR, tetapi koordinator acara masih sering menunggu *reminder* manual untuk menandai status siap desain |
+| Desired state | Tim publikasi dapat menarik informasi poster dari dokumen ToR maksimal H-7 tanpa *reminder* bolak-balik, dan koordinator acara tidak perlu memelihara dua daftar status terpisah |
+| Value | Koordinator acara fokus menyempurnakan substansi materi dan moderasi sesi; tim publikasi mendapat kepastian jadwal produksi desain |
+| Acceptable risk | Penerapan bertahap pada Sesi 6 (19 Desember 2026) sebagai uji kelayakan akhir dengan opsi kembali ke konfirmasi manual jika terjadi revisi mendadak dari pembicara |
+| Evidence threshold | Blok ringkasan ToR terisi lengkap maksimal H-7 tanpa *double-entry*, serta tidak ada kesalahan jadwal/judul pada draf pertama poster |
+
+### 2. Feature–Benefit–Value–Outcome Chain (Sebagai Hipotesis)
+
+`Blok ringkasan terstandar di halaman 1 ToR dengan penanda status [Siap Desain / Draft]` → tim publikasi memeriksa satu dokumen sumber yang sama → kebutuhan konfirmasi berulang lewat chat berkurang → koordinator acara fokus pada koordinasi teknis pembicara → ketepatan jadwal publikasi dan kualitas materi promosi meningkat.
+
+*(Catatan: Setiap panah dalam rantai di atas diposisikan sebagai hipotesis yang diuji kelayakannya pada Sesi 6, bukan klaim kepastian.)*
+
+### 3. Transkrip Percakapan, Risiko, dan Adaptasi
+
+> **Faiq (Menggali Desired State Target):**  
+> "Dari uji coba Sesi 4 dan Sesi 5 kemarin, poster berhasil rilis di H-5. Kalau mekanisme ini kita lanjutkan untuk Sesi 6 nanti, kondisi ideal seperti apa yang paling ingin kamu lihat di alur kerjamu?"
+>
+> **Koordinator Acara (Merumuskan Desired State):**  
+> "Bukan cuma poster rilis tepat waktu sih. Saya ingin tidak perlu lagi ditanya-tanya di grup apakah ToR-nya sudah bisa dipakai desain atau belum, dan saya tidak mau mengisi laporan progres di dua tempat berbeda."
+>
+> **Faiq (Menguji Celah Solusi):**  
+> "Berarti mekanisme kita saat ini masih gagal kalau tim publikasi tetap harus menanyakan status kesiapan ke kamu, walaupun blok ringkasannya sudah ada di halaman pertama ToR?"
+>
+> **Koordinator Acara (Konfirmasi & Risiko):**  
+> "Betul. Soalnya kalau blok ringkasannya sudah saya isi sebagian, tim desain belum tahu apakah itu sudah final atau masih draf. Kalau langsung didesain padahal judulnya masih tentatif, nanti malah kerja dua kali."
+>
+> **Faiq (Adaptation & Safeguard):**  
+> "Poin penting. Kalau begitu kita ubah aturannya: kita tambahkan satu baris status eksplisit (`Status Poster: DRAFT` atau `FINAL`) tepat di atas blok ringkasan ToR beserta stempel waktu pembaruan terakhir. Tim desain dilarang menarik teks selama statusnya masih `DRAFT`. Kita uji kelayakan aturan ini khusus untuk Sesi 6 dulu—kalau pada H-7 statusnya masih `DRAFT`, baru saya bantu *follow up*."
+>
+> **Koordinator Acara (Agreement):**  
+> "Nah, kalau ada penanda `DRAFT` vs `FINAL` begitu aman. Jadi saya bisa nyicil nulis dari jauh-jauh hari tanpa takut langsung diproses desain sebelum fix. Oke, kita pakai format itu untuk Sesi 6."
+
+**Kontribusi saya:** Menggali definisi *desired state* langsung dari sudut pandang target, memetakan rantai *feature–benefit–value–outcome* sebagai hipotesis, mengidentifikasi risiko perubahan judul mendadak, serta mengadaptasi solusi dengan menambahkan indikator status (`DRAFT`/`FINAL`) dan batas keamanan (*safeguard*).
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Target adalah koordinator teknis yang peduli pada akurasi konten dan menghindari miskomunikasi produksi. Ia menolak alur yang membuat draf mentah diproses terlalu dini. |
+| Objective & state | *Initial state* target adalah **Interest** (setuju pada konsep ringkasan ToR). Melalui pertanyaan terbuka, *desired state* berhasil dirumuskan bersama ("tidak ditanya berulang kali" dan "tidak ada dua sumber laporan") beserta ambang batas pembuktiannya (*evidence threshold*). |
+| Repertoire & language | Menggunakan pertanyaan reflektif ("kondisi ideal seperti apa...", "berarti mekanisme kita masih gagal kalau..."), memosisikan rantai nilai sebagai hipotesis, dan menetapkan *safeguard* yang konkret. |
+| Response & adaptation | Ketika target mengungkap risiko tim desain mengambil teks yang masih tentatif, saya tidak memaksa penguncian materi lebih awal, melainkan menambahkan label status `DRAFT`/`FINAL` dan *timestamp* sebagai pengaman alur kerja. |
+| Agreement/action | Disepakati penerapan *technical check* pada Sesi 6 (19 Desember 2026) menggunakan blok ringkasan ToR berlabel status `DRAFT`/`FINAL`, dengan tenggat finalisasi H-7. |
+| Relationship outcome | Rasa saling percaya meningkat karena target memiliki kontrol penuh kapan materinya siap diproduksi tanpa tekanan pengingat harian. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Menggunakan Gemini untuk menguji konsistensi logika pada *feature–benefit–value–outcome chain* dan mengidentifikasi potensi risiko operasional (*edge cases*) pada serah-terima dokumen.
+- **Prompt atau instruksi penting:** Meminta pemeriksaan apakah ada lompatan logika antara penambahan blok ringkasan di ToR dengan berkurangnya pesan konfirmasi di grup koordinasi.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Kerangka tabel *current vs. desired state* digunakan untuk memisahkan asumsi pribadi dan rumusan target; saran AI untuk mencantumkan proyeksi persentase penghematan waktu ditolak karena belum ada pengukuran kuantitatif lintas seluruh sesi.
+- **Pemeriksaan accuracy, privacy, dan authority:** Jadwal Sesi 6 (19 Desember 2026) dan hasil rilis Sesi 4–5 diverifikasi dari arsip koordinasi panitia. Identitas personal rekan tim disamarkan.
+- **Apa yang tetap Anda pelajari sebagai manusia:** Menangkap celah antara "teks sudah ditulis" dan "teks sudah siap dipublikasikan" melalui dialog langsung, serta merancang pengaman sederhana yang disepakati bersama.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Koordinator Acara menegaskan bahwa keberadaan blok ringkasan saja belum cukup jika tidak ada penanda status kesiapan (`DRAFT` vs `FINAL`), karena berisiko memicu kesalahan produksi poster saat judul masih tentatif.
+
+**Adaptation/replay:** Menambahkan baris indikator `Status Poster: DRAFT / FINAL` dan stempel waktu pembaruan di atas blok ringkasan ToR, serta melarang tim desain menarik data sebelum status berubah menjadi `FINAL`.
+
+**Next practice:** Menyertakan indikator risiko dan *safeguard* secara proaktif sejak tahap perancangan solusi sebelum diminta atau dikritik oleh target.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | *Desired state* dirumuskan menggunakan kebutuhan dan bahasa target, bukan asumsi pribadi. |
+| Objective & State | 4 | *Current state*, *desired state*, *acceptable risk*, dan *evidence threshold* ditetapkan secara eksplisit. |
+| Repertoire, Language & AI | 4 | Rantai nilai disajikan sebagai hipotesis yang diuji dan klaim kuantitatif tak berdasar dari AI ditolak. |
+| Response & Adaptation | 4 | Risiko desain prematur langsung diatasi dengan menambahkan indikator status `DRAFT`/`FINAL` dan *timestamp*. |
+| Agreement, Action & Relationship | 3 | Penerapan terbatas pada Sesi 6 disepakati tanpa komitmen prematur dan menjaga otonomi kerja target. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

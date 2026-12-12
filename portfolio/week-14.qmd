@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -18,8 +18,105 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 6 Desember 2026, penyusunan panduan teknis pra-sesi (*Onboarding & FAQ*) secara daring menggunakan dokumen kolaboratif untuk dikirimkan bersama *starter kit* Figma kepada pendaftar Sesi 6 rangkaian seminar UI/UX (*Interactive Prototyping & Design Handoff*, jadwal pelaksanaan 19 Desember 2026).
+
+**Persons dan relationship:** Saya berperan sebagai **student coordinator** (penyusun draf panduan teknis dan komunikasi peserta), Koordinator Divisi Acara sebagai **technical reviewer** substansi materi, Project Officer sebagai **final approver** komunikasi resmi panitia, serta peserta terdaftar Sesi 6 sebagai **pembaca/audiens**. Identitas personal rekan tim dan pendaftar disamarkan untuk menjaga privasi.
+
+**Objective dan initial state:** Menyusun dokumen panduan teknis dan FAQ persiapan Sesi 6 yang ringkas dan akurat dengan memanfaatkan AI secara terukur untuk merangkum pertanyaan peserta, tanpa menyerahkan penetapan fakta teknis, otoritas persetujuan, maupun penanganan kasus khusus (*exception*) kepada AI. Pada *initial state*, terdapat 11 pertanyaan masuk dari formulir pendaftaran dan kolom komentar yang perlu dikelompokkan menjadi panduan satu halaman sebelum distribusi *starter kit* H-1 (18 Desember 2026).
+
+## Evidence
+
+::: {.evidence-block}
+### 1. Communication Design (Pembagian Peran AI vs. Tanggung Jawab Manusia)
+
+| Tugas | AI role | Human responsibility |
+|---|---|---|
+| Mengelompokkan 11 pertanyaan anonim pendaftar | *Pattern assistant* | Menghapus nama, email, dan tautan portofolio sebelum diproses; memeriksa ketepatan pengelompokan |
+| Menyusun draf awal jawaban FAQ | *Language assistant* | Menetapkan fakta jadwal/teknis, menyelaraskan *tone* mahasiswa, dan menghapus klaim berlebih |
+| Menangani kendala akses akun atau permintaan khusus peserta | Tidak digunakan | Saya dan Koordinator Komunitas menanggapi langsung sesuai konteks peserta |
+| Menyetujui publikasi panduan ke email & grup peserta | Tidak digunakan | Koordinator Acara meninjau akurasi teknis; Project Officer memberi *final approval* |
+
+### 2. Prompt, Output AI, dan Temuan Kesalahan
+
+> **Prompt yang digunakan:**  
+> “Kelompokkan 11 pertanyaan anonim pendaftar Sesi 6 berikut menjadi 4 kategori, lalu susun draf jawaban FAQ dalam bahasa Indonesia yang ringkas. Gunakan hanya fakta dari ringkasan keputusan rapat berikut. Jika informasi tidak tersedia di ringkasan, tulis `[PERLU KONFIRMASI]`. Jangan menjanjikan bantuan teknis satu per satu saat sesi berlangsung.”
+
+**Analisis Output AI:**  
+AI berhasil mengelompokkan pertanyaan ke dalam empat topik (akun Figma, distribusi *starter kit*, alur praktik 50 menit, dan kuota bedah karya). Namun, output AI mengandung beberapa penyimpangan akurasi dan batas otoritas:
+1. AI menulis *"Panitia menyediakan pendampingan langsung secara real-time di breakout room bagi peserta yang tertinggal"*, padahal kesepakatan rapat Minggu 11 menolak *breakout room* karena sesi berjalan secara pleno.
+2. AI mengubah status acara menjadi *"Program Sertifikasi Intensif UI/UX"*, yang melampaui otoritas kepanitiaan mahasiswa.
+3. AI menyisipkan klaim *"File prototipe yang Anda unggah dijamin aman dan terlindungi hak cipta sepenuhnya oleh panitia"*, padahal file latihan dikerjakan di akun Figma pribadi masing-masing peserta.
+
+### 3. Tabel Human Revision & Review Log
+
+| Output AI | Revisi manusia | Alasan |
+|---|---|---|
+| “Pendampingan langsung di *breakout room*” | “Sesi praktik berlangsung secara pleno; pertanyaan teknis dapat ditulis di kolom *chat* untuk dibantu moderator” | Akurasi format acara sesuai keputusan rapat |
+| “Program Sertifikasi Intensif UI/UX” | “Sesi 6 Rangkaian Belajar UI/UX (berbasis proyek latihan)” | Batas ruang lingkup dan otoritas penyelenggara |
+| “File Anda dijamin aman dan terlindungi sepenuhnya” | “Latihan dikerjakan pada salinan (*duplicate*) file Figma di akun pribadi masing-masing; hanya 2 karya sukarela yang dibedah di sesi pleno” | Klaim dapat diverifikasi dan kejelasan privasi karya |
+| Jawaban per poin sepanjang 95–120 kata | Dipadatkan menjadi 35–45 kata per poin + tautan kontak narahubung | Keterbacaan cepat (*readability*) dan jalur eskalasi |
+
+**Review Rekan Berwenang (6 Desember 2026):**  
+> **Koordinator Acara:** "Secara alur sudah ringkas, tapi di poin ke-2 tertulis *starter kit* dibagikan pukul 12.00 WIB H-1. Sesuai kesepakatan kita kemarin, batas maksimal distribusinya pukul 18.00 WIB tanggal 18 Desember."  
+> **Faiq:** "Terima kasih koreksinya. Jam distribusi sudah saya perbaiki menjadi maksimal 18 Desember 2026 pukul 18.00 WIB sesuai notulensi."  
+> **Project Officer:** "Sudah sesuai dengan keputusan rapat terakhir. Silakan dijadwalkan untuk lampiran email H-1."
+
+### 4. Privacy, Authority, dan Alasan Berhenti Menggunakan AI Lebih Lanjut
+
+- **Privacy:** Seluruh nama pendaftar, alamat email, dan tautan profil Figma dari formulir pendaftaran dihapus secara manual sebelum daftar pertanyaan dimasukkan ke AI.
+- **Authority:** AI tidak diberi otoritas untuk mengubah jadwal, menetapkan kebijakan kurasi 2 prototipe bedah karya, atau memberikan persetujuan akhir dokumen.
+- **Alasan berhenti menggunakan AI lebih lanjut:** Saya memutuskan untuk tidak menggunakan *chatbot* AI otomatis di grup peserta karena jumlah pendaftar berada pada skala yang masih dapat ditangani langsung oleh tim, dan pertanyaan peserta sering melibatkan kendala teknis akun atau pengecualian tenggat pengiriman karya yang membutuhkan empati serta keputusan manusia.
+- **Artefak tersimpan:** Catatan *prompt/output*, log revisi tabel di atas, dan persetujuan akhir Project Officer.
+
+**Kontribusi saya:** Merancang pembagian batas peran antara AI dan manusia, melakukan anonimisasi data pendaftar, menyusun *prompt* terbatas fakta, mengaudit serta merevisi tiga kesalahan substansial pada output AI, menindaklanjuti koreksi jam dari Koordinator Acara, serta menetapkan batas untuk tidak memakai otomatisasi *chatbot*.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Memisahkan secara tegas peran AI sebagai alat bantu pengolah pola/bahasa dari peran manusia sebagai pemilik akuntabilitas fakta (Koordinator Acara) dan pengambil keputusan resmi (Project Officer). |
+| Objective & state | Menyusun panduan pra-sesi yang jelas dan akurat menjelang H-1 tanpa menimbulkan ekspektasi keliru pada peserta terkait format pleno maupun jaminan teknis. |
+| Repertoire & language | Menggunakan *prompt* dengan batasan eksplisit (*bounded prompt* dengan penanda `[PERLU KONFIRMASI]`), tabel audit *output vs. human revision*, serta bahasa instruksi yang ringkas dan dapat diverifikasi. |
+| Response & adaptation | Ketika output AI berhalusinasi menambahkan *breakout room* dan klaim sertifikasi, serta saat Koordinator Acara mengoreksi jam distribusi H-1 (18.00 WIB), seluruh detail langsung direvisi sebelum disahkan. |
+| Agreement/action | Panduan teknis dan FAQ final disetujui oleh Koordinator Acara dan Project Officer untuk dikirimkan bersama *starter kit* Figma pada 18 Desember 2026 pukul 18.00 WIB. |
+| Relationship outcome | Kepercayaan internal tim dan calon peserta tetap terjaga karena komunikasi resmi panitia bebas dari janji berlebihan (*overpromising*) dan tetap mempertahankan sentuhan koordinasi manusia. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Menggunakan Gemini sebagai *pattern assistant* (mengelompokkan 11 pertanyaan anonim) dan *language assistant* (menyusun draf awal FAQ dari notulensi rapat).
+- **Prompt atau instruksi penting:** Menginstruksikan AI agar hanya memakai fakta dari ringkasan rapat, menandai informasi yang kurang dengan `[PERLU KONFIRMASI]`, dan dilarang menjanjikan pendampingan individual.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Pengelompokan 4 kategori topik digunakan; klaim AI mengenai *breakout room*, status "Program Sertifikasi Intensif", dan jaminan hak cipta file ditolak dan ditulis ulang sepenuhnya.
+- **Pemeriksaan accuracy, privacy, dan authority:** Waktu distribusi (18 Desember 2026 pukul 18.00 WIB) dan format sesi pleno diverifikasi bersama Koordinator Acara dan Project Officer. Seluruh data identitas pendaftar dihapus sebelum masuk ke AI.
+- **Apa yang tetap Anda pelajari sebagai manusia:** Mengidentifikasi halusinasi halus pada bahasa AI yang terdengar meyakinkan tetapi menyalahi kesepakatan tim, serta menentukan titik berhenti pemanfaatan AI demi menjaga kualitas relasi dengan peserta.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Koordinator Acara menemukan ketidaksesuaian jam distribusi *starter kit* (tertulis 12.00 WIB, seharusnya maksimal 18.00 WIB) saat meninjau draf final panduan.
+
+**Adaptation/replay:** Memperbarui tenggat distribusi menjadi 18 Desember 2026 pukul 18.00 WIB dan menyelaraskan seluruh referensi waktu di dokumen sebelum disahkan Project Officer.
+
+**Next practice:** Menyertakan angka dan jadwal kunci secara eksplisit di dalam bagian fakta *prompt* serta melakukan pencocokan silang (*cross-check*) angka waktu sebelum dokumen diajukan ke *reviewer*.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peran dan batas tanggung jawab antara manusia, *reviewer*, *approver*, dan AI dipisahkan secara tegas. |
+| Objective & State | 3 | Tujuan penyusunan panduan H-1 tercapai dengan jalur eskalasi manusia yang jelas untuk kasus pengecualian. |
+| Repertoire, Language & AI | 4 | *Bounded prompt*, log audit *output vs. revision*, anonimisasi data, dan alasan berhenti memakai AI terdokumentasi lengkap. |
+| Response & Adaptation | 4 | Tiga kesalahan halusinasi AI dan koreksi jam dari Koordinator Acara langsung diperbaiki sebelum persetujuan akhir. |
+| Agreement, Action & Relationship | 4 | Otoritas persetujuan Project Officer dihormati dan hubungan dengan calon peserta dijaga tanpa otomatisasi berlebihan. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

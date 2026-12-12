@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -18,8 +18,111 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 5 Desember 2026, publikasi konten informasi publik berupa *carousel* empat panel dan takarir (*caption*) di kanal media sosial komunitas/kepanitiaan dalam rangka edukasi pra-acara Sesi 6 rangkaian seminar UI/UX (*Interactive Prototyping & Design Handoff*, jadwal pelaksanaan 19 Desember 2026).
+
+**Persons dan relationship:** Saya hadir sebagai **student organizer & outreach contributor** (bukan juru bicara resmi fakultas/institusi) yang berkomunikasi dengan audiens publik: mahasiswa lintas jurusan, peserta terdaftar Sesi 1–5, dan calon peserta umum yang tertarik pada bidang desain produk digital. Identitas pribadi peserta yang berkomentar disamarkan untuk menjaga privasi.
+
+**Objective dan initial state:** Mengomunikasikan fokus materi Sesi 6 dan mekanisme persiapan *starter kit* Figma secara sederhana, akurat, dan bebas klaim berlebihan agar calon peserta memahami prasyarat teknis sebelum mendaftar. Pada *initial state*, banyak calon peserta mengira sesi praktik memerlukan penguasaan perangkat lunak desain tingkat lanjut dan menjamin pembuatan portofolio kerja instan dalam satu pertemuan.
+
+## Evidence
+
+::: {.evidence-block}
+### 1. Public Character, Target, Objective, dan TAIDA Map
+
+- **Public character & authority:** Kontributor mahasiswa pada kepanitiaan seminar UI/UX. Tidak mengatasnamakan kurikulum resmi program studi maupun institusi kampus.
+- **Target audience:** Mahasiswa dan pembelajar pemula UI/UX yang ingin memahami jembatan antara desain antarmuka (*interactive prototyping*) dan pengembangan perangkat lunak (*design handoff*).
+- **Objective:** Menjelaskan ruang lingkup nyata Sesi 6 (19 Desember 2026), meluruskan ekspektasi hasil belajar, dan mengarahkan calon peserta mengakses panduan persiapan sebelum mendaftar.
+- **TAIDA Map:**
+  - **Target:** Mahasiswa pemula UI/UX dan pengembang web/aplikasi yang sering mengalami miskomunikasi saat menerjemahkan desain ke kode.
+  - **Attention:** Kesulitan menerjemahkan desain statis menjadi prototipe interaktif dan spesifikasi teknis untuk *developer*.
+  - **Interest:** Sesi praktik terpandu 50 menit menggunakan *starter kit* Figma yang sudah disiapkan panitia.
+  - **Desire:** Pemahaman alur kerja *prototyping* hingga *handoff* yang siap dipraktikkan pada proyek tim maupun tugas kuliah.
+  - **Action:** Mendaftar Sesi 6 melalui tautan resmi dan menyiapkan akun Figma sebelum distribusi *starter kit* pada 18 Desember 2026 (H-1).
+
+### 2. Public Artifact (Copy Carousel & Caption)
+
+> **Panel 1 (Hook & Masalah):**  
+> “Desain aplikasi sudah rapi di kanvas, tapi *developer* bingung soal alur klik dan ukuran komponennya?”
+>
+> **Panel 2 (Inti Materi & Jadwal):**  
+> “Sesi 6 UI/UX Series: *Interactive Prototyping & Design Handoff* — Sabtu, 19 Desember 2026 (120 menit). Membahas penyusunan *micro-interaction*, alur navigasi prototipe, dan struktur *handoff* agar mudah dibaca tim pengembang.”
+>
+> **Panel 3 (Format Praktik & Batasan):**  
+> “50 menit praktik terpandu menggunakan *starter kit* Figma yang dibagikan H-1 (18 Desember), diikuti 25 menit Q&A dan bedah 2 prototipe peserta. Disusun untuk tingkat pemula–menengah; bukan pelatihan penuh dari nol.”
+>
+> **Panel 4 (Call to Action):**  
+> “Daftar melalui tautan di bio sebelum 17 Desember 2026. Siapkan akun Figma gratis agar siap mengikuti sesi praktik.”
+
+**Sumber evidence pada caption:** Disertakan referensi silabus ToR Sesi 6 yang telah disepakati bersama pembicara, hasil survei kebutuhan 70% pendaftar sesi sebelumnya terkait sesi bedah karya, serta keterangan status kegiatan sebagai inisiatif pembelajaran mahasiswa. Tidak ada foto wajah atau data pribadi peserta yang diunggah tanpa izin.
+
+### 3. Context-Collapse dan Reputation Check
+
+Konten publik ini berpotensi dibaca tidak hanya oleh mahasiswa pemula, tetapi juga oleh pembicara tamu, dosen, dan praktisi industri. Karena itu, saya melakukan pemeriksaan sebelum publikasi:
+- **Menghapus klaim berlebihan:** Kalimat draf awal *"Langsung mahir design handoff standar industri dalam 2 jam"* dihapus karena tidak akurat dan berisiko menurunkan kredibilitas penyelenggara di mata pembicara maupun praktisi.
+- **Memperjelas afiliasi dan otoritas:** Menambahkan keterangan *"Diselenggarakan oleh panitia mahasiswa KIPP/komunitas belajar"* agar tidak disalahartikan sebagai program sertifikasi resmi institusi.
+
+### 4. Transkrip Response Publik & Correction Log
+
+> **Komentar Publik 1 (6 Desember 2026):**  
+> "Kak, kalau ikut sesi ini berarti semua peserta yang kirim file Figma pasti langsung dibedah karyanya ya?"
+>
+> **Faiq (Balasan Publik & Koreksi):**  
+> "Terima kasih pertanyaannya. Karena alokasi waktu sesi bedah karya dan Q&A adalah 25 menit, pembicara akan membedah **2 prototipe terpilih** yang dikirim peserta paling lambat H-1 sebagai studi kasus bersama. Kami sudah memperjelas keterangan ini pada Panel 3 dan takarir unggahan."
+>
+> **Correction Log pada Caption:**  
+> *[Pembaruan 6 Des 2026]: Memperjelas keterangan pada Panel 3 dari “bedah prototipe peserta” menjadi “bedah 2 prototipe terpilih sebagai studi kasus bersama” agar ekspektasi kuota tinjauan karya akurat.*
+
+**Ringkasan metrik respons awal (48 jam pertama):** 184 tayangan organik, 27 klik tautan pendaftaran, 4 pertanyaan teknis di kolom komentar, dan 1 *correction log* publik. Angka jangkauan ini dicatat sebagai indikator keterbacaan informasi, bukan klaim bahwa seluruh peserta sudah siap secara teknis.
+
+**Kontribusi saya:** Merumuskan pemetaan karakter publik dan TAIDA, menyusun draf naskah *carousel* empat panel, melakukan *context-collapse check* untuk menghapus klaim hiperbolis, menanggapi pertanyaan audiens secara transparan, serta menerbitkan pembaruan pada takarir sebagai bentuk akuntabilitas informasi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Memosisikan diri secara jujur sebagai *student organizer* dengan batas otoritas yang jelas, serta menyesuaikan bahasa agar mudah dipahami pemula tanpa merendahkan standar profesional pembicara. |
+| Objective & state | Mengarahkan audiens dari kesadaran masalah (*Attention*: miskomunikasi desain–kode) menuju tindakan terukur (*Action*: mendaftar dan menyiapkan akun Figma sebelum H-1) dengan ekspektasi realistis. |
+| Repertoire & language | Menggunakan struktur visual empat panel yang ringkas, bahasa konkret bebas jargon berlebihan, serta mencantumkan sumber silabus ToR dan log koreksi secara terbuka. |
+| Response & adaptation | Ketika komentar publik mengungkap ambiguitas pada frasa "bedah prototipe peserta", saya segera mempersempit klaim menjadi "bedah 2 prototipe terpilih" dan mencatat perubahan tersebut di takarir. |
+| Agreement/action | Audiens memperoleh jalur tindakan yang jelas (tenggat pendaftaran 17 Desember, distribusi *starter kit* 18 Desember, pelaksanaan 19 Desember) dengan transparansi informasi yang terjaga. |
+| Relationship outcome | Kepercayaan calon peserta dan pembicara terjaga karena informasi disampaikan secara proporsional, terbuka terhadap pertanyaan, dan cepat dikoreksi saat ditemukan potensi salah tafsir. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Menggunakan Gemini untuk menyusun draf awal *alt-text* aksesibilitas bagi keempat panel visual dan mengaudit potensi klaim absolut/hiperbolis dalam naskah *carousel*.
+- **Prompt atau instruksi penting:** Meminta pemeriksaan apakah ada kalimat dalam draf publikasi yang menjanjikan hasil belajar berlebihan (*overpromising*) atau berisiko menimbulkan salah paham jika dibaca oleh praktisi industri (*context collapse*).
+- **Bagian output yang digunakan, diubah, atau ditolak:** Kerangka *alt-text* digunakan setelah disesuaikan dengan detail visual akhir; saran AI untuk menambahkan label *"Wajib diikuti seluruh calon UI/UX Designer"* ditolak karena bersifat manipulatif (*FOMO*) dan tidak sesuai dengan karakter komunikasi yang bertanggung jawab.
+- **Pemeriksaan accuracy, privacy, dan authority:** Tanggal pelaksanaan (19 Desember 2026), durasi praktik (50 menit), dan kuota bedah karya (2 prototipe) diverifikasi ulang terhadap notulensi keputusan rapat Minggu 11. Tidak ada data pribadi peserta yang dimuat.
+- **Apa yang tetap Anda pelajari sebagai manusia:** Menjaga keseimbangan antara daya tarik komunikasi publik dan kejujuran akademik, serta merespons keraguan audiens dengan koreksi terbuka alih-alih bersikap defensif.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Pertanyaan dari salah satu calon peserta di kolom komentar menunjukkan bahwa frasa "bedah prototipe peserta" masih menimbulkan multitafsir seolah seluruh karya peserta akan diulas satu per satu.
+
+**Adaptation/replay:** Mengubah redaksi pada materi publik menjadi "bedah 2 prototipe terpilih sebagai studi kasus bersama" serta menambahkan catatan pembaruan (*correction log*) secara terbuka pada takarir.
+
+**Next practice:** Melakukan uji baca draf publikasi kepada minimal dua orang di luar tim inti sebelum rilis untuk mendeteksi potensi ambiguitas kuota, syarat, atau klaim sejak awal.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Batas otoritas sebagai *student organizer* dinyatakan eksplisit dan kredibilitas di hadapan audiens luas dijaga. |
+| Objective & State | 4 | Peta TAIDA dari masalah *handoff* hingga pendaftaran dan persiapan akun Figma terstruktur jelas. |
+| Repertoire, Language & AI | 4 | Naskah 4 panel sederhana, sumber silabus dicantumkan, *alt-text* diperiksa, dan klaim FOMO dari AI ditolak. |
+| Response & Adaptation | 4 | Pertanyaan publik terkait kuota bedah karya langsung dijawab dengan revisi salinan dan *correction log*. |
+| Agreement, Action & Relationship | 3 | Jalur aksi dan tenggat waktu jelas bagi publik dengan menjaga transparansi dan akuntabilitas informasi. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

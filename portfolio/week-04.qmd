@@ -1,25 +1,100 @@
 ---
-title: "Five-Language Translation Portfolio"
+title: "Portofolio Terjemahan Lima Bahasa: Public Key Cryptography"
 week: 4
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "18/20"
 assessor_score: "—"
-description: "Satu meaning untuk lima person atau character."
+description: "Menerjemahkan satu kebenaran inti konsep teknis ke dalam lima ragam bahasa audiens tanpa merusak esensi makna."
 categories: [Fondasi, Language]
 ---
 
-## Kompetensi target
-
-Mengadaptasi repertoire dan language tanpa mengubah core meaning.
-
-## Evidence wajib
-
-- Lima versi untuk friend, technical peer, manager, customer, dan public.
-- Alasan perubahan language dan repertoire.
-- Feedback understanding dari sedikitnya satu target.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 4](../examples/week-04.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Prinsip Utama Bab 4"}
+"Jangan pernah mengubah kebenaran agar mudah diterima, melainkan ubahlah cara membawa kebenaran agar dapat dipahami."
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Kompetensi Target
+
+Mengadaptasi *repertoire* dan pilihan bahasa tanpa mengubah kebenaran inti konsep (*core meaning*) dengan mengatasi kecenderungan "Kutukan Pengetahuan" (*Curse of Knowledge*).
+
+---
+
+## Tahap 1: Detoks Jargon (Dekonstruksi Konsep)
+
+* **Konsep Teknis yang Dipilih:** Enkripsi Kunci Publik (*Public Key Cryptography* / Kriptografi Asimetris).
+* **Definisi Teknis Awal (Buku Teks):** "Skema kriptografi asimetris yang menggunakan sepasang kunci terinterkoneksi secara matematis—kunci publik untuk enkripsi data dan kunci privat untuk dekripsi data—guna menjamin kerahasiaan (*confidentiality*), integritas, serta autentikasi komunikasi digital tanpa perlu membagikan kunci rahasia terlebih dahulu melalui saluran yang tidak aman."
+
+### Identifikasi & Arti Sederhana Jargon
+
+| Jargon Teknis | Arti Sederhana |
+|---|---|
+| **Kriptografi Asimetris** | Metode pengamanan data yang menggunakan dua kunci berbeda (publik & privat) yang berpasangan secara matematis. |
+| **Enkripsi & Dekripsi** | **Enkripsi:** Mengacak pesan asli menjadi kode rahasia. <br>**Dekripsi:** Membuka acakan kode rahasia kembali menjadi pesan asli. |
+| **Autentikasi & Kerahasiaan** | Memastikan pengirim pesan adalah orang yang asli (bukan penipu) dan memastikan isinya hanya bisa dibaca oleh penerima yang berhak. |
+
+* **Kebenaran Inti (*Marrow of the Message*):** Cara aman mengirim pesan rahasia di internet menggunakan dua kunci berbeda, di mana siapa saja boleh mengunci pesannya, tetapi hanya satu orang pemilik kunci rahasia yang bisa membukanya.
+
+---
+
+## Tahap 2: Matriks Terjemahan Lima Bahasa
+
+### 1. Ragam Bahasa: Anak-Anak (Usia ~10 Tahun)
+* **Karakteristik Pendengar:** Menggunakan pemikiran konkret, menyukai imajinasi, dan belum mengenal istilah akademis.
+* **Draf Terjemahan:** 
+  > "Bayangkan kamu punya celengan gembok ajaib di kelas. Semua temanmu boleh memasukkan surat rahasia lewat lubang celengan itu dan langsung menguncinya. Tapi, cuma kamu satu-satunya orang yang pegang kunci untuk membuka celengan itu. Jadi, walaupun celengan itu dipegang atau dilihat teman-teman lain, surat rahasiamu tetap aman dan tidak ada yang bisa baca!"
+
+### 2. Ragam Bahasa: Sahabat (Beda Program Studi)
+* **Karakteristik Pendengar:** Setara, santai, hangat, dan tanpa istilah akademis kaku.
+* **Draf Terjemahan:** 
+  > "Gampangnya gini, kalau kamu mau kirim pesan rahasia ke aku lewat internet, aku bakal bagiin gembok terbuka yang bisa dipakai siapa aja. Kamu tinggal kunci pesanmu pakai gembok itu, lalu kirim ke aku. Nah, cuma aku yang punya kunci fisiknya buat ngebuka gembok itu. Jadi walaupun pesan itu diintip orang di tengah jalan, mereka gak bakal bisa buka."
+
+### 3. Ragam Bahasa: Rekan Teknis (Sesama Ahli / Mahasiswa Sejurusan)
+* **Karakteristik Pendengar:** Tuntutan efisiensi, akurasi tinggi, serta pembuktian logis.
+* **Draf Terjemahan:** 
+  > "Kita mengimplementasikan *asymmetric public-key cryptography* berbasis algoritma RSA/ECC. Pengirim mengenkripsi *payload* menggunakan *public key* penerima, dan hanya *corresponding private key* milik penerima yang secara matematis mampu melakukan *decryption*. Ini menjamin *confidentiality* dan *non-repudiation* tanpa memerlukan *pre-shared key exchange* di awal."
+
+### 4. Ragam Bahasa: Manajer / Pengambil Keputusan (Aspek Bisnis)
+* **Karakteristik Pendengar:** Berorientasi hasil, efisiensi alokasi sumber daya, manajemen risiko, dan dampak bisnis.
+* **Draf Terjemahan:** 
+  > "Dengan menerapkan sistem kunci publik ini, pelanggan dapat mengunggah dokumen sensitif (seperti KTP atau bukti transfer) secara langsung dan aman. Kita tidak perlu menyimpan kunci rahasia di jalur transmisi, sehingga menekan risiko kebocoran data pelanggan hingga 99%, menghindarkan perusahaan dari denda pelanggaran privasi data, serta meningkatkan kepercayaan konsumen saat bertransaksi."
+
+### 5. Ragam Bahasa: Publik Umum (Masyarakat Luas)
+* **Karakteristik Pendengar:** Heterogen, berfokus pada dampak langsung bagi keselamatan, kemudahan, atau kehidupan sehari-hari.
+* **Draf Terjemahan:** 
+  > "Teknologi ini bekerja persis seperti kotak surat rumah Anda. Siapa saja atau kurir mana pun bisa memasukkan surat ke dalam celah kotak surat tersebut, tetapi hanya Anda sebagai pemilik rumah yang memegang kunci untuk membuka dan membaca isi surat di dalamnya. Ini memastikan data pribadi Anda tetap aman saat berbelanja online atau menggunakan aplikasi perbankan."
+
+---
+
+## Uji Coba Understanding & Adaptasi Pesan
+
+### Feedback dari Target (Sahabat - Rian, Mahasiswa Manajemen)
+* **Pengujian:** Draf versi Sahabat dibaca oleh Rian tanpa memberikan penjelasan latar belakang terlebih dahulu.
+* **Respon & Pertanyaan:** Rian memahami konsep gembok dan kunci, namun bertanya: *"Kenapa gemboknya harus dibagi-bagikan ke umum di awal? Apa gak bahaya kalau gemboknya dicuri orang?"*
+* **Adaptasi Pesan:** Menambahkan kalimat penjelas pada versi Sahabat: *"Gemboknya aman dibagiin ke siapa aja karena gembok cuma berfungsi buat mengunci pesan, bukan buat membukanya. Yang berbahaya itu kalau kunci pembukanya yang tersebar."* Adaptasi ini memperjelas mekanisme tanpa menambah jargon teknis.
+
+---
+
+## Refleksi Pembelajaran (Intrapribadi) & Catatan AI
+
+### Refleksi Diri
+* **Ragam Bahasa Paling Sulit:** Ragam Anak-Anak dan Manajer.
+  * *Anak-Anak:* Menuntut pembongkaran total konsep abstrak matematis menjadi objek fisik nyata tanpa mengurangi logika dasarnya.
+  * *Manajer:* Menuntut pergeseran pola pikir dari "bagaimana cara kerjanya" menjadi "apa dampak finansial dan risikonya bagi organisasi".
+* **Perubahan Cara Pandang Keilmuan:** Proses dekonstruksi jargon menyadarkan saya bahwa memahami sebuah ilmu bukan berarti mampu menghafal istilah rumitnya, melainkan mampu menjelaskan esensinya kepada siapa saja.
+
+### Catatan Penggunaan AI Kopilot
+* **Prompt AI yang Digunakan:** `"Uji draf berikut: [Draf Versi Anak-Anak]. Berperanlah sebagai anak sekolah dasar usia 10 tahun. Apakah ada kata yang membuatmu bingung atau terlalu kaku?"`
+* **Umpan Balik AI:** AI menyarankan untuk mengganti kata *"data digital"* dan *"transmisi"* menjadi *"surat rahasia"* dan *"celengan gembok"*, karena anak usia 10 tahun lebih cepat mencerna objek yang dapat diimajinasikan secara fisik.
+
+---
+
+## Self-Assessment
+
+| Dimensi | Skor | Evidence Singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Membedakan kebutuhan 5 audiens secara spesifik tanpa menggunakan stereotip kaku. |
+| **Objective & State** | 3 | Kebenaran inti (*marrow of the message*) terjaga konsisten di seluruh versi terjemahan. |
+| **Repertoire, Language & AI** | 4 | Menggunakan 5 register bahasa yang kontras, bersih dari jargon pada ragam non-teknis, dan memanfaatkan AI secara efektif. |
+| **Response & Adaptation** | 3 | Menguji draf pada target nyata (Rian) dan merevisi penjelasan berdasarkan responnya. |
+| **Agreement, Action & Relationship** | 4 | Menjaga martabat audiens, membangun kejelasan, serta merumuskan refleksi intrapribadi yang mendalam. |
+
+**Total: 18/20 — Unggul.**
