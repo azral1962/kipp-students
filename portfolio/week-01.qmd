@@ -83,6 +83,12 @@ Waktu N dan saya menyiapkan wawancara GSA, saya langsung menyusun daftar masalah
 
 Sekarang saya akan mulai dengan “Terakhir kali ada mahasiswa minta bantuan akademik, kamu menanganinya sampai tahap apa?” Setelah N merangkum di Docs, kami bisa menandai mana pengalaman narasumber dan mana dugaan kami. Ucapan terima kasih N menunjukkan bantuan saya diterima. Mutu pertanyaannya baru bisa dinilai dari ruang yang tersedia untuk jawaban berbeda.
 
+### Menangkap keraguan lebih awal · tiket 1601
+
+Pukul 09.15, pesan “gmnhh” masuk ke grup. Saya langsung mengirim beberapa saran, mulai dari membuka wawancara sampai memakai GPT. Saat membaca ulang, saya melihat dua kemungkinan. Teman saya mungkin bingung mau bertanya apa, atau hanya ingin tahu pembagian kerja. Balasan “Okhhhh” pukul 09.21 belum membedakan keduanya. Tautan Docs pukul 09.29 menunjukkan ada draf untuk diperiksa.
+
+Kalau mengulang percakapan itu, sebelum mengirim instruksi kedua saya akan bertanya, “Yang masih ngeganjel pertanyaan pembukanya atau siapa yang nulis?” Kalau masalahnya pembuka, saya tawarkan satu contoh dan minta N memilih kata yang terasa menggiring. Kalau pembagian kerja yang belum jelas, saya tawarkan menulis pembuka dan minta N mengecek urutannya. Saya baru lanjut setelah tahu bagian mana yang N ingin pegang.
+
 **Penilaian mandiri revisi · 20/20.** Penilaian ini mencakup pembacaan ulang situasi, tujuan, pilihan bahasa, tanggapan, dan langkah lanjut. Rincian awal di bawah tetap menunjukkan keterbatasan praktik pertama.
 
 *Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.

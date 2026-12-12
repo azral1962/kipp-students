@@ -128,6 +128,8 @@ Jika pembaca menjawab “pasti lebih cepat”, saya akan menaruh keterangan tent
 
 ### Kartu uji mandiri untuk pembaca luar {#uji-pembaca}
 
+[Buka kartu untuk dibagikan tanpa kunci jawaban](../assets/portfolio/week-13-uji-pembaca.txt). Saya akan mengirim file ini saja kepada pembaca baru dan menunggu jawaban sebelum membahas artikel.
+
 > **Merasa paham dan hasil tes bisa berbeda.** Dalam studi kelas fisika Deslauriers dkk. (2019), kelompok belajar aktif memperoleh hasil tes lebih tinggi walaupun merasa belajar lebih sedikit. [Buka artikel lengkap di PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC6765278/) atau [versi jurnal](https://doi.org/10.1073/pnas.1821936116).
 
 **Tugas pembaca.** Tanpa bertanya kepada penulis, temukan tabel yang membandingkan kedua ukuran itu. Kirim nomor tabel, nama kedua ukuran, dan arah hasil masing-masing. Kalau kartu ini diteruskan tanpa presentasi, kesimpulan apa yang menurutmu terlalu jauh?
@@ -138,7 +140,55 @@ Tabel 3 memisahkan persepsi belajar (FOL, lebih rendah) dari hasil tes (TOL, leb
 
 **Cek saat materi dipotong.** Cuplikan “merasa belajar lebih sedikit” sendiri menghilangkan hasil tes. Karena itu judul, kedua hasil, konteks kelas fisika, dan sumber saya letakkan di kartu yang sama. Uji eksternal masih terbuka. Saya perlu jawaban anonim pembaca baru, lokasi yang ia temukan dan apakah ia meminta petunjuk.
 
-**Umpan balik awal · tiket 1245.** Evaluasi LLM mencatat total rubrik 16 dengan status *perlu revisi*.
+### Cara membaca Tabel 3
+
+::: {.callout-note collapse="true" title="Ilustrasi dialog yang disusun dengan AI"}
+**Saya** — Bisa cari bukti di artikel ini tanpa petunjuk dari gue?
+
+**Pembaca latihan** — Ketemu di Tabel 3. Gue bandingin kelas aktif sama kelas biasa.
+
+**Saya** — Terus, dua hasilnya gimana?
+
+**Pembaca latihan** — Di kelas aktif, persepsi belajar lebih rendah, tapi skor tes lebih tinggi.
+
+**Saya** — Berarti kita perlu lihat dua ukuran itu sebelum nyimpulin hasilnya.
+:::
+
+### Uji pesan 7 dari 10 dengan mahasiswa baru
+
+Saya menyiapkan [kartu uji angka untuk 2–3 mahasiswa baru](../assets/portfolio/week-13-angka.txt). Saya akan memperlihatkan satu pesan yang sama kepada setiap orang secara terpisah. Kartu ini menguji pemahaman contoh fiktif. Kartu artikel di atas menguji keterampilan mencari sumber.
+
+| Tahap TAIDA | Apa yang saya periksa |
+|---|---|
+| Target | Pembaca adalah mahasiswa baru yang belum ikut menyusun materi. |
+| Attention | Bagian pertama yang ia ingat setelah membaca pesan sekali. |
+| Interest | Pertanyaan yang muncul tentang angka, waktu, atau peserta. |
+| Desire | Apakah ia ingin memeriksa klaim sebelum meneruskannya dan apa alasannya. |
+| Action | Ia menulis satu kalimat untuk teman sekelas dan menyebut informasi yang masih dibutuhkan. |
+
+Saya akan menyimpan jawaban pertama dengan izin, lalu menandai apakah pembaca menganggap panduan mempercepat pekerjaan. Jika iya, saya akan menambahkan “Waktu tanpa panduan belum dicatat” tepat di samping angka dan meminta pembaca menjelaskan ulang dengan bahasanya sendiri. Jawaban asli mahasiswa baru belum dilampirkan. Ilustrasi dialog tidak saya hitung sebagai data uji publik.
+
+### Tiga kemungkinan pembacaan angka 7 dari 10
+
+::: {.callout-note title="Rekonstruksi percakapan"}
+Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Tiga peran di bawah menggambarkan kemungkinan penafsiran angka. Jumlah tokoh tidak menunjukkan jumlah responden.
+
+**Saya** — di contoh fiktif ini 7 dr 10 orang yg pake panduan selesai dalam 15 menit. menurut lu artinya apa?
+
+**Pembaca A** — berarti pake panduan lebih cepet ya?
+
+**Saya** — coba gw tambahin satu kalimat. waktu yg ga pake panduan blm dicatat. masih bisa bilang lebih cepet?
+
+**Pembaca A** — oh engga, ga tau kalo tanpa panduan berapa lama
+
+**Pembaca B** — berarti 3 sisanya gagal?
+
+**Saya** — yg kita tau baru 7 selesai dalam 15 menit. abis itu gmn blm dicatat
+
+**Pembaca C** — kalo gw terusin ke grup cukup bilang 7 dr 10 selesai dalam 15 menit pake panduan?
+
+**Saya** — iya, masukin juga kalo itu contoh fiktif ya
+:::
 
 **Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 12/12 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
 

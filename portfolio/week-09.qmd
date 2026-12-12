@@ -63,6 +63,37 @@ Risiko yang saya siapkan adalah kutipan AI yang keliru, tambahan waktu koreksi, 
 | 3–4 menit | Jelaskan mekanisme lalu demonstrasikan langkah, risiko, dan batas buktinya. |
 | 4–5 menit | Tanyakan “Hasil mana yang terasa penting? Bukti tambahan apa yang kamu butuhkan?” Beri ruang untuk menolak atau menunda. |
 
+## Kondisi awal dan bukti yang bisa diperiksa · tiket 1608
+
+Dalam [pitch langsung W06](week-06.qmd#respons-asdos), Asdos menjelaskan bahwa mahasiswa bisa meringkas tetapi kesulitan menunjukkan kalimat yang mendukung kesimpulannya. Ini parafrase dari percakapan sebelumnya. Pada latihan W09, rekan yang memerankan Asdos juga menyebut harus bertanya ulang. Saya mencatat keduanya secara terpisah karena sumbernya berbeda.
+
+| Pertanyaan | Dasar jawaban | Batas kesimpulan |
+|---|---|---|
+| Di mana diskusi tersendat? | Catatan Asdos di W06 dan giliran pertama rekan di bawah. | Lokasi bukti sulit ditunjukkan. Frekuensi dan lama pencarian belum diukur. |
+| Apa yang ingin berubah? | Rekan ingin melihat satu kutipan dan satu pertanyaan spesifik. | Saya bisa memeriksa apakah keduanya muncul sebelum memberi petunjuk. |
+| Apa yang ditunjukkan demo? | Saya mengisi satu baris dengan bahan fiktif. | Cara mengisi terlihat. Kemampuan peserta bekerja sendiri masih perlu diuji. |
+| Apa yang diteliti artikel? | Persepsi dan hasil tes dalam kelas fisika. | Artikel tidak mengukur waktu ulasan Asdos atau keberhasilan workbook ini. |
+
+Untuk memperoleh ucapan persis sebelum demo berikutnya, saya akan meminta izin mencatat jawaban atas pertanyaan “Terakhir kali kamu harus bertanya ulang saat memeriksa ringkasan, apa yang belum terlihat di jawaban mahasiswa?” Saya akan membacakan kembali catatannya sebelum memperlihatkan contoh.
+
+### Menggali kondisi sebelum demo
+
+::: {.callout-note title="Rekonstruksi percakapan"}
+Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Pengiriman satu PDF adalah ilustrasi untuk memperjelas kendala mencari lokasi sumber.
+
+**Saya** — kak terakhir pas ngecek ringkasan, bagian mana yg bikin kakak nanya ulang?
+
+**Asdos** — dia bilang hasilnya naik tp pas gw tanya angka yg mana dia kirim satu pdf
+
+**Saya** — ohh jd artikelnya udh ada, cuma lokasi angkanya yg blm jelas ya?
+
+**Asdos** — iya. kalo udh ada baris tabelnya enak, tinggal bahas artinya
+
+**Saya** — kalo gitu gw coba kasih satu tabel kosong dulu kak. kita liat dia bisa nunjuk selnya sendiri ga
+
+**Asdos** — boleh, jgn dikasih contoh jawabannya dulu
+:::
+
 ## Catatan tanggapan setelah demo
 
 Tanggapan di bawah dicatat sebagai parafrase.
@@ -110,7 +141,11 @@ Saya mengganti bahan pemeriksaan kedua dengan artikel [Deslauriers dkk. (2019), 
 
 **Ambang bukti saya.** Jawaban mandiri harus menunjukkan lokasi, membedakan FOL dari TOL, dan menyebut arah kedua hasil dengan benar. Jika salah satu hilang, saya minta pembaca mengecek kembali tabel. Ini memberi Asdos cara memeriksa pemahaman lewat penjelasan mahasiswa. Klaim bahwa workbook mempercepat ulasan tetap membutuhkan pengukuran lokal.
 
-**Umpan balik awal · tiket 1241.** Evaluasi LLM mencatat total rubrik 15 dengan status *perlu revisi*.
+### Satu contoh jawaban yang bisa diperiksa
+
+> Saya cari baris *Passive (0) versus active (1)* di Tabel 3. Model 1 menunjukkan −0,56 untuk persepsi belajar dan model 2 menunjukkan +0,46 untuk hasil tes. Kalau saya hanya bertanya “sudah paham?”, saya bisa melewatkan perbedaan itu.
+
+Saya cek tanda koefisien dengan membaca urutan kelompok pada baris tersebut. Kode 1 adalah kelas aktif. Membalik urutannya akan membalik arti kedua angka. Jawaban “nilai naik 46%” juga perlu dikoreksi karena tabel memakai skor standar. Inilah alasan saya meminta lokasi dan satuan saat memeriksa klaim.
 
 **Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 24/24 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
 

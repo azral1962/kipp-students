@@ -52,6 +52,17 @@ Acuan saya adalah *Asesmen CPMK 2026*, Lampiran C.3.35 dan F.3.35, NIM 18225091.
 
 **Nilai administratif UTS masih belum bisa dihitung.** BT berarti belum terukur. Sesi 1 memperoleh 3, 2, 3, 3, 3, 3 untuk D1–D6 pada pemeriksaan 11 Desember 2026. Angka 100 di usulan AI pada laporan awal tidak masuk kolom asesmen ini.
 
+## Tautan laporan untuk pemeriksaan ulang
+
+Keempat sesi berikut sudah ada pada versi yang dirujuk Lampiran F.3.35. Untuk mencocokkan dokumen sebelum dan sesudah revisi, gunakan tautan sesuai sesi.
+
+| Sesi | Naskah pada versi asesmen | Halaman laporan |
+|---|---|---|
+| 2a | [Sumber 2a · 22a0c3d](https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UTS/hasil_2a_18225091.qmd) | [Buka sesi 2a](UTS/hasil_2a_18225091.qmd) |
+| 2b | [Sumber 2b · 22a0c3d](https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UTS/hasil_2b_18225091.qmd) | [Buka sesi 2b](UTS/hasil_2b_18225091.qmd) |
+| 3a | [Sumber 3a · 22a0c3d](https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UTS/hasil_3a_18225091.qmd) | [Buka sesi 3a](UTS/hasil_3a_18225091.qmd) |
+| 3b | [Sumber 3b · 22a0c3d](https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UTS/hasil_3b_18225091.qmd) | [Buka sesi 3b](UTS/hasil_3b_18225091.qmd) |
+
 ## Refleksi lintas sesi
 
 Saya menemukan kebiasaan yang sama saat menilai tepuk tangan, melihat progres kelompok, dan menawarkan teknologi. Saya terlalu cepat mengambil kesimpulan dari hal yang paling terlihat. Pada sesi 1 saya perlu mendengar cara audiens menjelaskan kembali gagasan. Pada sesi 2 saya perlu memeriksa kontribusi dan log kerja. Pada sesi 3 saya perlu memberi staf kesempatan menolak atau mengoreksi jawaban sistem. Pertanyaan yang ingin saya bawa ke percakapan berikutnya adalah “Jawaban seperti apa yang akan membuat saya mengubah keputusan?”

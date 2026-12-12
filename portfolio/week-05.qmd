@@ -69,14 +69,13 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan person
 
 > "Mahasiswa membutuhkan pemisahan peran yang jelas antara GSA yang fokus pada awareness ekosistem Google melalui konten dan event besar Top of Funnel, dengan Gemini Academic Fellows yang fokus pada pendampingan akademis mendalam di kelas dan lab seperti Prompt Workbook kustom dan Klinik Bedah Jurnal, agar tidak tumpang tindih dan dapat saling melengkapi melalui event kolaboratif terstruktur."
 
-S.N.K. mengonfirmasi pernyataan ini dengan jawaban "saling melengkapi kok" dan saran perlunya event yang melibatkan kedua peran jika memungkinkan, namun tetap aman jika berjalan terpisah karena fokus berbeda. Ini menjadi validasi bahwa solusi yang kami tawarkan feasible dan tidak overlap.
+S.N.K. mengonfirmasi pernyataan ini dengan jawaban "saling melengkapi kok" dan saran perlunya event yang melibatkan kedua peran jika memungkinkan, namun tetap aman jika berjalan terpisah karena fokus berbeda. Jawaban ini mendukung kemungkinan kerja sama. Jadwal, izin, dan kesediaan pelaksana masih terbuka.
 
 ## Evidence
 
 ::: {.evidence-block}
-Transcript lengkap 9 pertanyaan dan jawaban dari interview dengan S.N.K. via chat, serta catatan paraphrase KPI. Kontribusi saya adalah menyusun pertanyaan discovery, melakukan paraphrase untuk memastikan pemahaman, dan merumuskan shared problem statement yang kemudian dikonfirmasi interviewee.
+[Tiga jawaban S.N.K. dari wawancara](week-06.qmd#respons-gsa) memuat pengalaman tentang bedah jurnal, persepsi mahasiswa, dan usulan kegiatan bersama. Saya menggunakan jawaban nomor 9 untuk membedakan dukungan terhadap gagasan dan kesediaan menjalankannya.
 
-![Transcript interview GSA S.N.K. tentang pemetaan peran dan feasibility Gemini Academic Fellows](../assets/portfolio/week-05-evidence.png)
 :::
 
 ## Analisis Komunikasi
@@ -111,6 +110,28 @@ Awalnya saya mencari contoh pekerjaan yang tumpang tindih. Jawaban S.N.K. tentan
 > Dari ceritamu, GSA lebih sering mengenalkan produk lewat kegiatan dan konten. Kalau mahasiswa minta pendampingan tugas, selama ini kamu arahkan ke siapa? Pernah ada kasus yang kamu tangani sendiri?
 
 Saya perlu jawaban atas pertanyaan kedua sebelum menyebut ada celah rujukan. Usulan acara bersama bisa diuji kalau dua pihak memang kesulitan mengarahkan mahasiswa. Kalau jalurnya sudah berjalan, cukup dokumentasikan kontak dan contoh kasus. Satu wawancara ini belum mewakili kebijakan kelas.
+
+### Menutup wawancara dengan satu langkah yang jelas · tiket 1605
+
+S.N.K. menilai dua peran bisa saling melengkapi dan kegiatan bersama bersifat opsional. Saya bisa menindaklanjuti temuan itu dengan memeriksa satu contoh rujukan terlebih dahulu.
+
+**Ringkasan tindak lanjut dari jawaban 3, 6, dan 9**
+
+| Temuan dari [wawancara S.N.K.](week-06.qmd#respons-gsa) | Keputusan saya untuk draf rujukan |
+|---|---|
+| “setau gw jarang sih, ga fokus ke bahas gituan” | Jangan menjanjikan sesi bedah jurnal sebagai layanan rutin GSA. |
+| “ambassador produk aja sih” | Untuk pertanyaan tentang produk, mulai dengan informasi kegiatan GSA. |
+| “saling melengkapi kok” | Jika mahasiswa perlu menguji klaim jurnal untuk tugas, cek jalur asistensi kelas sebelum mengusulkan kegiatan bersama. |
+
+**Contoh penerapan.** Mahasiswa yang bertanya cara memakai alat untuk meringkas artikel bisa mulai dari pengenalan produk. Jika ia bertanya apakah satu paragraf mendukung kesimpulan tugasnya, saya akan meminta ia membawa paragraf dan klaim tersebut ke sesi asistensi. Saya perlu memastikan dulu siapa pendamping yang tersedia.
+
+**Draf WhatsApp untuk mengecek ringkasan**
+
+> gw coba rangkum ya, kalo soal produknya bisa mulai dari gsa. kalo udh masuk ke isi tugas, gw arahin cek ke asdos dulu. ada yg kurang pas ga dari pengalaman lu?
+>
+> kalo sempet minggu ini boleh koreksi lewat chat aja. enaknya kapan?
+
+Ringkasan sudah saya susun. Wawancara mendukung pembagian peran ini sebagai usulan. Belum ada konfirmasi waktu atau persetujuan narasumber atas alur tersebut.
 
 **Penilaian mandiri revisi · 20/20.** Penilaian ini mencakup pembacaan ulang situasi, tujuan, pilihan bahasa, tanggapan, dan langkah lanjut. Rincian awal di bawah tetap menunjukkan keterbatasan praktik pertama.
 

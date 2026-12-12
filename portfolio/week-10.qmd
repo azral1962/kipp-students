@@ -141,7 +141,45 @@ Pada tahap awal, rekan baru meminta contoh. Saat itu kalimat saya tentang “men
 
 **Perubahan setelah ulasan.** Pertanyaan rekan tentang kolom terakhir saya terjemahkan menjadi dua instruksi pada [lembar Week 7](week-07.qmd#demo-satu-baris). Tulis hasil yang didukung sumber, lalu tambahkan satu kesimpulan yang belum bisa ditarik. Bukti di halaman ini berupa rekonstruksi praktik dan contoh isian. Chat asli tidak terlampir.
 
-**Umpan balik awal · tiket 1242.** Evaluasi LLM mencatat total rubrik 13 dengan status *perlu revisi*.
+### Hasil yang bisa diperiksa setelah ulasan
+
+| Sebelum masukan | Perubahan yang bisa dibuka | Contoh hasil |
+|---|---|---|
+| “Apa batas klaimnya?” | [Kolom terakhir sekarang meminta hasil dan satu batas](week-07.qmd#demo-satu-baris). | Empat dari enam berhasil. Pengaruh contoh belum dapat dipisahkan dari faktor lain. |
+
+Yang berubah setelah rekan bertanya adalah isi kolom terakhir. Pergeseran waktu menyelesaikan kendala jadwal, sedangkan perubahan kolom menjawab kebingungan saat mengisi.
+
+### Menegosiasikan ulang tenggat
+
+::: {.callout-note title="Rekonstruksi percakapan"}
+Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Waktu dan lingkup tugas mengikuti catatan praktik di atas.
+
+**Saya** — lu sempet cek satu baris sama kasih satu catatan h+3 ga?
+
+**Rekan** — h+3 bentrok. besoknya jam 6 sore gmn?
+
+**Saya** — yaudh h+4 jam 18 wib ya. h+3 gw cuma cek jadwalnya masih aman apa ga
+
+**Rekan** — oke. yg kolom terakhir maksudnya isi apa?
+
+**Saya** — tulis hasil yg kebaca sama satu hal yg blm bisa disimpulin. gw pisahin pertanyaannya
+
+**Rekan** — ohh oke gw kirim satu baris aja ya
+
+**Saya** — iya sama catatan tadi udh cukup
+:::
+
+### Bagian chat yang perlu dicocokkan · tiket 1609
+
+Saya perlu memeriksa tiga potongan percakapan asli agar pembaca bisa membedakan persetujuan awal, perubahan jadwal, dan penerimaan hasil.
+
+| Potongan yang dicari | Hal yang perlu terlihat bersama |
+|---|---|
+| H0 | Usulan awal H+3, kendala rekan, usulan H+4 pukul 18.00 WIB, dan jawaban atas lingkup satu baris. |
+| H+3 | Pertanyaan saya tentang kesiapan dan tanggapan rekan tentang kolom terakhir. |
+| H+4 | Waktu pengiriman isian dan pesan penerimaan saya pukul 19.00 WIB. |
+
+Pukul 19.00 adalah waktu saya menerima hasil dalam catatan praktik. Dari jam itu saja saya tidak bisa menentukan apakah rekan mengirim sebelum pukul 18.00. Untuk memeriksanya, saya perlu waktu kirim pada pesan asli. Saya akan meminta izin sebelum menampilkan potongan chat dan menyamarkan nama, foto, serta tautan pribadi.
 
 **Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 12/12 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
 

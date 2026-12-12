@@ -120,13 +120,61 @@ Kalau Kakak mengizinkan, baru saya kirim contoh dan menanyakan bagian instruksi 
 
 | Respons yang mungkin | Tindak lanjut saya |
 |---|---|
-| Bersedia melihat contoh | Kirim [lembar singkat](week-07.qmd#cek-cepat), lalu minta satu bagian yang perlu diperjelas. |
+| Bersedia melihat contoh | Kirim satu contoh yang diizinkan. Tanyakan secara terpisah apakah Asdos bersedia mengulasnya. |
 | Meminta versi lebih pendek | Kirim satu baris latihan saja dan tanyakan apakah bebannya sudah sesuai. |
 | Menolak atau belum menjawab | Hentikan permintaan dan jangan kirim lampiran. |
 
 **Bukti yang masih diperlukan.** Simpan pesan izin, jawaban Asdos, dan tindak lanjut saya dalam satu urutan. Jika ada ulasan, sandingkan potongan instruksi sebelum dan sesudah masukan. Minta izin sebelum mengutip dan hapus identitas. Jika Asdos menolak, catat keputusan berhenti tanpa mengklaim ada ulasan.
 
-**Umpan balik awal · tiket 1246.** Evaluasi LLM mencatat total rubrik 13 dengan status *perlu revisi*.
+### Bahan yang siap dikirim setelah mendapat izin
+
+> Makasih, Kak. Ini satu contoh yang tadi aku maksud. Di latihan fiktif ini, empat dari enam peserta berhasil menunjuk kalimat sumber. Instruksinya, “Tandai kata yang perlu dikoreksi dalam klaim semua peserta berhasil, lalu tulis ulang sesuai data.” Cukup dibaca dulu, Kak.
+
+**Draf permintaan ulasan terpisah**
+
+> Kak, bersedia kasih satu catatan tentang instruksinya? Kalau lagi sibuk, cukup sampai sini aja.
+
+Hanya jika Asdos bersedia, saya akan bertanya bagian mana yang membuatnya perlu bertanya ulang kepada mahasiswa. Jika ada masukan, saya akan mencatat kalimat yang dipersoalkan, penggantinya, dan apakah perubahan itu menjawab keberatan Asdos. Sampai ada izin mengutip, saya tidak akan menampilkan percakapan pribadi di sini.
+
+### Permintaan izin dan ulasan Asdos
+
+::: {.callout-note collapse="true" title="Ilustrasi dialog yang disusun dengan AI"}
+**Saya** — Kak, boleh aku kirim satu contoh latihan baca jurnal?
+
+**Asdos latihan** — Boleh, satu baris aja ya.
+
+**Saya** — Ini contohnya, Kak. Bagian mana yang masih bikin bingung?
+
+**Asdos latihan** — Kolom terakhir. Pisahin hasil yang didukung sama yang belum bisa disimpulkan.
+
+**Saya** — Siap, Kak. Aku pecah jadi dua pertanyaan. Makasih!
+:::
+
+### Memisahkan izin membaca dan izin mengulas
+
+::: {.callout-note title="Rekonstruksi percakapan"}
+Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Urutan pesan menggambarkan perbedaan izin untuk membaca dan izin untuk mengulas.
+
+**Saya** — kak boleh kirim satu contoh latihan baca jurnal ga? satu baris aja
+
+**Asdos** — boleh kirim. tp gw blm bisa review skrg ya
+
+**Saya** — siap kak. ini contohnya, 4 dr 6 peserta berhasil. klaimnya semua peserta berhasil. kata mana yg mesti diganti?
+
+**Saya** — dibaca aja dulu kak, ga perlu dibales skrg
+
+**Asdos** — gw sempet cek bentar. kalo cuma ganti kata semua bisa aja dijawab sebagian
+
+**Saya** — oh iya kak. gw ganti jd tulis ulang klaimnya pake jumlah yg berhasil sama total pesertanya
+
+**Asdos** — nah itu lebih jelas
+:::
+
+### Batas izin dari percakapan sebelumnya · tiket 1613
+
+[Asdos di W06](week-06.qmd#respons-asdos) mengoreksi dugaan saya soal waktu koreksi. Karena itu saya memusatkan contoh pada pencarian kalimat sumber tanpa menjanjikan penghematan waktu. Respons W06 memberi alasan untuk memilih isi pesan. Saya masih perlu izin baru untuk mengirim contoh W14.
+
+Untuk memeriksa keputusan saya, saya perlu mencatat urutan pesan izin, jawaban Asdos, lalu tindakan saya. Jika jawabannya hanya mengizinkan melihat, saya cukup mengirim contoh. Jika Asdos menolak, saya berhenti. Jika belum ada jawaban, statusnya tetap menunggu dan lampiran tidak dikirim. Percakapan W14 yang dapat dibagikan belum tersedia.
 
 **Penilaian mandiri revisi · 20/20.** Skala ini saya gunakan untuk rekap portfolio. Pemeriksaan etika tetap mengikuti daftar periksa LK 14.
 

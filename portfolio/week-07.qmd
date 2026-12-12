@@ -49,7 +49,7 @@ Di [Week 5](week-05.qmd), saya dan narasumber GSA membahas pembagian peran antar
 
 > Paragraf 1, bahan fiktif. Enam peserta mencoba satu contoh sebelum mengisi tabel. Empat di antaranya berhasil menunjuk kalimat sumber. Laporan hanya mencatat percobaan itu.
 
-| Klaim awal | Lokasi bukti dan kutipan pendek | Tulis hasil yang didukung dan satu hal yang belum bisa disimpulkan |
+| Klaim awal | Paragraf dan kutipan, atau tabel, baris, kolom, dan nilai | Tulis hasil yang didukung dan satu hal yang belum bisa disimpulkan |
 |---|---|---|
 | Contoh membuat semua peserta bisa menemukan kalimat sumber. | … | … |
 
@@ -84,7 +84,7 @@ Saya akan meminta rekan berperan sebagai Asdos untuk mengisi baris latihan di at
 
 ## Kalau sumbernya tabel, apa yang harus dikutip?
 
-Pertanyaan rekan tentang nomor tabel membuat saya sadar bahwa instruksi “kutip satu kalimat” hanya cocok untuk paragraf. Saya akan memberi dua pilihan dalam kolom sumber.
+Pertanyaan rekan tentang nomor tabel membuat saya sadar bahwa instruksi “kutip satu kalimat” hanya cocok untuk paragraf. Saya mengubah kolom sumber pada lembar latihan agar bisa diisi dengan dua cara.
 
 | Bentuk sumber | Isian yang bisa diperiksa |
 |---|---|
@@ -94,6 +94,8 @@ Pertanyaan rekan tentang nomor tabel membuat saya sadar bahwa instruksi “kutip
 Untuk contoh latihan, angka empat baru bermakna setelah pembaca tahu ada enam peserta. Dengan format itu Asdos bisa mengecek kata “semua” tanpa menebak asal angkanya. Pertanyaan tadi menunjukkan rekan mulai membayangkan pemakaian pada jurnal lain. Saya masih perlu melihat apakah ia bisa menemukan sel yang tepat tanpa arahan.
 
 ### Lembar koreksi singkat yang bisa langsung dicoba {#cek-cepat}
+
+[Buka lembar perbandingan sebelum dan sesudah revisi](../assets/portfolio/week-07-ulasan.txt). Saya memakai paragraf yang sama agar perubahan instruksi mudah terlihat. Karena pembaca sudah melihat teks saat mencoba bagian A, perbedaan waktu saja belum cukup untuk membuktikan versi B lebih cepat.
 
 Saya memangkas tugas pemeriksa dari menulis ulang penjelasan untuk tiap baris menjadi dua cek. Pemeriksa hanya menulis jika menemukan selisih.
 
@@ -109,7 +111,50 @@ Saya memangkas tugas pemeriksa dari menulis ulang penjelasan untuk tiap baris me
 
 Jika ada yang belum dicentang, tandai satu bagian yang perlu diperbaiki. Perubahan format sudah bisa diperiksa di sini. Untuk menilai beban koreksi, saya masih perlu mencatat keberatan rekan saat mencoba, waktu ulasan kedua format, dan komentarnya setelah perubahan.
 
-**Umpan balik awal · tiket 1239.** Evaluasi LLM mencatat total rubrik 14 dengan status *perlu revisi*.
+### Keberatan tentang waktu koreksi
+
+::: {.callout-note collapse="true" title="Ilustrasi dialog yang disusun dengan AI"}
+**Saya** — Menurut lo, bagian mana yang bikin lama?
+
+**Rekan latihan** — Kalau tiap baris harus nulis alasan, gue bakal lama ngeceknya.
+
+**Saya** — Gue ubah jadi dua centang aja. Lokasi sumber sama angka.
+
+**Rekan latihan** — Kalau angkanya salah gimana?
+
+**Saya** — Tulis satu koreksi. Misalnya, ganti “semua” jadi “empat dari enam”.
+:::
+
+### Saat angka latihan dipertanyakan
+
+::: {.callout-note title="Rekonstruksi percakapan"}
+Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Bagian tentang angka 4 dari 6 memakai data contoh.
+
+**Saya** — kak ini gw coba bikin contoh, 4 dr 6 orang nemu kalimat sumbernya
+
+**Asdos** — ini data latihan kan? kok bisa dibilang workbooknya ngebantu?
+
+**Saya** — iya fiktif kak. bener jg, ga ada pembandingnya
+
+**Saya** — gw ganti pertanyaannya ya. dari 6 orang berapa yg berhasil, terus apa yg blm bisa disimpulin?
+
+**Asdos** — nah kalo gitu bisa dicek. kalo sumbernya tabel gmn?
+
+**Saya** — gw tambahin pilihan nomor tabel, baris, kolom sama nilainya. jd ga harus kutip kalimat
+
+**Asdos** — oke, jd bisa langsung cek sel yg dimaksud
+:::
+
+### Menguji instruksi baru dengan sumber berbentuk tabel · tiket 1607
+
+Saat rekan menanyakan nomor tabel, saya masih meminta satu kalimat. Jawaban saya waktu itu menyulitkan orang yang sedang membaca angka. Dalam revisi ini saya mencoba sendiri petunjuk baru pada [artikel yang dibahas di W09](week-09.qmd#cek-sumber).
+
+| Isian saya | Hasil pemeriksaan |
+|---|---|
+| “Lihat Tabel 3” | Pembaca masih harus menebak ukuran mana yang saya maksud. |
+| Tabel 3, baris *Passive (0) versus active (1)*, model 2, TOL, +0,46 simpangan baku | Pembaca bisa memeriksa arah perbedaan hasil tes dan membedakannya dari persepsi belajar di model 1. |
+
+Saya mengubah pertanyaan penutup menjadi “Bisa tunjukkan sel yang kamu pakai dan jelaskan satuannya?” Angka studi ini hanya saya gunakan untuk menguji cara merujuk tabel. Untuk membandingkan dua instruksi secara adil, saya perlu dua tabel sejenis yang belum dilihat pembaca, menukar urutan instruksi antarpendamping, lalu mencatat ketepatan sel dan jumlah pertanyaan ulang. Rekaman uji instruksi baru belum dilampirkan.
 
 **Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 16/16 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
 

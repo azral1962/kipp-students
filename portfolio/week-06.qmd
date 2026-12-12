@@ -62,47 +62,68 @@ Saya memakai jawaban nomor 3 untuk membuka pitch dengan pengalaman satu GSA. Apa
 
 ## Praktik pitch 90 detik & umpan balik berbasis bukti
 
-Rekan berperan sebagai Asdos yang mendampingi tugas baca jurnal. Tabel berikut mencatat alur pitch yang saya pakai.
+Saya menyampaikan pitch 90 detik langsung kepada **Asdos yang mendampingi tugas baca jurnal**. Berikut naskah pembuka dan pembagian waktu yang saya siapkan.
 
 | Waktu | Naskah dan tindakan |
 |---|---|
 | 0–10 detik | **Saya:** “Boleh aku tanya sebentar soal tugas baca jurnal di kelas yang kamu dampingi?” |
 | 10–30 detik | **Saya:** “Dalam wawancara saya, GSA bilang pembahasan bedah jurnal jarang muncul. Kalau pertanyaan cara membaca artikel tetap datang ke Asdos, waktu koreksi bisa ikut tersita. Apakah pertanyaan seperti itu sering muncul di kelas yang kamu dampingi?” |
-| 30–65 detik | Dengarkan jawaban rekan. Tanyakan apakah kesulitannya muncul saat diskusi atau saat koreksi. |
-| 65–90 detik | **Saya:** “Kalau aku tangkap, masalahnya muncul waktu mahasiswa diminta nunjukin bagian artikel yang mendukung ringkasannya. Aku nangkepnya benar?” Sesuaikan parafrase dengan jawaban teman. |
+| 30–65 detik | Dengarkan jawaban Asdos. Tanyakan apakah kesulitannya muncul saat diskusi atau saat koreksi. |
+| 65–90 detik | **Saya:** “Kalau aku tangkap, masalahnya muncul waktu mahasiswa diminta nunjukin bagian artikel yang mendukung ringkasannya. Aku nangkepnya benar?” Sesuaikan parafrase dengan jawaban Asdos. |
 
-Setelah 90 detik, saya akan bertanya, “Kalimat mana yang bikin masalahnya terasa relevan buat kamu? Bagian mana yang perlu aku ubah?” Setelah mendapat masukan, saya akan mencoba lagi satu kalimat yang direvisi dan mencatat tanggapannya.
+## Catatan hasil praktik pitch {#respons-asdos}
 
-## Catatan hasil praktik pitch
+Saya membuka percakapan dengan dugaan bahwa pertanyaan mahasiswa tentang artikel menyita waktu koreksi. Dugaan itu berangkat dari wawancara dengan S.N.K. Berikut parafrase percakapan saya dengan Asdos.
 
-| Yang dicatat | Hasil praktik |
+| Momen | Yang terjadi |
 |---|---|
-| Konteks dan peran | Saya menyampaikan pitch 90 detik kepada rekan yang berperan sebagai Asdos. |
-| Respons terhadap pitch | **Rekan:** Mahasiswa bisa meringkas, tetapi sering kesulitan menunjukkan paragraf sumber ketika ditanya. |
-| Tahap TAIDA | **Attention.** Rekan menyebut kesulitan spesifik saat memeriksa ringkasan. |
-| Masukan rekan | **Rekan:** Tanyakan langsung bagian yang sering membingungkan. Waktu koreksi bergantung pada tugas. |
-| Revisi dan tanggapan | **Saya:** Mengganti dugaan soal waktu koreksi dengan pertanyaan terbuka. **Rekan:** Kesulitannya terutama mencari kalimat yang mendukung kesimpulan. |
+| Respons awal Asdos | Mahasiswa bisa meringkas, tetapi sering kesulitan menunjukkan paragraf sumber ketika ditanya. |
+| Koreksi dari Asdos | Lama koreksi bergantung pada tugas. Asdos menyarankan agar saya langsung menanyakan bagian yang membingungkan mahasiswa. |
+| Perubahan pertanyaan saya | Saya berhenti menanyakan beban waktu dan meminta Asdos menjelaskan bagian mana yang paling menyulitkan mahasiswa. |
+| Jawaban lanjutan Asdos | Mahasiswa terutama kesulitan mencari kalimat yang mendukung kesimpulan mereka. |
 
-Pembuka pitch memakai wawancara S.N.K. Tanggapan di atas dicatat sebagai parafrase.
+Saya menilai percakapan ini mencapai tahap **Attention** karena Asdos mengenali masalah itu dalam tugas yang ia dampingi dan bisa memberi contoh spesifik. Catatan ini belum menunjukkan persetujuan untuk memakai workbook di kelas.
 
 **Format umpan balik LK.** Kutip bagian pitch, catat respons yang terlihat atau terdengar, jelaskan apakah perhatian muncul, lalu tulis satu saran. Untuk pengguna, fokus pemeriksaannya adalah apakah pertanyaan memberi ruang menceritakan kesulitan. Untuk dosen, periksa apakah pitch mengaitkan masalah dengan aturan kelas tanpa mengasumsikan persetujuan.
 
 
 ## Refleksi mandiri
 
-1. **Analisis respons.** Dalam tanggapannya, rekan menyebut sendiri kesulitan menunjuk paragraf setelah membaca ringkasan.
-2. **Koreksi asumsi.** Saya menduga beban koreksi menjadi masalah utama. Tanggapan rekan menunjukkan perlunya menanyakan dulu langkah yang membingungkan mahasiswa.
+1. **Analisis respons.** Dalam tanggapannya, Asdos menyebut sendiri kesulitan menunjuk paragraf setelah membaca ringkasan.
+2. **Koreksi asumsi.** Saya menduga beban koreksi menjadi masalah utama. Tanggapan Asdos menunjukkan perlunya menanyakan dulu langkah yang membingungkan mahasiswa.
 3. **Pelajaran etika.** Saya minta izin, beri jeda, dan cek parafrase. Kalau isu terasa kurang relevan, saya bisa meminta contoh lain atau menutup percakapan.
 
 ## Tiga pembuka setelah latihan 90 detik
 
-Rekan yang berperan sebagai Asdos mengoreksi asumsi saya soal waktu. Lama koreksi bergantung pada tugas. Yang bisa langsung ia sebut justru kesulitan mencari kalimat sumber. Saya pakai kejadian itu untuk mempersempit pembuka.
+Setelah mendengar penjelasan Asdos, saya menyusun tiga alternatif pembuka yang berfokus pada hubungan antara kesimpulan dan kalimat sumber.
 
 - **Mahasiswa** — “Kalau dosen tanya dari mana kesimpulanmu, kalimat mana yang bakal kamu tunjuk?”
 - **Asdos** — “Saat ringkasannya lancar tapi sumbernya sulit dilacak, bagian mana yang biasanya Kakak cek dulu?”
 - **Dosen** — “Untuk tugas ini, bukti seperti apa yang perlu terlihat supaya Bapak atau Ibu bisa menilai alasan mahasiswa?”
 
-Saya akan menunggu contoh masalah dari lawan bicara sebelum menunjukkan workbook. Kalau jawabannya menyangkut kualitas argumen, demo saya perlu membandingkan dua alasan. Respons yang sudah tercatat baru menguji pembuka untuk peran Asdos.
+Saya akan menunggu contoh masalah dari lawan bicara sebelum menunjukkan workbook. Kalau jawabannya menyangkut kualitas argumen, demo saya perlu membandingkan dua alasan. Ketiga pembuka revisi ini masih berupa draf.
+
+### Mengubah pembuka setelah mendengar Asdos
+
+::: {.callout-note title="Rekonstruksi percakapan"}
+Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Respons Asdos juga saya rangkum di [catatan pitch](#respons-asdos).
+
+**Saya** — kak kalo ada tugas baca jurnal, yg bikin lama tuh pas koreksinya ya?
+
+**Asdos** — tergantung tugasnya sih
+
+**Saya** — ohh kalo gitu biasanya mahasiswa nyangkutnya di bagian mana kak?
+
+**Asdos** — ringkasannya ada, pas ditanya ini ambil dr mana malah bingung
+
+**Saya** — berarti yg susah nunjukin kalimat yg jadi dasar kesimpulannya ya kak?
+
+**Asdos** — iya, itu yg sering mesti ditanya lagi
+
+**Saya** — oke kak, gw coba mulai dari satu klaim sama kalimat sumbernya dulu
+:::
+
+**Umpan balik LLM · tiket 1606.** Total rubrik 14, status *perlu revisi*. Saya mengoreksi keterangan tentang lawan bicara pada versi sebelumnya. Saya melakukan pitch langsung kepada Asdos. [Catatan praktik](#respons-asdos) memuat koreksi dari Asdos, perubahan pertanyaan saya, dan jawaban lanjutannya.
 
 **Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 16/16 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
 

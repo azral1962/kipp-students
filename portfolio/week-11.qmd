@@ -135,7 +135,45 @@ Posisi Asdos adalah membatasi ulasan ke satu contoh. Kepentingannya menjaga beba
 
 Dalam rekonstruksi praktik di atas, pilihan **A** diterima dengan syarat tetap internal. Mahasiswa menandai bagian sulit dan Asdos boleh meninggalkan komentar tertulis. Saya melepas kesempatan menguji konteks kelas demi menjaga lingkup yang disepakati. Perbandingan ini saya susun saat revisi. Catatan awal belum menunjukkan bahwa semua pihak membahas opsi B secara rinci.
 
-**Umpan balik awal · tiket 1243.** Evaluasi LLM mencatat total rubrik 14 dengan status *perlu revisi*.
+### Memeriksa keputusan lewat respons setiap pihak
+
+| Potongan rekonstruksi praktik | Yang saya ubah atau pertahankan |
+|---|---|
+| Mahasiswa akan menandai bagian yang membingungkan. | Berikan ruang menandai kesulitan meski isian belum selesai. |
+| Asdos menawarkan komentar tertulis jika berhalangan. | H+4 menjadi waktu meninjau masukan. Kehadiran langsung bisa diganti komentar. |
+| GSA menyetujui dengan syarat tetap internal. | Saya batasi distribusi ke grup dan menahan pencantuman nama program. |
+
+Kalau demo bergeser ke kelas, persetujuan internal ini tidak saya bawa otomatis. Materi dan aturan penggunaan AI perlu dibahas lagi dengan dosen.
+
+### Kapan saya akan memilih opsi kelas? · tiket 1610
+
+Saya menguji pilihan A dengan satu keberatan. Kalau mahasiswa kesulitan karena aturan sitasi khusus mata kuliah, demo internal dengan teks fiktif bisa berhasil tetapi tetap gagal menjawab masalahnya. Opsi B lebih berguna dalam kasus itu jika dosen mengizinkan satu cuplikan tugas dan Asdos cukup mengulas satu contoh.
+
+**Draf pertanyaan sebelum keputusan berikutnya**
+
+> Kalau beban ulasannya sama-sama satu contoh, apa yang baru bisa kita pelajari dengan memakai tugas kelas? Bagian mana yang membuat kalian tetap memilih latihan internal?
+
+Saya akan meminta mahasiswa menyebut satu kesulitan yang hanya muncul pada tugas kelas, lalu meminta Asdos menilai beban tambahan dan dosen menentukan batas penggunaan bahan. Kalau contoh internal sudah menjawab kesulitan itu, saya tetap memilih A. Kalau ada kebutuhan khusus dan kedua izin terpenuhi, saya akan mengajukan B untuk satu tugas. Ini analisis setelah praktik. Catatan keputusan awal hanya mendukung pilihan A.
+
+### Membandingkan demo internal dan tugas kelas
+
+::: {.callout-note title="Rekonstruksi percakapan"}
+Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Perbandingan opsi kelas dan internal dikembangkan saat revisi.
+
+**Saya** — kalo sama sama satu contoh, mending kita coba di grup dulu apa langsung pake tugas kelas?
+
+**Mahasiswa** — pake tugas kelas lebih kebayang sih. cuma gw bingung itu boleh dibagi ga
+
+**Asdos** — kalo tugas kelas mesti cek izin dulu. gw jg cuma bisa cek satu contoh
+
+**Saya** — yg pengen lu coba tuh cara nemu sumbernya apa aturan sitasi kelas?
+
+**Mahasiswa** — nemu sumbernya dulu
+
+**Saya** — yaudh kita pake contoh fiktif di grup aja. kalo udh masuk aturan sitasi baru kita cek ke dosen
+
+**Asdos** — oke kirim satu contoh yg udh diisi biar ada acuannya
+:::
 
 **Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 5/5 pada kedua aspek dengan 20/20. Rubrik LK tetap memakai skala aslinya.
 
