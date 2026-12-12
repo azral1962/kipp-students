@@ -1,0 +1,39 @@
+---
+aliases: ["/portfolio/UAS/01-penugasan-kontribusi.html"]
+title: "Penugasan dan Kontribusi"
+---
+
+[Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
+
+
+**Tim 02 · AI for Learning.** Penetapan kriteria kasus bersama tercatat 5 Desember dan sesi uji berlangsung 6 Desember 2026. Lengkapi tanggal mulai dan akhir penugasan Tim 02 dari koordinator. [Roster](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/governance/team-roster.csv) · [Register](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/ARTIFACT_REGISTER.csv)
+
+## Kebutuhan pengguna
+
+Kasus bersama menargetkan mahasiswa tahun pertama atau kedua yang belum belajar probabilitas dan statistika secara formal. Wawancara anonim dengan R01–R03 menunjukkan pengguna membutuhkan contoh konkret untuk menafsirkan peluang bersyarat. Tim memilih contoh Bayes, hitung manual dengan tabel 2×2, bantuan tutor saat buntu, dan pengecekan pemahaman. Wawancara dicatat oleh Tirta, Athaillah, dan Rosianna. Konfirmasi apakah bukti bersama ini memenuhi kuota Tim 02. Jika dosen meminta catatan tersendiri, tautkan tiga ringkasan calon pengguna yang ditangani Tim 02 beserta tanggal dan temuan. [Wawancara dan keputusan C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files)
+
+## Penugasan dan status per 7 Desember 2026
+
+| ID / prioritas | Karya di Triune | Kontribusi Tim 02 yang terlacak | Status |
+|---|---|---|---|
+| K-L02 · P0 | [Modul metakognisi di main](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd) · [PR #53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53) · [Paper TAIDA · 2 halaman](../UAS/paper.qmd) · [Deck RevealJS · 5 slide](../UAS/slides.qmd) | Muhammad Orkhan (`@vescentongit`, 18225091) menulis sasaran belajar, siklus cek keyakinan, contoh inspeksi berbasis Bayes dengan tabel 2×2, serta dua latihan beserta kunci dan kriteria skor. Ia juga mencantumkan rujukan dan peran AI dalam draf. [Commit bef60c6](https://github.com/azral1962/kipp-triune-academic-commons/commit/bef60c6309822e419d3a8131f7e1ca77cce0ecdd) · [Riwayat commit PR](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/commits) | PR masuk `main` pada 7 Desember 2026 pukul 10.27 WIB. Register masih `draft`. Review Tim 03 diminta, dan belum ada komentar review atau commit tindak lanjut yang tercatat. Riwayat CI PR berstatus `failure`. Verifikasi rujukan dan uji khusus modul belum ditandai selesai. [Commit merge](https://github.com/azral1962/kipp-triune-academic-commons/commit/a5cd7f47c4bed7d6d11081ef260370077586d14a) · [Riwayat CI](https://github.com/azral1962/kipp-triune-academic-commons/actions/runs/47650025943) |
+| S-L02 · P1 | [Tutorial membuat latihan, kuis, dan umpan balik formatif · PR #52](https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files) | Cecilia Maura Ciptami P menulis prosedur latihan Bayes, dua set soal paralel, dan pemeriksaan kunci manual. [Commit b1d9249](https://github.com/azral1962/kipp-triune-academic-commons/commit/b1d9249a6fd75caa694ba04f310ff135e70fd30c) | Register `draft`. PR terbuka. Tutorial dirujuk di kasus bersama. Bukti uji khusus tutorial masih perlu ditautkan. |
+| P-L02 · P1 | [Prompt penguji pemahaman dan miskonsepsi · PR #54](https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files) | Daffa Ramadhan Elengi menyiapkan prompt, batas penggunaan, contoh input–output, dan skenario uji. [Commit beb0d5f](https://github.com/azral1962/kipp-triune-academic-commons/commit/beb0d5f14ac220a38dd796083739b4b0b19b37b4) | Register `draft`. PR terbuka. Keluaran contoh berlabel simulasi. Perlu log uji khusus P-L02. |
+| C-L01 · P2 · Tim 01+02 | [Kasus mengukur peningkatan pemahaman · PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files) | Winda ikut menyepakati rute belajar, menjadi penilai kedua, dan memeriksa kunci serta angka bersama Rosianna. Virdhi menjalankan sesi uji bersama Tirta, menyusun bagian TAIDA, nilai, dan dampak, serta menulis refleksinya. [Riwayat commit #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/commits) | Register `draft`. PR terbuka sebagai draft. Hasil uji tercatat, dan review kasus masih menunggu. |
+| Alur belajar dan indeks tema · Tim 01+02 | [Learning Path · PR #63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63) · [Indeks dan Agent Package · PR #64](https://github.com/azral1962/kipp-triune-academic-commons/pull/64) | Winda tercantum sebagai penyusun alur belajar bersama Rosianna. Maura [mengulas kelengkapan sumber](https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286). | Kedua PR terbuka sebagai draft. Versi ringkas alur belajar sudah diuji dalam C-L01. Prompt gabungan pada Agent Package masih menunggu uji. |
+
+PR #52–54 dibuka oleh akun `ambreluee`. Atribusi penulis mengikuti deskripsi PR dan commit masing-masing. PR #61 dibuka oleh Rosianna dari Tim 01. Dokumen kasus mencantumkan beberapa tugas Winda sebagai TODO, sehingga konfirmasi finalisasi bagian yang menjadi tanggung jawabnya masih diperlukan. [Percakapan PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61)
+
+**Issue penugasan.** Belum ditemukan Issue khusus dengan judul K-L02, S-L02, atau P-L02. PR #61 dan #63 menyatakan pengerjaan tanpa Issue. Jika ada Issue atau Discussion yang dipakai untuk koordinasi Tim 02, tambahkan tautannya beserta artefak terkait.
+
+## Learning Path bersama Tim 01
+
+| Unsur | Yang tercatat di PR #63 |
+|---|---|
+| Urutan | K-L01 → K-L02 → S-L01 → S-L02 → P-L01 → P-L02 → C-L01. Tabel praktik menempatkan P-L01 sebagai tutor saat buntu dan P-L02 sebagai penguji setelah sesi belajar. |
+| Kompetensi dan prasyarat | Menjelaskan serta menerapkan probabilitas bersyarat pada soal baru tanpa AI, dan mengenali jawaban chatbot yang keliru. Sasaran mahasiswa S1 tahun 1–2, dengan bekal pecahan dan persentase serta akses chatbot. |
+| Durasi dan TAIDA | Alur lengkap diperkirakan 2,5–3 jam dalam tiga sesi. Bagian TAIDA membawa pengguna dari sasaran kompetensi dan pemantik Bayes ke latihan, tutor, dan pengujian mandiri. Uji yang terdokumentasi memakai versi ringkas ±40 menit untuk sesi belajar. |
+| Asesmen | Bagian “Asesmen dan umpan balik” memuat tugas integratif berupa pre/post-test, tabel 2×2, cuplikan sesi tutor, catatan pemeriksaan kesalahan AI, dan refleksi. Rubrik lima butir memakai skor 0–2 per butir. |
+| Revisi | Data C-L01 menunjukkan S4 masih sulit. Draf mengusulkan waktu tambahan dan latihan memeriksa jawaban AI. Bukti implementasi dan pengujian ulang masih perlu dicatat. |
+
+Winda tercatat sebagai penyusun bersama Rosianna. Maura memberi masukan penambahan daftar sumber yang dapat diperiksa. PR masih draft dan tanggapan terhadap masukan itu belum terlihat. [Berkas Learning Path](https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files) · [Komentar Maura](https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286)

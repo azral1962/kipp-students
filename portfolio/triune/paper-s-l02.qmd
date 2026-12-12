@@ -1,0 +1,72 @@
+---
+aliases: ["/portfolio/UAS/paper-s-l02.html"]
+title: "Kuis yang menunjukkan letak salah paham"
+lang: id
+format:
+  html:
+    toc: false
+  typst:
+    papersize: a4
+    fontsize: 10.5pt
+    margin:
+      x: 21mm
+      y: 18mm
+---
+
+**S-L02 · Tutorial membuat latihan, kuis, dan umpan balik formatif**
+Tim 02 · AI for Learning · Artefak oleh Cecilia Maura Ciptami P. [Baca tutorial S-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files)
+
+## Abstrak
+
+Kuis singkat dapat memperlihatkan bagian materi yang perlu dipelajari ulang jika soal dan umpan balik dirancang untuk itu. S-L02 menyajikan prosedur membuat latihan formatif dengan contoh Teorema Bayes. Mahasiswa memetakan miskonsepsi, menyusun dua bentuk soal yang sepadan, menghitung ulang kunci, dan mengarahkan umpan balik pada langkah perbaikan. Kasus bersama Tim 01–02 memberi contoh penggunaan dalam alur belajar Bayes. Data anonim menunjukkan peningkatan skor rata-rata pada empat peserta luar tim, dengan soal kritik chatbot tetap menjadi tantangan. Paper ini mengajak mahasiswa dan asisten pengajar mencoba satu pasangan soal sebelum menyusun bank soal lengkap.
+
+**Kata kunci** · asesmen formatif, umpan balik, miskonsepsi, soal paralel, Teorema Bayes
+
+## Attention dan Target · Skor naik, alasan masih rapuh
+
+Seorang pelajar bisa memasukkan angka ke rumus Bayes dan tetap keliru menjelaskan mengapa kasus positif palsu masuk ke penyebut. Target S-L02 adalah menghasilkan dua soal yang menguji miskonsepsi yang sama dalam konteks berbeda, dengan kunci yang dihitung ulang dan satu umpan balik yang bisa langsung ditindaklanjuti. [Prosedur S-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files)
+
+## Interest · Hubungkan kesalahan dengan langkah berikutnya
+
+Soal hafalan rumus memberi sedikit informasi tentang cara mahasiswa memilih kelompok pembanding. Distraktor yang mewakili kekeliruan konsep memberi petunjuk untuk bertanya lagi. Penilaian menjadi formatif ketika temuannya digunakan untuk menyesuaikan belajar. Umpan balik perlu menyebut bagian yang sudah tepat, letak kesalahan, dan satu tindakan perbaikan. [Black dan Wiliam, 1998](https://doi.org/10.1080/0969595980050102) · [Hattie dan Timperley, 2007](https://doi.org/10.3102/003465430298487)
+
+## Desire · Satu pasangan soal, satu diagnosis
+
+Tutorial memberi contoh tes penyakit dan penyaring surel. Kedua konteks meminta pengguna memeriksa peluang bahwa sebuah kasus benar-benar termasuk kategori tertentu setelah sistem menandainya. Mahasiswa membuat kunci berdasarkan frekuensi alami, tim memeriksa apakah beban kedua soal sepadan, dan AI boleh membantu menyarankan draf distraktor. Penulis memeriksa angka, ketepatan konsep, dan redaksi sebelum dipakai.
+
+Dalam C-L01, pilot Form A pada lima orang menemukan bahwa soal kritik chatbot (S4) paling membingungkan. Soal tersebut belum diubah sebelum uji alur ringkas. Di uji utama dengan empat peserta luar tim, rata-rata naik dari **3 ke 7,5/10**, dua peserta memenuhi seluruh kriteria, dan tidak ada yang meraih skor penuh pada S4. Angka berasal dari paket bersama. Uji penggunaan tutorial secara tersendiri belum tersedia. [Hasil dan catatan pilot C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files)
+
+```{=typst}
+#pagebreak()
+```
+
+## Action · Rancang satu pasangan dalam 20 menit
+
+1. **Menit 0–4.** Pilih satu miskonsepsi, misalnya mengabaikan positif palsu. Nyatakan tujuan belajar dengan satu kata kerja yang dapat diamati.
+2. **Menit 4–9.** Tulis satu soal awal dan satu soal berkonteks lain dengan langkah penalaran yang sama.
+3. **Menit 9–13.** Hitung kedua kunci dari tabel frekuensi. Beri alasan pada setiap opsi dan cek apakah hanya satu opsi benar.
+4. **Menit 13–17.** Tulis umpan balik tiga bagian. Sebut apa yang sudah tepat, penyebut yang perlu dibetulkan, dan tabel yang harus dibuat ulang.
+5. **Menit 17–20.** Minta rekan menunjukkan apakah perintahnya jelas. Catat bagian yang berubah, lalu bagikan pertanyaan atau masukan tanpa menyertakan nilai asli. [Forum Triune](https://github.com/azral1962/kipp-triune-academic-commons/discussions)
+
+## Penutup dan integritas AI
+
+Gunakan kesalahan dalam jawaban untuk memperbaiki instruksi atau latihan berikutnya. Perbandingan skor perlu dibaca bersama kualitas soal dan letak miskonsepsi. Catat hasil uji khusus tutorial serta review lintas tim setelah tersedia.
+
+**Atribusi AI.** S-L02 mencatat Claude membantu draf soal dan distraktor. Penulis melaporkan pemeriksaan manual atas hitungan dan kunci. Codex membantu menyusun dan memeriksa draf paper serta deck terhadap sumber. Penulis artefak perlu mengesahkan materi sebelum diseminasi. [Catatan AI di S-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files)
+
+## Pustaka dan bukti
+
+- Black, P., & Wiliam, D. (1998). *Assessment and classroom learning*. [DOI](https://doi.org/10.1080/0969595980050102)
+- Hattie, J., & Timperley, H. (2007). *The power of feedback*. [DOI](https://doi.org/10.3102/003465430298487)
+- MIT OpenCourseWare. (2024). *Mathematics for Computer Science*, kuliah 19. [Catatan kuliah](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/mit6_1200j_s24_lec19.pdf)
+- KIPP Triune Academic Commons. (2026). [Tutorial S-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files) · [Kasus C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files)
+
+## Pemetaan TAIDA
+
+| Tahap | Isi |
+|---|---|
+| Target | Buat dua soal sepadan dan satu umpan balik terarah. |
+| Attention | Pelajar mendapat skor tanpa tahu letak salahnya. |
+| Interest | Pilihan salah ditelusuri ke miskonsepsi tertentu. |
+| Desire | Kunci manual dan umpan balik memandu revisi. |
+| Action | Rancang pasangan soal dan minta rekan mencoba. |

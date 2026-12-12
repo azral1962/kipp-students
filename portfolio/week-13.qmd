@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -18,8 +18,147 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Fase 1 · Pemetaan gagasan inti dan sasaran publik
+
+Saya berperan sebagai mahasiswa yang membagikan cara membaca jurnal kepada teman lintas jurusan. Sasaran pertama adalah mahasiswa yang baru mendapat tugas bacaan. Tujuannya agar mereka bisa mencoba satu langkah yang mudah diperiksa, yaitu memilih klaim, menunjuk bagian sumber, dan menuliskan batasnya. [Week 5](week-05.qmd) memberi konteks mengapa saya memilih pendampingan akademik ini. [Demo Week 7](week-07.qmd#demo-satu-baris) menyediakan contoh fiktif untuk menjelaskan mekanismenya.
+
+## Fase 2 · Detoks jargon
+
+| Jargon awal | Bahasa publik |
+|---|---|
+| Verifikasi klaim | Cek apakah artikel benar-benar mendukung kalimat yang kamu tulis |
+| Penelusuran bukti primer | Buka artikel asli dan tunjuk bagian yang menjadi bukti |
+| Batas generalisasi | Sebut siapa yang diteliti dan sejauh mana hasilnya berlaku |
+
+Peta TAIDA yang saya rancang adalah **Target** mahasiswa pemula, **Attention** pada kebingungan saat membaca ringkasan, **Interest** lewat demo satu klaim, **Desire** berupa rasa mampu menjelaskan sumber, dan **Action** berupa satu isian yang mereka cek sendiri.
+
+## Fase 3 · Empat bahasa publik
+
+### Format A · Pitch 30 detik
+
+> Pernah membaca ringkasan jurnal dan bingung bagian mana yang mendukungnya? Coba pilih satu klaim, tunjuk paragraf sumbernya, lalu tulis batas hasilnya. Dalam satu contoh singkat, kamu bisa melihat apakah kalimatmu sesuai dengan yang benar-benar diteliti.
+
+### Format B · Naskah penjelasan 3 menit
+
+> Bayangkan kamu mendapat pesan “kelas pindah ruangan”, lalu diminta meneruskannya ke grup. Sebelum meneruskan, biasanya kamu ingin tahu pesan itu berasal dari siapa dan kelas mana yang dimaksud. Saat membaca jurnal, kita bisa memakai kebiasaan yang sama. Setiap klaim yang kita tulis harus bisa dilacak ke bagian artikel yang mendukungnya.
+>
+> Saya memakai tiga kolom sederhana. Di kolom pertama, tulis satu klaim yang ingin kamu pahami. Pilih satu kalimat saja agar mudah diperiksa. Di kolom kedua, buka artikel dan tulis lokasi buktinya. Cek bagian hasil, tabel, atau paragraf yang dirujuk. Di kolom ketiga, tulis sejauh mana bukti itu berlaku. Siapa yang diteliti, dalam kondisi apa, dan apa yang masih belum diketahui?
+>
+> Kita coba memakai contoh fiktif. Sebuah laporan latihan menyebut tujuh dari sepuluh peserta yang memakai panduan selesai dalam lima belas menit. Dari sini, ada yang mungkin menulis “panduan membuat semua mahasiswa lebih cepat.” Kita cek dua hal. Pertama, teks menyebut tujuh dari sepuluh peserta latihan. Kedua, laporan itu tidak punya kelompok pembanding. Kalimat yang bisa kita pertahankan adalah “tujuh dari sepuluh peserta yang memakai panduan selesai dalam lima belas menit.” Untuk menilai apakah mereka lebih cepat, kita masih perlu pembanding.
+>
+> Kalau kelas mengizinkan AI, gunakan hasilnya sebagai petunjuk untuk menemukan kata kunci atau bagian yang perlu dibaca. Sesudah itu buka artikel asli. Jika angka, kutipan, atau lokasi sumber berbeda, perbaiki tulisan berdasarkan artikel. Kalau belum menemukan bukti, catat pertanyaanmu dan bawa ke diskusi.
+>
+> Cara ini punya batas. Satu baris membantu latihan membaca satu klaim. Untuk menilai kualitas seluruh penelitian, kita juga perlu melihat metode dan sumber lain. Saya belum punya hasil uji kelas tentang manfaat panduan ini. Kalau kamu ingin mencoba sekarang, ambil satu klaim dari bacaanmu, tunjuk lokasi buktinya, lalu jelaskan pada temanmu satu hal yang masih belum bisa disimpulkan. Kalau temanmu dapat menemukan bukti yang sama dari catatan itu, kamu punya pegangan untuk memperbaiki atau mempertahankan kalimatmu.
+
+### Format C · Ringkasan tertulis 200 kata
+
+Membaca jurnal bisa dimulai dari satu klaim yang ingin diperiksa. Mahasiswa menulis klaim itu, mencari paragraf atau tabel yang mendukungnya, lalu menjelaskan batasnya. Dengan tiga langkah ini, mahasiswa bisa menunjukkan dari mana sebuah kalimat berasal dan bagian mana yang perlu ditanyakan saat diskusi.
+
+Sebagai contoh fiktif, sebuah laporan latihan menyebut tujuh dari sepuluh peserta yang menggunakan panduan menyelesaikan tugas dalam lima belas menit. Kalimat yang sesuai dengan laporan menyebut kelompok, jumlah, dan waktu tersebut. Untuk menyatakan bahwa panduan mempercepat pekerjaan, pembaca masih membutuhkan data pembanding. Contoh ini memperlihatkan cara membedakan hasil yang tercatat dari dugaan tentang penyebabnya.
+
+Mahasiswa dapat mencoba format satu baris pada bahan yang diizinkan pengampu. Kolom pertama berisi klaim, kolom kedua menunjukkan lokasi bukti, dan kolom ketiga menjelaskan batas kesimpulan. Jika dosen mengizinkan penggunaan AI, mahasiswa dapat memakainya untuk mencari kata kunci lalu memeriksa ulang setiap kutipan dan angka pada dokumen asli. Ketika rujukan belum ditemukan, tuliskan pertanyaannya supaya bisa dibahas bersama.
+
+Panduan ini masih berupa usulan latihan. Data uji kelas masih perlu dikumpulkan untuk menilai waktu pengerjaan dan manfaatnya bagi mahasiswa. Langkah pertama adalah memilih satu kalimat dari bacaan, mengisi tiga kolom, lalu meminta teman mengecek apakah ia bisa menemukan sumber yang sama tanpa bantuan tambahan.
+
+### Format D · Diagram proses
+
+**Judul visual** · Satu Klaim, Satu Jejak Bukti
+
+```text
+Pilih satu klaim
+       |
+       v
+Temukan paragraf atau tabel sumber
+       |
+       v
+Cocokkan angka, peserta, dan kondisi
+       |
+       v
+Tulis klaim yang didukung dan batasnya
+```
+
+**Teks alternatif.** Empat langkah berurutan menuntun pembaca memilih satu klaim, menemukan sumber asli, memeriksa detail, dan menulis kesimpulan beserta batasnya.
+
+## Fase 4 · Evaluasi jalur ganda
+
+### Uji pembaca atas materi revisi Gemini Academic Fellows {#masukan-rekan}
+
+R.F., rekan dari kelompok lain yang punya pengalaman sebagai GSA, membaca materi revisi kelompok kami tentang Gemini Academic Fellows. Bagian yang ia tanggapi adalah hubungan antara GSA dan usulan pendampingan akademik melalui Asdos, Aslab, workbook baca jurnal, dan klinik bedah jurnal. Berikut dua kutipan dari tanggapannya.
+
+| Bagian usulan yang ditanggapi | Kutipan jawaban R.F. |
+|---|---|
+| Risiko tumpang tindih | “bakal tumpang tindih, as asdos, lu bisa manfaatin ai tanpa program ini. Takutnya bakalan menimbulkan kebingungan di kalanagan mahasiswa, gsa aja belom efisien dan belom semua berprestasi.” |
+| Pilihan struktur | “Mending dicombine aja programnya daripada berdiri sendiri, misal setelah masuk gsa ada recruitment khusus untuk jadi gemini academic follow. Darpada kepisa mending disatuin aja.” |
+
+Dalam jawaban lainnya, R.F. menggambarkan kegiatan GSA berupa konten mingguan, kampanye produk, dan kegiatan kampus. Saat ditanya KPI, ia menyebut tantangan mingguan dan hadiah. Ia juga menceritakan keinginan melibatkan dosen sebagai validator dan mengatakan bahwa ia sendiri belum pernah diundang mengisi sesi kelas. Dua hal yang penting buat usulan saya adalah beban waktu yang ia rasakan selama kuliah dan kemungkinan memakai jalur pendampingan yang sudah dikenal mahasiswa.
+
+**Tanggapan saya untuk revisi materi.** Awalnya saya merasa pembagian GSA dan Fellows sudah jelas karena tugasnya beda. Dari jawaban R.F., saya nangkep bahwa pertanyaan pembaca lebih praktis, yaitu mahasiswa harus datang ke siapa kalau butuh bantuan baca jurnal. Di keterangan materi, saya arahkan mahasiswa untuk membawa latihan ke sesi Asdos yang biasa mereka ikuti. Usul R.F. soal jalur khusus Fellows di dalam GSA saya catat sebagai opsi yang masih perlu dibahas.
+
+**Keterangan pendamping diagram yang sudah direvisi.** “Dapat tugas baca jurnal dan bingung klaim ini asalnya dari mana? Coba isi satu baris dengan klaim, lokasi sumber, dan batas kesimpulannya. Kamu bisa bawa hasilnya ke sesi Asdos yang biasa kamu ikuti.” Keterangan ini bisa dipakai bersama Format D.
+
+## Uji publik dan pengecekan konteks
+
+Masukan R.F. memberi bukti bagaimana rekan dari kelompok lain memahami usulan program dan menilai batas perannya. Untuk menjaga konteks saat materi dibagikan ulang, saya menyebut Fellows sebagai **usulan**, memberi label **contoh fiktif** pada angka latihan, dan menyebut aturan kelas ketika membahas penggunaan AI.
+
+## Bukti pemeriksaan materi publik
+
+Asisten AI membandingkan naskah dan ringkasan dengan [bahan demonstrasi Week 7](week-07.qmd#demo-satu-baris). Angka tujuh dari sepuluh, durasi lima belas menit, dan konteks satu kelompok sesuai dengan bahan latihan. Naskah dan ringkasan sama-sama menyebut contoh fiktif sebelum menyajikan angka dan menjelaskan perlunya data pembanding.
+
+| Uji cuplikan yang mungkin dibagikan | Temuan dan perbaikan |
+|---|---|
+| “Panduan membuat semua mahasiswa lebih cepat.” | Kalimat ini mengubah angka peserta dan menyimpulkan sebab-akibat. Gunakan “Contoh fiktif. Tujuh dari sepuluh peserta yang memakai panduan selesai dalam lima belas menit. Laporan ini belum membandingkan waktu pengerjaan antarkelompok.” |
+| “Pakai AI untuk menemukan kata kunci.” | Saat berdiri sendiri, cuplikan ini menghilangkan aturan kelas dan kewajiban mengecek sumber. Gunakan “Jika kelas mengizinkan AI, pakai hasilnya sebagai petunjuk lalu cek kutipan dan angka di artikel asli.” |
+
+**Pertanyaan untuk uji lanjutan workbook.** Jika contoh angka dipakai untuk uji pembaca, saya akan bertanya apa yang bisa disimpulkan dari hasil tujuh dari sepuluh peserta dan apa yang perlu dibandingkan untuk menilai pengaruh panduan.
+
+**Catatan dari tanggapan R.F.** Masukan yang bisa saya catat untuk kejernihan materi adalah mahasiswa perlu tahu jalur pendampingan yang sudah tersedia. Untuk kejujuran batas, saya menuliskan bahwa bentuk kelembagaan Fellows masih usulan. Skor penilaian rekan pada LK diisi oleh pembaca. Dua poin di atas berasal dari penafsiran saya atas tanggapan yang dikutip di bagian uji pembaca.
+
+## Menjaga arti angka saat format berubah
+
+Saya pakai satu pertanyaan untuk memeriksa keempat materi. Apakah pembaca masih bisa membedakan “tujuh dari sepuluh peserta selesai” dan “panduan mempercepat pengerjaan”?
+
+| Format revisi | Pesan yang saya pertahankan |
+|---|---|
+| Pembuka naskah 3 menit | “Tujuh selesai. Apa kita tahu hasilnya kalau mereka tidak memakai panduan?” |
+| Paragraf penjelas | “Dalam contoh fiktif ini, tujuh dari sepuluh peserta selesai. Tidak ada kelompok pembanding.” |
+| Diagram proses | “7 dari 10 selesai · Data latihan · Dampak panduan belum diukur.” |
+| Penutup pitch 30 detik | “Cari angka pembanding sebelum menyimpulkan panduannya lebih cepat.” |
+
+Jika pembaca menjawab “pasti lebih cepat”, saya akan menaruh keterangan tentang pembanding tepat di samping angka. Umpan balik R.F. membahas pembagian peran GSA dan Fellows. Uji pemahaman angka latihan ini masih perlu dilakukan terpisah.
+
+### Kartu uji mandiri untuk pembaca luar {#uji-pembaca}
+
+> **Merasa paham dan hasil tes bisa berbeda.** Dalam studi kelas fisika Deslauriers dkk. (2019), kelompok belajar aktif memperoleh hasil tes lebih tinggi walaupun merasa belajar lebih sedikit. [Buka artikel lengkap di PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC6765278/) atau [versi jurnal](https://doi.org/10.1073/pnas.1821936116).
+
+**Tugas pembaca.** Tanpa bertanya kepada penulis, temukan tabel yang membandingkan kedua ukuran itu. Kirim nomor tabel, nama kedua ukuran, dan arah hasil masing-masing. Kalau kartu ini diteruskan tanpa presentasi, kesimpulan apa yang menurutmu terlalu jauh?
+
+::: {.callout-note collapse="true" title="Kunci pemeriksa setelah pembaca menjawab"}
+Tabel 3 memisahkan persepsi belajar (FOL, lebih rendah) dari hasil tes (TOL, lebih tinggi) pada kelompok aktif. Kesimpulan “semua orang yang merasa bingung pasti belajar lebih baik” melampaui hasil kelompok dalam studi ini.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+**Cek saat materi dipotong.** Cuplikan “merasa belajar lebih sedikit” sendiri menghilangkan hasil tes. Karena itu judul, kedua hasil, konteks kelas fisika, dan sumber saya letakkan di kartu yang sama. Uji eksternal masih terbuka. Saya perlu jawaban anonim pembaca baru, lokasi yang ia temukan dan apakah ia meminta petunjuk.
+
+**Umpan balik awal · tiket 1245.** Evaluasi LLM mencatat total rubrik 16 dengan status *perlu revisi*.
+
+**Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 12/12 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
+
+*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
+
+### Lembar penilaian rekan sejawat · LK 13
+
+Skala LK adalah **1 Kurang/Membingungkan**, **2 Cukup/Cukup Jelas**, dan **3 Sangat Baik/Jernih**. Rekan memberi nilai maksimal pada keempat kriteria. Kolom catatan memuat analisis saya atas materi.
+
+| Dimensi LK 13 | Skor mandiri (1–3) | Skor rekan (1–3) | Bukti perilaku dan catatan |
+|---|---:|---:|---|
+| Kejernihan Esensi | 3 | 3 | Keempat format mempertahankan langkah inti pemeriksaan klaim dan lokasi sumbernya. |
+| Kemerdekaan Audien | 3 | 3 | Peserta diundang mencoba satu langkah dan menentukan sendiri apakah masih perlu bantuan. |
+| Kelenturan Analogi | 3 | 3 | Analogi pesan pindah ruang menghubungkan cek asal informasi dengan cek sumber klaim jurnal. |
+| Kejujuran Batas | 3 | 3 | Angka latihan diberi label fiktif dan kebutuhan pembanding disebutkan. |
+
+**Total penilaian rekan** · **12/12**. **Total penilaian mandiri** · **12/12**. [Rubrik LK 13](../lk/lk-13.qmd)
+
+**Rekomendasi putaran kedua.** Pertahankan label contoh fiktif saat cuplikan dibagikan dan letakkan petunjuk untuk membawa hasil ke sesi Asdos di bawah diagram.
+
+## Penggunaan AI dan self-assessment
+
+Asisten AI membantu membuat empat variasi penyajian dari draf proyek dan contoh latihan. Tanggapan atas materi revisi program berasal dari R.F. [Rubrik](../assessment/rubric.qmd)

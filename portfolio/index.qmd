@@ -28,5 +28,7 @@ Lihat [contoh portfolio lengkap untuk Minggu 1–15](../examples/index.qmd). Sem
 
 ## Template UAS
 
-[Buka portfolio UAS Triune](UAS/index.qmd) untuk menautkan kontribusi, review, uji pengguna, showcase, dan refleksi individual. [Lihat contoh UAS](../examples/UAS/index.qmd). UAS dicatat terpisah dari capstone Minggu 15.
+**UAS · Muhammad Orkhan (18225091) · K-L02**
+
+[Paper TAIDA](UAS/paper.qmd) · [Slide presentasi](UAS/slides.qmd) · [Kontribusi, pengujian dan refleksi Tim 02](triune/index.qmd)
 

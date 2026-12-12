@@ -1,0 +1,42 @@
+---
+aliases: ["/portfolio/UAS/02-review-dan-uji.html"]
+title: "Review, Uji Pengguna, dan Revisi"
+---
+
+[Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
+
+
+## Review lintas tim
+
+| Karya | Bukti per 7 Desember 2026 | Yang perlu dilengkapi |
+|---|---|---|
+| K-L02, S-L02, P-L02 | Ketiga PR meminta review Tim 03. Belum ada komentar review atau tanggapan yang tercatat di ketiganya saat pemeriksaan. [#53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53) · [#52](https://github.com/azral1962/kipp-triune-academic-commons/pull/52) · [#54](https://github.com/azral1962/kipp-triune-academic-commons/pull/54) | Tautkan masukan substantif dari reviewer tim lain, tanggapan penulis, commit revisi, dan pemeriksaan ulang. |
+| C-L01 | PR draft menunggu review. Komentar akun `ambreluee` meneruskan refleksi Winda dan meminta pembaruan tabel kontribusi. [Komentar #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7469131490) | Tautkan review substantif atas isi kasus dan bukti tindak lanjut. |
+| Alur belajar bersama | Pada 7 Desember, Maura (`MOorrRRrr`) meminta bagian sumber dengan nama, tahun, serta DOI atau tautan. Thread masih terbuka dan tindak lanjut belum terlihat pada revisi yang diperiksa. Ini bukti kontribusi review dari Tim 02 pada karya bersama. [Komentar #63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286) | Tautkan commit penambahan sumber dan tanggapan reviewer setelah diperiksa ulang. |
+
+**Validasi otomatis K-L02.** PR #53 sudah masuk `main`. Riwayat workflow `Validate source artifacts` untuk PR tersebut selesai dengan kesimpulan `failure`. [Riwayat CI #53](https://github.com/azral1962/kipp-triune-academic-commons/actions/runs/47650025943)
+
+**Tautan validasi artefak lain.** [Check #52](https://github.com/azral1962/kipp-triune-academic-commons/actions/runs/47649799822) · [Check #54](https://github.com/azral1962/kipp-triune-academic-commons/actions/runs/47650031416) · [Check #61](https://github.com/azral1962/kipp-triune-academic-commons/actions/runs/47701945500)
+
+**Cek lokal Triune.** `python scripts/check_artifacts.py` dan `python scripts/check_portal.py` menghasilkan PASS pada checkout lokal. Cek pertama mencakup struktur 42 artefak dan 6 alur belajar, sedangkan cek kedua mencakup jalur dan binding portal. Untuk Learning Path, validasi PR #63 juga masih menunggu maintainer. [Check #63](https://github.com/azral1962/kipp-triune-academic-commons/actions/runs/47685149349) · [SOP validasi](https://azral1962.github.io/kipp-uas-2026/chapters/07-sop-github-dan-build-lokal.html)
+
+## Wawancara, pilot, dan uji pengguna
+
+| Bukti | Cakupan dan hasil | Tindak lanjut |
+|---|---|---|
+| Wawancara · 6 Desember | R01–R03 membutuhkan contoh konkret untuk memahami peluang bersyarat. Catatan kasus bersama memenuhi jumlah tiga responden. | Konfirmasi apakah catatan bersama dapat dipakai untuk kuota Tim 02. Jika diperlukan, tautkan ringkasan kebutuhan yang dikumpulkan Tim 02. |
+| Pilot Form A · 6 Desember | Lima orang di luar tim pembuat mencoba instrumen. S4, yaitu soal menemukan kesalahan penalaran chatbot, paling membingungkan. | Soal dan waktu belum diubah sebelum uji utama karena keterbatasan waktu. |
+| Uji alur ringkas · 6 Desember | Empat peserta dari luar Tim 01–02 mengerjakan pre-test, belajar Bayes melalui tabel 2×2 dan bantuan tutor saat buntu, lalu mengerjakan post-test tanpa AI. Rata-rata naik dari 3 menjadi 7,5/10. *Normalized gain* rata-rata 0,64 dan 2 dari 4 peserta mencapai seluruh kriteria yang ditetapkan. | Tidak ada peserta mencapai 2/2 pada S4. Tim mengusulkan waktu tambahan atau S4 yang lebih ringkas, lalu uji ulang pada 1–2 peserta baru. Bukti revisi dan uji ulang belum tersedia. |
+
+Sumber menyediakan kode anonim dan skor per peserta. Empat pengguna luar tim memenuhi ambang jumlah minimal dua untuk alur versi ringkas. Ukuran sampel kecil dan dua form paralel memiliki perbedaan konteks soal. Angka ini menggambarkan sesi tersebut. [Data dan instrumen C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files) · [Cakupan Learning Path](https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files)
+
+**Cakupan model.** Data uji menyebut P-L01 v0.4 pada Gemini web. Protokol dan bagian etika C-L01 juga menyebut penggunaan P-L02, sementara PR #54 masih mencatat belum ada hasil uji khusus prompt tersebut. Lampirkan log anonim dan versi P-L02 untuk mengonfirmasi bagian yang benar-benar dijalankan. Uji alur lengkap tiga sesi dan prompt gabungan masih perlu dibuktikan. [P-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files) · [Agent Package](https://github.com/azral1962/kipp-triune-academic-commons/pull/64/files)
+
+## Penggunaan AI dan verifikasi manusia
+
+- **K-L02.** Codex membantu menyiapkan draf, contoh sintetis, dan latihan. Verifikasi rujukan dan peninjauan penulis masih dalam proses menurut PR. [#53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files)
+- **S-L02.** Claude membantu membuat draf soal dan distraktor. Penulis mencatat hitungan dan kunci diperiksa manual. [#52](https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files)
+- **P-L02.** Contoh input–output menunjukkan bentuk umpan balik. Artefak meminta cek manusia terhadap rujukan, ketepatan koreksi, dan kemungkinan petunjuk membocorkan jawaban. [#54](https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files)
+- **C-L01.** Claude membantu membuat draf instrumen dan rubrik serta memeriksa konsistensi. Kasus mencatat Rosianna dan Winda memeriksa ulang kunci dan angka pada 7 Desember. Data peserta dilaporkan secara anonim. [#61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files)
+
+Lengkapi catatan pribadi tentang keluaran AI yang dipakai, diubah, atau ditolak dan cara memeriksanya di [refleksi individual](04-refleksi-individual.qmd).

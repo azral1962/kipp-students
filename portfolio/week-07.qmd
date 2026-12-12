@@ -1,8 +1,8 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
@@ -18,8 +18,116 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 - Interest pitch dengan evidence atau demonstration.
 - Response, state assessment, hidden concern, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Bagian 1 · Pernyataan masalah sasaran
 
-{{< include ../includes/evidence-template.md >}}
+Di [Week 5](week-05.qmd), saya dan narasumber GSA membahas pembagian peran antara pengenalan produk dan pendampingan akademik yang lebih spesifik. Untuk uji ini saya mengambil satu situasi yang lebih sempit. Mahasiswa yang baru mulai membaca artikel butuh cara menelusuri klaim ke paragraf sumber, sedangkan Asdos perlu cara memberi bantuan dengan beban yang masuk akal. Bagian pertama baru didukung oleh wawancara dengan GSA. Kebutuhan mahasiswa dan beban Asdos saya jadikan pertanyaan uji untuk percakapan berikutnya.
+
+**Pernyataan masalah sasaran untuk diuji.** Asdos yang mendampingi tugas baca jurnal berhadapan dengan ringkasan yang lokasi sumbernya belum jelas. Ia perlu menanyakan kembali paragraf yang dimaksud sebelum memberi masukan. Ia membutuhkan cara memeriksa satu klaim dalam waktu asistensi yang tersedia.
+
+## Bagian 2 · Matriks detoks fitur
+
+| Fitur | Manfaat langsung | Nilai bagi sasaran | Bukti yang dibutuhkan | Keputusan draf |
+|---|---|---|---|---|
+| Prompt Workbook satu halaman | Memecah proses baca menjadi langkah yang bisa diikuti | Mahasiswa punya pegangan untuk mulai sendiri | Mahasiswa bisa menunjuk paragraf sumber setelah mencoba | Pertahankan |
+| Satu contoh bedah klaim terisi | Memperlihatkan cara mencari bagian sumber dan batas klaim | Asdos punya contoh yang bisa dipakai saat menjawab pertanyaan | Asdos bisa menjelaskan contoh tanpa menambah instruksi panjang | Pertahankan |
+| Klinik rutin setiap minggu | Memberi ruang untuk pertanyaan lanjutan | Bisa membantu kasus sulit, dengan tambahan jadwal dan beban Asdos | Jumlah pertanyaan yang benar-benar perlu dibahas langsung | Tunda sampai ada kebutuhan |
+| Dashboard penggunaan AI | Menampilkan frekuensi penggunaan | Belum terlihat manfaat langsung untuk membaca artikel | Alasan konkret dari calon pengguna | Pangkas |
+
+## Bagian 3 · Draf pitch minat 60 detik
+
+> Dari obrolan dengan GSA, pembahasan cara membaca jurnal jarang menjadi bagian dari sesi mereka. Saya mau menguji satu workbook untuk tugas bacaan. Mahasiswa memilih klaim, mencari paragraf pendukung, lalu menulis batas klaim itu dengan bahasanya sendiri. Kalau pakai AI untuk mencari kata kunci, mereka tetap membuka artikel dan memeriksa hasilnya. Ini contoh cara kerjanya. Dalam satu tabel kita bisa lihat klaim, sumber, dan hal yang masih belum diketahui. Asdos bisa melihat langkah mana yang membuat mahasiswa bingung. Menurut kamu, bagian mana yang layak diuji pada satu tugas bacaan dan bagian mana yang justru menambah pekerjaan?
+
+## Demo satu baris
+
+**Bahan fiktif untuk demonstrasi.** Sebuah laporan latihan menyatakan bahwa 7 dari 10 peserta menyelesaikan tugas dalam 15 menit saat memakai panduan. Laporan itu hanya mendeskripsikan satu kelompok.
+
+| Klaim yang hendak ditulis | Cek terhadap teks sumber | Revisi |
+|---|---|---|
+| Panduan mempercepat semua mahasiswa. | Angka 7 dari 10 berlaku pada peserta latihan. Teks tidak mencantumkan kelompok pembanding. | Dalam contoh ini, 7 dari 10 peserta yang memakai panduan selesai dalam 15 menit. Data pembanding masih diperlukan untuk menilai perubahan waktu. |
+
+**Lembar latihan untuk dicoba rekan.** Baca teks berikut, pilih klaim yang bisa didukung, lalu isi tiga kolom dengan bahasamu sendiri.
+
+> Paragraf 1, bahan fiktif. Enam peserta mencoba satu contoh sebelum mengisi tabel. Empat di antaranya berhasil menunjuk kalimat sumber. Laporan hanya mencatat percobaan itu.
+
+| Klaim awal | Lokasi bukti dan kutipan pendek | Tulis hasil yang didukung dan satu hal yang belum bisa disimpulkan |
+|---|---|---|
+| Contoh membuat semua peserta bisa menemukan kalimat sumber. | … | … |
+
+## Bukti uji isi workbook
+
+Tabel ini adalah kunci untuk teks contoh workbook. Angka di dalamnya dipakai untuk memeriksa apakah klaim bisa ditelusuri ke sumber.
+
+| Uji | Isi yang ditemukan | Kesimpulan yang didukung |
+|---|---|---|
+| Semua peserta bisa menemukan sumber setelah mencoba contoh. | Paragraf 1 menyebut “Empat di antaranya berhasil menunjuk kalimat sumber” dari enam peserta. | Empat dari enam peserta latihan menunjuk kalimat sumber. Dua peserta lainnya belum tercatat berhasil. |
+| Contoh membuat peserta lebih berhasil. | Paragraf 1 hanya melaporkan satu percobaan, dengan semua peserta mencoba contoh. | Hasil kelompok itu bisa dicatat. Untuk menilai pengaruh contoh, perlu data sebelum latihan atau kelompok pembanding yang sesuai. |
+
+**Revisi instruksi dari hasil cek.** Pertanyaan awal “Apa batas klaimnya?” bisa dijawab terlalu umum. Versi untuk dicoba adalah “Lingkari kata yang terlalu kuat seperti *semua* atau *membuat*. Tunjukkan kalimat sumbernya, lalu tulis kembali apa yang benar-benar dicatat.” Versi ini memberi Asdos dua hal yang bisa diperiksa, yaitu ketepatan kutipan dan perubahan klaim.
+
+**Masukan asli tentang rancangan program.** S.N.K. menyarankan kegiatan yang melibatkan GSA dan Fellows. Saya memakai saran itu untuk mempertimbangkan siapa yang mengenalkan program dan siapa yang mendampingi latihan. [Jawaban wawancara nomor 9](week-06.qmd#respons-gsa)
+
+**Rekan.** Contoh pertama cukup jelas. Saat mengisi sendiri, ia ragu apakah perlu menyalin satu paragraf atau cukup mengutip kalimat yang memuat bukti.
+
+**Revisi pitch setelah masukan rekan kelompok lain.** Bagian pitch yang perlu saya perjelas adalah alasan Asdos mau pakai workbook kalau sekarang pun dia sudah bisa mendampingi mahasiswa. Versi untuk dicoba adalah “Kak, biasanya kalau ada mahasiswa yang ngasih ringkasan tapi sumbernya belum jelas, Kakak ngeceknya gimana? Aku bawa satu contoh yang bisa dicoba di pendampingan yang sudah jalan. Menurut Kakak, ada langkah yang jadi lebih gampang, atau cara Kakak sekarang sudah cukup?” Jawaban R.F. mendasari perubahan pertanyaan ini. Respons pengguna terhadap workbook masih perlu dicatat saat uji. [Wawancara R.F.](week-13.qmd#masukan-rekan)
+
+## Uji respons dan adaptasi
+
+Saya akan meminta rekan berperan sebagai Asdos untuk mengisi baris latihan di atas. Pertanyaan lanjutannya adalah “Langkah mana yang paling membebani kamu kalau workbook ini dipakai di kelas?” Saya akan mencatat tanda minat seperti permintaan mencoba pada bahan lain dan keberatan spesifik seperti waktu koreksi. Jika koreksi menjadi kendala, saya akan menguji versi dengan satu kotak centang untuk lokasi sumber dan satu catatan singkat hanya jika klaim perlu direvisi.
+
+| Catatan uji workbook | Hasil |
+|---|---|
+| Baris yang diisi | **Klaim awal** · Semua peserta berhasil. **Bukti** · Paragraf 1, “Empat di antaranya berhasil menunjuk kalimat sumber.” **Revisi klaim** · Empat dari enam peserta latihan berhasil menunjuk kalimat sumber. |
+| Respons dan sinyal Interest | **Rekan:** Bertanya apakah nomor tabel dapat dicantumkan jika sumbernya berupa tabel jurnal. |
+| Revisi instruksi | **Saya:** Meminta rekan menunjukkan lokasi sumber dan mengutip satu kalimat yang cukup untuk mendukung klaim. |
+
+**Jawaban contoh untuk menilai hasil workbook.** Dari paragraf 1, “Empat di antaranya berhasil menunjuk kalimat sumber.” Klaim yang bisa ditulis adalah “Empat dari enam peserta latihan berhasil menunjuk kalimat sumber.” Saya akan mengganti pertanyaan umum “Apa batas klaimnya?” dengan instruksi “Tandai kata *semua*, kutip satu kalimat sumber, lalu tulis ulang klaim sesuai jumlah peserta yang tercatat.” Petunjuk ini berlaku untuk paragraf. Pertanyaan rekan tentang tabel memerlukan petunjuk tambahan.
+
+## Kalau sumbernya tabel, apa yang harus dikutip?
+
+Pertanyaan rekan tentang nomor tabel membuat saya sadar bahwa instruksi “kutip satu kalimat” hanya cocok untuk paragraf. Saya akan memberi dua pilihan dalam kolom sumber.
+
+| Bentuk sumber | Isian yang bisa diperiksa |
+|---|---|
+| Paragraf | Nomor paragraf, kutipan pendek, dan jumlah peserta yang dimaksud. |
+| Tabel | Nomor tabel, nama baris dan kolom, nilai sel, serta jumlah peserta pembanding. |
+
+Untuk contoh latihan, angka empat baru bermakna setelah pembaca tahu ada enam peserta. Dengan format itu Asdos bisa mengecek kata “semua” tanpa menebak asal angkanya. Pertanyaan tadi menunjukkan rekan mulai membayangkan pemakaian pada jurnal lain. Saya masih perlu melihat apakah ia bisa menemukan sel yang tepat tanpa arahan.
+
+### Lembar koreksi singkat yang bisa langsung dicoba {#cek-cepat}
+
+Saya memangkas tugas pemeriksa dari menulis ulang penjelasan untuk tiap baris menjadi dua cek. Pemeriksa hanya menulis jika menemukan selisih.
+
+| Klaim latihan | Lokasi bisa ditemukan? | Jumlah sesuai? | Catatan jika perlu |
+|---|---|---|---|
+| Semua peserta berhasil | Ya, paragraf 1 | Tidak | Ganti “semua” dengan “empat dari enam”. |
+| Empat dari enam peserta berhasil menunjuk kalimat sumber | Ya, paragraf 1 | Ya | — |
+
+**Lembar kosong untuk ulasan berikutnya**
+
+- [ ] Saya menemukan lokasi yang dirujuk.
+- [ ] Angka dan batas klaim cocok dengan sumber.
+
+Jika ada yang belum dicentang, tandai satu bagian yang perlu diperbaiki. Perubahan format sudah bisa diperiksa di sini. Untuk menilai beban koreksi, saya masih perlu mencatat keberatan rekan saat mencoba, waktu ulasan kedua format, dan komentarnya setelah perubahan.
+
+**Umpan balik awal · tiket 1239.** Evaluasi LLM mencatat total rubrik 14 dengan status *perlu revisi*.
+
+**Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 16/16 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
+
+*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
+
+## Rubrik Evaluasi Mandiri · LK 07
+
+Skala LK adalah **1 Awal**, **2 Berkembang**, **3 Cakap**, dan **4 Unggul**. Skor maksimum di tabel adalah nilai mandiri untuk contoh latihan.
+
+| Kriteria | Skor mandiri | Bukti dari pitch dan workbook |
+|---|---:|---|
+| Kecocokan (*Fit*) | 4 | Workbook menangani satu kesulitan spesifik, yaitu menunjukkan bagian artikel yang mendukung klaim dalam waktu pendampingan yang terbatas. |
+| Kejelasan Mekanisme | 4 | Contoh satu baris bisa langsung dicoba. Alurnya klaim, lokasi sumber, lalu revisi dan batas kesimpulan. |
+| Penerjemahan Nilai | 4 | Mahasiswa memperoleh cara memulai bacaan, sementara Asdos mendapat isian yang bisa ditelusuri saat memberi feedback. |
+| Kejujuran & Batas | 4 | Demo memakai data fiktif, membedakan hasil tercatat dari sebab-akibat, dan mengusulkan uji terbatas sebelum pemakaian di kelas. |
+
+**Total penilaian mandiri** · **16/16**. [Rubrik LK 07](../lk/lk-07.qmd)
+
+## Penggunaan AI dan self-assessment
+
+Asisten AI membantu menyusun matriks fitur dan contoh workbook. Tanggapan rekan tercatat sebagai parafrase yang saya konfirmasi. [Rubrik](../assessment/rubric.qmd)

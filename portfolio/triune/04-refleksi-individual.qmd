@@ -1,0 +1,47 @@
+---
+aliases: ["/portfolio/UAS/04-refleksi-individual.html"]
+title: "Refleksi Individual"
+---
+
+[Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
+
+
+Nama dan NIM mengikuti [daftar anggota](index.qmd). Ringkasan refleksi di bawah menyebut sumber dan status konfirmasinya.
+
+## Muhammad Orkhan · 18225091
+
+**Kontribusi tercatat.** Orkhan mengisi kerangka K-L02 dengan langkah menjawab, mencatat keyakinan, memeriksa alasan, dan mencoba soal baru. Contoh tabel 2×2 menunjukkan mengapa peluang komponen cacat setelah ditandai memakai penyebut 26. Dua latihan meminta mahasiswa membetulkan penyebut dan menjelaskan dampak perubahan prevalensi. [PR #53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files) · [Commit bef60c6](https://github.com/azral1962/kipp-triune-academic-commons/commit/bef60c6309822e419d3a8131f7e1ca77cce0ecdd)
+
+**Bahan diseminasi K-L02.** [Paper TAIDA · 2 halaman](../UAS/paper.qmd) · [Deck RevealJS · 5 slide](../UAS/slides.qmd)
+
+**Keputusan penyusunan.** Saya memilih contoh inspeksi komponen untuk menjelaskan Teorema Bayes. Saya meminta mahasiswa menuliskan alasan memilih penyebut supaya terlihat apakah mereka memahami peluang bersyarat.
+
+**Verifikasi bantuan AI.** Saya memeriksa contoh hitungan yang dibantu AI dengan dua cara. Dari tabel 2×2, 8 dari 26 komponen yang ditandai ternyata cacat. Saya menghitung ulang dengan rumus Bayes dan memperoleh hasil yang sama, sekitar 30,77%. [Contoh dan kunci di K-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files)
+
+**Pembelajaran dan langkah berikutnya.** Saya belajar bahwa alasan memilih penyebut bisa mengungkap miskonsepsi yang luput jika saya hanya melihat angka akhir. Berikutnya, saya ingin menguji apakah mahasiswa masih bisa memilih penyebut yang tepat ketika proporsi awal komponen cacat diubah.
+
+## Cecilia Maura Ciptami P · 18225049
+
+**Kontribusi tercatat.** Penulis set latihan formatif S-L02 dan pemberi masukan tentang keterlacakan sumber pada Learning Path. [PR #52](https://github.com/azral1962/kipp-triune-academic-commons/pull/52) · [Review di PR #63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286)
+
+**Perlu dilengkapi oleh Cecilia.** Tulis alasan memilih satu keputusan saat menyusun soal atau memberi review. Jelaskan cara mengecek kesejajaran soal, memverifikasi bantuan Claude, dan satu perubahan yang akan diuji.
+
+## Daffa Ramadhan Elengi · 18222009
+
+**Kontribusi tercatat.** Penulis P-L02, termasuk format umpan balik, batas klaim, dan skenario uji prompt. [PR #54](https://github.com/azral1962/kipp-triune-academic-commons/pull/54)
+
+**Perlu dilengkapi oleh Daffa.** Tulis satu keputusan desain prompt yang dipengaruhi masukan pengguna atau tim. Catat cara memeriksa keluaran terhadap rujukan, contoh yang diterima atau ditolak bila sudah diuji, dan tindak lanjutnya.
+
+## Winda Naila Nur Aisyah · 18225069
+
+**Kontribusi tercatat.** Koordinator Tim 02 pada Learning Path, ikut menyepakati rute C-L01, dan menjadi penilai kedua. Kasus mencatat Winda ikut memeriksa kunci serta angka. [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files) · [PR #63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files)
+
+**Refleksi yang diteruskan di PR.** Dalam komentar yang diatribusikan kepada Winda, kenaikan rata-rata skor belum cukup untuk menunjukkan bahwa pengguna bisa memeriksa jawaban AI dengan mandiri. Ia mengusulkan latihan mengkritik jawaban AI sebelum post-test karena belum ada peserta yang mendapat skor penuh pada soal tersebut. [Komentar PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7469131490)
+
+**Perlu dilengkapi oleh Winda.** Konfirmasi bahwa ringkasan ini sesuai atau tautkan refleksi final. Tambahkan keputusan koordinasi yang berubah karena masukan dan jelaskan pemeriksaan AI yang dilakukan sendiri.
+
+## Virdhi Yastana Buma · 18225005
+
+**Kontribusi dan refleksi tercatat.** Virdhi membantu sesi uji dan menulis bagian TAIDA, nilai, serta dampak. Dalam refleksi yang ditambahkan melalui commit-nya, ia menjelaskan bahwa TAIDA membantunya merancang langkah pengguna dari perhatian sampai tindakan. Ia ingin memulai koordinasi lintas kelompok lebih awal agar pembagian tugas jelas sejak minggu pertama. [Commit dan refleksi Virdhi](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/commits/5c787ab723f3e0f37aacb90f9d57b2d70b2b3fae)
+
+**Perlu dilengkapi oleh Virdhi.** Catat contoh keputusan dari koordinasi atau umpan balik pengguna serta peran AI dan pemeriksaan yang ia lakukan sendiri saat uji atau penyusunan materi.

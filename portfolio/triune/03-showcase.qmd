@@ -1,0 +1,39 @@
+---
+aliases: ["/portfolio/UAS/03-showcase.html"]
+title: "Showcase dan Hasil"
+---
+
+[Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
+
+
+**Status.** Paper dan deck tersedia sebagai bahan showcase untuk peninjauan penulis. Tanggal, materi final yang dipakai, dan bukti pelaksanaan showcase Tim 02 masih perlu ditautkan. [Panduan showcase Triune](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/assessments/showcase-guide.md) · [Bab 6 panduan resmi](https://azral1962.github.io/kipp-uas-2026/chapters/06-diseminasi-paper-dan-slide.html)
+
+| Artefak | Paper | Bahan showcase 5 menit |
+|---|---|---|
+| K-L02 | [Paper metakognisi](../UAS/paper.qmd) | [Deck K-L02](../UAS/slides.qmd) |
+| S-L02 | [Paper kuis formatif](paper-s-l02.qmd) | [Deck S-L02](deck-s-l02.qmd) |
+| P-L02 | [Paper prompt penguji](paper-p-l02.qmd) | [Deck P-L02](deck-p-l02.qmd) |
+
+Deck mengikuti urutan dilema dan target, akar masalah, mekanisme, bukti dan batasan, serta ajakan mencoba. Masing-masing memakai lima slide dengan diagram Mermaid dan catatan pembicara. Alur di bawah bisa dipakai untuk demo paket bersama. Tautkan materi C-L01 yang dipakai setelah Tim 01 dan Tim 02 menyepakatinya.
+
+## Alur demo TAIDA
+
+| Tahap | Isi demo | Bukti |
+|---|---|---|
+| Target | Mahasiswa yang belum belajar probstat mampu membedakan peluang positif jika sakit dengan peluang sakit jika hasil tes positif. Ukur lewat tabel 2×2 dan soal transfer tanpa AI. | [C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files) |
+| Attention | Buka dengan contoh tes yang mendeteksi 90% orang sakit. Ajak audiens menebak peluang seseorang benar-benar sakit jika hasilnya positif, lalu tunjukkan sekitar 22% pada contoh Form A. | [Form A C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files) |
+| Interest | Tunjukkan cara tabel 2×2 memperjelas penyebut, lalu gunakan pertanyaan K-L02 untuk mengecek apakah audiens bisa menerangkan alasannya dengan kata sendiri. | [K-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files) · [Alur belajar](https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files) |
+| Desire | Peragakan satu latihan formatif S-L02 dan satu contoh input–output P-L02. Tunjukkan cara membandingkan umpan balik AI dengan rujukan dan hitungan manual. | [S-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files) · [P-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files) |
+| Action | Minta audiens mencoba satu soal transfer tanpa AI dan menunjukkan letak kesalahan pada jawaban chatbot. Tutup dengan hasil uji dan satu perbaikan untuk putaran berikutnya. | [Skor dan tindak lanjut C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files) |
+
+**Hasil yang bisa ditampilkan.** Pada empat pengguna luar tim, skor rata-rata naik dari 3 menjadi 7,5/10. Dua peserta memenuhi seluruh kriteria, sementara tidak ada yang mendapat skor penuh pada S4. Rencana perbaikannya adalah memberi waktu tambahan atau mempersingkat S4, lalu menguji ulang. Laporkan hasil sebagai temuan dari alur ringkas dan sampaikan keterbatasannya. [Review, uji, dan revisi](02-review-dan-uji.qmd)
+
+## Peran individu, tim, dan AI
+
+- **II · Individu.** Orkhan menulis materi metakognisi, Cecilia menyiapkan latihan formatif, dan Daffa menyusun prompt penguji. Winda ikut menetapkan rute belajar dan menilai jawaban. Virdhi mendokumentasikan TAIDA serta membantu sesi uji. [Jejak kontribusi](01-penugasan-kontribusi.qmd)
+- **CI · Tim.** Tim 01–02 menyepakati rute dan kriteria sebelum pengujian. Instrumen, hasil pilot, penilaian bersama, dan masukan pengguna menjadi bahan evaluasi. [C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files)
+- **AI · Alat bantu.** Gemini web dipakai sebagai tutor pada alur ringkas dengan P-L01 v0.4. AI juga membantu penyusunan materi. Penilai manusia memeriksa kunci dan skor. Contoh keluaran P-L02 dapat dipakai untuk demo dengan label contoh. [Deklarasi dan batas uji](02-review-dan-uji.qmd)
+
+**Konfirmasi dengan Winda.** Komentar PR #61 menyebut Winda mengoordinasikan slide showcase Tim 02. Tautkan bahan final yang disepakati dan catat deck yang digunakan. [Komentar PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7469131490)
+
+**Lengkapi setelah showcase.** Tambahkan tanggal, nama presenter dan perannya, tautan slide atau rekaman, satu pertanyaan substantif dan satu saran dari tim lain, jawaban Tim 02, serta tindakan atau revisi yang disepakati.

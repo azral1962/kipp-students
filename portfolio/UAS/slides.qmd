@@ -1,0 +1,187 @@
+---
+title: ""
+pagetitle: "K-L02 · Mengapa 80% berubah jadi 30,77%?"
+author: "Muhammad Orkhan (18225091)"
+lang: id
+status: "Siap dinilai"
+execute:
+  eval: true
+aliases: ["/portfolio/UAS/deck-k-l02.html"]
+format:
+  revealjs:
+    title-slide: false
+    theme: simple
+    css: ../../assets/k-l02.css
+    width: 1440
+    height: 810
+    margin: 0.06
+    center: false
+    slide-level: 2
+    slide-number: c/t
+    transition: fade
+    footer: "Muhammad Orkhan · 18225091   /   Tim 02 · AI for Learning   /   K-L02"
+    mermaid:
+      theme: neutral
+---
+
+## Kalau ditandai, pasti cacat? {.kl .opening data-background-color="#102938"}
+
+::: {.tag}
+01 / Target · Teorema Bayes untuk pemula
+:::
+
+:::: {.spread}
+::: {.copy}
+[80%]{.big}
+
+Alat menandai 8 dari 10 komponen cacat.
+
+**Berapa peluang sebuah komponen yang ditandai ternyata cacat?**
+:::
+
+::: {.visual}
+```{mermaid}
+flowchart TB
+  A["10 komponen cacat"] --> B["8 ditandai"]
+  A --> C["2 lolos"]
+  style A fill:#f6f4ea,stroke:#f6f4ea,color:#102938
+  style B fill:#6ce0bd,stroke:#6ce0bd,color:#102938
+  style C fill:#d8e3e9,stroke:#d8e3e9,color:#102938
+  linkStyle default stroke:#83b8c8,stroke-width:3px
+```
+
+Tulis tebakanmu dan sebutkan penyebutnya.
+:::
+::::
+
+::: {.notes}
+Bayangkan kamu sedang memeriksa satu komponen yang baru saja ditandai alat inspeksi. Teknisi memberi tahu bahwa alat ini berhasil mendeteksi delapan dari sepuluh komponen cacat. Kalau sekarang saya tanya seberapa mungkin komponen di tanganmu cacat, siapa yang ingin menjawab delapan puluh persen? Simpan dulu jawaban itu. Tulis angka yang kamu pakai sebagai penyebut dan seberapa yakin kamu pada pilihan tersebut. Di modul K-L02, saya sengaja meminta alasan sebelum memperlihatkan rumus. Dengan begitu kita bisa melihat kelompok mana yang sedang kamu bayangkan. Perhatikan bahwa diagram ini hanya mengikuti komponen cacat. Kita belum tahu apa yang terjadi pada komponen yang kondisinya baik. Dalam lima menit ke depan, kita akan mencari informasi yang hilang itu, menghitung ulang peluangnya, lalu menguji apakah penjelasan kita tetap berlaku saat kondisi awal berubah.
+:::
+
+## Ada 18 komponen baik yang ikut ditandai {.kl data-background-color="#f7f5ee"}
+
+::: {.tag}
+02 / Attention · Data latihan
+:::
+
+:::: {.spread}
+::: {.copy}
+| Kondisi | Ditandai | Lolos | Total |
+|:---|---:|---:|---:|
+| Cacat | 8 | 2 | 10 |
+| Baik | 18 | 72 | 90 |
+| Total | 26 | 74 | 100 |
+
+Pilih kolom **Ditandai**. Siapa saja yang masuk?
+:::
+
+::: {.visual}
+```{mermaid}
+flowchart TB
+  A["8 cacat"] --> C["26 ditandai"]
+  B["18 baik"] --> C
+  style A fill:#102938,stroke:#102938,color:#ffffff
+  style B fill:#d4e4eb,stroke:#d4e4eb,color:#102938
+  style C fill:#6ce0bd,stroke:#15836c,color:#102938
+```
+
+[8 / 26 ≈ 30,77%]{.result}
+:::
+::::
+
+::: {.notes}
+Sekarang kita lihat seluruh kelompok dalam contoh buatan ini. Dari seratus komponen, sepuluh cacat dan sembilan puluh baik. Alat juga menandai dua puluh persen komponen baik. Dua puluh persen dari sembilan puluh menghasilkan delapan belas tanda keliru. Coba tutup kolom yang berisi komponen lolos. Kalau kita mengambil satu benda dari kumpulan yang ditandai, hanya dua puluh enam benda yang mungkin terambil. Delapan di antaranya cacat. Itu sebabnya peluang yang kita cari sekitar tiga puluh koma tujuh tujuh persen. Saya memeriksa hitungan ini dengan dua cara. Pertama saya menjumlahkan dua sel dalam kolom yang sama. Kemudian saya menggunakan rumus Bayes dengan peluang ditandai sebesar dua puluh enam per seratus. Kedua cara memberikan hasil yang sama. Sekarang coba lihat lagi penyebut yang kamu catat tadi.
+:::
+
+## Penyebutmu menjawab pertanyaan yang mana? {.kl data-background-color="#f7f5ee"}
+
+::: {.tag}
+03 / Interest · Cara kerja K-L02
+:::
+
+:::: {.spread}
+::: {.copy}
+[8/10]{.ratio} Dari yang cacat, berapa yang ditandai?
+
+[8/100]{.ratio} Dari seluruh komponen, berapa yang cacat sekaligus ditandai?
+
+[8/26]{.ratio .rightanswer} Dari yang ditandai, berapa yang cacat?
+:::
+
+::: {.visual}
+```{mermaid}
+flowchart TB
+  A["Tulis alasan dan keyakinan"] --> B["Cek kelompok pada tabel"]
+  B --> C["Ubah proporsi awal"]
+  style A fill:#102938,stroke:#102938,color:#ffffff
+  style B fill:#6ce0bd,stroke:#15836c,color:#102938
+  style C fill:#d4e4eb,stroke:#d4e4eb,color:#102938
+```
+:::
+::::
+
+::: {.notes}
+Ketiga pecahan ini memakai pembilang yang sama. Yang berubah adalah kelompok tempat kita mengambil satu benda. Kalau kamu menulis delapan per sepuluh, kamu sudah menghitung kemampuan alat mendeteksi kerusakan. Coba balik pertanyaannya dan perhatikan siapa yang perlu ikut dihitung. Kalau kamu menulis delapan per seratus, kamu sedang mencari benda yang memenuhi dua syarat sekaligus dari seluruh populasi. Coba keluarkan semua komponen yang lolos. Kalau jawabanmu delapan per dua puluh enam, tutup tabel sebentar lalu jelaskan dari mana angka dua puluh enam itu berasal. Saya ingin membedakan jawaban yang kebetulan benar dari alasan yang masih bisa dipakai pada soal baru. Di sinilah catatan keyakinan berguna. Jawaban salah yang terasa sangat meyakinkan memberi kita petunjuk tentang asumsi mana yang perlu diperiksa bersama teman atau dengan pertanyaan penuntun dari AI.
+:::
+
+## Skor naik, tetapi kritik terhadap AI masih sulit {.kl .study data-background-color="#102938"}
+
+::: {.tag}
+04 / Desire · Uji bersama Tim 01 dan 02
+:::
+
+:::: {.spread}
+::: {.copy}
+[2 dari 4]{.big}
+
+peserta memenuhi seluruh kriteria.
+
+**Belum ada yang mendapat skor penuh saat mengkritik jawaban chatbot.**
+:::
+
+::: {.visual}
+```{mermaid}
+flowchart LR
+  A["Awal<br/>3 / 10"] --> B["Akhir<br/>7,5 / 10"]
+  style A fill:#d8e3e9,stroke:#d8e3e9,color:#102938
+  style B fill:#6ce0bd,stroke:#6ce0bd,color:#102938
+  linkStyle default stroke:#83b8c8,stroke-width:3px
+```
+
+Rata-rata skor empat pengguna luar tim
+
+[Buka data C-L01](https://github.com/azral1962/kipp-triune-academic-commons/blob/2c7ec02b197aed5cd8f33539a2b49ed754b1fbe5/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#proses-pengujian-dan-data)
+:::
+::::
+
+::: {.limit}
+Uji ini mencakup beberapa materi. Dampak K-L02 sendiri belum terukur.
+:::
+
+::: {.notes}
+Kenapa meluangkan waktu untuk menulis alasan kalau chatbot bisa langsung memberi angka? Karena jawaban yang terdengar lancar juga bisa membalik arah peluang. Tim satu dan dua menguji alur belajar ringkas bersama empat pengguna dari luar tim. Nilai rata-rata mereka naik dari tiga menjadi tujuh setengah dari sepuluh. Dua orang memenuhi seluruh kriteria. Ketika diminta menunjukkan kesalahan penalaran chatbot, belum ada yang mendapat nilai penuh. Bagi saya, bagian terakhir itu paling berguna untuk menentukan latihan berikutnya. Saya akan meminta mahasiswa menuliskan pertanyaan yang sebenarnya dijawab oleh angka delapan puluh persen sebelum menerima koreksi dari AI. Langkah ini menambah waktu, tetapi membuat letak kekeliruan bisa dibahas. Empat peserta mencoba beberapa materi sekaligus. Kita belum bisa menyimpulkan seberapa besar perubahan skor yang disebabkan oleh K-L02 saja.
+:::
+
+## Coba lagi dengan 20 komponen cacat {.kl .finish data-background-color="#f7f5ee"}
+
+::: {.tag}
+05 / Action · Latihan mandiri 15 menit
+:::
+
+Alat menandai 80% komponen cacat dan 20% komponen baik. Totalnya 100.
+
+```{mermaid}
+flowchart LR
+  A["3 menit<br/>Tebak dan beri alasan"] --> B["7 menit<br/>Susun tabel dan hitung"] --> C["5 menit<br/>Periksa jawaban AI"]
+  style A fill:#d4e4eb,stroke:#d4e4eb,color:#102938
+  style B fill:#102938,stroke:#102938,color:#ffffff
+  style C fill:#6ce0bd,stroke:#15836c,color:#102938
+```
+
+**Jika AI menjawab 80%, bagaimana kamu mengoreksinya?**
+
+[Buka modul K-L02 ↗](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd){.start} [Baca paper](paper.qmd) · [Lihat bukti tim](../triune/index.qmd)
+
+::: {.notes}
+Sekarang saya mengubah satu hal saja. Dari seratus komponen, dua puluh cacat. Kemampuan alat mendeteksi kerusakan dan kecenderungannya menandai benda yang baik tetap sama. Menurut kamu, peluang cacat di antara yang ditandai akan naik atau turun? Pakai tiga menit pertama untuk menulis prediksi dan keyakinanmu. Selama tujuh menit berikutnya, gambar tabel dan lakukan perhitungan sendiri. Ada enam belas komponen cacat yang ditandai dan enam belas komponen baik yang juga ditandai. Jadi enam belas dari tiga puluh dua berarti lima puluh persen. Sisakan lima menit terakhir untuk menanggapi chatbot yang menjawab delapan puluh persen. Tunjukkan kelompok pembanding yang ia pakai dan jelaskan siapa yang terlewat. Buka tautan modul untuk memeriksa contoh awal, lalu bagikan satu kalimat koreksi beserta penyebut yang kamu pilih kepada temanmu.
+:::

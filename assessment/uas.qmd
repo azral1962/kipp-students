@@ -3,7 +3,7 @@ title: "Penilaian UAS — KIPP Triune Academic Commons"
 sidebar: assessment
 ---
 
-Nilai kontribusi melalui [portfolio UAS](../portfolio/UAS/index.qmd), tautan PR, komentar review, hasil uji, showcase dan refleksi. Telusuri tindakan masing-masing mahasiswa; banyaknya commit tidak menunjukkan kualitas kontribusi.
+Nilai kontribusi melalui [portfolio UAS](../portfolio/triune/index.qmd), tautan PR, komentar review, hasil uji, showcase dan refleksi. Telusuri tindakan masing-masing mahasiswa; banyaknya commit tidak menunjukkan kualitas kontribusi.
 
 | Kriteria | Bobot usulan | Bukti yang diperiksa |
 |---|---:|---|
