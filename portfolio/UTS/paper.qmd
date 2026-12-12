@@ -245,6 +245,14 @@ Namun, beberapa keterbatasan mendasar perlu digarisbawahi secara akademis:
 
 Oleh karena itu, kerangka kerja ini paling tepat ditempatkan sebagai *alat bantu refleksi komunikatif heuristik*, bukan sebagai pengganti asesmen klinis psikologis profesional.
 
+### Menguji tafsiran profil pada dua percakapan {#aplikasi}
+
+Dalam [sesi Cyntia, U004–U007](hasil_2a_18225091.qmd#tinjauan), kontribusi visual mudah terlewat kalau kemajuan hanya dibaca dari jumlah bab tertulis. Dalam [sesi Fajar, U004–U006](hasil_2b_18225091.qmd#tinjauan), kesulitan menyusun rekap bisa muncul karena kriteria selesai kurang jelas. Keduanya dapat terlihat sebagai keterlambatan, tetapi menuntut pertanyaan berbeda.
+
+Untuk Cyntia, saya perlu menanyakan pekerjaan yang sudah ada dan hambatan data. Untuk Fajar, saya perlu mengecek apakah log bisa diringkas dalam tabel. Jika format singkat masih menyulitkan karena log hilang, dugaan tentang preferensi menulis harus saya tinggalkan. Perubahan respons setelah instruksi diperjelas lebih berguna bagi keputusan pembagian kerja daripada menebak tipe kepribadian dari satu pesan.
+
+*Catatan revisi.* Perbandingan ini disusun dengan bantuan AI setelah sesi UTS. Kedua kasus berasal dari latihan teks dan tidak menguji validitas psikometrik MBTI.
+
 ## Kesimpulan
 
 Berdasarkan telaah konseptual dan analisis yang telah dipaparkan, simpulan makalah dirumuskan dalam empat poin utama yang menjawab pertanyaan penugasan:

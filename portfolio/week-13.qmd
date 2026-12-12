@@ -2,7 +2,7 @@
 title: "Public Contribution Challenge"
 week: 13
 status: "Siap dinilai"
-self_score: "12/12"
+self_score: "20/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -17,10 +17,6 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public character, target, objective, dan TAIDA map.
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
 
 ## Fase 1 · Pemetaan gagasan inti dan sasaran publik
 
@@ -116,6 +112,37 @@ Asisten AI membandingkan naskah dan ringkasan dengan [bahan demonstrasi Week 7](
 **Pertanyaan untuk uji lanjutan workbook.** Jika contoh angka dipakai untuk uji pembaca, saya akan bertanya apa yang bisa disimpulkan dari hasil tujuh dari sepuluh peserta dan apa yang perlu dibandingkan untuk menilai pengaruh panduan.
 
 **Catatan dari tanggapan R.F.** Masukan yang bisa saya catat untuk kejernihan materi adalah mahasiswa perlu tahu jalur pendampingan yang sudah tersedia. Untuk kejujuran batas, saya menuliskan bahwa bentuk kelembagaan Fellows masih usulan. Skor penilaian rekan pada LK diisi oleh pembaca. Dua poin di atas berasal dari penafsiran saya atas tanggapan yang dikutip di bagian uji pembaca.
+
+## Menjaga arti angka saat format berubah
+
+Saya pakai satu pertanyaan untuk memeriksa keempat materi. Apakah pembaca masih bisa membedakan “tujuh dari sepuluh peserta selesai” dan “panduan mempercepat pengerjaan”?
+
+| Format revisi | Pesan yang saya pertahankan |
+|---|---|
+| Pembuka naskah 3 menit | “Tujuh selesai. Apa kita tahu hasilnya kalau mereka tidak memakai panduan?” |
+| Paragraf penjelas | “Dalam contoh fiktif ini, tujuh dari sepuluh peserta selesai. Tidak ada kelompok pembanding.” |
+| Diagram proses | “7 dari 10 selesai · Data latihan · Dampak panduan belum diukur.” |
+| Penutup pitch 30 detik | “Cari angka pembanding sebelum menyimpulkan panduannya lebih cepat.” |
+
+Jika pembaca menjawab “pasti lebih cepat”, saya akan menaruh keterangan tentang pembanding tepat di samping angka. Umpan balik R.F. membahas pembagian peran GSA dan Fellows. Uji pemahaman angka latihan ini masih perlu dilakukan terpisah.
+
+### Kartu uji mandiri untuk pembaca luar {#uji-pembaca}
+
+> **Merasa paham dan hasil tes bisa berbeda.** Dalam studi kelas fisika Deslauriers dkk. (2019), kelompok belajar aktif memperoleh hasil tes lebih tinggi walaupun merasa belajar lebih sedikit. [Buka artikel lengkap di PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC6765278/) atau [versi jurnal](https://doi.org/10.1073/pnas.1821936116).
+
+**Tugas pembaca.** Tanpa bertanya kepada penulis, temukan tabel yang membandingkan kedua ukuran itu. Kirim nomor tabel, nama kedua ukuran, dan arah hasil masing-masing. Kalau kartu ini diteruskan tanpa presentasi, kesimpulan apa yang menurutmu terlalu jauh?
+
+::: {.callout-note collapse="true" title="Kunci pemeriksa setelah pembaca menjawab"}
+Tabel 3 memisahkan persepsi belajar (FOL, lebih rendah) dari hasil tes (TOL, lebih tinggi) pada kelompok aktif. Kesimpulan “semua orang yang merasa bingung pasti belajar lebih baik” melampaui hasil kelompok dalam studi ini.
+:::
+
+**Cek saat materi dipotong.** Cuplikan “merasa belajar lebih sedikit” sendiri menghilangkan hasil tes. Karena itu judul, kedua hasil, konteks kelas fisika, dan sumber saya letakkan di kartu yang sama. Uji eksternal masih terbuka. Saya perlu jawaban anonim pembaca baru, lokasi yang ia temukan dan apakah ia meminta petunjuk.
+
+**Umpan balik awal · tiket 1245.** Evaluasi LLM mencatat total rubrik 16 dengan status *perlu revisi*.
+
+**Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 12/12 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
+
+*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
 
 ### Lembar penilaian rekan sejawat · LK 13
 

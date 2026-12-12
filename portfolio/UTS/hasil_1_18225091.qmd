@@ -253,6 +253,24 @@ Ya
 
 # D) Hasil, Evaluasi, dan Refleksi
 
+## Apa yang sebenarnya saya ukur saat berbicara? {#tinjauan}
+
+*Analisis tambahan setelah asesmen, disusun dengan bantuan AI berdasarkan transkrip di bagian C.*
+
+Pada U005 saya memakai antusiasme dan aplaus untuk menilai keberhasilan. Di U006 saya mencoba mengambil posisi pendengar, tetapi masih memakai kesan pribadi sebagai patokan. Saya melewatkan kemungkinan audiens menikmati pembukaan sambil salah menangkap inti pesan.
+
+**Uji terhadap asumsi saya.** Bayangkan orang bertepuk tangan setelah mendengar slogan di U003, lalu menyimpulkan bahwa disiplin berarti melakukan hal yang sama terus-menerus tanpa evaluasi. Reaksi itu terlihat positif, tetapi makna yang sampai perlu saya periksa. Sebaliknya, pendengar yang diam mungkin bisa menjelaskan tindakan yang perlu dicoba.
+
+| Yang saya cek | Pertanyaan atau tindakan | Dasar untuk mengubah pesan |
+|---|---|---|
+| Kesiapan saya | Ambil napas dan sebutkan tiga poin pembuka seperti di U011. | Jika urutannya hilang, kembali ke satu kalimat inti. |
+| Pemahaman pendengar | “Kalau kamu ceritakan lagi ke teman, pesan utamanya apa?” | Jika yang diingat hanya slogan, beri contoh membuat jadwal latihan singkat. |
+| Penerapan | “Besok kamu mau coba apa, dan kapan kamu cek hasilnya?” | Jika jawabannya masih umum, contohkan satu tindakan dan minta pendengar memilih sendiri. |
+
+Saya akan membandingkan jawaban sebelum dan sesudah contoh. Ukuran minimal saya adalah pendengar bisa menjelaskan kembali gagasan dengan kata sendiri dan memberi satu contoh yang sesuai. Ini rancangan perbaikan D2 setelah asesmen. Percakapan asli belum memuat uji panggung atau jawaban audiens.
+
+## Laporan sesi awal
+
 ## Hasil tujuan dan perubahan SWOT/ASK
 
 * **Pencapaian tujuan**: Tujuan tercapai secara terstruktur pada tingkat perumusan rencana, dialog kepemimpinan diri, dan pengelolaan relasi tugas tim.
@@ -290,7 +308,9 @@ Ya
   * Pada diri sendiri: Mahasiswa tidak lagi mengandalkan kalimat motivasi abstrak, melainkan menjalankan 4 protokol tindakan berurutan: napas fisik, reframing kognitif non-perfeksionis, fokus pada 3 poin materi, dan eksekusi kalimat pembuka.
 * **Keterbatasan transfer**: Kesiapan yang ditunjukkan dalam teks mengonfirmasi kematangan kognitif dan strategi komunikasi, namun adaptasi neuromuscular di atas panggung fisik sesungguhnya membutuhkan pengulangan jam terbang langsung.
 
-## Penilaian enam dimensi
+## Usulan penilaian AI pada sesi awal
+
+Skor di bawah berasal dari latihan. [Rekap asesmen dosen](../week-08.qmd#rekap-uts) dicatat terpisah.
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
@@ -322,14 +342,4 @@ Ya
 
 ## Bobot dan nilai akhir UTS
 
-| Komponen | Bobot | Nilai komponen |
-|---|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
-| Sesi 1 | 18% | 100 |
-| Sesi 2a | 18% | BT |
-| Sesi 2b | 18% | BT |
-| Sesi 3a | 18% | BT |
-| Sesi 3b | 18% | BT |
-| **Total** | **100%** | |
-
-**Nilai akhir UTS**: **Belum dihitung** (menunggu nilai makalah pra-UTS serta penyelesaian Sesi 2a, 2b, 3a, dan 3b).
+Sesi ini berbobot 18%. [Kembali ke indeks, bukti lima sesi, dan nilai resmi yang tersedia](../week-08.qmd#rekap-uts).

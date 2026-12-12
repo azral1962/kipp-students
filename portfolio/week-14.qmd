@@ -18,10 +18,6 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
-
 ## 1. Identitas pengguna dan konteks komunikasi
 
 Saya ingin meminta Asdos meninjau contoh workbook untuk bedah jurnal. Ia berhak memilih kapan bisa mengulas dan seberapa banyak waktu yang dapat disediakan. Saya bertanggung jawab menjelaskan konteks dan menyesuaikan cakupan. Usulan workbook berawal dari [wawancara Week 5](week-05.qmd). Kondisi awal calon penerima perlu ditanyakan. Target saya adalah memperoleh jawaban yang jelas tentang kesediaan, batas waktu, dan satu hal yang perlu diperbaiki.
@@ -96,19 +92,45 @@ Asisten AI membandingkan prompt, output awal, dan usulan revisi. Hasil berikut a
 | Beban penerima | Output awal meminta catatan tentang kejelasan atau waktu. Revisi memberi konteks satu klaim, meminta izin mengirim contoh, dan membatasi permintaan pada satu catatan instruksi. |
 | Pilihan menolak | Revisi memberi ruang menolak, tetapi “bilang saja” masih bisa terasa seperti meminta balasan. Alternatif yang dapat dipilih setelah mengecek kedekatan relasi adalah “Kalau belum sempat, nggak apa-apa, Kak.” |
 
-**Versi akhir pesan yang disiapkan untuk dikirim.**
+**Versi yang diperiksa sebelum revisi lanjutan.**
 
 > Halo, Kak. Aku lagi nyiapin satu contoh latihan baca jurnal. Boleh aku kirim satu baris contohnya? Aku pengin tahu, kalau mahasiswa bawa jawaban kayak gini pas asistensi, bagian mana yang masih perlu Kakak tanyain lagi. Kalau belum sempat, gapapa, Kak.
 
 **Alasan revisi.** Saya minta izin sebelum mengirim contoh dan membatasi permintaan pada satu masukan yang bisa dipakai untuk memperjelas instruksi. Saya pakai sapaan “Kak” dan memberi ruang untuk menunda. Ini sejalan dengan masukan R.F. tentang beban waktu dan pemakaian jalur asistensi yang sudah ada. [Masukan R.F.](week-13.qmd#masukan-rekan)
 
-**Rekan.** Ia bersedia menerima satu contoh dan memberi satu komentar tentang instruksi.
+**Tanggapan rekan.** Ia bersedia menerima satu contoh dan memberi satu komentar tentang instruksi. Catatan ini belum membuktikan bahwa Asdos menerima pesan atau memberikan ulasan.
 
 ## Verifikasi oleh saya dan tindak lanjut
 
 Sebelum memakai pesan, saya perlu mengecek sapaan, ruang untuk menolak, dan klaim bahwa contoh dipersiapkan sebagai latihan. Saya akan memakai contoh fiktif dan memastikan draf pesan bebas nama, NIM, kontak, data kelas, serta log chat. Bila Asdos mengangkat kebijakan kelas, saya akan meminta izin yang diperlukan langsung kepada dosen. Saya memilih satu tahap bantuan AI karena keputusan tentang relasi, konteks, dan tindak lanjut membutuhkan pengetahuan tentang penerima.
 
 **Tindak lanjut.** Rekan bersedia menerima satu contoh dan memberi satu komentar atas instruksinya. Pengiriman dan hasil ulasan dicatat saat tersedia.
+
+## Keputusan akhir atas draf AI
+
+Saya mencoret “bilang saja ya, Kak” karena kalimat itu tetap menuntut jawaban dari orang yang sedang sibuk. Saya juga memisahkan izin mengirim contoh dari permintaan mengulasnya. Dengan begitu, penerima tahu apa yang sedang ia setujui.
+
+**Pesan yang saya pilih untuk tahap izin**
+
+> Halo, Kak. Aku lagi nyiapin latihan mencari sumber satu klaim dari jurnal. Boleh aku kirim satu contoh fiktif sepanjang satu halaman? Kalau lagi penuh, nggak perlu dibalas, Kak.
+
+Kalau Kakak mengizinkan, baru saya kirim contoh dan menanyakan bagian instruksi yang membingungkan. Tanpa jawaban, saya tahan pengiriman. Sebelum melampirkan file, saya akan cek nama, komentar dokumen, dan izin akses. AI membantu menyusun pilihan kata. Keputusan menghubungi penerima dan isi lampiran tetap saya pegang.
+
+### Setelah Asdos menjawab
+
+| Respons yang mungkin | Tindak lanjut saya |
+|---|---|
+| Bersedia melihat contoh | Kirim [lembar singkat](week-07.qmd#cek-cepat), lalu minta satu bagian yang perlu diperjelas. |
+| Meminta versi lebih pendek | Kirim satu baris latihan saja dan tanyakan apakah bebannya sudah sesuai. |
+| Menolak atau belum menjawab | Hentikan permintaan dan jangan kirim lampiran. |
+
+**Bukti yang masih diperlukan.** Simpan pesan izin, jawaban Asdos, dan tindak lanjut saya dalam satu urutan. Jika ada ulasan, sandingkan potongan instruksi sebelum dan sesudah masukan. Minta izin sebelum mengutip dan hapus identitas. Jika Asdos menolak, catat keputusan berhenti tanpa mengklaim ada ulasan.
+
+**Umpan balik awal · tiket 1246.** Evaluasi LLM mencatat total rubrik 13 dengan status *perlu revisi*.
+
+**Penilaian mandiri revisi · 20/20.** Skala ini saya gunakan untuk rekap portfolio. Pemeriksaan etika tetap mengikuti daftar periksa LK 14.
+
+*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
 
 ## 5–6. Daftar periksa etika dan pernyataan transparansi · LK 14
 

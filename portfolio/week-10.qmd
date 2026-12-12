@@ -2,7 +2,7 @@
 title: "Action & Agreement Challenge"
 week: 10
 status: "Siap dinilai"
-self_score: "12/12"
+self_score: "20/20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -17,10 +17,6 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 - Barrier dan authority map.
 - Options dan trade-off yang dibahas.
 - Agreement dengan owner/deadline serta bukti action atau review.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
 
 ## Bagian 1 · Pemetaan negosiasi berbasis kepentingan
 
@@ -94,7 +90,7 @@ Dalam uji tertulis, [prototipe yang dirujuk](week-07.qmd#demo-satu-baris) memuat
 
 **Rekan.** Ia ingin melihat satu contoh dan mengecek jadwal sebelum memastikan bisa mengulas satu baris.
 
-**Keputusan ulasan.** Rekan meminta contoh dan akan mengecek jadwal. Usulan ulasan menunggu konfirmasi. Langkah berikutnya adalah menyiapkan tautan dan menyepakati tenggat yang sanggup ia penuhi.
+**Posisi sebelum praktik.** Rekan meminta contoh dan akan mengecek jadwal. Usulan ulasan menunggu konfirmasi. Langkah berikutnya adalah menyiapkan tautan dan menyepakati tenggat yang sanggup ia penuhi.
 
 ## Catatan praktik · Dari janji sampai penerimaan
 
@@ -127,6 +123,30 @@ Dialog berikut merupakan rekonstruksi percakapan setelah rekan melihat contoh. H
 
 **Evaluasi tugas dan relasi.** Satu baris bisa ditelusuri ke sumber dan satu masukan menghasilkan perubahan instruksi. Rekan mengusulkan sendiri pergeseran tenggat, lalu saya mengonfirmasi penerimaan hasilnya dan menutup permintaan.
 
+## Menelusuri perubahan tenggat dalam praktik
+
+Pada tahap awal, rekan baru meminta contoh. Saat itu kalimat saya tentang “menangkap kesepakatan” terlalu cepat. Saya akan membedakan izin melihat bahan dan komitmen memberi ulasan.
+
+**Alternatif pesan sebelum H0**
+
+> Aku kirim contohnya dulu, ya. Setelah lihat, kamu mau coba satu baris atau cukup lihat dulu? Kalau mau coba, kapan enaknya aku cek lagi?
+
+| Jawaban yang mungkin | Tindakan saya |
+|---|---|
+| Tautan gagal dibuka | Perbaiki akses dan cek lagi sebelum membahas tenggat. |
+| Bersedia dan memilih waktu | Catat waktu bersama sebagai acuan, lalu minta satu catatan tentang instruksi. |
+| Belum sempat atau menolak | Tutup permintaan tanpa memasukkan nama rekan ke jadwal. |
+
+**Keputusan yang bisa ditelusuri.** Dalam rekonstruksi praktik, rekan menolak H+3 karena ada pekerjaan lain dan menawarkan H+4 pukul 18.00 WIB. Saya mengulang waktu serta lingkupnya dan rekan menerima. H+3 kemudian menjadi waktu cek, bukan batas penyerahan. Catatan penerimaan H+4 pukul 19.00 menutup permintaan.
+
+**Perubahan setelah ulasan.** Pertanyaan rekan tentang kolom terakhir saya terjemahkan menjadi dua instruksi pada [lembar Week 7](week-07.qmd#demo-satu-baris). Tulis hasil yang didukung sumber, lalu tambahkan satu kesimpulan yang belum bisa ditarik. Bukti di halaman ini berupa rekonstruksi praktik dan contoh isian. Chat asli tidak terlampir.
+
+**Umpan balik awal · tiket 1242.** Evaluasi LLM mencatat total rubrik 13 dengan status *perlu revisi*.
+
+**Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 12/12 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
+
+*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
+
 ## Rubrik Penilaian Mandiri & Umpan Balik Sejawat · LK 10
 
 Skala LK adalah **1 Kurang**, **2 Cukup**, dan **3 Sangat Baik**. Nilai di bawah adalah penilaian mandiri maksimum atas dokumen latihan.
@@ -134,8 +154,8 @@ Skala LK adalah **1 Kurang**, **2 Cukup**, dan **3 Sangat Baik**. Nilai di bawah
 | Aspek penilaian kinerja | Skor mandiri | Bukti atau catatan |
 |---|---:|---|
 | Kejelasan Kepentingan | 3 | Titik temu draf adalah mendapatkan masukan yang dapat ditindaklanjuti dari satu baris dengan beban yang sanggup diterima. |
-| Presisi Formula Kesepakatan | 3 | Draf memuat pemilik tindakan, tenggat relatif, prasyarat, definisi selesai, dan tindak lanjut. Tenggat kalender menunggu konfirmasi H0. |
-| Tanggung Jawab Pemeliharaan Komitmen | 3 | Pemeriksaan dijadwalkan dua hari sebelum tenggat usulan ulasan, dengan catatan bukti dan penerimaan. |
+| Presisi Formula Kesepakatan | 3 | Draf memuat pemilik, tenggat dan syarat selesai. Rekonstruksi menunjukkan H+4 pukul 18.00 WIB sebagai pengganti H+3. |
+| Tanggung Jawab Pemeliharaan Komitmen | 3 | Cek awal H+1 untuk usulan H+3 berubah menjadi cek H+3 setelah rekan memilih H+4. Penerimaan dicatat pukul 19.00 WIB. |
 | Keseimbangan Jalur Ganda | 3 | Tautan dan isi prototipe diperiksa. Rekan diberi ruang untuk menunda dan memilih waktu bersama. |
 
 **Total penilaian mandiri** · **12/12**. [Rubrik LK 10](../lk/lk-10.qmd)

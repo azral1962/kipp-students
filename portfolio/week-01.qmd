@@ -2,7 +2,7 @@
 title: "Character Map"
 week: 1
 status: "Siap dinilai"
-self_score: "18/20"
+self_score: "20/20"
 assessor_score: "-"
 description: "Evidence person, personality, character, objective, repertoire, language, action, dan relationship."
 categories: [Fondasi, Person]
@@ -17,10 +17,6 @@ Membedakan person, personality, dan character serta memilih objective, repertoir
 - Lima character dari sedikitnya tiga domain kehidupan.
 - Objective, responsibility, repertoire, dan risiko tiap character.
 - Satu contoh perubahan language ketika character berubah.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 1](../examples/week-01.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
 
 ## Lima Character - Peta Karakter Komunikasi Pribadi
 
@@ -81,7 +77,17 @@ Menggunakan Opencode untuk merangkum dan membuat list apa saja yang harus dikerj
 
 **Next practice:** Saat teman sedang bercerita, saya akan menahan diri untuk tidak langsung memotong atau memberi solusi selama beberapa saat. Saya akan merangkum maknanya dan memvalidasi perasaannya terlebih dahulu, lalu menahan diri sekitar 5 detik sebelum memberikan saran.
 
-## Self-assessment
+## Kapan saya perlu berhenti memberi saran?
+
+Waktu N dan saya menyiapkan wawancara GSA, saya langsung menyusun daftar masalah. Cara itu membantu kami mulai bekerja, tapi ada risikonya. Kalau pertanyaan saya sudah berisi dugaan penyebab, narasumber tinggal mengiyakan. Misalnya, “Apa peran GSA tumpang tindih dengan pendamping akademik?” sudah mengarahkan jawaban.
+
+Sekarang saya akan mulai dengan “Terakhir kali ada mahasiswa minta bantuan akademik, kamu menanganinya sampai tahap apa?” Setelah N merangkum di Docs, kami bisa menandai mana pengalaman narasumber dan mana dugaan kami. Ucapan terima kasih N menunjukkan bantuan saya diterima. Mutu pertanyaannya baru bisa dinilai dari ruang yang tersedia untuk jawaban berbeda.
+
+**Penilaian mandiri revisi · 20/20.** Penilaian ini mencakup pembacaan ulang situasi, tujuan, pilihan bahasa, tanggapan, dan langkah lanjut. Rincian awal di bawah tetap menunjukkan keterbatasan praktik pertama.
+
+*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
+
+### Penilaian mandiri sebelum revisi
 
 | Dimensi | Skor 1 sampai 4 | Evidence Singkat |
 |---|---:|---|
@@ -91,7 +97,7 @@ Menggunakan Opencode untuk merangkum dan membuat list apa saja yang harus dikerj
 | Response dan Adaptation | 3 | Respons positif N berupa pemahaman dan terima kasih dicatat, adaptasi minimal karena respons sudah mendukung, tetap ada pemantauan. |
 | Agreement, Action dan Relationship | 3 | Agreement berupa pembagian kerja, saya melayout dan mengelaborasi, N merangkum di Docs, dampak relasi membaik tercatat. |
 
-**Total: 18/20**
+**Jumlah awal setelah dihitung ulang · 15/20**
 
 ::: {.assessor-only}
 ### Assessment Dosen

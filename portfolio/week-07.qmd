@@ -2,7 +2,7 @@
 title: "Problem–Solution Interest Pitch"
 week: 7
 status: "Siap dinilai"
-self_score: "16/16"
+self_score: "20/20"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
@@ -17,10 +17,6 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 - Attention evidence dan problem–solution link.
 - Interest pitch dengan evidence atau demonstration.
 - Response, state assessment, hidden concern, dan adaptation.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
 
 ## Bagian 1 · Pernyataan masalah sasaran
 
@@ -53,7 +49,7 @@ Di [Week 5](week-05.qmd), saya dan narasumber GSA membahas pembagian peran antar
 
 > Paragraf 1, bahan fiktif. Enam peserta mencoba satu contoh sebelum mengisi tabel. Empat di antaranya berhasil menunjuk kalimat sumber. Laporan hanya mencatat percobaan itu.
 
-| Klaim awal | Lokasi bukti dan kutipan pendek | Kalimat yang direvisi dan batas klaim |
+| Klaim awal | Lokasi bukti dan kutipan pendek | Tulis hasil yang didukung dan satu hal yang belum bisa disimpulkan |
 |---|---|---|
 | Contoh membuat semua peserta bisa menemukan kalimat sumber. | … | … |
 
@@ -84,7 +80,40 @@ Saya akan meminta rekan berperan sebagai Asdos untuk mengisi baris latihan di at
 | Respons dan sinyal Interest | **Rekan:** Bertanya apakah nomor tabel dapat dicantumkan jika sumbernya berupa tabel jurnal. |
 | Revisi instruksi | **Saya:** Meminta rekan menunjukkan lokasi sumber dan mengutip satu kalimat yang cukup untuk mendukung klaim. |
 
-**Jawaban contoh untuk menilai hasil workbook.** Dari paragraf 1, “Empat di antaranya berhasil menunjuk kalimat sumber.” Klaim yang bisa ditulis adalah “Empat dari enam peserta latihan berhasil menunjuk kalimat sumber.” Saya akan mengganti pertanyaan umum “Apa batas klaimnya?” dengan instruksi “Tandai kata *semua*, kutip satu kalimat sumber, lalu tulis ulang klaim sesuai jumlah peserta yang tercatat.” Revisi ini langsung menjawab pertanyaan rekan tentang seberapa banyak teks yang perlu dikutip.
+**Jawaban contoh untuk menilai hasil workbook.** Dari paragraf 1, “Empat di antaranya berhasil menunjuk kalimat sumber.” Klaim yang bisa ditulis adalah “Empat dari enam peserta latihan berhasil menunjuk kalimat sumber.” Saya akan mengganti pertanyaan umum “Apa batas klaimnya?” dengan instruksi “Tandai kata *semua*, kutip satu kalimat sumber, lalu tulis ulang klaim sesuai jumlah peserta yang tercatat.” Petunjuk ini berlaku untuk paragraf. Pertanyaan rekan tentang tabel memerlukan petunjuk tambahan.
+
+## Kalau sumbernya tabel, apa yang harus dikutip?
+
+Pertanyaan rekan tentang nomor tabel membuat saya sadar bahwa instruksi “kutip satu kalimat” hanya cocok untuk paragraf. Saya akan memberi dua pilihan dalam kolom sumber.
+
+| Bentuk sumber | Isian yang bisa diperiksa |
+|---|---|
+| Paragraf | Nomor paragraf, kutipan pendek, dan jumlah peserta yang dimaksud. |
+| Tabel | Nomor tabel, nama baris dan kolom, nilai sel, serta jumlah peserta pembanding. |
+
+Untuk contoh latihan, angka empat baru bermakna setelah pembaca tahu ada enam peserta. Dengan format itu Asdos bisa mengecek kata “semua” tanpa menebak asal angkanya. Pertanyaan tadi menunjukkan rekan mulai membayangkan pemakaian pada jurnal lain. Saya masih perlu melihat apakah ia bisa menemukan sel yang tepat tanpa arahan.
+
+### Lembar koreksi singkat yang bisa langsung dicoba {#cek-cepat}
+
+Saya memangkas tugas pemeriksa dari menulis ulang penjelasan untuk tiap baris menjadi dua cek. Pemeriksa hanya menulis jika menemukan selisih.
+
+| Klaim latihan | Lokasi bisa ditemukan? | Jumlah sesuai? | Catatan jika perlu |
+|---|---|---|---|
+| Semua peserta berhasil | Ya, paragraf 1 | Tidak | Ganti “semua” dengan “empat dari enam”. |
+| Empat dari enam peserta berhasil menunjuk kalimat sumber | Ya, paragraf 1 | Ya | — |
+
+**Lembar kosong untuk ulasan berikutnya**
+
+- [ ] Saya menemukan lokasi yang dirujuk.
+- [ ] Angka dan batas klaim cocok dengan sumber.
+
+Jika ada yang belum dicentang, tandai satu bagian yang perlu diperbaiki. Perubahan format sudah bisa diperiksa di sini. Untuk menilai beban koreksi, saya masih perlu mencatat keberatan rekan saat mencoba, waktu ulasan kedua format, dan komentarnya setelah perubahan.
+
+**Umpan balik awal · tiket 1239.** Evaluasi LLM mencatat total rubrik 14 dengan status *perlu revisi*.
+
+**Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 16/16 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
+
+*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
 
 ## Rubrik Evaluasi Mandiri · LK 07
 

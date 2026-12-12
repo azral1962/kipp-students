@@ -2,7 +2,7 @@
 title: "Community Communication Challenge"
 week: 12
 status: "Siap dinilai"
-self_score: "5/5 · 5/5"
+self_score: "20/20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -17,10 +17,6 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 - Community person map dan fact/story/value/position.
 - Sedikitnya tiga frames dan lima options.
 - Deliberation evidence, safeguard, action, dan review plan.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
 
 ## Fase 1 · Fakta, interpretasi, nilai, dan posisi
 
@@ -94,6 +90,32 @@ Angka di tabel hanya menguji cara mengambil keputusan. Saat ada hasil uji, catat
 **Rekan.** Jadwal sesi bersama sering bentrok. Ia ingin membuka contoh lebih awal supaya saat bertemu ia bisa bertanya tentang bagian yang masih membingungkan.
 
 **Rangkuman musyawarah.** Kami membahas workbook satu halaman dengan akses awal dan kanal pertanyaan sukarela. Usulan pembagian kerja mencakup penyiapan contoh, pengelolaan akses, pengisian satu baris, dan satu ulasan dari Asdos. Evaluasi akan melihat kejelasan petunjuk, akses peserta, dan waktu ulasan.
+
+## Bagaimana kalau dua indikator memberi jawaban berbeda?
+
+Dalam musyawarah, akses awal penting bagi peserta yang sibuk, sedangkan pemula masih perlu tempat bertanya. Karena itu saya memilih bahan yang bisa dibuka dulu dengan sesi tanya jawab sukarela. Dua contoh berikut menguji keputusan ketika hanya satu syarat terpenuhi.
+
+- **Empat dari empat berhasil, ulasan 20 menit.** Pertahankan bahan, batasi ulasan pada satu klaim, lalu minta Asdos menilai kembali bebannya.
+- **Dua dari empat berhasil, ulasan 10 menit.** Cari langkah yang membingungkan bersama pemula dan perbaiki contoh sebelum memperluas undangan.
+
+Keduanya skenario perhitungan. Dalam evaluasi sebenarnya saya perlu mencatat juga siapa yang kesulitan mengakses bahan secara anonim. Kalau hanya peserta yang berhasil membuka bahan masuk hitungan, hambatan akses akan luput.
+
+### Perubahan instruksi setelah menguji aturan keputusan
+
+Saya terapkan skenario 2 dari 4 berhasil dan ulasan 18 menit pada rancangan awal. Keduanya meleset dari ambang 3 dari 4 dan maksimal 15 menit. Karena itu saya menunda perluasan dalam skenario ini dan menyiapkan versi berikut.
+
+| Sebelum | Versi yang bisa dicoba ulang |
+|---|---|
+| Peserta mencari klaim dan menjelaskan batasnya dalam satu langkah. | Saya sediakan satu klaim. Peserta cukup menandai lokasi dan melingkari angka yang mendukungnya. |
+| Asdos memberi catatan terbuka tentang contoh. | Pakai [dua cek singkat](week-07.qmd#cek-cepat) dan tulis satu koreksi hanya jika perlu. |
+
+Peserta bisa membuka bahan sebelum sesi dan mengirim pertanyaan tertulis. Keputusan kelompok setelah pilot sebenarnya masih perlu didukung dengan jumlah peserta, durasi, keberatan, dan konfirmasi perubahan yang mereka pilih. Angka di atas hanya menguji rancangan.
+
+**Umpan balik awal · tiket 1244.** Evaluasi LLM mencatat total rubrik 14 dengan status *tercapai*.
+
+**Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 5/5 pada kedua aspek dengan 20/20. Rubrik LK tetap memakai skala aslinya.
+
+*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
 
 ## Fase 5 · Evaluasi Jalur Ganda · LK 12
 

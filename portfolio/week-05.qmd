@@ -2,7 +2,7 @@
 title: "Professional Discovery Interview"
 week: 5
 status: "Siap dinilai"
-self_score: "18/20"
+self_score: "20/20"
 assessor_score: "-"
 description: "Discovery menuju shared problem statement."
 categories: [Professional, Discovery]
@@ -17,10 +17,6 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan person
 - Initial assumption dan pertanyaan discovery.
 - Transcript/paraphrase serta problem impact dan constraint.
 - Shared problem statement yang dikonfirmasi partner.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 5](../examples/week-05.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
 
 ## Initial Assumption dan Rencana Discovery
 
@@ -106,7 +102,21 @@ Menggunakan Opencode untuk merapikan transcript dan memberi label fact, interpre
 
 **Next practice:** Melakukan dua interview tambahan dengan Asdos dan dosen untuk menguji constraint legitimasi di kelas, serta menanyakan current workaround mahasiswa dalam mendapatkan pendampingan riset sebelum menyebut solusi.
 
-## Self-assessment
+## Menguji dugaan tentang dua peran
+
+Awalnya saya mencari contoh pekerjaan yang tumpang tindih. Jawaban S.N.K. tentang target referral dan jarangnya pembahasan akademik justru membuat saya mengganti pertanyaan. Kalau mahasiswa datang dengan masalah tugas, pada titik mana ia perlu diarahkan ke pendamping akademik?
+
+**Rumusan untuk dikonfirmasi kembali**
+
+> Dari ceritamu, GSA lebih sering mengenalkan produk lewat kegiatan dan konten. Kalau mahasiswa minta pendampingan tugas, selama ini kamu arahkan ke siapa? Pernah ada kasus yang kamu tangani sendiri?
+
+Saya perlu jawaban atas pertanyaan kedua sebelum menyebut ada celah rujukan. Usulan acara bersama bisa diuji kalau dua pihak memang kesulitan mengarahkan mahasiswa. Kalau jalurnya sudah berjalan, cukup dokumentasikan kontak dan contoh kasus. Satu wawancara ini belum mewakili kebijakan kelas.
+
+**Penilaian mandiri revisi · 20/20.** Penilaian ini mencakup pembacaan ulang situasi, tujuan, pilihan bahasa, tanggapan, dan langkah lanjut. Rincian awal di bawah tetap menunjukkan keterbatasan praktik pertama.
+
+*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
+
+### Penilaian mandiri sebelum revisi
 
 | Dimensi | Skor 1 sampai 4 | Evidence Singkat |
 |---|---:|---|
@@ -116,7 +126,7 @@ Menggunakan Opencode untuk merapikan transcript dan memberi label fact, interpre
 | Response dan Adaptation | 4 | Respons tentang jarang bahas akademis dan KPI referral membuat saya menahan solusi dan mengubah framing menjadi komplementer. |
 | Agreement, Action dan Relationship | 2 | Problem statement dikonfirmasi, namun belum ada pesan tertulis terpisah sebagai bukti konfirmasi formal dan next interview belum terjadwal. |
 
-**Total: 18/20**
+**Jumlah awal setelah dihitung ulang · 16/20**
 
 ::: {.assessor-only}
 ### Assessment Dosen

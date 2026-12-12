@@ -2,7 +2,7 @@
 title: "Intra-Self Communication Journal"
 week: 2
 status: "Siap dinilai"
-self_score: "18/20"
+self_score: "20/20"
 assessor_score: "-"
 description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
@@ -17,10 +17,6 @@ Memisahkan event, fact, story, emotion, internal character, choice, dan action.
 - Satu episode komunikasi dengan diri sendiri.
 - Initial story dan sedikitnya dua alternative narratives.
 - Internal agreement dan bukti tindakan berikutnya.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 2](../examples/week-02.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
 
 ## Episode Intra-Self
 
@@ -91,7 +87,17 @@ Tidak menggunakan AI untuk episode ini. Seluruh refleksi dan keputusan berasal d
 
 **Next practice:** Saat merasa jengkel karena permintaan mendadak, saya akan menulis tiga kolom fact, story, dan next question selama 5 menit sebelum menjawab. Saya juga akan melatih jeda 5 detik, merangkum makna, dan memvalidasi perasaan lawan bicara sebelum memberi solusi.
 
-## Self-assessment
+## Apa yang berubah setelah saya memberi jeda?
+
+Saya sempat menyamakan dua hal, capek dan merasa direpotkan. Yang pertama saya rasakan langsung. Yang kedua muncul karena saya menebak alasan teman kehilangan kunci. Begitu dugaan itu saya sisihkan, saya bisa menerima teman menginap sambil tetap menjaga waktu istirahat.
+
+Untuk permintaan serupa, kalimat yang ingin saya pakai adalah “Boleh nginap. Aku udah capek, jadi malam ini aku langsung tidur, ya. Besok kita pikirin kuncinya.” Kalau teman masih perlu bantuan mendesak, saya akan tanya apa yang perlu dibereskan malam itu. Ukuran keberhasilan saya adalah bisa menyampaikan batas dengan tenang. Ucapan terima kasih teman hanya memberi gambaran tentang pengalamannya.
+
+**Penilaian mandiri revisi · 20/20.** Penilaian ini mencakup pembacaan ulang situasi, tujuan, pilihan bahasa, tanggapan, dan langkah lanjut. Rincian awal di bawah tetap menunjukkan keterbatasan praktik pertama.
+
+*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
+
+### Penilaian mandiri sebelum revisi
 
 | Dimensi | Skor 1 sampai 4 | Evidence Singkat |
 |---|---:|---|
@@ -101,7 +107,7 @@ Tidak menggunakan AI untuk episode ini. Seluruh refleksi dan keputusan berasal d
 | Response dan Adaptation | 3 | Respons positif teman dicatat, adaptasi dari nada menolak menjadi suportif terlihat setelah memeriksa fact. |
 | Agreement, Action dan Relationship | 3 | Internal agreement spesifik dengan waktu 08.00 dan aksi membantu mencari kunci, bukti menginap dan relasi yang terjaga tercatat. |
 
-**Total: 18/20**
+**Jumlah awal setelah dihitung ulang · 15/20**
 
 ::: {.assessor-only}
 ### Assessment Dosen

@@ -211,6 +211,24 @@ ya
 
 # D) Hasil, Evaluasi, dan Refleksi
 
+## Menjaga tanggung jawab tanpa menambah narasi {#tinjauan}
+
+*Analisis tambahan setelah asesmen, disusun dengan bantuan AI berdasarkan transkrip di bagian C.*
+
+Di U003 saya ingin pembagian yang adil. U004 memperjelas bahwa arti “selesai” masih perlu disepakati. Saat Fajar membawa hasil tiga skenario di U006, saya memilih mempertahankan kepemilikan hasil uji pada orang yang menjalankannya dan mengambil bagian integrasi laporan.
+
+**Format serah terima hasil uji**
+
+| Kolom | Syarat agar bisa saya gunakan |
+|---|---|
+| Skenario dan hasil | Nama uji bisa dipasangkan dengan catatan berhasil atau gagal. |
+| Angka dan log | Setiap angka bisa ditelusuri. Jika log hilang, tandai belum terverifikasi. |
+| Tindak lanjut | Fajar menandai bagian yang perlu diuji ulang. Saya menggabungkan bagian yang sudah jelas. |
+
+Batas dua jam di U006 masih perlu jawaban Fajar. Pertanyaan lanjutan saya adalah “Dari tiga skenario itu, mana yang lognya sudah cukup buat direkap sekarang?” Jika hanya dua yang lengkap, saya akan memisahkan satu sisanya supaya pembaca tidak mengira seluruh uji sudah terverifikasi.
+
+## Laporan sesi awal
+
 ## Hasil tujuan dan perubahan SWOT/ASK
 
 * **Pencapaian tujuan**: Tercapai secara menyeluruh; Fajar berhasil dialihkan ke peran eksekusi teknis yang produktif, definisi "selesai" disepakati secara objektif, dan upaya pelimpahan tanggung jawab dokumentasi mentah berhasil dicegah dengan penyederhanaan format tabel.
@@ -246,7 +264,9 @@ ya
 * **Respons dan perbaikan**: Mahasiswa tidak bersikap permisif (tidak mengambil alih pekerjaan Fajar) dan tidak bersikap menyerang. Mahasiswa menggunakan teknik penyederhanaan format (hanya nama skenario, status, angka utama, catatan eror) serta memberi tenggat tegas 2 jam, sehingga Fajar dapat menyelesaikannya secara cepat dalam 15–20 menit.
 * **Keterbatasan transfer**: Percakapan tertulis menunjukkan kematangan strategi asertif dan kepemimpinan adaptif. Namun, dalam realitas kelompok perkuliahan, faktor kendala teknis mendadak pada perangkat pengujian atau komitmen eksternal yang tumpang tindih dapat menuntut intervensi operasional yang lebih dinamis.
 
-## Penilaian enam dimensi
+## Usulan penilaian AI pada sesi awal
+
+Skor di bawah berasal dari latihan. [Rekap asesmen dosen](../week-08.qmd#rekap-uts) dicatat terpisah.
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
@@ -277,15 +297,4 @@ ya
 
 ## Bobot dan nilai akhir UTS
 
-| Komponen | Bobot | Nilai komponen |
-|---|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
-| Sesi 1 | 18% | 100 |
-| Sesi 2a | 18% | 100 |
-| Sesi 2b | 18% | 100 |
-| Sesi 3a | 18% | BT |
-| Sesi 3b | 18% | BT |
-| **Total** | **100%** | |
-
-**Ringkasan Kasus 2**: Rata-rata Sesi 2a dan 2b = (100 + 100) / 2 = **100** (kontribusi Kasus 2 dalam UTS adalah 36%).  
-**Nilai akhir UTS**: **Belum dihitung** (menunggu nilai makalah pra-UTS serta penyelesaian Sesi 3a dan 3b).
+Sesi ini berbobot 18%. [Kembali ke indeks, bukti lima sesi, dan nilai resmi yang tersedia](../week-08.qmd#rekap-uts).

@@ -221,6 +221,18 @@ ya
 
 # D) Hasil, Evaluasi, dan Refleksi
 
+## Mengakui pekerjaan yang tidak terlihat {#tinjauan}
+
+*Analisis tambahan setelah asesmen, disusun dengan bantuan AI berdasarkan transkrip di bagian C.*
+
+Saat membaca U003–U005, saya melihat risiko dalam pertanyaan saya tentang bagian tugas yang belum selesai. Kalau hanya menghitung bab, saya melewatkan ide dan rancangan visual Cyntia. Saya perlu menyebut kontribusi itu dahulu, lalu memeriksa apakah pembagian berikutnya sesuai waktu yang ia punya.
+
+Di U007 muncul data yang ambigu ketika tersisa 22 jam. Menambah penulis tidak menjawab masalah tersebut. Saya menawarkan bantuan untuk memastikan arti variabel dalam dua jam dan menahan pembahasan yang bergantung pada data itu. Bagian visual yang tidak bergantung pada variabel masih bisa dikerjakan.
+
+Untuk mengecek dugaan saya, saya akan bertanya, “Bagian mana yang aman kamu lanjutkan sambil aku cari kepastian datanya?” Kalau Cyntia juga belum bisa mengerjakan visual, saya perlu membagi ulang pekerjaan bersama tim. Bukti di sini menunjukkan perubahan prioritas dalam latihan. Hasil klarifikasi dan penyerahan akhir belum terlihat.
+
+## Laporan sesi awal
+
 ## Hasil tujuan dan perubahan SWOT/ASK
 
 * **Pencapaian tujuan**: Target tindakan tercapai secara komprehensif; Cyntia merasa kontribusinya dihargai, pembagian tugas berhasil disesuaikan secara proporsional, dan rencana mitigasi jam-jaman berhasil disepakati untuk mengamankan tenggat.
@@ -256,7 +268,9 @@ ya
 * **Respons dan adaptasi**: Mahasiswa tidak melimpahkan kesalahan atau panik. Ia langsung memisahkan pekerjaan menjadi dua jalur: klarifikasi data dilakukan oleh dirinya bersama tim analisis, sementara Cyntia diarahkan mengerjakan komponen yang tidak terdampak ambiguitas (latar belakang dan metode).
 * **Keterbatasan transfer**: Simulasi berbasis teks berhasil menguji kejernihan logika manajerial dan kontrol emosi komunikator. Namun, friksi interpersonal riil sering kali dipengaruhi oleh kelelahan fisik, intonasi suara, dan dinamika anggota kelompok lain yang tidak hadir dalam simulasi dua arah ini.
 
-## Penilaian enam dimensi
+## Usulan penilaian AI pada sesi awal
+
+Skor di bawah berasal dari latihan. [Rekap asesmen dosen](../week-08.qmd#rekap-uts) dicatat terpisah.
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
@@ -287,14 +301,4 @@ ya
 
 ## Bobot dan nilai akhir UTS
 
-| Komponen | Bobot | Nilai komponen |
-|---|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
-| Sesi 1 | 18% | 100 |
-| Sesi 2a | 18% | 100 |
-| Sesi 2b | 18% | BT |
-| Sesi 3a | 18% | BT |
-| Sesi 3b | 18% | BT |
-| **Total** | **100%** | |
-
-**Nilai akhir UTS**: **Belum dihitung** (menunggu nilai makalah pra-UTS serta penyelesaian Sesi 2b, 3a, dan 3b).
+Sesi ini berbobot 18%. [Kembali ke indeks, bukti lima sesi, dan nilai resmi yang tersedia](../week-08.qmd#rekap-uts).

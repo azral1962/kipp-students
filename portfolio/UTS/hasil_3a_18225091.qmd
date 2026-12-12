@@ -220,6 +220,18 @@ ya
 
 # D) Hasil, Evaluasi, dan Refleksi
 
+## Mengubah tujuan demo setelah staf keberatan {#tinjauan}
+
+*Analisis tambahan setelah asesmen, disusun dengan bantuan AI berdasarkan transkrip di bagian C.*
+
+Saya memulai U003 dengan menanyakan kondisi usaha Pak Ali. Pada U004–U005 saya mengusulkan percobaan dua minggu. Saya sempat menganggap langkah kecil sudah cukup membuat staf nyaman. U007 menunjukkan alasan untuk meninjau kembali asumsi itu. Staf perlu tahu apakah mereka masih memegang kendali atas jawaban ke pelanggan.
+
+Dalam latihan saya mengubah demo menjadi pengenalan dengan percakapan contoh tanpa pengiriman. Kalau diulang, saya akan meminta staf menemukan satu jawaban yang meragukan, memperbaikinya, lalu menunjukkan kapan mereka memilih menjawab sendiri. Jika staf belum nyaman, saya akan mempertahankan proses manual dan menanyakan bagian mana yang mengkhawatirkan.
+
+Keputusan memulai uji perlu mempertimbangkan persetujuan staf dan kemampuan memeriksa jawaban. Persetujuan pemilik saja belum memberi informasi tentang dua hal itu. Tidak ada data penggunaan pelanggan dalam sesi teks ini.
+
+## Laporan sesi awal
+
 ## Hasil tujuan dan perubahan SWOT/ASK
 
 * **Pencapaian tujuan**: Target tindakan tercapai secara komprehensif; Ali menyetujui uji coba bertahap selama dua minggu, keraguan staf senior dimitigasi dengan simulasi aman tanpa kirim pesan langsung, dan pengawasan manusia dipertahankan secara tegas.
@@ -255,7 +267,9 @@ ya
 * **Respons dan adaptasi**: Mahasiswa tidak meremehkan ketakutan staf. Ia segera mengubah skenario demo menjadi sesi tanpa risiko (*sandbox* lokal tanpa pengiriman ke nomor pelanggan) dan memposisikan staf senior sebagai mitra ahli yang memahami karakter pembeli.
 * **Keterbatasan transfer**: Keberhasilan negosiasi dalam format teks membuktikan keunggulan strategi empati dan perancangan komunikasi adaptif mahasiswa. Namun, adopsi teknologi di lapangan nyata sering kali menghadapi friksi laten berupa kesenjangan literasi digital antar-generasi, antarmuka aplikasi yang membingungkan, atau konektivitas jaringan yang tidak stabil.
 
-## Penilaian enam dimensi
+## Usulan penilaian AI pada sesi awal
+
+Skor di bawah berasal dari latihan. [Rekap asesmen dosen](../week-08.qmd#rekap-uts) dicatat terpisah.
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
@@ -286,14 +300,4 @@ ya
 
 ## Bobot dan nilai akhir UTS
 
-| Komponen | Bobot | Nilai komponen |
-|---|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
-| Sesi 1 | 18% | 100 |
-| Sesi 2a | 18% | 100 |
-| Sesi 2b | 18% | 100 |
-| Sesi 3a | 18% | 100 |
-| Sesi 3b | 18% | BT |
-| **Total** | **100%** | |
-
-**Nilai akhir UTS**: **Belum dihitung** (menunggu nilai makalah pra-UTS serta penyelesaian Sesi 3b).
+Sesi ini berbobot 18%. [Kembali ke indeks, bukti lima sesi, dan nilai resmi yang tersedia](../week-08.qmd#rekap-uts).

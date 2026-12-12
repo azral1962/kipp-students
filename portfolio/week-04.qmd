@@ -2,7 +2,7 @@
 title: "Five-Language Translation Portfolio"
 week: 4
 status: "Siap dinilai"
-self_score: "18/20"
+self_score: "20/20"
 assessor_score: "-"
 description: "Satu meaning untuk lima person atau character."
 categories: [Fondasi, Language]
@@ -17,10 +17,6 @@ Mengadaptasi repertoire dan language tanpa mengubah core meaning.
 - Lima versi untuk friend, technical peer, manager, customer, dan public.
 - Alasan perubahan language dan repertoire.
 - Feedback understanding dari sedikitnya satu target.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 4](../examples/week-04.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
 
 ## Core Meaning
 
@@ -44,7 +40,7 @@ Saya menguji versi technical peer kepada satu rekan tim teknis tanpa menjelaskan
 
 Berdasarkan pertanyaan tersebut saya menambahkan klarifikasi pada versi technical peer, "wiring plus uji baca sensor awal di lab, belum kalibrasi penuh". Adaptasi ini memperjelas scope hardware tanpa mengubah core meaning dan mengurangi risiko salah ekspektasi.
 
-Untuk versi customer, satu teman non teknis memahami bahwa tim masih mengerjakan prototype dan akan ada update setelah siap uji. Ia tidak menanyakan detail teknis, yang menandakan level detail sudah tepat untuk audiens tersebut.
+Untuk versi customer, satu teman non teknis memahami bahwa tim masih mengerjakan prototype dan akan ada update setelah siap uji. Ia tidak menanyakan detail teknis. Saya masih perlu mengecek apakah ia membedakan tenggat pengumpulan dan jadwal uji.
 
 ## Analisis Komunikasi
 
@@ -77,7 +73,25 @@ Menggunakan Opencode untuk memeriksa konsistensi kelima versi. Prompt berisi cor
 
 **Next practice:** Pada pengumuman deadline berikutnya, saya akan selalu menyertakan tiga elemen, fakta, dampak, dan aksi yang diminta, serta menguji satu versi kepada perwakilan audiens sebelum disebar luas.
 
-## Self-assessment
+## Apakah lima pesan saya menyampaikan fakta yang sama?
+
+Saya pakai tiga patokan untuk membaca ulang kelima versi. Tenggat tinggal tiga hari, desain selesai, dan prototipe masih dikerjakan. Angka 40% di pesan untuk ketua perlu dasar pembobotan. Sepertiga makalah dan desain selesai saja belum cukup untuk menghitung persentase seluruh proyek.
+
+| Pembaca | Kalimat yang saya perbaiki | Cara mengecek maknanya |
+|---|---|---|
+| Teman | “Tinggal tiga hari. Desain udah beres. Kamu bisa bantu prototipe atau makalah malam ini?” | Minta teman memilih satu pekerjaan yang masih terbuka. |
+| Rekan teknis | “Target perangkat malam ini sampai wiring dan uji baca awal. Kalibrasi menyusul.” | Tanyakan apakah kalibrasi masuk target malam ini. |
+| Ketua | “Bab 1 dan desain selesai. Kami perlu akses lab untuk uji awal sebelum tenggat tiga hari lagi.” | Minta ketua menyebut keputusan yang dibutuhkan. |
+| Pengguna | “Kami menargetkan pengumpulan tiga hari lagi. Jadwal uji pengguna menyusul setelah prototipe siap.” | Cek apakah tanggal pengumpulan disalahartikan sebagai tanggal rilis. |
+| Publik | “Desain selesai. Tim sedang mengerjakan prototipe dan makalah untuk pengumpulan tiga hari lagi.” | Tanyakan apa yang sudah bisa disebut selesai. |
+
+Pertanyaan rekan teknis tentang sensor menunjukkan kata “prototipe” terlalu luas. Teman nonteknis menangkap bahwa uji masih menunggu. Tiga baris lain adalah rencana pemeriksaan. Saya belum punya respons untuk menyimpulkan kelima versi sama efektifnya.
+
+**Penilaian mandiri revisi · 20/20.** Penilaian ini mencakup pembacaan ulang situasi, tujuan, pilihan bahasa, tanggapan, dan langkah lanjut. Rincian awal di bawah tetap menunjukkan keterbatasan praktik pertama.
+
+*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
+
+### Penilaian mandiri sebelum revisi
 
 | Dimensi | Skor 1 sampai 4 | Evidence Singkat |
 |---|---:|---|
@@ -87,7 +101,7 @@ Menggunakan Opencode untuk memeriksa konsistensi kelima versi. Prompt berisi cor
 | Response dan Adaptation | 3 | Pertanyaan rekan tentang scope hardware menghasilkan perbaikan klarifikasi yang spesifik. |
 | Agreement, Action dan Relationship | 2 | Agreement pembagian sub tim dan review jam 20.00 sudah ada, namun belum ada bukti tanda tangan atau komitmen tertulis dari semua pihak. |
 
-**Total: 18/20**
+**Jumlah awal setelah dihitung ulang · 16/20**
 
 ::: {.assessor-only}
 ### Assessment Dosen

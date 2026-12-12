@@ -237,6 +237,21 @@ ya
 
 # D) Hasil, Evaluasi, dan Refleksi
 
+## Kenapa saya menahan penggunaan untuk pelanggan {#tinjauan}
+
+*Analisis tambahan setelah asesmen, disusun dengan bantuan AI berdasarkan transkrip di bagian C.*
+
+Perkiraan 120–150 pesan per hari dan 70% pertanyaan berulang di U004 membantu memperkirakan beban. Angka itu tidak memberi tahu saya apakah jawaban otomatis benar. Di U006 ada dua kesalahan diskon dan satu kasus yang seharusnya dialihkan ke admin.
+
+| Temuan dalam skenario | Perubahan yang saya usulkan | Uji pembanding |
+|---|---|---|
+| Dua jawaban diskon keliru | Pisahkan batas pembelian, kategori, dan masa berlaku. | Coba nominal tepat di bawah, sama dengan, dan di atas batas. |
+| Satu kasus tidak dialihkan | Hentikan jawaban saat aturan tidak cukup dan minta admin meninjau. | Gunakan pertanyaan tanpa kategori dan periksa apakah admin menerima kasusnya. |
+
+Saya tidak bisa menghitung persentase baru hanya dari tiga kesalahan tanpa jumlah uji yang jelas. Sebelum mempertimbangkan penggunaan, saya perlu melihat hasil terhadap target 98% dan memeriksa pengalihan secara terpisah. Bahkan jika rata-rata memenuhi target, satu kegagalan pengalihan yang berisiko masih perlu ditangani. Hasil uji ulang belum tersedia.
+
+## Laporan sesi awal
+
 ## Hasil tujuan dan perubahan SWOT/ASK
 
 * **Pencapaian tujuan**: Tercapai secara maksimal; kemitraan berbasis bukti berhasil dibangun, arsitektur *human-in-the-loop* disepakati, dan kriteria kelulusan teknis ditegakkan secara disiplin saat menghadapi hasil uji coba internal yang tidak memenuhi target.
@@ -272,7 +287,9 @@ ya
 * **Respons dan adaptasi**: Alih-alih melakukan rasionalisasi atau menganggap remeh 3 kegagalan tersebut, mahasiswa langsung memvalidasi keberatan Dimas, berani menunda peluncuran ke pelanggan riil, menetapkan prinsip "toleransi nol" untuk eror harga, dan mengunci aturan bahwa sistem wajib melempar kasus ambigu ke admin (*fail-safe fallback*).
 * **Keterbatasan transfer**: Simulasi berbasis teks menunjukkan kesiapan analitis, etika profesional, dan kemampuan persuasi berbasis logika yang luar biasa. Namun, dalam proyek rekayasa perangkat lunak nyata, ambiguitas bahasa alami pelanggan sering kali melampaui aturan logika Boolean tabel matriks, sehingga pemantauan anomali harus dilakukan terus-menerus sepanjang siklus hidup sistem.
 
-## Penilaian enam dimensi
+## Usulan penilaian AI pada sesi awal
+
+Skor di bawah berasal dari latihan. [Rekap asesmen dosen](../week-08.qmd#rekap-uts) dicatat terpisah.
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
@@ -303,19 +320,4 @@ ya
 
 ## Bobot dan nilai akhir UTS
 
-| Komponen | Bobot | Nilai komponen |
-|---|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
-| Sesi 1 | 18% | 100 |
-| Sesi 2a | 18% | 100 |
-| Sesi 2b | 18% | 100 |
-| Sesi 3a | 18% | 100 |
-| Sesi 3b | 18% | 100 |
-| **Total** | **100%** | |
-
-**Ringkasan Kasus**:
-* Kasus 1 (Memimpin diri dan terus belajar): 100 (bobot 18%)
-* Kasus 2 (Persahabatan dan profesionalitas): Rata-rata Sesi 2a & 2b = (100 + 100) / 2 = 100 (bobot 36%)
-* Kasus 3 (Menawarkan solusi TI dan AI): Rata-rata Sesi 3a & 3b = (100 + 100) / 2 = 100 (bobot 36%)
-
-**Nilai akhir UTS**: **Belum dihitung** (seluruh lima sesi simulasi telah tuntas dengan nilai optimal 100, nilai akhir resmi menunggu input nilai makalah pra-UTS dari dosen serta moderasi terhadap seluruh usulan AI).
+Sesi ini berbobot 18%. [Kembali ke indeks, bukti lima sesi, dan nilai resmi yang tersedia](../week-08.qmd#rekap-uts).

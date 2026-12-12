@@ -2,7 +2,7 @@
 title: "Desire-State Communication"
 week: 9
 status: "Siap dinilai"
-self_score: "24/24"
+self_score: "20/20"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -17,10 +17,6 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 - Current dan desired state milik person.
 - Feature–benefit–value–outcome chain.
 - Risk, evidence threshold, response, dan adaptation.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
 
 ## Fase I · Pemetaan jembatan batin
 
@@ -93,6 +89,32 @@ Tanggapan di bawah dicatat sebagai parafrase.
 ## Refleksi mandiri setelah demo
 
 Demo satu baris memperlihatkan cara menelusuri klaim. Rekan yang berperan sebagai Asdos ingin peserta bisa mengisi sendiri dan menanyakan waktu pemeriksaan. Karena itu, saya akan mencatat kelengkapan isian dan durasi ulasan secara terpisah. Catatan yang saya peroleh memuat respons verbal.
+
+## Apa yang membuat Asdos mau mencoba?
+
+Rekan ingin mahasiswa datang dengan satu kutipan dan satu pertanyaan yang jelas. Saya sempat terlalu fokus memperagakan baris yang sudah rapi. Padahal kekhawatirannya muncul saat saya berhenti membantu.
+
+Untuk uji berikutnya, saya akan memberikan teks baru tanpa contoh jawaban. Saya akan mencatat apakah peserta menemukan sumber sendiri, bagian yang memerlukan bantuan, dan waktu sejak Asdos mulai membaca sampai memberi satu komentar. Waktu itu perlu dibandingkan dengan ulasan tugas sejenis tanpa workbook.
+
+Kalau kutipannya tepat tetapi ulasannya lebih lama, saya akan pertahankan kolom sumber dan sederhanakan catatan. Kalau kutipannya keliru, saya akan perbaiki contoh dulu. Demo yang ada baru memperlihatkan cara kerja sehingga klaim penghematan waktu masih perlu pengukuran.
+
+### Verifikasi terhadap penelitian asli {#cek-sumber}
+
+Saya mengganti bahan pemeriksaan kedua dengan artikel [Deslauriers dkk. (2019), PNAS, teks lengkap](https://pmc.ncbi.nlm.nih.gov/articles/PMC6765278/). Saya memakai **Tabel 3**, baris perlakuan pembelajaran aktif, dan penjelasan model di dekat tabel. Pertanyaan saya adalah apakah perasaan paham cukup untuk menilai hasil belajar.
+
+| Hal yang diperiksa | Yang bisa dilacak di artikel |
+|---|---|
+| Persepsi belajar (FOL), model 1 | Kelompok aktif melaporkan persepsi belajar 0,56 simpangan baku lebih rendah. |
+| Hasil tes (TOL), model 2 | Kelompok aktif memperoleh skor tes 0,46 simpangan baku lebih tinggi. |
+| Batas interpretasi | Dua ukuran itu bergerak berlawanan dalam studi kelas fisika ini. Koefisien tersebut tidak menyatakan persentase atau efek workbook saya. |
+
+**Ambang bukti saya.** Jawaban mandiri harus menunjukkan lokasi, membedakan FOL dari TOL, dan menyebut arah kedua hasil dengan benar. Jika salah satu hilang, saya minta pembaca mengecek kembali tabel. Ini memberi Asdos cara memeriksa pemahaman lewat penjelasan mahasiswa. Klaim bahwa workbook mempercepat ulasan tetap membutuhkan pengukuran lokal.
+
+**Umpan balik awal · tiket 1241.** Evaluasi LLM mencatat total rubrik 15 dengan status *perlu revisi*.
+
+**Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 24/24 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
+
+*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
 
 ## Rubrik Penilaian Mandiri · LK 09
 

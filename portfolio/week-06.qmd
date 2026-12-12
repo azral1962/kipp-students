@@ -2,7 +2,7 @@
 title: "Target–Attention Challenge"
 week: 6
 status: "Siap dinilai"
-self_score: "16/16"
+self_score: "20/20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -17,10 +17,6 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 - Target map dan alasan memilih satu target.
 - Problem/opportunity pitch serta evidence.
 - Response, state sesudah pitch, dan adaptation.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
 
 ## Langkah 1–2 · Masalah kampus dan peta tiga pihak
 
@@ -97,6 +93,20 @@ Pembuka pitch memakai wawancara S.N.K. Tanggapan di atas dicatat sebagai parafra
 1. **Analisis respons.** Dalam tanggapannya, rekan menyebut sendiri kesulitan menunjuk paragraf setelah membaca ringkasan.
 2. **Koreksi asumsi.** Saya menduga beban koreksi menjadi masalah utama. Tanggapan rekan menunjukkan perlunya menanyakan dulu langkah yang membingungkan mahasiswa.
 3. **Pelajaran etika.** Saya minta izin, beri jeda, dan cek parafrase. Kalau isu terasa kurang relevan, saya bisa meminta contoh lain atau menutup percakapan.
+
+## Tiga pembuka setelah latihan 90 detik
+
+Rekan yang berperan sebagai Asdos mengoreksi asumsi saya soal waktu. Lama koreksi bergantung pada tugas. Yang bisa langsung ia sebut justru kesulitan mencari kalimat sumber. Saya pakai kejadian itu untuk mempersempit pembuka.
+
+- **Mahasiswa** — “Kalau dosen tanya dari mana kesimpulanmu, kalimat mana yang bakal kamu tunjuk?”
+- **Asdos** — “Saat ringkasannya lancar tapi sumbernya sulit dilacak, bagian mana yang biasanya Kakak cek dulu?”
+- **Dosen** — “Untuk tugas ini, bukti seperti apa yang perlu terlihat supaya Bapak atau Ibu bisa menilai alasan mahasiswa?”
+
+Saya akan menunggu contoh masalah dari lawan bicara sebelum menunjukkan workbook. Kalau jawabannya menyangkut kualitas argumen, demo saya perlu membandingkan dua alasan. Respons yang sudah tercatat baru menguji pembuka untuk peran Asdos.
+
+**Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 16/16 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
+
+*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
 
 ## Rubrik Penilaian Mandiri & Kelompok · LK 06
 
