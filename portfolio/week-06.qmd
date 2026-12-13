@@ -1,12 +1,24 @@
 ---
-title: "Penilaian Target-Attention Challenge"
+title: "Target-Attention Challenge"
 week: 6
-status: "Siap Dinilai"
-self_score: "15"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
-description: "Target map, attention pitch, response, dan state assessment."
+description: "Memilih Sarah sebagai target, pitch Design Freeze, adaptasi saat ragu, sampai uji coba 2 sprint disetujui Andi."
 categories: [TAIDA, Attention]
 ---
+
+## Kompetensi target
+
+Memilih target berdasarkan person, character, situasi, pengaruh, dan kemampuan bertindak, lalu memperoleh Attention yang dibuktikan oleh respons target.
+
+## Konteks performance
+
+**Setting:** Tim pengembang aplikasi kepanitiaan. Rilis sering terlambat karena desain UI direvisi di tengah *sprint*. Komunikasi lewat WhatsApp, lalu *call* Discord.
+
+**Persons:** Andi (Project Manager), Sarah (Lead Programmer), Bima (UI/UX Lead), dan aku sebagai anggota tim dev.
+
+**Objective:** Mendapat Attention dari satu target yang tepat atas masalah revisi UI di tengah sprint, lalu membawanya ke pengambil keputusan.
 
 ## EVIDENCE MAHASISWA
 
@@ -30,45 +42,64 @@ categories: [TAIDA, Attention]
 
 ---
 
-## HASIL PENILAIAN ASSESSOR
+**4. Tindak lanjut: call Discord dengan Sarah**
+- **Persiapan:** aku mengirim draf kasar aturan *Design Freeze* ke Sarah **2 jam sebelum call**, supaya ia bisa membaca lebih dulu.
+- **Call:** keesokan malamnya, sekitar **30 menit** lewat Discord.
+- **Respons Sarah:** sepakat dengan kerangka utamanya, tapi memberi catatan bahwa istilah "revisi minor maksimal 10%" masih terlalu abstrak dan rawan diperdebatkan saat eksekusi.
+- **Adaptasi kedua (definisi operasional yang kami sepakati):**
 
-### Ringkasan keputusan
-- Minggu dan tugas: Minggu 6 - Target–Attention Challenge
-- Status evidence: Lengkap
-- Keputusan rekomendasi: Tercapai
-- Total dan tingkat: 15/20 - Kompeten
-- Ringkasan satu kalimat: Muhammad Aquilla Arizqy berhasil memetakan *pain point* target dengan akurat untuk meraih atensi, dan beradaptasi sangat baik saat target menunjukkan keraguan struktural.
-
-### Pemeriksaan evidence wajib
-| Evidence wajib | Status (Ada/Parsial/Tidak ada/Tidak dapat diverifikasi) | Dasar pemeriksaan |
+| Jenis revisi | Definisi | Perlakuan |
 |---|---|---|
-| Target map dan alasan memilih satu target. | Ada | Terdapat peta 3 individu (Andi, Sarah, Bima) dengan analisis situasional yang mendasari pemilihan Sarah sebagai target. |
-| Problem/opportunity pitch serta evidence. | Ada | Terdapat kutipan *pitch* via WA dengan menyebutkan bukti spesifik (Trello board dan delay 3 sprint terakhir). |
-| Response, state sesudah pitch, dan adaptation. | Ada | Respons Sarah tercatat, *state* dianalisis (setuju namun ragu), serta balasan adaptasi ditunjukkan secara konkret. |
+| **Minor** | Perubahan kosmetik (teks/copywriting, warna, ikon, jarak padding), estimasi di bawah 1 jam, tidak mengubah struktur komponen | Boleh masuk di tengah sprint, **maksimal 2 tiket per sprint** |
+| **Mayor** | Perubahan alur halaman, layout besar, atau penambahan fitur/data baru yang menyentuh backend | Otomatis masuk **sprint berikutnya** |
 
-### Skor rubrik
-| Dimensi | Skor (1-4/N/A) | Evidence spesifik | Alasan terhadap descriptor rubrik |
-|---|---:|---|---|
-| Person & Character | 3 | Pemetaan karakter Andi (pro-fleksibilitas) vs Sarah (struktur/kelelahan merombak kode) memicu pilihan target. | Kompeten: memetakan person, character, dan relationship dengan sangat jeli untuk menghindari resistensi pengambil keputusan utama. |
-| Objective & State | 3 | "Target... Setuju/Attention tercapai, namun berada dalam state hesitant/ragu." | Kompeten: objective dari *pitch* jelas, dan *current state* Sarah sesudah dipitch diidentifikasi dengan akurat. |
-| Repertoire, Language & AI | 3 | "Gimana kalau kita usulin kebijakan 'Design Freeze'... Jadi tim dev nggak perlu bongkar pasang kodingan." | Kompeten: repertoire relevan, membingkai bahasa dengan keuntungan langsung untuk kesejahteraan kerja target. |
-| Response & Adaptation | 3 | Sarah ragu Andi akan menolak, diadaptasi dengan: "Gimana kalau kita ngga usulkan freeze 100%? ... kasih celah kuota revisi minor maksimal 10%". | Kompeten: menggunakan response target untuk beradaptasi dengan menurunkan risiko (merancang kompromi) yang bisa diterima oleh karakter penolak (Andi). |
-| Agreement, Action & Relationship | 3 | Sarah: "Coba kamu buatin draft kasarnya, besok malam kita call berdua..." | Kompeten: *agreement* eksplisit (sepakat merevisi sistem) dan *action* spesifik (menulis draft dan telponan besok malam) terbentuk dengan hubungan yang kooperatif. |
+**5. Framing untuk Andi dan hasilnya**
+- Bersama Sarah, kami menyepakati framing yang sesuai dengan karakter Andi yang pro-fleksibilitas. Kami tidak menonjolkan kata "larangan revisi", tapi menekankan bahwa aturan ini membuat tim **tetap bisa menampung masukan mendadak dari panitia inti tanpa membuat jadwal rilis terus molor**.
+- Keesokan harinya, draf final kami bawa ke Andi bersama Bima (UI/UX Lead).
+- **Hasil:** Andi setuju menerapkan kebijakan ini sebagai **uji coba selama 2 sprint ke depan**.
 
-### Kekuatan berbasis evidence
-1. Pilihan rute *influence* tidak linear namun efektif. Alih-alih membidik bos besar (Andi) yang berisiko menolak, Anda memilih membentuk aliansi dengan *Lead Programmer* (Sarah) yang memiliki *pain point* sama (terlihat dari "alasan memilih target").
-2. Bukti *pitch* kuat dan relevan. Merujuk pada "3 sprint terakhir tiket dev selalu overdue" menggeser opini menjadi fakta operasional.
-3. Adaptasi yang menunjukkan negosiasi *win-win*. Saat target ragu bos akan menolak, usulan disesuaikan dengan memberikan "kuota revisi minor 10%", yang langsung mengatasi keraguan target.
+---
 
-### Saran perbaikan
-1. **Prioritas utama:** Eksekusi kesepakatan tindak lanjut. Pada langkah berikutnya, buktikan bahwa *action* (pembuatan *draft* kasaran dan *call* besok malam dengan Sarah) benar-benar terjadi. Kumpulkan lampiran atau catatan diskusi saat *draft* tersebut dibahas. Indikator keberhasilan: draft final disetujui Sarah untuk diserahkan kepada Andi.
-2. **Saran tambahan:** Saat *pitching* ulang ke Andi nanti bersama Sarah, pastikan kalimat pembuka menonjolkan nilai "lincah dan fleksibel" terlebih dahulu agar relevan dengan *character* Andi.
+## Analisis komunikasi
 
-### Pertanyaan atau evidence yang masih dibutuhkan
-1. Apakah *draft* kasar aturan *Design Freeze* tersebut berhasil Anda selesaikan sebelum jadwal *call* bersama Sarah?
-2. Bagaimana bentuk konkret dari batasan "revisi minor maksimal 10%" agar tidak memicu kerancuan saat dieksekusi kelak?
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Pemilihan target** | Sarah dipilih karena paling merasakan dampak (*pain point*) dan punya pengaruh teknis. Andi, sebagai pengambil keputusan, kemungkinan menolak kalau didatangi langsung. Bima mengikuti kemauan Andi. |
+| **Attention pitch** | Singkat (satu pesan WA) dan ditopang bukti yang proporsional: board Trello dan tiket yang *overdue* di 3 sprint terakhir. |
+| **Bukti Attention** | Sarah mengakui isunya relevan dengan kata-katanya sendiri ("Bener banget… jujur aku capek banget revisi code terus"), bukan cuma membaca pesan. |
+| **State assessment** | Setelah pitch, Sarah setuju tapi ragu (takut ditolak Andi). Setelah call, keraguannya bergeser ke soal kejelasan definisi, tanda ia sudah masuk ke tahap memikirkan pelaksanaan. |
+| **Adaptation** | Dua kali beradaptasi mengikuti respons: (1) dari freeze 100% ke kuota revisi minor; (2) dari "10%" yang abstrak ke definisi operasional 2 tiket per sprint. |
+| **Hasil dan relationship** | Sarah jadi rekan pengusul, Bima ikut dilibatkan, dan Andi menyetujui uji coba 2 sprint. Tidak ada pihak yang dilangkahi. |
 
-### Catatan integritas assessment
-Penilaian dilakukan berdasarkan teks *evidence* yang diserahkan. Tidak terindikasi penggunaan AI yang berlebihan dalam interaksi pesan WA.
+## Penggunaan AI
 
-```
+Tidak menggunakan AI untuk pesan ke Sarah, draf aturan, maupun pertemuan dengan Andi. AI (Claude) dipakai kemudian untuk merapikan catatan aku ke dalam format portfolio ini. Kutipan dan urutan kejadian berasal dari catatan aku.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Sarah menilai "10%" terlalu abstrak, dan masukan ini langsung mengubah draf. Andi menerima framing "tetap lincah tanpa jadwal molor".
+
+**Batas evidence:** Hasil uji coba 2 sprint belum ada di halaman ini. Persetujuan Andi membuktikan Attention dan kesepakatan uji coba, belum membuktikan rilis jadi lebih tepat waktu.
+
+**Next practice:** Sejak draf pertama, menulis aturan dalam definisi yang bisa diukur (jumlah tiket, estimasi jam), bukan persentase abstrak.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Tiga orang dipetakan; pilihan target dan framing untuk Andi mengikuti karakter masing-masing. |
+| Objective & State | 4 | State Sarah dilacak dari ragu, ke detail pelaksanaan, sampai jadi rekan pengusul. |
+| Repertoire, Language & AI | 3 | Pitch singkat dengan bukti Trello; definisi 10% di awal masih abstrak. |
+| Response & Adaptation | 4 | Dua adaptasi yang mengikuti respons Sarah. |
+| Agreement, Action & Relationship | 3 | Uji coba 2 sprint disetujui; hasil uji coba belum tercatat. |
+
+**Total: 18/20.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
