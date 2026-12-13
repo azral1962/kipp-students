@@ -1,8 +1,8 @@
 ---
 title: "Intra-Self Communication Journal"
 week: 2
-status: "Selesai"
-self_score: "15/20"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
@@ -82,20 +82,59 @@ Kini, mari kita bawa peristiwa di atas ke dalam tiga kacamata cerita batin yang 
 
 ------------------------------------------------------------------------
 
+## **Bagian 4: Pelaksanaan Respons dan Hasilnya**
+
+### **1. Jeda sebelum bertindak (internal agreement)**
+
+Saya tidak langsung mengirim pesan saat batas waktu pukul 20.00 WIB lewat. Saya memberi jeda sekitar **30 menit** untuk menurunkan ketegangan, lalu meminta **Rekan A** memeriksa nada pesan saya agar tetap netral. Jeda ini adalah titik saya memilih *response* dan tidak mengikuti tindakan otomatis dari Narasi Korban (sindiran di grup atau *silent treatment*).
+
+### **2. Pesan yang dikirim**
+
+Dikirim lewat pesan pribadi pada **Minggu, 27 September, pukul 20.30 WIB**:
+
+> "Halo B, saya baru cek Google Docs dan dua bagian laporanmu belum masuk sampai pukul 20.00 tadi. Apakah ada kendala di sana? Kalau memungkinkan, kabari statusnya ya sebelum besok pukul 08.00 WIB supaya kita bisa atur waktu penggabungannya bareng-bareng."
+
+Pesan ini hanya memuat fakta yang teramati (bagian belum masuk sampai pukul 20.00), satu pertanyaan terbuka (kendala), dan satu permintaan dengan batas waktu yang jelas. Tidak ada label seperti "malas" atau "tidak bertanggung jawab" dari interpretasi pertama saya.
+
+### **3. Respons Rekan B dan pengujian narasi**
+
+Rekan B membalas pada **Senin, 28 September, pukul 06.45 WIB**, sebelum batas pukul 08.00. Ia meminta maaf karena sejak Minggu sore koneksi internet di kosnya terputus dan kuota ponselnya habis, sehingga baru bisa *online* pagi itu. Bagian pertama sudah selesai di dokumen lokal (*offline*), sedangkan bagian kedua baru sekitar 50%.
+
+| Narasi | Dugaan | Diuji oleh respons B | Hasil |
+|---|---|---|---|
+| Interpretasi pertama | B tidak bertanggung jawab dan sengaja memanfaatkan anggota lain | Bagian pertama sudah selesai offline, dan B membalas sebelum batas waktu | **Tidak didukung** |
+| Narasi Analitis | Ada kendala teknis yang belum saya ketahui | Internet kos terputus dan kuota habis | **Didukung** |
+| Narasi Pertumbuhan | Ini kesempatan melatih komunikasi asertif dan menyepakati mitigasi risiko | Masalah selesai tanpa eskalasi, dan aturan baru disepakati | **Terwujud dalam tindakan** |
+
+### **4. Kesepakatan dan hasil akhir**
+
+- **07.15 WIB:** Rekan B mengunggah bagian pertama dan draf mentah bagian kedua ke Google Docs.
+- **Pembagian sisa pekerjaan:** Rekan B melengkapi poin analisis bagian kedua sampai **12.00 WIB**, sedangkan saya dan Rekan A merapikan struktur kalimat, format, dan daftar pustaka.
+- **14.30 WIB:** laporan akhir digabungkan dan dikumpulkan tepat waktu, sebelum tenggat kelas.
+- **Eskalasi ke dosen tidak diperlukan**, karena B merespons sebelum batas yang saya tetapkan.
+- **Aturan baru kelompok:** setiap anggota wajib memberi update progres minimal **H-12 jam** sebelum batas waktu internal.
+- **Relasi:** tim tetap kooperatif tanpa rasa dongkol. Saya tidak perlu mengerjakan ulang bagian B sendirian seperti yang dibayangkan Narasi Korban.
+
+------------------------------------------------------------------------
+
 ## Feedback, AI, dan refleksi
 
-Penggunaan AI tidak dilakukan pada episode ini. Pemisahan *fact* dan *story* dilakukan secara mandiri melalui pemetaan peran dan tujuan dari masing-masing proyek.
+**Feedback:** Rekan A memeriksa nada pesan sebelum dikirim dan menilainya sudah netral. Respons B sebelum pukul 08.00 dan permintaan maafnya menunjukkan pesan saya diterima sebagai pertanyaan, bukan tuduhan.
 
-**Next practice:** Ketika mulai merasa malas atau tertekan dalam proyek profesional, saya akan berhenti sejenak untuk menentukan satu hal kecil yang bisa saya kontribusikan saat itu. Saya tidak akan menunggu sampai merasa benar-benar termotivasi, tetapi mencoba mulai dari tugas atau ide yang paling jelas dan bisa saya kerjakan.
+**AI:** Tidak menggunakan AI saat peristiwa dan saat menulis pesan ke B. AI (Claude) dipakai kemudian untuk merapikan Bagian 4 portfolio ini dari catatan saya. Fakta, waktu, dan isi pesan berasal dari catatan saya sendiri.
+
+**Refleksi:** Interpretasi pertama saya ("B tidak bertanggung jawab") terasa seperti fakta saat emosi saya di angka 8/10, padahal ternyata keliru. Yang mengubah hasil bukan perasaan saya menjadi tenang dengan sendirinya, tetapi tiga langkah kecil: jeda 30 menit, meminta Rekan A memeriksa nada, dan menulis pesan yang hanya berisi fakta, pertanyaan, dan batas waktu. Batasnya, kasus ini berakhir baik karena alasan B memang wajar. Jika B tidak membalas sampai 08.00, rencana cadangan saya tetap membagi tugas dan melapor secara objektif.
+
+**Next practice:** Setiap kali muncul label tentang orang lain ("malas", "egois"), saya menulis dulu satu kalimat fakta yang bisa terekam kamera dan satu penjelasan alternatif sebelum mengirim pesan apa pun.
 
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Karakter reaktif (*Idealist/Resister*) dan harapan (*Adaptive Strategist*) teridentifikasi jelas. |
-| Objective & State | 3 | Emosi dan tingkat resistensi terukur pada kedua situasi proyek. |
-| Repertoire, Language & AI | 3 | Berhasil menyusun *internal conversation* dan dua narasi alternatif yang relevan. |
-| Response & Adaptation | 3 | Mengubah cara pandang terhadap batasan proyek dari beban menjadi tantangan adaptif. |
-| Agreement, Action & Relationship | 3 | Komitmen untuk memisahkan ekspektasi peran proyek pribadi dan proyek profesional. |
+| Person & Character | 4 | Interpretasi pertama tentang B diuji dan dikoreksi oleh fakta (koneksi terputus, bagian pertama selesai offline). |
+| Objective & State | 3 | Emosi dicatat (kecewa 8, cemas 7, jengkel 8) dan diturunkan lewat jeda 30 menit; intensitas emosi sesudahnya tidak saya ukur ulang. |
+| Repertoire, Language & AI | 4 | Tiga narasi yang berbeda, lalu pesan yang hanya berisi fakta, pertanyaan terbuka, dan batas waktu. |
+| Response & Adaptation | 4 | Memilih response, bukan reaksi otomatis; rencana disesuaikan setelah B menjelaskan bagian kedua baru 50%. |
+| Agreement, Action & Relationship | 4 | Pembagian tugas dengan jam yang jelas, laporan terkumpul 14.30, aturan H-12 jam, dan relasi tetap baik. |
 
-**Total: 15/20 — Kompeten.**
+**Total: 19/20.**
