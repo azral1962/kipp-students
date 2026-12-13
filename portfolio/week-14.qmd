@@ -1,10 +1,10 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16"
 assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
+description: "AI sebagai editor awal dan teman brainstorming untuk email izin dan hook pengumuman, dengan batas privacy dan authority."
 categories: [AI, Ethics]
 ---
 
@@ -22,4 +22,108 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 [Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Minggu 14 (November 2026), selama persiapan kampanye "Ngampus Tanpa Plastik". Dua momen penggunaan AI: (1) menyusun email permohonan izin peminjaman lokasi ke bagian kemahasiswaan; (2) mencari variasi kalimat pembuka (*hook*) untuk pengumuman Minggu 13.
+
+**Persons dan relationship:**
+
+| Person | Character dalam situasi ini | Relationship dengan aku | State |
+|---|---|---|---|
+| Bagian kemahasiswaan | Pemegang wewenang izin lokasi; mengharapkan bahasa formal dan informasi lengkap | Institusional, formal, belum kenal personal | *Target*: belum tahu acara |
+| Mahasiswa (public pengumuman) | Teman sebaya, cepat bosan dengan ceramah | Setara, santai | *Target/Attention* |
+| Aku | Pengusul acara dan penulis pesan | — | — |
+
+**Objective dan initial state:** Objective: email izin terdengar sopan tapi tidak bertele-tele, dan hook pengumuman menarik tanpa menggurui. *Initial state:* aku biasanya butuh waktu lama mencari diksi yang pas, terutama untuk email formal ke pihak kampus.
+
+## Evidence
+
+::: {.evidence-block}
+### 1. Peran AI yang dipilih
+
+| Momen | Peran AI | Alasan memilih peran ini | Yang tetap dipegang aku |
+|---|---|---|---|
+| Email izin lokasi | **Copilot/editor awal**: merapikan struktur dan nada formal | Isi (tujuan, tanggal, estimasi peserta, jaminan kebersihan) sudah aku tentukan; yang aku butuhkan bantuan bahasa | Isi, fakta, keputusan mengirim, dan penyuntingan akhir |
+| Hook pengumuman | **Teman brainstorming**: memberi beberapa variasi kalimat pembuka | Butuh banyak alternatif cepat untuk dibandingkan | Pemilihan hook, nada akhir, dan seluruh isi info acara |
+
+AI **tidak** dipakai sebagai *Delegate* (mengirim atas nama aku) atau *Mediator* (berbicara langsung dengan pihak kampus).
+
+### 2. Prompt, output, dan human revision
+
+**Input yang aku berikan ke AI (email izin):** poin-poin inti, yaitu tujuan acara, tanggal, estimasi jumlah peserta, dan jaminan kebersihan lokasi, dengan permintaan untuk merapikan struktur dan membuat nadanya formal.
+
+**Output AI:** draf email terstruktur dengan nada formal.
+
+**Revisi aku:**
+
+| Bagian output AI | Keputusan | Alasan |
+|---|---|---|
+| Struktur email (pembuka, maksud, rincian, penutup) | Dipakai | Membuat email ringkas dan mudah dibaca |
+| Beberapa kalimat yang terlalu kaku dan generik, terasa seperti terjemahan | **Diubah** | Disesuaikan agar natural dan sesuai budaya komunikasi di kampus aku |
+| Fakta acara (tanggal, jumlah peserta, jaminan kebersihan) | Diperiksa ulang oleh aku | AI tidak boleh jadi sumber fakta; semua angka berasal dari keputusan tim |
+
+**Hook pengumuman:** AI memberi beberapa variasi kalimat pembuka. Aku memilih format pertanyaan "Tahu nggak sih…" lalu menulis ulang dengan bahasa aku sendiri (lihat teks akhir di Minggu 13).
+
+*Catatan evidence:* teks prompt dan output asli belum aku lampirkan di halaman ini. Bila diminta, aku akan menambahkan tangkapan layar percakapan AI dan email yang terkirim (dengan nama penerima disamarkan).
+
+### 3. Privacy, authority, dan risk review
+
+| Risiko | Pemeriksaan |
+|---|---|
+| Privacy | Yang dimasukkan ke AI hanya informasi acara (tujuan, tanggal, estimasi peserta). Tidak ada nama, nomor HP, atau data pribadi pihak kampus maupun panitia. |
+| Authority | Keputusan izin tetap milik bagian kemahasiswaan; AI hanya membantu bahasa permohonan. Keputusan mengirim email ada di aku. |
+| Accuracy | Semua fakta di email aku cek terhadap keputusan tim, bukan diambil dari output AI. |
+| Manipulation | Hook pengumuman tidak memakai klaim menakut-nakuti atau urgensi palsu; satu klaim ("ratusan tahun") kemudian aku tandai untuk diperhalus (Minggu 13). |
+| Dependency | Aku tetap menyunting sendiri; tujuannya mempercepat, bukan menggantikan kemampuan menulis formal. |
+| Relationship | Pihak kampus berhubungan dengan aku, bukan dengan AI; suara email tetap suara aku. |
+
+### 4. Alasan tidak menggunakan AI lebih banyak
+
+- AI tidak dipakai untuk memutuskan isi acara atau negosiasi tim (Minggu 11–12), karena itu butuh membaca orang secara langsung.
+- AI tidak dipakai untuk mengirim pesan atau membalas pihak kampus, karena tanggung jawab dan hubungan ada pada aku.
+- Output AI yang kaku justru menunjukkan batasnya: tanpa suntingan manusia, pesan terdengar generik dan kurang cocok dengan budaya kampus.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Dua audiens dengan karakter berbeda (institusi formal vs teman sebaya) membutuhkan peran AI dan nada berbeda. |
+| Objective & state | Email sopan dan ringkas; hook menarik tanpa menggurui. |
+| Repertoire & language | AI sebagai editor awal dan teman brainstorming; aku menyunting agar natural. |
+| Response & adaptation | Saat output terasa kaku, aku tidak copy-paste tapi menulis ulang. |
+| Agreement/action | Email izin terkirim dan acara berjalan 18–19 November di lokasi yang diajukan. |
+| Relationship outcome | Komunikasi dengan pihak kampus tetap dari aku secara langsung. |
+
+## Penggunaan AI
+
+Halaman ini sendiri membahas penggunaan AI. Selain itu, AI (Claude) dipakai untuk merapikan catatan aku ke dalam tabel portfolio ini; isi pengalamannya berasal dari catatan aku.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Belum ada feedback langsung atas email izin selain izin yang diberikan sehingga acara bisa berjalan.
+
+**Adaptation/replay:** Lain kali aku akan menyimpan prompt dan output AI beserta versi revisi akhir sejak awal, supaya perbandingannya bisa ditunjukkan sebagai evidence.
+
+**Next practice:** Menulis draf pertama sendiri dulu, baru meminta AI memberi kritik, untuk menguji apakah kemampuan menulis formal aku berkembang tanpa bergantung pada draf AI.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Dua audiens dibedakan dengan jelas. |
+| Objective & State | 3 | Objective jelas; state pihak kampus tidak banyak tergambar. |
+| Repertoire, Language & AI | 3 | Peran AI dipilih dan dibatasi; prompt/output asli belum dilampirkan. |
+| Response & Adaptation | 3 | Output kaku direvisi. |
+| Agreement, Action & Relationship | 4 | Izin didapat, acara berjalan, hubungan tetap personal. |
+
+**Total:** 16 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

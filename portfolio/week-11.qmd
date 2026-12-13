@@ -1,10 +1,10 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17"
 assessor_score: "—"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
+description: "Rapat inti berempat: dari adu format acara ke kesepakatan booth Bawa Tumbler + kampanye Instagram."
 categories: [Negotiation, Stakeholder]
 ---
 
@@ -22,4 +22,102 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 [Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Minggu 11 (November 2026). Rapat inti tatap muka berempat untuk menentukan konsep proyek kampanye lingkungan di kampus. Kami memakai papan tulis untuk mencatat bersama.
+
+**Persons dan relationship:** Aku dan tiga rekan satu tim inti: **Raka**, **Dinda**, dan **Bimo** (nama panggilan). Hubungan kami setara sebagai sesama anggota tim inti; tidak ada yang punya wewenang memutuskan sendiri, jadi keputusan harus disepakati bersama.
+
+**Objective dan initial state:** Objective aku adalah memindahkan diskusi dari adu posisi ("ideku paling masuk akal") ke kriteria bersama, lalu menghasilkan satu konsep yang realistis dan tetap mewakili kepentingan masing-masing orang. *Initial state:* diskusi buntu dan tegang hampir setengah jam; tiap orang mempertahankan formatnya sendiri.
+
+## Evidence
+
+::: {.evidence-block}
+**Sumber evidence:** catatan refleksi aku setelah rapat dan isi papan (target dan batasan) yang kami tulis bersama. Rapat tidak direkam, jadi kutipan di bawah adalah rekonstruksi dari ingatan, bukan transkrip kata per kata.
+
+**Kontribusi aku:** menengahi saat diskusi buntu, mengusulkan cara menulis *target utama* dan *batasan realistis* di papan, dan membantu merumuskan jalan tengah.
+
+### 1. Stakeholder person map dan multi-state TAIDA
+
+| Person | Position awal | Interest yang aku baca | Constraint | TAIDA state saat masuk rapat |
+|---|---|---|---|---|
+| **Raka** | Seminar formal di auditorium | Acara terlihat megah dan kredibel | Belum menghitung biaya sewa auditorium | *Action* terburu-buru pada format sendiri |
+| **Dinda** | Pop-up booth interaktif dekat kantin | Langsung menyentuh mahasiswa di tempat mereka berkumpul | Butuh tenaga jaga booth | *Desire* kuat pada idenya |
+| **Bimo** | Kampanye full online di media sosial | Hemat tenaga dan anggaran | Dampak online saja belum teruji | *Interest* pada efisiensi, belum melihat kelemahannya |
+| **Aku** | Belum memegang satu format | Tim bisa jalan dengan konsep yang realistis dan semua tetap terlibat | Waktu dan dana tim terbatas | Berperan sebagai fasilitator |
+
+### 2. Position–interest analysis dan common ground
+
+Ketiga posisi kelihatan bertentangan, tapi kepentingan di baliknya bisa digabung: **kredibilitas** (Raka), **kedekatan dengan mahasiswa** (Dinda), dan **efisiensi** (Bimo). *Common ground* yang kami tulis di papan adalah dua hal: **target utama acara** dan **batasan realistis (waktu dan dana)**. Begitu batasan itu tertulis dalam angka, posisi bisa dinilai dengan kriteria yang sama, bukan dengan siapa yang paling ngotot.
+
+### 3. Option space dan trade-off
+
+| Opsi | Kredibilitas (Raka) | Dekat ke mahasiswa (Dinda) | Hemat (Bimo) | Feasible dengan dana/waktu? | Keputusan |
+|---|---|---|---|---|---|
+| A. Seminar di auditorium | Tinggi | Rendah | Rendah | Tidak, sewa terlalu berat | Ditolak |
+| B. Full online di Instagram | Sedang | Rendah, kurang terasa dampaknya | Tinggi | Ya | Ditolak sebagai format tunggal |
+| C. Pop-up booth saja | Sedang | Tinggi | Sedang | Ya | Dipertimbangkan |
+| **D. Booth 2 hari di kantin + kampanye pra-acara di Instagram** | Sedang–tinggi (ada materi edukasi) | Tinggi | Sedang (online dipakai untuk promosi) | Ya | **Dipilih** |
+
+### 4. Cuplikan negosiasi (rekonstruksi)
+
+> **Aku:** "Gimana kalau kita berhenti dulu bandingin ide. Kita tulis dulu di papan dua hal: target utama acaranya apa, terus batasan kita apa aja, waktu dan dananya."
+>
+> *(Setelah angka batasan tertulis)* Raka menyadari sendiri bahwa sewa auditorium terlalu berat untuk dana kami, dan Bimo melihat bahwa kampanye online saja kurang terasa dampaknya.
+
+Titik balik terjadi bukan karena aku membantah ide siapa pun, tapi karena kriteria bersama membuat masing-masing menilai idenya sendiri.
+
+### 5. Agreement dan dissent
+
+- **Disepakati:** pop-up booth edukasi **"Bawa Tumbler, Kurangi Plastik"** selama dua hari di area kantin, didukung kampanye pra-acara di Instagram.
+- **Kepentingan yang terwakili:** Dinda (format booth), Bimo (komponen online untuk promosi), Raka (konten edukasi yang membuat acara tetap kredibel).
+- **Dissent:** tidak ada keberatan terbuka di akhir rapat. Aku mencatat bahwa *"tidak ada yang menang mutlak"*; Raka melepas format seminar, dan aku belum secara eksplisit menanyakan apakah ia benar-benar puas atau hanya mengalah.
+
+### 6. Relationship review
+
+Rapat selesai dengan perasaan lega di semua pihak karena ide masing-masing tetap terwakili. Tim inti tetap solid untuk masuk ke tahap berikutnya (forum besar di Minggu 12).
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Tiga rekan membawa karakter berbeda: Raka mengejar kesan megah, Dinda mengejar kedekatan, Bimo mengejar efisiensi. Aku tidak memperlakukan mereka sebagai "kubu", tapi sebagai orang dengan kepentingan sah masing-masing. |
+| Objective & state | Dari buntu ~30 menit (adu posisi) ke kesepakatan satu konsep. Perubahan state terlihat saat Raka dan Bimo menilai ulang ide mereka sendiri setelah batasan tertulis. |
+| Repertoire & language | Repertoire utama: menunda debat, menulis kriteria bersama secara visual, lalu menguji opsi terhadap kriteria. Bahasa yang aku pakai mengajak ("kita tulis dulu"), bukan menilai ide orang. |
+| Response & adaptation | Saat argumen verbal tidak menggerakkan siapa pun, aku mengganti strategi dari diskusi lisan ke visual dengan angka. |
+| Agreement/action | Kesepakatan jelas (booth 2 hari + Instagram pra-acara), lalu jadi dasar forum Minggu 12. Pembagian PIC rinci baru dibuat di Minggu 12. |
+| Relationship outcome | Semua pulang lega; tidak ada yang merasa idenya dibuang. |
+
+## Penggunaan AI
+
+Tidak menggunakan AI saat rapat. AI (Claude) dipakai setelahnya untuk merapikan catatan refleksi aku ke dalam format portfolio ini (tabel stakeholder, tabel opsi). Fakta, nama, urutan kejadian, dan hasil kesepakatan berasal dari catatan aku sendiri; aku memeriksa ulang bahwa tidak ada kejadian yang ditambahkan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Tidak ada observer formal pada rapat ini. Sinyal yang teramati: Raka dan Bimo menilai ulang posisi mereka sendiri setelah angka batasan ditulis, dan semua anggota menerima jalan tengah.
+
+**Adaptation/replay:** Jika diulang, aku akan menulis kriteria bersama di papan sejak menit pertama, bukan setelah 30 menit buntu.
+
+**Next practice:** Di akhir kesepakatan, bertanya eksplisit ke tiap orang, "Ada yang masih mengganjal?", supaya diam tidak otomatis dianggap setuju.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Peta kepentingan tiga rekan jelas, tapi berdasarkan pembacaan aku, belum dikonfirmasi ke mereka. |
+| Objective & State | 4 | Perubahan dari buntu ke sepakat terlihat jelas. |
+| Repertoire, Language & AI | 3 | Teknik kriteria bersama di papan efektif; AI hanya untuk dokumentasi. |
+| Response & Adaptation | 4 | Ganti strategi dari debat lisan ke visual dan angka saat buntu. |
+| Agreement, Action & Relationship | 3 | Kesepakatan dan relasi baik; dissent belum digali eksplisit. |
+
+**Total:** 17 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

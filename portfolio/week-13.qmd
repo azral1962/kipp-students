@@ -1,10 +1,10 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17"
 assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
+description: "Pengumuman publik booth Ngampus Tanpa Plastik: TAIDA map, cek klaim, dan koreksi."
 categories: [Public, Contribution]
 ---
 
@@ -22,4 +22,110 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 [Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Minggu 13 (November 2026), minggu eksekusi publikasi sebelum pop-up booth **"Ngampus Tanpa Plastik"** pada Rabu–Kamis, 18–19 November 2026, di selasar kantin utama kampus. Kanal: grup WhatsApp angkatan dan caption Instagram.
+
+**Persons dan relationship:** Aku sebagai penyusun teks pengumuman, mewakili tim kampanye. Public sasaran: teman-teman mahasiswa (angkatan aku dan pengikut Instagram kampanye) yang belum tentu peduli isu plastik dan tidak punya kewajiban datang.
+
+**Objective dan initial state:** Objective: pesan singkat, tidak menggurui, dan punya ajakan bertindak yang jelas (datang ke booth dengan tumbler, ikut kuis, atau daftar relawan). *Initial state* public: sebagian besar belum tahu ada acara ini, dan isu plastik sering terasa seperti ceramah.
+
+## Evidence
+
+::: {.evidence-block}
+**Kontribusi aku:** menyusun teks pengumuman di bawah. Variasi kalimat pembuka (*hook*) sempat aku diskusikan dengan AI (lihat Minggu 14), tapi teks akhir aku sunting sendiri.
+
+### 1. Public character, target, objective, dan TAIDA map
+
+| Person di public | Character/konteks | TAIDA state awal | Yang dibutuhkan dari pesan | Action yang diminta |
+|---|---|---|---|---|
+| Mahasiswa yang sering beli minum di kantin | Praktis, sibuk saat jam istirahat | *Target*, belum sadar | Alasan cepat untuk berhenti sejenak | Mampir ke booth |
+| Mahasiswa yang sudah punya tumbler | Sudah peduli tapi jarang bawa | *Interest* | Insentif konkret | Bawa tumbler, dapat potongan harga |
+| Mahasiswa yang suka kegiatan seru | Tertarik hadiah dan aktivitas singkat | *Attention* | Aktivitas cepat dan hadiah | Kuis 2 menit, sticker pack dan tote bag |
+| Calon relawan | Ingin ikut berkontribusi | *Desire* | Jalur pendaftaran jelas | Daftar relawan harian |
+
+### 2. Public artifact (teks yang dikirim)
+
+```text
+🥤 TUKAR KEBIASAANMU, DAPATKAN REWARD-NYA! 🌿
+Halo, teman-teman! Tahu nggak sih, satu gelas plastik sekali pakai yang kita beli saat jam istirahat butuh ratusan tahun buat terurai?
+Yuk, ikut ambil bagian di Pop-Up Booth "Ngampus Tanpa Plastik"!
+
+* Tanggal: Rabu–Kamis, 18–19 November 2026
+* Waktu: 09.00 – 15.00 WIB
+* Lokasi: Selasar Kantin Utama Kampus
+
+Yang bisa kamu lakukan di sana:
+
+1. Bawa tumbler pribadimu dan dapatkan potongan harga minuman di tenant kantin rekanan.
+2. Ikut kuis singkat 2 menit soal pilah sampah buat dapat sticker pack dan tote bag gratis (kuota terbatas!).
+
+Info lengkap & pendaftaran relawan harian bisa dicek di sini: bit.ly/ngampustanpaplastik2026 (atau DM Instagram @ngampustanpaplastik)
+Sampai ketemu di selasar kantin! Ajak teman satu tongkronganmu juga, ya.
+```
+
+**Pilihan bahasa:** sapaan santai ("Halo, teman-teman", "tongkrongan") supaya tidak terdengar menggurui; pertanyaan di awal ("Tahu nggak sih…") sebagai *attention*; reward konkret (potongan harga, sticker, tote bag) sebagai *interest/desire*; dua aksi bernomor dan satu link sebagai *action*.
+
+### 3. Sumber evidence dan pemeriksaan klaim
+
+| Klaim di pengumuman | Sumber | Status |
+|---|---|---|
+| Tanggal, jam, lokasi booth | Keputusan tim (Minggu 11–12) dan izin lokasi | Fakta acara, sudah dicek |
+| Potongan harga dengan tumbler | Kesepakatan dengan tenant kantin rekanan | Fakta acara |
+| Hadiah kuis, kuota terbatas | Persediaan tim | Fakta acara |
+| "Gelas plastik sekali pakai butuh ratusan tahun untuk terurai" | Klaim umum kampanye lingkungan | **Perlu koreksi kecil:** angka waktu terurai plastik berbeda-beda antar sumber dan tergantung jenis plastik serta kondisi lingkungan. Kalimat ini menyederhanakan. |
+
+### 4. Context-collapse dan reputation check
+
+- Pesan yang sama dibaca di grup angkatan (teman dekat) dan Instagram (publik lebih luas, bisa termasuk dosen atau pihak kampus). Nada santai masih aman untuk kedua konteks; tidak ada candaan yang bisa disalahartikan.
+- Nama tenant tidak disebut satu per satu supaya tidak terkesan promosi berbayar.
+- Risiko reputasi: klaim "ratusan tahun" bisa dipersoalkan orang yang paham data. **Koreksi yang aku usulkan** untuk publikasi berikutnya: *"…bisa bertahan puluhan sampai ratusan tahun di lingkungan, tergantung jenis plastiknya."* Ini tetap sederhana tapi tidak melebih-lebihkan.
+
+### 5. Response
+
+Hasil kehadiran: **140 mahasiswa** mampir ke booth selama dua hari (dilaporkan di presentasi capstone Minggu 15). Pengumuman ini adalah salah satu kanal promosi, jadi angka ini tidak bisa diklaim seluruhnya sebagai efek teks ini.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Public dipetakan sebagai beberapa tipe mahasiswa dengan state berbeda, bukan massa homogen. |
+| Objective & state | Dari belum tahu ke datang dan bertindak; tiap tipe person diberi pintu masuk berbeda (tumbler, kuis, relawan). |
+| Repertoire & language | Hook pertanyaan, nada santai, info acara dalam poin, dua aksi bernomor, satu link. |
+| Response & adaptation | 140 pengunjung dalam dua hari; aku mengidentifikasi satu klaim yang perlu dikoreksi setelah publikasi. |
+| Agreement/action | Action utama (datang dan bawa tumbler) jelas dan tidak manipulatif; insentif nyata. |
+| Relationship outcome | Nada mengajak menjaga hubungan dengan teman angkatan; tidak ada respons negatif yang aku catat. |
+
+## Penggunaan AI
+
+AI dipakai untuk brainstorming variasi kalimat pembuka (*hook*); detailnya di Minggu 14. Teks akhir, data acara, dan pilihan nada adalah keputusan aku. AI (Claude) juga dipakai setelahnya untuk merapikan portfolio ini dan menandai klaim "ratusan tahun" yang perlu diperhalus.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Dosen di sesi capstone Minggu 15 menyebut penggunaan data konkret, termasuk *engagement* pengumuman, membuat argumen tim kuat.
+
+**Adaptation/replay:** Untuk publikasi berikutnya, klaim waktu terurai plastik ditulis dengan rentang dan sumbernya.
+
+**Next practice:** Mencatat angka *engagement* (jumlah *view*, *like*, klik link) secara terpisah per kanal supaya efek tiap kanal bisa dibandingkan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Public dipetakan ke beberapa tipe person. |
+| Objective & State | 4 | Satu action utama yang jelas dengan beberapa pintu masuk. |
+| Repertoire, Language & AI | 4 | Nada tidak menggurui, struktur TAIDA rapi, AI hanya untuk brainstorming. |
+| Response & Adaptation | 3 | Ada data kehadiran dan koreksi klaim; data engagement per kanal belum tercatat terpisah. |
+| Agreement, Action & Relationship | 3 | Ajakan tidak manipulatif; insentif nyata. |
+
+**Total:** 17 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

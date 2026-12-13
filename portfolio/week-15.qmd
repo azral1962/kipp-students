@@ -1,10 +1,10 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15"
 assessor_score: "—"
-description: "Integrated person-centered communication performance."
+description: "Presentasi capstone kampanye Ngampus Tanpa Plastik, feedback dosen, dan rencana replay."
 categories: [Assessment, Capstone]
 ---
 
@@ -24,4 +24,102 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 [Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Minggu 15 (Desember 2026), sesi presentasi capstone di kelas II2100. Tim kami mendapat jatah 10 menit presentasi, dilanjutkan tanya jawab dengan kelompok lain dan feedback dosen.
+
+**Persons dan relationship:** Aku dan anggota tim kampanye "Ngampus Tanpa Plastik" sebagai presenter; teman sekelas (termasuk kelompok lain yang mengajukan pertanyaan kritis) sebagai audiens; dosen sebagai penilai dan pemberi feedback.
+
+**Objective dan initial state:** Objective: memaparkan perjalanan proyek secara jujur dan runtut, dari perumusan masalah, dinamika tim, strategi komunikasi publik, sampai evaluasi hasil, dan menjawab pertanyaan kritis dengan tenang. *Initial state:* audiens belum tahu proses di balik proyek; aku sendiri cenderung gugup saat ditanya hal kritis.
+
+## Evidence
+
+::: {.evidence-block}
+### 1. Person/character/state map dan performance plan
+
+| Person | Character | State awal | Yang perlu mereka dapat | Rencana aku |
+|---|---|---|---|---|
+| Dosen | Penilai yang memperhatikan proses, bukan hanya hasil | *Attention* | Bukti proses dan refleksi jujur | Membuka konflik Minggu 11 dan cara mengatasinya |
+| Kelompok lain | Teman sekelas, sebagian kritis | *Target* | Data yang bisa dicek | Memakai angka konkret (pengunjung, *engagement*) |
+| Tim aku | Rekan presenter | — | Alur pembagian bicara jelas | Pembagian bagian per anggota |
+
+**Alur presentasi (10 menit):** perumusan masalah → dinamika kerja tim (konflik format di Minggu 11 dan forum besar Minggu 12) → strategi komunikasi publik (pengumuman Minggu 13, penggunaan AI Minggu 14) → evaluasi hasil (**140 mahasiswa** mampir ke booth selama dua hari).
+
+### 2. Rekaman/transcript dan observer feedback
+
+*Catatan evidence:* presentasi tidak direkam oleh tim. Evidence di bawah adalah catatan aku atas feedback lisan dosen setelah presentasi dan tanya jawab.
+
+**Yang diapresiasi dosen:**
+
+- Alur cerita runtut dan tidak sekadar memamerkan hasil akhir, tapi jujur membedah konflik awal di Minggu 11 dan cara kami mengatasinya.
+- Penggunaan data konkret (jumlah pengunjung dan *engagement* pengumuman) membuat argumen kuat.
+
+**Yang perlu diperbaiki:**
+
+- **Bahasa tubuh aku saat menjawab pertanyaan kritis:** tempo bicara mendadak terlalu cepat karena gugup, dan kontak mata lebih banyak ke layar proyektor dan barisan depan saja.
+- **Transisi antarpembicara kaku:** terlalu sering memakai frasa "Selanjutnya akan dijelaskan oleh…" tanpa merangkum jembatan idenya dulu.
+
+### 3. Decisive adaptation
+
+Adaptasi yang paling menentukan terjadi **sebelum** presentasi, dalam pilihan isi: tim memutuskan untuk membuka konflik Minggu 11 secara jujur alih-alih hanya menampilkan keberhasilan. Pilihan inilah yang diapresiasi dosen.
+
+Adaptasi **saat** tanya jawab belum berhasil: aku belum menyesuaikan tempo dan kontak mata ketika mendapat pertanyaan kritis. Ini aku tulis apa adanya sebagai bahan perbaikan, bukan sebagai keberhasilan.
+
+### 4. Agreement/action, relationship outcome, dan AI critique
+
+- **Action dari proyek:** booth berjalan dua hari dengan 140 pengunjung; capstone menutup proyek dengan evaluasi terbuka.
+- **Relationship outcome:** tim tetap kompak sampai akhir; konflik awal di Minggu 11 justru menjadi bagian cerita yang diapresiasi.
+- **AI critique:** sepanjang proyek, AI berguna sebagai editor awal dan teman brainstorming (Minggu 14), tapi tidak bisa menggantikan bagian yang paling menentukan: membaca orang di rapat, memoderasi forum, dan tampil tenang di depan audiens. Feedback dosen di sesi ini semuanya tentang kehadiran manusia (tempo, kontak mata, transisi), bagian yang tidak bisa didelegasikan ke AI.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Presentasi dirancang untuk dosen (proses) dan teman sekelas (data). |
+| Objective & state | Objective menyampaikan proses secara jujur tercapai menurut feedback dosen; objective tampil tenang saat tanya jawab belum tercapai. |
+| Repertoire & language | Cerita berurutan dengan data konkret; transisi antarpembicara masih memakai frasa formulaik. |
+| Response & adaptation | Saat pertanyaan kritis, aku belum beradaptasi (tempo naik, kontak mata menyempit). Ini bahan latihan berikutnya. |
+| Agreement/action | Proyek selesai dan dievaluasi; feedback dosen diterjemahkan jadi rencana latihan. |
+| Relationship outcome | Tim solid; hubungan dengan audiens positif karena keterbukaan soal konflik. |
+
+## Penggunaan AI
+
+AI (Claude) dipakai untuk merapikan catatan refleksi aku menjadi struktur portfolio ini. Isi feedback dosen, angka 140 pengunjung, dan alur presentasi berasal dari catatan aku.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Dosen mengapresiasi alur yang jujur dan data konkret; menyoroti tempo bicara yang terlalu cepat saat gugup, kontak mata yang hanya ke layar dan barisan depan, dan transisi antarpembicara yang kaku.
+
+**Adaptation/replay:** Rencana replay untuk presentasi berikutnya:
+
+1. Saat menerima pertanyaan kritis: jeda satu napas, ulangi inti pertanyaannya, baru menjawab.
+2. Kontak mata dibagi ke tiga zona ruangan (kiri, tengah, kanan), termasuk barisan belakang.
+3. Transisi diganti dengan jembatan ide, misalnya: "Konflik tadi selesai karena kriteria bersama; kriteria itu juga yang kami pakai saat menyusun pesan publik, yang akan dijelaskan rekan berikutnya."
+
+**Next practice:** Latihan tanya jawab dengan teman yang sengaja mengajukan pertanyaan kritis, sambil direkam, untuk mengecek tempo dan kontak mata.
+
+## Refleksi semester
+
+Komunikasi yang baik bukan cuma soal pesan yang rapi di atas kertas, tapi juga ketenangan dan kehadiran penuh saat berhadapan langsung dengan audiens. Dari Minggu 11 sampai 15, aku belajar memindahkan diskusi dari posisi ke kriteria bersama, membagi suara di forum besar, menulis untuk public tanpa menggurui, dan membatasi peran AI. Bagian yang paling perlu aku latih adalah tetap tenang saat ditantang.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Audiens dosen dan teman sekelas dipetakan. |
+| Objective & State | 3 | Satu objective tercapai, satu belum. |
+| Repertoire, Language & AI | 3 | Alur dan data kuat; transisi kaku; kritik AI jelas. |
+| Response & Adaptation | 2 | Adaptasi saat tanya jawab belum berhasil; ada rencana replay. |
+| Agreement, Action & Relationship | 4 | Proyek tuntas dengan hasil terukur dan tim solid. |
+
+**Total:** 15 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
