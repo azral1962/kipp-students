@@ -217,6 +217,8 @@ ya
 
 Di U003 saya ingin pembagian yang adil. U004 memperjelas bahwa arti “selesai” masih perlu disepakati. Saat Fajar membawa hasil tiga skenario di U006, saya memilih mempertahankan kepemilikan hasil uji pada orang yang menjalankannya dan mengambil bagian integrasi laporan.
 
+**Koreksi tenggat setelah penilaian 13 Desember.** Pada U006 saya meminta rekap awal dalam dua jam. Di refleksi saya keliru memperpendek waktu menjadi satu jam tanpa meminta persetujuan Fajar. Saya menarik perubahan sepihak itu. Acuannya tetap usulan dua jam sejak U006, menunggu jawaban Fajar. Jika muncul kendala, kami perlu menyepakati ulang waktu dan skenario mana yang sudah bisa diserahkan. Transkrip asli dipertahankan agar selisih tersebut dapat ditelusuri.
+
 **Format serah terima hasil uji**
 
 | Kolom | Syarat agar bisa saya gunakan |
@@ -289,7 +291,7 @@ Skor di bawah berasal dari latihan. [Rekap asesmen dosen](../week-08.qmd#rekap-u
 ## Tindak lanjut dan batas bukti
 
 * **Langkah lanjutan**:
-  1. Menunggu Fajar mengunggah tabel ringkas 4 kolom dalam 1 jam ke depan.
+  1. Minta konfirmasi Fajar atas usulan dua jam sejak U006 untuk rekap awal empat kolom. Bila waktu itu tidak cukup, sepakati ulang lingkup dan tenggat.
   2. Memeriksa baris data yang ditandai warna kuning bersama tim untuk konfirmasi log eror.
   3. Mengintegrasikan angka pengujian terverifikasi ke dalam draf bab analisis dan slide presentasi kelompok.
   4. Melakukan sinkronisasi akhir sebelum batas 48 jam berakhir.

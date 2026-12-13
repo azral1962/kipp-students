@@ -74,7 +74,7 @@ Tabel ini adalah kunci untuk teks contoh workbook. Angka di dalamnya dipakai unt
 
 ## Uji respons dan adaptasi
 
-Saya akan meminta rekan berperan sebagai Asdos untuk mengisi baris latihan di atas. Pertanyaan lanjutannya adalah “Langkah mana yang paling membebani kamu kalau workbook ini dipakai di kelas?” Saya akan mencatat tanda minat seperti permintaan mencoba pada bahan lain dan keberatan spesifik seperti waktu koreksi. Jika koreksi menjadi kendala, saya akan menguji versi dengan satu kotak centang untuk lokasi sumber dan satu catatan singkat hanya jika klaim perlu direvisi.
+Untuk uji berikutnya saya akan meminta rekan memeriksa baris latihan di atas. Pertanyaan lanjutannya adalah “Langkah mana yang paling membebani kamu kalau workbook ini dipakai di kelas?” Saya akan mencatat tanda minat seperti permintaan mencoba pada bahan lain dan keberatan spesifik seperti waktu koreksi. Jika koreksi menjadi kendala, saya akan menguji versi dengan satu kotak centang untuk lokasi sumber dan satu catatan singkat hanya jika klaim perlu direvisi.
 
 | Catatan uji workbook | Hasil |
 |---|---|
@@ -113,6 +113,18 @@ Saya menguji satu perubahan pada tabel yang sama di [lima laporan UTS](week-08.q
 [Unduh 30 hasil pemeriksaan](../assets/portfolio/week-07-hasil.csv) · [Skrip pemeriksaan](../assets/portfolio/week-07-cek.py.txt) · [Lembar uji waktu pemeriksa](../assets/portfolio/week-07-waktu.txt)
 
 Untuk mengulang pemeriksaan dari direktori utama repositori, jalankan `python assets/portfolio/week-07-cek.py.txt`.
+
+### Uji balik ketika rujukan terlihat lengkap tetapi salah
+
+Saya mencoba menjatuhkan rancangan saya sendiri. Dalam tabel sesi 2a, saya sengaja memasangkan klaim “hambatannya hanya manajemen waktu” dengan *Knowledge → Akhir*. Alamatnya lengkap, jadi uji otomatis bisa menemukan satu sel. Namun isi sel justru menyebut pembagian kontribusi dan ketidakjelasan tugas teknis.
+
+| Pemeriksaan | Hasil untuk contoh salah |
+|---|---|
+| Bisa menemukan sel? | Ya. Laporan 2a, baris sumber 245, kolom Akhir. |
+| Isi sel mendukung klaim? | Tidak. Dugaan soal waktu berasal dari kolom Awal. |
+| Koreksi yang saya pilih | “Awalnya saya menduga masalah waktu. Setelah berbicara, saya melihat persoalan pembagian kontribusi dan kejelasan tugas.” |
+
+Karena itu, saya mempertahankan dua pemeriksaan terpisah. Saya juga menambahkan [kasus salah kolom untuk pemeriksa](../assets/portfolio/week-07-uji-balik.txt). Keberhasilan menemukan sel tidak cukup untuk meluluskan sebuah klaim.
 
 ### Lembar koreksi singkat yang bisa langsung dicoba {#cek-cepat}
 

@@ -102,6 +102,12 @@ Dalam jawaban lainnya, R.F. menggambarkan kegiatan GSA berupa konten mingguan, k
 
 Masukan R.F. memberi bukti bagaimana rekan dari kelompok lain memahami usulan program dan menilai batas perannya. Untuk menjaga konteks saat materi dibagikan ulang, saya menyebut Fellows sebagai **usulan**, memberi label **contoh fiktif** pada angka latihan, dan menyebut aturan kelas ketika membahas penggunaan AI.
 
+### Saat pembaca mengatakan materi mudah dipahami
+
+Pada 12 Desember, dua teman di luar Tim 01 dan Tim 02 membaca modul K-L02 dan mencoba latihan. Dalam [catatan uji baca K-L02](https://github.com/ambreluee/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/docs/k-l02-bukti.md#L25-L31), keduanya menilai penjelasan mudah diikuti. Saya mempertahankan urutan latihan karena tidak ada bagian tertentu yang diminta untuk diubah.
+
+Saya belajar bahwa pertanyaan “mudah dipahami?” memberi saya kesan pembaca, tetapi tidak memperlihatkan alasan mereka memilih penyebut. Karena itu, pada [uji angka W13](#revisi-w13), saya meminta pembaca menulis kalimat yang akan ia teruskan dan menguji kembali alasannya dengan angka berbeda. Keduanya membaca modul Bayes. Saya tidak menghitung mereka sebagai penguji kartu W13 atau menganggap mereka mahasiswa baru.
+
 ## Bukti pemeriksaan materi publik
 
 Asisten AI membandingkan naskah dan ringkasan dengan [bahan demonstrasi Week 7](week-07.qmd#demo-satu-baris). Angka tujuh dari sepuluh, durasi lima belas menit, dan konteks satu kelompok sesuai dengan bahan latihan. Naskah dan ringkasan sama-sama menyebut contoh fiktif sebelum menyajikan angka dan menjelaskan perlunya data pembanding.
@@ -187,6 +193,14 @@ Saya memisahkan dua kemampuan yang sebelumnya tercampur. Pembaca dapat menemukan
 **Perubahan langsung pada materi.** Saya menguji risiko salah tafsir dengan menyandingkan judul “7 dari 10 selesai” dan judul revisi “Dalam latihan fiktif, 7 dari 10 selesai dalam 15 menit. Waktu tanpa panduan belum diukur.” Judul kedua tetap menyebut batas perbandingan saat dipotong dari artikel.
 
 [Formulir hasil awal dan koreksi](../assets/portfolio/week-13-respons.txt) masih kosong. Untuk menjaga independensi, saya akan membedakan jawaban spontan, jawaban setelah bantuan, dan jawaban yang belum tepat.
+
+### Uji potongan pesan tanpa konteks
+
+Saya memotong pembuka “Tujuh selesai. Apa kita tahu hasilnya kalau mereka tidak memakai panduan?” setelah kalimat pertama. Pembaca kehilangan penyebut, durasi dan sifat datanya. Saya memperbaiki teks yang bisa diteruskan sendiri.
+
+> **Contoh fiktif.** Dalam 15 menit, 7 dari 10 peserta yang memakai panduan menyelesaikan tugas. Kita belum tahu waktu kelompok tanpa panduan atau hasil tiga orang lainnya setelah menit ke-15.
+
+[Kartu pembanding untuk dibuka setelah jawaban pertama](../assets/portfolio/week-13-kartu-b.txt) meminta pembaca menjelaskan apa yang ia ubah dan mengapa. Jika pembaca hanya menyalin kalimat saya, saya perlu menguji pemahamannya dengan kasus baru. Ini hasil pemeriksaan saya terhadap materi, belum menjadi hasil pembaca luar.
 
 ### Tiga kemungkinan pembacaan angka 7 dari 10
 
