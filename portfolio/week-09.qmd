@@ -8,6 +8,8 @@ description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
 ---
 
+*Tindak lanjut tiket 1693 · [Lihat bagian yang direvisi](#revisi-w09)*
+
 ## Kompetensi target
 
 Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
@@ -30,10 +32,28 @@ Saya ingin menguji apakah Asdos melihat nilai dari [workbook Week 7](week-07.qmd
 | Unsur jembatan batin | Analisis berdasarkan tanggapan |
 |---|---|
 | Keadaan sekarang | Asdos harus meminta mahasiswa menunjukkan kalimat sumber sebelum bisa memberi masukan. |
-| Keadaan masa depan | Mahasiswa datang membawa satu kutipan dan satu pertanyaan spesifik. |
+| Hipotesis saya tentang keadaan tujuan | Mahasiswa membawa satu kutipan dan satu pertanyaan spesifik. Prioritas Asdos masih perlu diperiksa. |
 | Mekanisme solusi | Lokasi sumber dan batas klaim memberi Asdos jejak yang bisa diperiksa. |
 | Pengorbanan | Mahasiswa mengisi satu baris tambahan. Asdos meluangkan waktu memeriksa. |
 | Risiko kegagalan | Kutipan bisa keliru dan ulasan bisa memakan waktu. Pakai sumber fiktif, cek manual, dan catat durasi ulasan. |
+
+### Siapa yang menentukan hasil yang diinginkan? {#revisi-w09}
+
+Asdos di W06 menyebut kesulitan menemukan kalimat sumber. Rekan pada latihan W09 ingin mahasiswa membawa kutipan dan pertanyaan. Saya sempat menggabungkan dua tanggapan ini. Menemukan sumber dengan tepat dan mempersingkat waktu koreksi bisa mengarah ke desain yang berbeda.
+
+**Pertanyaan pertama sebelum menunjukkan workbook**
+
+> Kak, ingat satu diskusi jurnal terakhir yang kurang lancar? Kalau bisa mengubah satu hal dari diskusi itu, Kakak paling ingin apa yang berubah?
+
+Saya akan menunggu contoh dari Asdos, mengulang prioritasnya dengan kata-katanya sendiri dan meminta koreksi. Jika muncul dua tujuan, saya akan bertanya mana yang tetap ingin dipertahankan bila tujuan lain belum tercapai.
+
+| Prioritas jika dikonfirmasi | Uji yang saya pilih | Alasan mengubah atau menghentikan rancangan |
+|---|---|---|
+| Ketepatan sumber | Minta mahasiswa menunjukkan lokasi tanpa arahan. Catat salah sel dan pertanyaan ulang. | Kalau lokasi jelas tetapi tafsir keliru, tambahkan pertanyaan tentang makna data. |
+| Beban ulasan | Bandingkan waktu dua bahan sejenis dengan ketepatan setara. | Jika lebih cepat tetapi lebih banyak salah, pertahankan pemeriksaan isi. |
+| Kualitas pertanyaan | Cek apakah pertanyaan menyebut bagian yang belum dipahami. | Bila lokasi sudah jelas, hilangkan kolom yang tidak membantu percakapan. |
+
+[Uji W07](week-07.qmd#revisi-w07) hanya mendukung ketepatan rujukan. Saya belum memiliki kutipan Asdos yang mengurutkan ketiga prioritas ini.
 
 ## Fase II · Tangga bukti dan batasnya
 
@@ -63,7 +83,7 @@ Risiko yang saya siapkan adalah kutipan AI yang keliru, tambahan waktu koreksi, 
 | 3–4 menit | Jelaskan mekanisme lalu demonstrasikan langkah, risiko, dan batas buktinya. |
 | 4–5 menit | Tanyakan “Hasil mana yang terasa penting? Bukti tambahan apa yang kamu butuhkan?” Beri ruang untuk menolak atau menunda. |
 
-## Kondisi awal dan bukti yang bisa diperiksa · tiket 1608
+## Kondisi awal dan bukti yang bisa diperiksa
 
 Dalam [pitch langsung W06](week-06.qmd#respons-asdos), Asdos menjelaskan bahwa mahasiswa bisa meringkas tetapi kesulitan menunjukkan kalimat yang mendukung kesimpulannya. Ini parafrase dari percakapan sebelumnya. Pada latihan W09, rekan yang memerankan Asdos juga menyebut harus bertanya ulang. Saya mencatat keduanya secara terpisah karena sumbernya berbeda.
 
@@ -78,8 +98,8 @@ Untuk memperoleh ucapan persis sebelum demo berikutnya, saya akan meminta izin m
 
 ### Menggali kondisi sebelum demo
 
-::: {.callout-note title="Rekonstruksi percakapan"}
-Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Pengiriman satu PDF adalah ilustrasi untuk memperjelas kendala mencari lokasi sumber.
+::: {.callout-note collapse="true" title="Rekonstruksi percakapan dengan bantuan AI"}
+Saya mengingat pokok percakapannya. AI membantu menyusun ulang dialog. Kalimat dan urutan berikut bersifat ilustratif. Pengiriman satu PDF adalah ilustrasi untuk memperjelas kendala mencari lokasi sumber.
 
 **Saya** — kak terakhir pas ngecek ringkasan, bagian mana yg bikin kakak nanya ulang?
 

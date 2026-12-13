@@ -8,6 +8,8 @@ description: "Evidence listening, boundary, request, atau repair."
 categories: [Fondasi, Relationship]
 ---
 
+*Tindak lanjut tiket 1690 · [Lihat bagian yang direvisi](#revisi-w03)*
+
 ## Kompetensi target
 
 Melakukan personal conversation dengan listening, clarity, boundary, dan relationship awareness.
@@ -106,17 +108,27 @@ Percakapan awal dengan Ayah berlangsung tanpa bantuan AI. Analisis ulang menggun
 
 Saat Ayah bilang “sebentar”, saya bisa menanggapi kebutuhan itu dulu sebelum membuka kalender. Di chat, kata “insyaallah” saya pakai untuk menanggapi usulan Minggu pagi. Jawaban “lihat sikon nanti” merujuk ke pertanyaan menginap. Keduanya menyangkut keputusan berbeda.
 
-### Mendengarkan sebelum menawarkan waktu · tiket 1603
+### Apa yang sebenarnya Ayah minta? {#revisi-w03}
 
-Pukul 13.21 Ayah menulis “cuma mau ngobrol aja” dan “sebentar”. Semenit kemudian saya langsung menawarkan tanggal 26. Saya melewatkan kesempatan untuk mengecek perasaan Ayah setelah sebelumnya saya bilang bisa bertemu. Mungkin beliau kecewa, mungkin juga hanya ingin memastikan masih ada waktu sebelum berangkat.
+Saat Ayah menulis “cuma mau ngobrol aja” lalu “sebentar”, saya membaca kata *sebentar* sebagai soal durasi. Saya baru sadar ada kemungkinan lain. Ayah mungkin memperkecil permintaannya supaya saya tidak merasa terbebani. Saya tidak bisa menentukan perasaannya dari dua pesan pendek itu.
 
-**Jawaban yang ingin saya coba jika percakapan ini terulang**
+| Giliran | Yang berhasil saya tangkap | Yang terlewat |
+|---|---|---|
+| 13.21 · Ayah menyebut ingin ngobrol | Tujuan kunjungan adalah waktu bersama. | Saya belum mengulang maksudnya untuk diperiksa. |
+| 13.22 · Saya menawarkan tanggal 26 | Saya jujur tentang batas waktu. | Saya menggeser pembicaraan ke jadwal sebelum tahu apakah penundaan itu menyulitkan Ayah. |
+| 14.29 · “pagi seharusnya bisa” | Saya menanggapi usulan Minggu pagi dan membantu mencari travel. | Pertanyaan tentang travel menunjukkan tindak lanjut praktis. Rasa lega belum terkonfirmasi. |
 
-> Yah, kemarin aku bilang bisa ketemu, sekarang jadwalku berubah. Maaf bikin Ayah harus atur waktu lagi. Ayah kecewa karena itu, atau yang paling penting buat Ayah kita masih sempat ngobrol sebelum berangkat?
+**Latihan ulang pada giliran 13.21**
 
-Saya akan berhenti di situ dan menunggu jawaban. Kalau dugaan saya keliru, saya akan mengulang maksud Ayah dengan kata-kata saya sendiri dan meminta beliau mengoreksinya. Kalau beliau kecewa, saya akan mengakui dampak perubahan janji saya sebelum membahas waktu.
+> Yah, yang penting buat Ayah kita masih sempat ngobrol sebelum Ayah berangkat, ya? Aku tadi udah bilang bisa ketemu, terus jadwalku berubah. Maaf ya, Yah. Gimana rasanya waktu aku bilang baru bisa tanggal 26?
 
-**Perubahan yang terlihat di chat.** Ayah beralih dari menjelaskan tujuan ke mengusulkan Minggu pagi, lalu menanyakan travel. Saya bisa melihat beliau mulai mengatur perjalanan. Saya belum bisa menyimpulkan beliau merasa lega. Bukti yang masih kurang adalah tanggapan Ayah setelah mendengar rangkuman saya.
+Saya akan menunggu jawaban. Kalau Ayah merasa saya menghindar, saya perlu mengakui bahwa perubahan janji saya bisa memberi kesan itu. Kalau yang beliau khawatirkan perjalanan subuh, saya akan mengoreksi tafsir saya dan menanyakan kendala perjalanannya. Baru setelah Ayah membenarkan rangkuman saya, saya tawarkan waktu.
+
+**Pertanyaan tindak lanjut untuk mengecek dampak**
+
+> Yah, waktu itu aku langsung bahas jadwal dan travel. Ada yang sebenarnya Ayah pengin aku dengar tapi belum sempat kita bahas?
+
+Saya akan membedakan jawaban tentang perasaan dari jawaban tentang jam bertemu. Saya belum punya balasan atas pertanyaan reflektif ini.
 
 **Penilaian mandiri revisi · 20/20.** Penilaian ini mencakup pembacaan ulang situasi, tujuan, pilihan bahasa, tanggapan, dan langkah lanjut. Rincian awal di bawah tetap menunjukkan keterbatasan praktik pertama.
 

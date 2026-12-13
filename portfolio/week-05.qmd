@@ -8,6 +8,8 @@ description: "Discovery menuju shared problem statement."
 categories: [Professional, Discovery]
 ---
 
+*Tindak lanjut tiket 1688 · [Lihat bagian yang direvisi](#revisi-w05)*
+
 ## Kompetensi target
 
 Mendengar sebelum proposing dan membangun shared problem statement dengan person.
@@ -111,7 +113,7 @@ Awalnya saya mencari contoh pekerjaan yang tumpang tindih. Jawaban S.N.K. tentan
 
 Saya perlu jawaban atas pertanyaan kedua sebelum menyebut ada celah rujukan. Usulan acara bersama bisa diuji kalau dua pihak memang kesulitan mengarahkan mahasiswa. Kalau jalurnya sudah berjalan, cukup dokumentasikan kontak dan contoh kasus. Satu wawancara ini belum mewakili kebijakan kelas.
 
-### Menutup wawancara dengan satu langkah yang jelas · tiket 1605
+### Menutup wawancara dengan satu langkah yang jelas
 
 S.N.K. menilai dua peran bisa saling melengkapi dan kegiatan bersama bersifat opsional. Saya bisa menindaklanjuti temuan itu dengan memeriksa satu contoh rujukan terlebih dahulu.
 
@@ -125,13 +127,15 @@ S.N.K. menilai dua peran bisa saling melengkapi dan kegiatan bersama bersifat op
 
 **Contoh penerapan.** Mahasiswa yang bertanya cara memakai alat untuk meringkas artikel bisa mulai dari pengenalan produk. Jika ia bertanya apakah satu paragraf mendukung kesimpulan tugasnya, saya akan meminta ia membawa paragraf dan klaim tersebut ke sesi asistensi. Saya perlu memastikan dulu siapa pendamping yang tersedia.
 
-**Draf WhatsApp untuk mengecek ringkasan**
+### Catatan tindak lanjut untuk narasumber {#revisi-w05}
 
-> gw coba rangkum ya, kalo soal produknya bisa mulai dari gsa. kalo udh masuk ke isi tugas, gw arahin cek ke asdos dulu. ada yg kurang pas ga dari pengalaman lu?
+**Keputusan sementara.** Saya menahan usulan acara bersama sampai ada contoh mahasiswa yang kesulitan memilih jalur bantuan. Saya menyiapkan [ringkasan satu kasus dan permintaan konfirmasi](../assets/portfolio/week-05-konfirmasi.txt) agar narasumber bisa memeriksa satu keputusan konkret.
+
+> Dari obrolan kita, aku nangkep pengenalan produk bisa mulai lewat GSA. Kalau mahasiswa minta dicek apakah kutipan mendukung kesimpulan tugas, aku usul dia cek jalur asistensi kelas dulu. Bagian mana yang perlu dikoreksi?
 >
-> kalo sempet minggu ini boleh koreksi lewat chat aja. enaknya kapan?
+> Aku bisa kirim versi revisinya Senin, 14 Desember. Kamu bersedia cek satu contoh lewat chat paling lambat Rabu, 16 Desember 2026? Kalau kurang pas, boleh usul waktu lain atau cukup koreksi sekarang.
 
-Ringkasan sudah saya susun. Wawancara mendukung pembagian peran ini sebagai usulan. Belum ada konfirmasi waktu atau persetujuan narasumber atas alur tersebut.
+Jika arahan itu keliru, saya akan mengganti jalur rujukan sebelum membagikannya. Kalau isi disetujui tetapi waktunya belum cocok, persetujuan hanya berlaku untuk isi. Saya tidak menjadwalkan pertemuan atas nama narasumber. Kedua tanggal masih usulan.
 
 **Penilaian mandiri revisi · 20/20.** Penilaian ini mencakup pembacaan ulang situasi, tujuan, pilihan bahasa, tanggapan, dan langkah lanjut. Rincian awal di bawah tetap menunjukkan keterbatasan praktik pertama.
 

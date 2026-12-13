@@ -8,6 +8,8 @@ description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
 
+*Tindak lanjut tiket 1695 · [Lihat bagian yang direvisi](#revisi-w11)*
+
 ## Kompetensi target
 
 Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
@@ -124,16 +126,24 @@ Saya tadinya ingin menutup diskusi dengan satu keputusan bersama. Setelah membac
 
 Kalimat penutup yang saya siapkan untuk putaran berikutnya adalah “Bagian mana yang bisa kamu ambil, kapan bisa dicek, dan apa yang masih perlu izin?” Dengan begitu, pilihan mahasiswa untuk mencoba tidak otomatis menjadi pekerjaan tambahan bagi Asdos.
 
-### Dua opsi dan alasan memilih demo internal
+### Posisi, kepentingan dan titik temu {#revisi-w11}
 
-Posisi Asdos adalah membatasi ulasan ke satu contoh. Kepentingannya menjaga beban kerja. Mahasiswa meminta contoh lebih awal supaya bisa mulai sendiri. Keduanya bisa dipenuhi jika contoh dibagikan sebelum diskusi dan hanya bagian yang membingungkan dibawa ke ulasan.
+Saya menilai kembali dua opsi dengan pertanyaan yang sama. Bisakah mahasiswa menunjukkan letak kesulitannya, Asdos membatasi waktu, dan dosen menjaga aturan penggunaan bahan? Berikut perbandingan saya setelah praktik. Saya menandai secara terpisah apa yang benar-benar muncul dalam catatan negosiasi.
 
-| Opsi yang dibandingkan | Keuntungan | Harga yang harus diterima |
-|---|---|---|
-| A · Demo internal satu baris | Bisa dicoba sukarela tanpa membawa nama program. | Belum menunjukkan kecocokan dengan tugas kelas. |
-| B · Demo terbatas pada satu tugas kelas | Menguji kegunaan dalam konteks tugas sebenarnya. | Perlu peninjauan dosen, izin bahan, dan batas beban Asdos. |
+| Posisi yang disampaikan | Kepentingan yang saya baca | Opsi A · Demo internal | Opsi B · Satu tugas kelas |
+|---|---|---|---|
+| Mahasiswa meminta contoh dulu. | Bisa mulai tanpa takut salah di depan kelas. | Contoh fiktif bisa dibuka sebelumnya dan dicoba privat. | Contoh nyata membantu memahami rubrik, tetapi peserta bisa khawatir percobaannya dinilai. |
+| Asdos membatasi ulasan ke satu contoh. | Beban dapat diprediksi. | Satu komentar tertulis cukup. | Tetap satu contoh, tetapi perlu mengecek aturan tugas terlebih dahulu. |
+| Dosen meminta tinjauan bahan. | Menjaga integritas dan kewajaran penilaian. | Tidak memakai hasil tugas mahasiswa. | Dosen dapat menguji langsung kesesuaian contoh dengan capaian kuliah. |
+| GSA meminta namanya ditahan. | Mencegah kesan ada kewajiban mendaftar. | Undangan tetap di grup internal. | Nama program tetap bisa dihilangkan, meski undangan kelas perlu menjelaskan partisipasi sukarela. |
 
-Dalam rekonstruksi praktik di atas, pilihan **A** diterima dengan syarat tetap internal. Mahasiswa menandai bagian sulit dan Asdos boleh meninggalkan komentar tertulis. Saya melepas kesempatan menguji konteks kelas demi menjaga lingkup yang disepakati. Perbandingan ini saya susun saat revisi. Catatan awal belum menunjukkan bahwa semua pihak membahas opsi B secara rinci.
+**Titik temu A.** Satu contoh dibuka lebih awal, satu bagian membingungkan ditandai dan satu komentar bisa diberikan tanpa pertemuan tambahan. Ini memenuhi kebutuhan awal mahasiswa dan batas Asdos. Kekurangannya, kelompok belum bisa menguji kepatuhan terhadap aturan tugas kelas.
+
+**Titik temu B.** Mahasiswa dan dosen sama-sama berkepentingan melihat apakah cara merujuk sumber cocok dengan tugas sebenarnya. Beban Asdos tetap dapat dibatasi jika dosen memilih satu cuplikan lebih dulu. Opsi ini saya tunda karena persetujuan bahan dan beban persiapan belum jelas.
+
+**Keputusan yang bisa berubah.** Pilih A untuk kesulitan menemukan sumber. Beralih ke B jika peserta sudah menemukan sumber tetapi tetap gagal menggunakan aturan sitasi kelas, setelah bahan dan kapasitas ulasan disetujui.
+
+**Jejak penggunaan AI.** Dalam revisi, AI membantu memisahkan posisi dan kebutuhan. Pembaca bisa membandingkan kalimat Asdos “Aku bisa kasih satu komentar” dalam rekonstruksi dengan tafsir “beban dapat diprediksi” di tabel. Yang pertama merupakan batas yang dicatat, sedangkan yang kedua masih perlu diperiksa dengan pertanyaan “Kalau satu contoh perlu persiapan tambahan, bagian mana yang paling berat?”
 
 ### Memeriksa keputusan lewat respons setiap pihak
 
@@ -145,7 +155,7 @@ Dalam rekonstruksi praktik di atas, pilihan **A** diterima dengan syarat tetap i
 
 Kalau demo bergeser ke kelas, persetujuan internal ini tidak saya bawa otomatis. Materi dan aturan penggunaan AI perlu dibahas lagi dengan dosen.
 
-### Kapan saya akan memilih opsi kelas? · tiket 1610
+### Kapan saya akan memilih opsi kelas?
 
 Saya menguji pilihan A dengan satu keberatan. Kalau mahasiswa kesulitan karena aturan sitasi khusus mata kuliah, demo internal dengan teks fiktif bisa berhasil tetapi tetap gagal menjawab masalahnya. Opsi B lebih berguna dalam kasus itu jika dosen mengizinkan satu cuplikan tugas dan Asdos cukup mengulas satu contoh.
 
@@ -157,8 +167,8 @@ Saya akan meminta mahasiswa menyebut satu kesulitan yang hanya muncul pada tugas
 
 ### Membandingkan demo internal dan tugas kelas
 
-::: {.callout-note title="Rekonstruksi percakapan"}
-Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Perbandingan opsi kelas dan internal dikembangkan saat revisi.
+::: {.callout-note collapse="true" title="Rekonstruksi percakapan dengan bantuan AI"}
+Saya mengingat pokok percakapannya. AI membantu menyusun ulang dialog. Kalimat dan urutan berikut bersifat ilustratif. Perbandingan opsi kelas dan internal dikembangkan saat revisi.
 
 **Saya** — kalo sama sama satu contoh, mending kita coba di grup dulu apa langsung pake tugas kelas?
 

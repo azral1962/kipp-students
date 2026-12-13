@@ -12,6 +12,12 @@ categories: [Assessment, UTS]
 
 **Penilaian mandiri revisi · 20/20** untuk kelengkapan dokumentasi portfolio. Nilai UTS mengikuti skala 100 dan bobot per komponen.
 
+## Pemeriksaan moderasi UTS {#revisi-w08}
+
+Tiket 890 mengusulkan 100/100 untuk makalah dan masing-masing dari lima sesi. Statusnya **menunggu persetujuan dosen**. Saya mempertahankan rekap asesmen resmi di bawah agar usulan dan nilai yang sudah disahkan dapat diperiksa terpisah.
+
+Pada laporan 12 Desember, Lampiran C.3.35 mencatat kolom tautan 2a, 2b, 3a dan 3b kosong. [Daftar sumber sebelum dan sesudah revisi](#tautan-ulang) menyediakan empat pasangan tautan untuk pencocokan. Makalah juga memerlukan nilai resmi sebelum nilai administratif dapat dihitung.
+
 ## Identitas dan status paket
 
 | Elemen | Isi mahasiswa |
@@ -52,7 +58,7 @@ Acuan saya adalah *Asesmen CPMK 2026*, Lampiran C.3.35 dan F.3.35, NIM 18225091.
 
 **Nilai administratif UTS masih belum bisa dihitung.** BT berarti belum terukur. Sesi 1 memperoleh 3, 2, 3, 3, 3, 3 untuk D1–D6 pada pemeriksaan 11 Desember 2026. Angka 100 di usulan AI pada laporan awal tidak masuk kolom asesmen ini.
 
-## Tautan laporan untuk pemeriksaan ulang
+## Tautan laporan untuk pemeriksaan ulang {#tautan-ulang}
 
 Keempat sesi berikut sudah ada pada versi yang dirujuk Lampiran F.3.35. Untuk mencocokkan dokumen sebelum dan sesudah revisi, gunakan tautan sesuai sesi.
 

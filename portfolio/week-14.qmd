@@ -8,6 +8,8 @@ description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
 
+*Tindak lanjut tiket 1698 · [Lihat bagian yang direvisi](#revisi-w14)*
+
 ## Kompetensi target
 
 Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
@@ -116,6 +118,22 @@ Saya mencoret “bilang saja ya, Kak” karena kalimat itu tetap menuntut jawaba
 
 Kalau Kakak mengizinkan, baru saya kirim contoh dan menanyakan bagian instruksi yang membingungkan. Tanpa jawaban, saya tahan pengiriman. Sebelum melampirkan file, saya akan cek nama, komentar dokumen, dan izin akses. AI membantu menyusun pilihan kata. Keputusan menghubungi penerima dan isi lampiran tetap saya pegang.
 
+### Memeriksa batas izin pada setiap pesan {#revisi-w14}
+
+Saya membaca draf awal AI dan menandai dua permintaan yang tercampur. “Boleh beri satu catatan” membuat penerima perlu mempertimbangkan pekerjaan sebelum melihat bahannya. Saya memindahkan permintaan tersebut ke pesan terpisah. Saya juga menghapus “bilang saja ya” karena menolak pun memerlukan waktu.
+
+| Keadaan | Tindakan dan contoh redaksi saya | Bukti untuk mengecek keputusan |
+|---|---|---|
+| Belum ada izin | Kirim pertanyaan izin saja. Tahan contoh. | Pesan pertama tanpa lampiran. |
+| Hanya boleh satu baris | “Siap Kak, satu baris aja. Empat dari enam berhasil. Klaimnya ‘semua berhasil’. Kata mana yang perlu diganti?” | Satu contoh dalam badan pesan, tanpa dokumen tambahan. |
+| Bersedia membaca, sedang sibuk | “Makasih Kak, cukup dibaca kalau sempat. Aku tunggu sampai Kakak siap kalau mau bahas.” | Tidak ada permintaan ulasan atau tenggat baru. |
+| Menolak | “Siap Kak, makasih udah ngabarin.” | Tidak ada pengiriman bahan lanjutan. |
+| Bersedia mengulas | Minta satu bagian instruksi yang perlu diubah, lalu kirim kembali hanya bagian yang direvisi. | Masukan, versi awal, versi baru dan tanggapan jika ada. |
+
+**Uji instruksi.** Mengganti “semua” dengan “sebagian” memenuhi perintah lama tetapi menghilangkan penyebut. Saya mengubahnya menjadi “Tulis ulang klaim dengan menyebut jumlah yang berhasil dan jumlah yang mencoba.” Jawaban yang bisa diperiksa adalah “Empat dari enam peserta berhasil.” Ini menguji kualitas instruksi. Bukti respons langsung Asdos perlu dicatat terpisah.
+
+[Panduan percakapan dan pencatatan untuk W06, W07, W09 dan W14](../assets/portfolio/asdos-panduan.txt)
+
 ### Setelah Asdos menjawab
 
 | Respons yang mungkin | Tindak lanjut saya |
@@ -152,8 +170,8 @@ Hanya jika Asdos bersedia, saya akan bertanya bagian mana yang membuatnya perlu 
 
 ### Memisahkan izin membaca dan izin mengulas
 
-::: {.callout-note title="Rekonstruksi percakapan"}
-Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Urutan pesan menggambarkan perbedaan izin untuk membaca dan izin untuk mengulas.
+::: {.callout-note collapse="true" title="Rekonstruksi percakapan dengan bantuan AI"}
+Saya mengingat pokok percakapannya. AI membantu menyusun ulang dialog. Kalimat dan urutan berikut bersifat ilustratif. Urutan pesan menggambarkan perbedaan izin untuk membaca dan izin untuk mengulas.
 
 **Saya** — kak boleh kirim satu contoh latihan baca jurnal ga? satu baris aja
 
@@ -170,7 +188,7 @@ Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berd
 **Asdos** — nah itu lebih jelas
 :::
 
-### Batas izin dari percakapan sebelumnya · tiket 1613
+### Batas izin dari percakapan sebelumnya
 
 [Asdos di W06](week-06.qmd#respons-asdos) mengoreksi dugaan saya soal waktu koreksi. Karena itu saya memusatkan contoh pada pencarian kalimat sumber tanpa menjanjikan penghematan waktu. Respons W06 memberi alasan untuk memilih isi pesan. Saya masih perlu izin baru untuk mengirim contoh W14.
 

@@ -8,6 +8,8 @@ description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
+*Tindak lanjut tiket 1697 · [Lihat bagian yang direvisi](#revisi-w13)*
+
 ## Kompetensi target
 
 Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
@@ -168,10 +170,28 @@ Saya menyiapkan [kartu uji angka untuk 2–3 mahasiswa baru](../assets/portfolio
 
 Saya akan menyimpan jawaban pertama dengan izin, lalu menandai apakah pembaca menganggap panduan mempercepat pekerjaan. Jika iya, saya akan menambahkan “Waktu tanpa panduan belum dicatat” tepat di samping angka dan meminta pembaca menjelaskan ulang dengan bahasanya sendiri. Jawaban asli mahasiswa baru belum dilampirkan. Ilustrasi dialog tidak saya hitung sebagai data uji publik.
 
+### Uji dua tahap dengan pembaca di luar tim {#revisi-w13}
+
+Saya memisahkan dua kemampuan yang sebelumnya tercampur. Pembaca dapat menemukan Tabel 3 dengan benar tetapi tetap menarik kesimpulan sebab-akibat dari angka 7 dari 10. Karena itu penilaian saya menggunakan dua tugas terpisah.
+
+1. Berikan [kartu angka](../assets/portfolio/week-13-angka.txt) kepada mahasiswa baru yang tidak ikut membuat materi. Simpan kalimat pertama sebelum memberi petunjuk.
+2. Berikan [kartu artikel](../assets/portfolio/week-13-uji-pembaca.txt). Minta pembaca menunjukkan nomor tabel, dua ukuran dan arah perbedaannya.
+3. Gunakan satu pertanyaan di bawah hanya bila diperlukan. Minta pembaca menulis ulang pesannya tanpa melihat kunci. Simpan versi awal dan akhir dengan izin.
+
+| Jika pembaca menyimpulkan… | Pertanyaan koreksi langsung | Tanda bahwa koreksi dipahami |
+|---|---|---|
+| Panduan membuat pengerjaan lebih cepat. | Berapa lama kelompok tanpa panduan mengerjakannya? | Pembaca menyebut data pembanding belum tersedia. |
+| Tiga orang lainnya gagal. | Apa yang tercatat setelah menit ke-15? | Pembaca membedakan belum selesai dalam batas waktu dan gagal. |
+| Perasaan belajar sama dengan hasil tes. | Di Tabel 3, kolom mana yang mengukur perasaan dan mana yang mengukur hasil tes? | Pembaca menyebut FOL lebih rendah dan TOL lebih tinggi untuk kelompok aktif. |
+
+**Perubahan langsung pada materi.** Saya menguji risiko salah tafsir dengan menyandingkan judul “7 dari 10 selesai” dan judul revisi “Dalam latihan fiktif, 7 dari 10 selesai dalam 15 menit. Waktu tanpa panduan belum diukur.” Judul kedua tetap menyebut batas perbandingan saat dipotong dari artikel.
+
+[Formulir hasil awal dan koreksi](../assets/portfolio/week-13-respons.txt) masih kosong. Untuk menjaga independensi, saya akan membedakan jawaban spontan, jawaban setelah bantuan, dan jawaban yang belum tepat.
+
 ### Tiga kemungkinan pembacaan angka 7 dari 10
 
-::: {.callout-note title="Rekonstruksi percakapan"}
-Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Tiga peran di bawah menggambarkan kemungkinan penafsiran angka. Jumlah tokoh tidak menunjukkan jumlah responden.
+::: {.callout-note collapse="true" title="Rekonstruksi percakapan dengan bantuan AI"}
+Saya mengingat pokok percakapannya. AI membantu menyusun ulang dialog. Kalimat dan urutan berikut bersifat ilustratif. Tiga peran di bawah menggambarkan kemungkinan penafsiran angka. Jumlah tokoh tidak menunjukkan jumlah responden.
 
 **Saya** — di contoh fiktif ini 7 dr 10 orang yg pake panduan selesai dalam 15 menit. menurut lu artinya apa?
 

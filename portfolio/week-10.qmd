@@ -8,6 +8,8 @@ description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
 
+*Tindak lanjut tiket 1694 · [Lihat bagian yang direvisi](#revisi-w10)*
+
 ## Kompetensi target
 
 Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
@@ -40,6 +42,27 @@ Draf [Week 9](week-09.qmd) membantu saya merumuskan manfaat workbook bagi Asdos.
 Saya mengusulkan opsi pertama. Kepentingan bersama yang ingin saya cek adalah mendapatkan feedback yang bisa dipakai dari satu baris latihan dengan beban yang disepakati. Jika keberatan menyangkut waktu, saya akan menanyakan jumlah menit yang bisa disediakan dan mengurangi cakupan.
 
 **Kalimat negosiasi untuk latihan.** “Kak, aku nangkep masukan bahwa Asdos sudah bisa pakai AI di pendampingan yang sekarang. Kalau aku kirim satu contoh buat dicek, boleh? Aku pengin tahu apakah ada bagian yang kepakai. Kalau Kakak bersedia, kapan enaknya aku follow up?” Pertanyaan ini membatasi permintaan pada ulasan bahan. Keputusan tentang bentuk program dapat dibahas setelah ada hasil uji. [Masukan yang mendasari revisi](week-13.qmd#masukan-rekan)
+
+## Peta wewenang untuk tiga pilihan {#revisi-w10}
+
+Saya dapat menawarkan jadwal dan menerima hasil. Saya tidak dapat menetapkan jam kerja rekan atau memberi izin penggunaan bahan kelas. Saya menyusun peta ini saat meninjau kembali negosiasi.
+
+| Pilihan | Pengusul dan pelaksana | Persetujuan akhir dan hak menolak | Batas keputusan dan jejaknya |
+|---|---|---|---|
+| A · Uji internal satu baris | Saya menyiapkan contoh. Rekan memilih waktu dan memberi catatan. | Rekan bisa menolak beban atau waktunya. Perubahan tenggat berlaku setelah kami berdua setuju. Saya memeriksa hasilnya. | Dalam [rekonstruksi H0](#praktik-h0), rekan menolak H+3 dan mengusulkan H+4. Saya menerima dan membatasi ulasan pada satu baris. |
+| B · Uji pada tugas kelas | Saya mengusulkan bahan. Asdos menilai kapasitas ulasan. | Dosen menentukan kelayakan bahan dan izin kelas. Asdos dapat menolak tambahan pekerjaan. Peserta memutuskan keikutsertaan sukarela masing-masing. | Persetujuan A tidak berlaku untuk B. Tanpa izin kelas, bahan tetap internal. |
+| C · Tunda dan kumpulkan pertanyaan | Saya menunda pengiriman. Rekan dapat mengusulkan waktu baru. | Tiap orang berhak menghentikan keterlibatannya. Saya perlu persetujuan pemilik pesan untuk mengutipnya. | Jika jadwal pengganti belum disepakati, saya tidak mencatat tenggat baru. |
+
+**Uji keputusan.** Jika dosen mengizinkan B tetapi Asdos belum sanggup mengulas, saya masih harus menunda ulasan atau kembali ke A bersama rekan yang bersedia. Izin memakai bahan dan kesediaan meluangkan waktu adalah dua keputusan berbeda.
+
+| Peristiwa pada opsi A | Waktu menurut catatan | Yang dapat diperiksa |
+|---|---|---|
+| Cek kesiapan | H+3 | Tenggat awal sudah diganti. |
+| Batas pengiriman | H+4, 18.00 WIB | Waktu yang diminta dalam kesepakatan. |
+| Pesan berisi hasil dikirim | Belum diketahui | Perlu waktu pada pesan keluar rekan atau metadata unggahan. |
+| Saya mengonfirmasi penerimaan | H+4, 19.00 WIB | Selisih satu jam dari batas tidak membuktikan keterlambatan. |
+
+Peta ini menjelaskan logika keputusan saya. Pihak lain belum memverifikasi tabel ini secara tertulis.
 
 ## Bagian 2 · Formula kesepakatan presisi
 
@@ -92,7 +115,7 @@ Dalam uji tertulis, [prototipe yang dirujuk](week-07.qmd#demo-satu-baris) memuat
 
 **Posisi sebelum praktik.** Rekan meminta contoh dan akan mengecek jadwal. Usulan ulasan menunggu konfirmasi. Langkah berikutnya adalah menyiapkan tautan dan menyepakati tenggat yang sanggup ia penuhi.
 
-## Catatan praktik · Dari janji sampai penerimaan
+## Catatan praktik · Dari janji sampai penerimaan {#praktik-h0}
 
 Dialog berikut merupakan rekonstruksi percakapan setelah rekan melihat contoh. H0 adalah hari kesepakatan untuk praktik ini.
 
@@ -151,8 +174,8 @@ Yang berubah setelah rekan bertanya adalah isi kolom terakhir. Pergeseran waktu 
 
 ### Menegosiasikan ulang tenggat
 
-::: {.callout-note title="Rekonstruksi percakapan"}
-Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Waktu dan lingkup tugas mengikuti catatan praktik di atas.
+::: {.callout-note collapse="true" title="Rekonstruksi percakapan dengan bantuan AI"}
+Saya mengingat pokok percakapannya. AI membantu menyusun ulang dialog. Kalimat dan urutan berikut bersifat ilustratif. Waktu dan lingkup tugas mengikuti catatan praktik di atas.
 
 **Saya** — lu sempet cek satu baris sama kasih satu catatan h+3 ga?
 
@@ -169,7 +192,7 @@ Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berd
 **Saya** — iya sama catatan tadi udh cukup
 :::
 
-### Bagian chat yang perlu dicocokkan · tiket 1609
+### Bagian chat yang perlu dicocokkan
 
 Saya perlu memeriksa tiga potongan percakapan asli agar pembaca bisa membedakan persetujuan awal, perubahan jadwal, dan penerimaan hasil.
 

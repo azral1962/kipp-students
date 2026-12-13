@@ -8,6 +8,8 @@ description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
 ---
 
+*Tindak lanjut tiket 1687 · [Lihat bagian yang direvisi](#revisi-w02)*
+
 ## Kompetensi target
 
 Memisahkan event, fact, story, emotion, internal character, choice, dan action.
@@ -59,9 +61,19 @@ Alternative pertama paling berguna karena sesuai fakta, mengurangi emosi jengkel
 ## Evidence
 
 ::: {.evidence-block}
-Bukti percakapan dan kondisi kamar saat teman menginap. Kontribusi saya adalah memutuskan untuk mempersilakan teman menginap, mengatur ruang tidur agar tetap nyaman, dan membuat janji untuk membantu mencari kunci keesokan harinya.
+### Pesan yang bisa dicocokkan dengan gambar {#revisi-w02}
 
-![Bukti chat dan kondisi menginap teman yang kehilangan kunci](../assets/portfolio/week-02-evidence.png)
+[Transkripsi anonim](../assets/portfolio/week-02-chat.txt) · [Tangkapan layar sumber](../assets/portfolio/week-02-evidence.png)
+
+| Tanggal dan jam | Pengirim | Isi yang terlihat |
+|---|---|---|
+| 31 Juli 2026, 23.25 | Teman | Berbagi lokasi. Detail peta saya lewatkan. |
+| 31 Juli 2026, 23.28 | Teman | “dah ditutup kosannya co” |
+
+Pesan ini menunjukkan kendala masuk kos. Pesan “ini nyampe” di bagian atas bertanggal 25 Juli, enam hari lebih awal. Saya tidak menggunakannya untuk membuktikan kedatangan setelah kejadian 31 Juli.
+
+**Sebelum memberi jawaban**, saya ingin menolak karena lelah. Dorongan itu terjadi dalam hati. **Setelah memberi jeda**, saya mempersilakan teman menginap dan merencanakan bantuan pukul 08.00 selama 30 menit. Bagian ini berasal dari jurnal saya. Gambar belum memperlihatkan permintaan menginap, izin saya, atau persetujuan waktu pencarian.
+
 :::
 
 ## Analisis Komunikasi
@@ -77,7 +89,7 @@ Bukti percakapan dan kondisi kamar saat teman menginap. Kontribusi saya adalah m
 
 ## Penggunaan AI
 
-Tidak menggunakan AI untuk episode ini. Seluruh refleksi dan keputusan berasal dari proses internal dan percakapan langsung dengan teman. Jika ke depan menggunakan AI, saya akan mencatat prompt dan bagian yang dipakai atau ditolak serta memeriksa akurasi dan privacy.
+Keputusan saat kejadian saya ambil sendiri. Saat revisi, AI membantu menyalin kutipan, memeriksa urutan tanggal dan menyusun latihan batas waktu.
 
 ## Feedback dan Tindak Lanjut
 
@@ -93,7 +105,7 @@ Saya sempat menyamakan dua hal, capek dan merasa direpotkan. Yang pertama saya r
 
 Untuk permintaan serupa, kalimat yang ingin saya pakai adalah “Boleh nginap. Aku udah capek, jadi malam ini aku langsung tidur, ya. Besok kita pikirin kuncinya.” Kalau teman masih perlu bantuan mendesak, saya akan tanya apa yang perlu dibereskan malam itu. Ukuran keberhasilan saya adalah bisa menyampaikan batas dengan tenang. Ucapan terima kasih teman hanya memberi gambaran tentang pengalamannya.
 
-### Kalau bantuan tidak bisa menunggu sampai pagi · tiket 1602
+### Kalau bantuan tidak bisa menunggu sampai pagi
 
 Waktu itu saya tahu saya lelah. Saya belum tahu apakah teman saya hanya perlu tempat tidur atau juga perlu mengambil sesuatu dari kos malam itu. Menunda semua urusan sampai pukul 08.00 bisa merugikan dia. Menjanjikan pencarian tanpa batas malam itu juga bisa membuat saya terlalu lelah untuk membantu besok.
 

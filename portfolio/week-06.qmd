@@ -8,6 +8,8 @@ description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
 ---
 
+*Tindak lanjut tiket 1689 · [Lihat bagian yang direvisi](#revisi-w06)*
+
 ## Kompetensi target
 
 Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
@@ -105,8 +107,8 @@ Saya akan menunggu contoh masalah dari lawan bicara sebelum menunjukkan workbook
 
 ### Mengubah pembuka setelah mendengar Asdos
 
-::: {.callout-note title="Rekonstruksi percakapan"}
-Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Respons Asdos juga saya rangkum di [catatan pitch](#respons-asdos).
+::: {.callout-note collapse="true" title="Rekonstruksi percakapan dengan bantuan AI"}
+Saya mengingat pokok percakapannya. AI membantu menyusun ulang dialog. Kalimat dan urutan berikut bersifat ilustratif. Respons Asdos juga saya rangkum di [catatan pitch](#respons-asdos).
 
 **Saya** — kak kalo ada tugas baca jurnal, yg bikin lama tuh pas koreksinya ya?
 
@@ -123,7 +125,23 @@ Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berd
 **Saya** — oke kak, gw coba mulai dari satu klaim sama kalimat sumbernya dulu
 :::
 
-**Umpan balik LLM · tiket 1606.** Total rubrik 14, status *perlu revisi*. Saya mengoreksi keterangan tentang lawan bicara pada versi sebelumnya. Saya melakukan pitch langsung kepada Asdos. [Catatan praktik](#respons-asdos) memuat koreksi dari Asdos, perubahan pertanyaan saya, dan jawaban lanjutannya.
+### Menutup pitch dengan satu keputusan {#revisi-w06}
+
+Koreksi Asdos mengubah pekerjaan saya. Saya semula mengangkat waktu koreksi, lalu mengubah latihan supaya mahasiswa menunjukkan letak bukti. Perubahan itu bisa diperiksa pada [kolom sumber di W07](week-07.qmd#demo-satu-baris). Saya sudah menyiapkan contoh yang bisa ditinjau. Kesediaan Asdos untuk meninjau perlu saya tanyakan terpisah.
+
+**Penutup yang saya siapkan setelah Asdos menjelaskan kesulitannya**
+
+> Kak, boleh aku kirim satu baris latihan untuk mencari sumber? Kalau setelah lihat Kakak bersedia cek, aku cuma perlu tahu apakah lokasi buktinya bisa ditemukan tanpa tanya lagi. Kapan kira-kira enak dicek?
+
+| Jawaban yang mungkin | Tindakan yang menjadi tanggung jawab saya |
+|---|---|
+| Hanya mengizinkan pengiriman | Kirim satu contoh dan berhenti di situ. |
+| Bersedia mengecek dan memberi waktu | Ulangi batas satu baris, tanggal dan bentuk jawaban. Catat koreksi pada baris yang sama. |
+| Keberatan atau belum menjawab | Tahan pengiriman. Saya tetap bisa [menguji format sendiri](week-07.qmd#revisi-w07). |
+
+Yang menentukan adanya komitmen adalah jawaban Asdos tentang tindakan dan waktu. Pengakuan bahwa mahasiswa sulit mencari sumber baru menunjukkan perhatian.
+
+Saya mengoreksi keterangan tentang lawan bicara pada versi sebelumnya. Saya melakukan pitch langsung kepada Asdos. [Catatan praktik](#respons-asdos) memuat koreksi dari Asdos, perubahan pertanyaan saya, dan jawaban lanjutannya.
 
 **Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 16/16 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
 

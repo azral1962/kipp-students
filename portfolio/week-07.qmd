@@ -8,6 +8,8 @@ description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
 ---
 
+*Tindak lanjut tiket 1692 · [Lihat bagian yang direvisi](#revisi-w07)*
+
 ## Kompetensi target
 
 Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
@@ -93,6 +95,25 @@ Pertanyaan rekan tentang nomor tabel membuat saya sadar bahwa instruksi “kutip
 
 Untuk contoh latihan, angka empat baru bermakna setelah pembaca tahu ada enam peserta. Dengan format itu Asdos bisa mengecek kata “semua” tanpa menebak asal angkanya. Pertanyaan tadi menunjukkan rekan mulai membayangkan pemakaian pada jurnal lain. Saya masih perlu melihat apakah ia bisa menemukan sel yang tepat tanpa arahan.
 
+### Uji ketepatan rujukan pada 30 sel {#revisi-w07}
+
+Dalam [laporan UTS 2a](UTS/hasil_2a_18225091.qmd), baris *Knowledge* memuat dua penjelasan berbeda. Pada kolom *Awal*, saya menduga masalahnya manajemen waktu. Pada kolom *Akhir*, saya mencatat ketidakadilan kontribusi dan ketidakjelasan tugas. Rujukan “lihat Knowledge” memungkinkan pembaca mengambil kesimpulan yang berlawanan dengan maksud saya.
+
+Saya menguji satu perubahan pada tabel yang sama di [lima laporan UTS](week-08.qmd). Setiap laporan menyumbang tiga baris (*Attitude*, *Knowledge*, *Skill*) dan dua sasaran (*Awal*, *Akhir*). Saya membatasi pencarian pada dua kolom itu. Untuk setiap sasaran, skrip menghitung jumlah sel yang sesuai dengan petunjuk lalu membandingkan isi sel dengan posisi kolom di berkas sumber.
+
+| Petunjuk yang diuji | Kandidat per sasaran | Rujukan yang menunjuk tepat satu sel |
+|---|---:|---:|
+| Laporan, tabel dan baris | 2 | 0 dari 30 |
+| Laporan, tabel, baris dan kolom | 1 | 30 dari 30 |
+
+**Keputusan desain.** Saya mempertahankan nama kolom sebagai isian wajib untuk tabel. Pada contoh 2a, rujukan lengkapnya adalah tabel perubahan diri, baris *Knowledge*, kolom *Akhir*, baris sumber 245. Jika lokasi dan isi berbeda, pemeriksa cukup menandai sel yang keliru.
+
+**Batas hasil.** Ini uji otomatis atas ketepatan alamat sel. Angka 0 berarti ada dua kandidat yang sama-sama mungkin. Belum ada pengukuran berapa kali manusia memilih sel yang salah atau berapa detik yang dihemat. Struktur tabel lain dengan judul kolom berulang perlu diuji terpisah.
+
+[Unduh 30 hasil pemeriksaan](../assets/portfolio/week-07-hasil.csv) · [Skrip pemeriksaan](../assets/portfolio/week-07-cek.py.txt) · [Lembar uji waktu pemeriksa](../assets/portfolio/week-07-waktu.txt)
+
+Untuk mengulang pemeriksaan dari direktori utama repositori, jalankan `python assets/portfolio/week-07-cek.py.txt`.
+
 ### Lembar koreksi singkat yang bisa langsung dicoba {#cek-cepat}
 
 [Buka lembar perbandingan sebelum dan sesudah revisi](../assets/portfolio/week-07-ulasan.txt). Saya memakai paragraf yang sama agar perubahan instruksi mudah terlihat. Karena pembaca sudah melihat teks saat mencoba bagian A, perbedaan waktu saja belum cukup untuk membuktikan versi B lebih cepat.
@@ -127,8 +148,8 @@ Jika ada yang belum dicentang, tandai satu bagian yang perlu diperbaiki. Perubah
 
 ### Saat angka latihan dipertanyakan
 
-::: {.callout-note title="Rekonstruksi percakapan"}
-Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Bagian tentang angka 4 dari 6 memakai data contoh.
+::: {.callout-note collapse="true" title="Rekonstruksi percakapan dengan bantuan AI"}
+Saya mengingat pokok percakapannya. AI membantu menyusun ulang dialog. Kalimat dan urutan berikut bersifat ilustratif. Bagian tentang angka 4 dari 6 memakai data contoh.
 
 **Saya** — kak ini gw coba bikin contoh, 4 dr 6 orang nemu kalimat sumbernya
 
@@ -145,7 +166,7 @@ Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berd
 **Asdos** — oke, jd bisa langsung cek sel yg dimaksud
 :::
 
-### Menguji instruksi baru dengan sumber berbentuk tabel · tiket 1607
+### Menguji instruksi baru dengan sumber berbentuk tabel
 
 Saat rekan menanyakan nomor tabel, saya masih meminta satu kalimat. Jawaban saya waktu itu menyulitkan orang yang sedang membaca angka. Dalam revisi ini saya mencoba sendiri petunjuk baru pada [artikel yang dibahas di W09](week-09.qmd#cek-sumber).
 

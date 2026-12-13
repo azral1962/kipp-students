@@ -8,6 +8,8 @@ description: "Satu meaning untuk lima person atau character."
 categories: [Fondasi, Language]
 ---
 
+*Tindak lanjut tiket 1691 · [Lihat bagian yang direvisi](#revisi-w04)*
+
 ## Kompetensi target
 
 Mengadaptasi repertoire dan language tanpa mengubah core meaning.
@@ -101,7 +103,18 @@ Saya pakai tiga patokan untuk membaca ulang kelima versi. Tenggat tinggal tiga h
 
 Pertanyaan rekan teknis tentang sensor menunjukkan kata “prototipe” terlalu luas. Teman nonteknis menangkap bahwa uji masih menunggu. Tiga baris lain adalah rencana pemeriksaan. Saya belum punya respons untuk menyimpulkan kelima versi sama efektifnya.
 
-### Meminta komitmen yang bisa dicek · tiket 1604
+### Komitmen yang terlihat dalam balasan grup {#revisi-w04}
+
+Di tangkapan layar 11 Agustus, pesan “gw propo” mengutip langsung pesan saya “jangan lu semua”. Hubungan balasan ini penting karena memperlihatkan siapa menanggapi permintaan pembagian kerja.
+
+| Permintaan atau informasi | Respons tertulis | Tanggung jawab yang bisa dicatat |
+|---|---|---|
+| Saya meminta agar tugas dibagi. | Anggota tim membalas “gw propo” pukul 10.40. | Rekan mengambil proposal. Jam selesai belum disebut. |
+| Rekan menyebut aplikasi dan video belum disentuh. | Saya menulis “yauds gw aplikasi” pukul 10.41. | Saya mengambil aplikasi. Tanggung jawab video masih terbuka. |
+
+Saya juga menanyakan arti target 50%. Kalau tim mengukur jumlah fitur, saya perlu daftar fitur dan status masing-masing. Kalau tim mengukur fungsi, saya perlu menunjukkan alur yang sudah bisa dijalankan. Kedua ukuran bisa menghasilkan laporan progres berbeda. Saya tidak mencatat 50% sebagai capaian sampai ukuran itu disepakati.
+
+### Meminta komitmen yang bisa dicek
 
 Rekan teknis bertanya apakah tugasnya mencakup uji sensor. Saya perlu memastikan dua hal secara terpisah, yaitu pekerjaan yang bersedia ia ambil dan waktu ia bisa melaporkan hasilnya.
 

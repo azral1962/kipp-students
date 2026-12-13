@@ -8,6 +8,8 @@ description: "Evidence person, personality, character, objective, repertoire, la
 categories: [Fondasi, Person]
 ---
 
+*Tindak lanjut tiket 1686 · [Lihat bagian yang direvisi](#revisi-w01)*
+
 ## Kompetensi target
 
 Membedakan person, personality, dan character serta memilih objective, repertoire, dan language yang sesuai.
@@ -61,9 +63,9 @@ Berikut adalah bukti chat WhatsApp saat saya membantu melayout pain points dan m
 | Person dan character | Saya hadir sebagai teman dalam konteks tugas kelompok lomba. N sebagai person yang sedang kebingungan merumuskan pertanyaan interview. Character yang saya ambil adalah teman yang suportif namun tetap berorientasi pada tugas. |
 | Objective dan state | State awal, kebingungan tentang isi pertanyaan interview. State tujuan, pertanyaan terumuskan dengan baik. Objective tercapai karena daftar pertanyaan berhasil disusun dan dirangkum di Docs. |
 | Repertoire dan language | Repertoire utama adalah memberi saran dan mengelaborasi ide. Language yang saya gunakan semi autoritatif, santai tapi terkesan semi formal, dengan nada imperatif yang mengarahkan. Contoh, melayout pain points lalu mengarahkan untuk dielaborasi. |
-| Response dan adaptation | Respons N baik, ia menjadi mengerti dan menyampaikan terima kasih atas saran yang diberikan. Karena respons positif, saya tidak perlu melakukan adaptasi besar dan melanjutkan untuk mengelaborasi dengan AI. |
+| Response dan adaptation | N membalas singkat dan mengirim tautan Docs. Saya telanjur memberi arahan sebelum mengecek apa yang dibutuhkan. |
 | Agreement dan action | Kesepakatan, saya menyusun pain points dan mengelaborasi dengan AI, kemudian N merangkum hasil elaborasi tersebut di Google Docs sebagai daftar pertanyaan final untuk interview. |
-| Relationship outcome | Relasi membaik dan tetap terjaga dengan baik. Kolaborasi berjalan lancar dan saling mendukung untuk persiapan lomba selanjutnya. |
+| Relationship outcome | Kami melanjutkan kerja di dokumen bersama. Saya belum menanyakan apakah cara saya memberi arahan memudahkan N. |
 
 ## Penggunaan AI
 
@@ -83,11 +85,23 @@ Waktu N dan saya menyiapkan wawancara GSA, saya langsung menyusun daftar masalah
 
 Sekarang saya akan mulai dengan “Terakhir kali ada mahasiswa minta bantuan akademik, kamu menanganinya sampai tahap apa?” Setelah N merangkum di Docs, kami bisa menandai mana pengalaman narasumber dan mana dugaan kami. Ucapan terima kasih N menunjukkan bantuan saya diterima. Mutu pertanyaannya baru bisa dinilai dari ruang yang tersedia untuk jawaban berbeda.
 
-### Menangkap keraguan lebih awal · tiket 1601
+### Membaca jeda dalam chat tim {#revisi-w01}
 
-Pukul 09.15, pesan “gmnhh” masuk ke grup. Saya langsung mengirim beberapa saran, mulai dari membuka wawancara sampai memakai GPT. Saat membaca ulang, saya melihat dua kemungkinan. Teman saya mungkin bingung mau bertanya apa, atau hanya ingin tahu pembagian kerja. Balasan “Okhhhh” pukul 09.21 belum membedakan keduanya. Tautan Docs pukul 09.29 menunjukkan ada draf untuk diperiksa.
+Saya membaca ulang [percakapan 13 September](../assets/portfolio/week-01-evidence.png) dan menandai dua tempat saya bisa mengubah arah sebelum memberikan saran berikutnya.
 
-Kalau mengulang percakapan itu, sebelum mengirim instruksi kedua saya akan bertanya, “Yang masih ngeganjel pertanyaan pembukanya atau siapa yang nulis?” Kalau masalahnya pembuka, saya tawarkan satu contoh dan minta N memilih kata yang terasa menggiring. Kalau pembagian kerja yang belum jelas, saya tawarkan menulis pembuka dan minta N mengecek urutannya. Saya baru lanjut setelah tahu bagian mana yang N ingin pegang.
+| Sinyal yang terlihat | Dua kemungkinan | Yang saya lakukan dan yang bisa diperbaiki |
+|---|---|---|
+| 09.15 · “gmnhh” | N perlu pertanyaan pembuka atau hanya menunggu pembagian kerja. | Pukul 09.17 saya langsung menyarankan topik. Sebelum menyarankan GPT, saya seharusnya mengecek bagian yang belum jelas. |
+| 09.21 · “Okhhhh” | N mungkin memahami usulan atau sekadar mengakui sudah membaca. | Saya sudah mengirim beberapa instruksi. Balasan pendek itu belum memberi tahu saya mana yang berguna. |
+| 09.29 · Tautan Docs | Ada bahan untuk diperiksa bersama. | Sekarang saya bisa beralih dari memberi instruksi ke meninjau satu pertanyaan di dokumen. |
+
+**Latihan mengulang keputusan pukul 09.17**
+
+> Yang lu tunggu dari gw topik pertama atau pembagian tugasnya?
+
+Jika N butuh topik, cukup satu pertanyaan terbuka tentang pengalaman terakhir GSA. Jika N butuh pembagian tugas, saya ambil bagian pembuka dan minta N memilih bagian yang ingin ia susun. Jika N sudah punya draf, saya minta izin mengomentari satu kalimat yang menggiring jawaban.
+
+Saya terlalu cepat membaca persetujuan dari panjang balasan. Ukuran yang lebih berguna adalah apakah N bisa menjelaskan pilihannya atau mengoreksi usulan saya. Pertanyaan klarifikasi di atas saya susun setelah membaca ulang chat.
 
 **Penilaian mandiri revisi · 20/20.** Penilaian ini mencakup pembacaan ulang situasi, tujuan, pilihan bahasa, tanggapan, dan langkah lanjut. Rincian awal di bawah tetap menunjukkan keterbatasan praktik pertama.
 

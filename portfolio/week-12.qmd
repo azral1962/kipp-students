@@ -8,6 +8,8 @@ description: "Framing, deliberation, sufficient agreement, dan collective action
 categories: [Community, Deliberation]
 ---
 
+*Tindak lanjut tiket 1696 · [Lihat bagian yang direvisi](#revisi-w12)*
+
 ## Kompetensi target
 
 Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
@@ -29,6 +31,21 @@ Saya ingin membahas bagaimana komunitas belajar satu mata kuliah bisa membantu m
 | Asdos | Kapasitas koreksi belum diukur | “Format baru bisa menambah pekerjaan.” | Beban yang bisa dijaga | Memilih satu contoh pendek |
 | Dosen | Kebijakan kelas dan bahan yang diizinkan perlu dikonfirmasi | “Mahasiswa perlu menunjukkan asal klaimnya.” | Integritas dan mutu | Meminta batas penggunaan AI |
 | Pengurus komunitas belajar | Kanal komunikasi dan relawan perlu dikonfirmasi | “Peserta yang aktif saja mungkin mendominasi diskusi.” | Partisipasi yang merata | Membuka masukan tertulis |
+
+### Peta partisipasi dan perubahan sikap {#revisi-w12}
+
+Saya membedakan hambatan yang peserta sampaikan dari dugaan tentang karakter mereka. Seorang peserta yang tidak hadir mungkin terkendala jadwal. Saya tidak bisa memakai ketidakhadiran untuk menyimpulkan ia tidak berminat.
+
+| Peran dan pengaruh | Sinyal yang tercatat | Penyesuaian saya | Hal yang perlu dicek langsung |
+|---|---|---|---|
+| Peserta dengan jadwal padat, sedikit kuasa atas jam kelompok | Menyampaikan bentrok dan meminta akses awal. | Menanyakan ketersediaan sebelum memilih jam. | Apakah waktu pengganti memberi ruang untuk ikut membahas keputusan? |
+| Pemula, bergantung pada akses contoh | Meminta tempat bertanya. | Menyediakan pertanyaan tertulis dan sesi sukarela. | Apakah ia bisa menyampaikan satu kesulitan tanpa bantuan fasilitator? |
+| Asdos, menentukan kapasitas ulasan | Membatasi ulasan pada satu contoh. | Memisahkan ulasan contoh dari kesempatan peserta lain bertanya. | Apakah satu contoh tetap membutuhkan persiapan tambahan? |
+| Pengurus, mengendalikan akses kanal | Menawarkan jalur tertulis. | Memasukkan pertanyaan tertulis sebelum keputusan ditutup. | Masukan mana yang mengubah keputusan, termasuk dari peserta yang tidak hadir? |
+
+**Perubahan yang bisa saya pertanggungjawabkan.** Dari ingatan saya, pembicaraan bergerak dari keberatan terhadap jam pertemuan ke pencarian waktu bersama. Saya tidak mempunyai catatan langsung tentang jeda, ekspresi atau perubahan nada. Bila peserta diam setelah usulan pengurus, saya akan memberi kesempatan menulis secara privat dan mengecek apakah ada keberatan yang belum dibahas. Diam tidak saya hitung sebagai persetujuan.
+
+[Lembar observasi untuk mencatat giliran, respons dan keputusan](../assets/portfolio/week-12-pilot.txt)
 
 ## Fase 2 · Detoks bingkai masalah
 
@@ -76,8 +93,8 @@ Tabel ini merangkum masukan peserta dengan kata-kata saya sendiri dan menunjukka
 
 ### Memberi ruang bagi peserta yang sulit hadir
 
-::: {.callout-note title="Rekonstruksi percakapan"}
-Saya mengonfirmasi bahwa percakapan ini terjadi. AI menyusun contoh redaksi berdasarkan konteks yang saya berikan. Kalimat dan urutannya tidak disalin dari chat asli. Pertanyaan tentang jalan tengah saya tulis dari ingatan. AI membantu menyusun kemungkinan balasan dan urutannya.
+::: {.callout-note collapse="true" title="Rekonstruksi percakapan dengan bantuan AI"}
+Saya mengingat pokok percakapannya. AI membantu menyusun ulang dialog. Kalimat dan urutan berikut bersifat ilustratif. Pertanyaan tentang jalan tengah saya tulis dari ingatan. AI membantu menyusun kemungkinan balasan dan urutannya.
 
 **Peserta A** — gw bentrok kalo harus ikut dari awal
 
@@ -166,7 +183,7 @@ Saya coba dua kondisi yang hanya berbeda satu menit. Dengan tiga dari empat pese
 **Saya** — Oke, kita uji ulang dulu sebelum nambah peserta.
 :::
 
-**Umpan balik LLM · tiket 1611.** Total rubrik 14, status *perlu revisi*. [Catatan musyawarah](#catatan-musyawarah) merangkum masukan peserta. Ilustrasi di atas hanya menguji aturan pilot. Untuk sesi berikutnya, saya menambahkan bagian observasi pada [lembar pencatatan](../assets/portfolio/week-12-pilot.txt).
+[Catatan musyawarah](#catatan-musyawarah) merangkum masukan peserta. Ilustrasi di atas hanya menguji aturan pilot. Untuk sesi berikutnya, saya menambahkan bagian observasi pada [lembar pencatatan](../assets/portfolio/week-12-pilot.txt).
 
 **Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 5/5 pada kedua aspek dengan 20/20. Rubrik LK tetap memakai skala aslinya.
 
