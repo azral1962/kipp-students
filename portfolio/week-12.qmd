@@ -1,10 +1,10 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
-description: "Framing, deliberation, sufficient agreement, dan collective action."
+description: "Moderasi forum 18 orang lintas divisi, himpunan, dan komunitas lingkungan menuju PIC dan tenggat yang jelas."
 categories: [Community, Deliberation]
 ---
 
@@ -22,4 +22,108 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 [Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Minggu 12 (November 2026). Forum diskusi terbuka sekitar 90 menit untuk mematangkan pelaksanaan kampanye "Bawa Tumbler, Kurangi Plastik" yang disepakati tim inti di Minggu 11.
+
+**Persons dan relationship:** Sekitar **18 orang**: anggota divisi lain, perwakilan himpunan mahasiswa, dan teman-teman komunitas peduli lingkungan kampus. Di dalamnya ada senior dan anggota baru, sehingga ada perbedaan *power* yang nyata. Aku bagian dari tim inti dan di tengah rapat mengambil peran moderator dadakan.
+
+**Objective dan initial state:** Objective: rapat selesai tepat waktu dengan keputusan pelaksanaan yang jelas (PIC dan tenggat) dan semua kelompok, termasuk anggota baru, ikut bersuara. *Initial state:* 20 menit pertama obrolan melebar (perizinan, desain spanduk, usulan guest star di luar anggaran), dan beberapa anggota baru diam karena segan memotong senior.
+
+## Evidence
+
+::: {.evidence-block}
+**Sumber evidence:** catatan refleksi aku dan hasil pembagian PIC/tenggat dari rapat. Rapat tidak direkam; kutipan adalah rekonstruksi dari ingatan.
+
+**Kontribusi aku:** mengambil alih moderasi, merangkum setiap 15 menit, menerapkan *time-boxing* per topik, dan mengundang langsung peserta yang belum bersuara.
+
+### 1. Community person map (fact / story / value / position)
+
+| Kelompok person | Fact yang dibawa | Story / pengalaman | Value | Position |
+|---|---|---|---|---|
+| Anggota divisi lain | Kebutuhan teknis acara (spanduk, perlengkapan) | Pengalaman acara sebelumnya | Acara rapi dan terlihat bagus | Fokus ke desain dan perlengkapan |
+| Perwakilan himpunan | Prosedur perizinan kampus | Pernah berurusan dengan izin lokasi | Acara aman secara aturan | Perizinan harus beres dulu |
+| Komunitas peduli lingkungan | Kendala lapangan saat kampanye | Pengalaman kampanye serupa | Dampak nyata ke kebiasaan | Kegiatan harus praktis, bukan seremonial |
+| Pengusul guest star | Ide menarik massa | — | Ramai dan menarik | Undang guest star |
+| Anggota baru | (belum tersampaikan di awal) | — | — | Diam karena segan ke senior |
+
+Catatan: ini peta per kelompok dari pembacaan aku. Di dalam tiap kelompok, orangnya tetap berbeda-beda; aku tidak menganggap satu orang mewakili semua.
+
+### 2. Frames
+
+1. **Frame aturan/risiko:** "Tanpa izin lokasi, acara tidak bisa jalan" (himpunan).
+2. **Frame daya tarik:** "Acara harus ramai dan menarik" (usulan spanduk menarik, guest star).
+3. **Frame dampak lapangan:** "Yang penting kebiasaan mahasiswa berubah" (komunitas lingkungan).
+4. **Frame kapasitas:** "Semua harus muat di anggaran dan tenaga yang ada" (yang aku pakai saat merangkum).
+
+### 3. Option space
+
+Opsi di bawah adalah ide yang muncul di forum, aku susun ulang setelah rapat untuk analisis:
+
+| Opsi | Frame yang didukung | Dampak ke power/partisipasi | Status |
+|---|---|---|---|
+| A. Undang guest star | Daya tarik | Menyedot anggaran tim | Tidak dilanjutkan, di luar anggaran |
+| B. Fokus perizinan dulu, sisanya menyusul | Aturan/risiko | Topik lain tertunda | Dijadikan topik pertama yang di-*time-box* |
+| C. Spanduk dan desain visual | Daya tarik | Melibatkan divisi lain | Dilanjutkan dengan PIC |
+| D. Masukan kendala lapangan dari komunitas | Dampak lapangan | Memberi suara ke kelompok di luar tim inti | Dipakai untuk persiapan booth |
+| E. Pembagian PIC per topik dengan tenggat | Kapasitas | Semua kelompok dapat peran | **Dipakai sebagai keputusan akhir** |
+
+### 4. Deliberation evidence (rekonstruksi)
+
+- Setiap 15 menit aku menyela secara sopan untuk **merangkum poin yang sudah disepakati** dan **membatasi topik berikutnya** (*time-boxing*).
+- Untuk peserta yang diam, aku bertanya langsung, misalnya:
+
+> **Aku:** "Dari teman-teman komunitas, kira-kira kendala lapangan apa yang paling sering kejadian?"
+
+Pertanyaan langsung ini mencairkan suasana dan membuat peserta yang tadinya diam mulai bicara.
+
+### 5. Safeguard, action, dan review plan
+
+- **Safeguard:** usulan yang di luar anggaran (guest star) tidak dilanjutkan; topik dibatasi waktunya supaya tidak ada satu kelompok yang mendominasi.
+- **Action:** rapat selesai tepat waktu (90 menit) dengan **pembagian PIC dan tenggat yang jelas**.
+- **Review plan:** progres PIC dipantau menjelang publikasi (Minggu 13) dan pelaksanaan booth 18–19 November 2026.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Forum berisi orang dengan latar dan kekuasaan berbeda (senior vs anggota baru, himpunan vs komunitas). Aku memperhatikan siapa yang belum bicara, bukan hanya siapa yang paling keras. |
+| Objective & state | Dari diskusi melebar tanpa arah ke keputusan PIC dan tenggat dalam 90 menit. |
+| Repertoire & language | Rangkuman berkala, *time-boxing*, dan pertanyaan terbuka yang diarahkan ke kelompok tertentu. Bahasa sopan saat menyela agar tidak terasa memotong senior. |
+| Response & adaptation | Saat 20 menit pertama melebar, aku beralih dari peserta biasa menjadi moderator. Saat anggota baru diam, aku mengubah pola dari "siapa mau bicara" menjadi pertanyaan langsung. |
+| Agreement/action | PIC dan tenggat jelas; usulan di luar anggaran disaring. |
+| Relationship outcome | Suasana mencair setelah peserta diam diajak bicara; rapat berakhir tepat waktu tanpa konflik terbuka. |
+
+## Penggunaan AI
+
+Tidak menggunakan AI saat forum. AI (Claude) dipakai setelahnya untuk menyusun catatan aku ke dalam tabel fact/story/value/position, frame, dan opsi. Isi tabel dibatasi pada hal yang memang muncul di rapat; pengelompokannya adalah analisis aku setelah rapat.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Tidak ada observer formal. Sinyal yang teramati: peserta yang awalnya diam mulai bicara setelah ditanya langsung, dan rapat selesai tepat waktu dengan PIC jelas.
+
+**Adaptation/replay:** Jika diulang, aku akan menyiapkan agenda dan batas waktu per topik sejak awal, dan menyepakati peran moderator sebelum rapat dimulai, bukan dadakan.
+
+**Next practice:** Mencatat siapa saja yang sudah bicara selama rapat, supaya pemerataan suara tidak bergantung pada ingatan aku.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Kelompok dipetakan, perbedaan power dikenali; peta masih per kelompok. |
+| Objective & State | 4 | Dari melebar ke keputusan dalam 90 menit. |
+| Repertoire, Language & AI | 4 | Time-boxing, rangkuman, pertanyaan langsung yang efektif. |
+| Response & Adaptation | 4 | Ambil peran moderator dan mengubah pola bertanya saat ada yang diam. |
+| Agreement, Action & Relationship | 3 | PIC dan tenggat jelas; review plan masih umum. |
+
+**Total:** 18 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

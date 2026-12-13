@@ -1,10 +1,10 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
-description: "Barrier, authority, negotiation, agreement, dan action evidence."
+description: "Perjanjian satu halaman dengan Ibu S, lingkar komitmen harian pukul 15.30, dan hasil 82 kupon terpakai selama dua hari."
 categories: [TAIDA, Action]
 ---
 
@@ -22,4 +22,126 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 [Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+::: {.callout-note title="Catatan revisi"}
+Versi sebelumnya halaman ini (kasus laboran "Pak R.") bukan pengalaman saya sendiri, jadi saya ganti dengan kelanjutan nyata dari Minggu 07 dan 09: kesepakatan dengan **Ibu S** dan pelaksanaannya pada 18–19 November 2026.
+:::
+
+## Konteks performance
+
+**Setting:** Penyusunan perjanjian singkat dengan Ibu S setelah ia menyatakan mau ikut dengan tiga syarat (Minggu 09), lalu pelaksanaannya di pop-up booth "Ngampus Tanpa Plastik", **Rabu–Kamis, 18–19 November 2026, 09.00–15.00 WIB**, selasar Kantin Utama.
+
+**Persons:** **Ibu S** (pemilik stan minuman), aku dan tim kampanye (pengelola booth dan dana subsidi), serta mahasiswa pengunjung booth.
+
+**Objective dan initial state:** Menutup *desire–action gap*: keinginan Ibu S harus menjadi kesepakatan yang eksplisit (siapa, apa, kapan, bagaimana dicek), lalu benar-benar dijalankan. *Initial state:* Ibu S ingin ikut dengan tiga syarat, tetapi belum ada aturan tertulis.
+
+## Evidence
+
+::: {.evidence-block}
+### 1. Barrier map
+
+| Barrier | Milik siapa | Bagaimana ditangani |
+|---|---|---|
+| **Money:** potongan menggerus margin | Ibu S | Patungan Rp500 (stan) + Rp1.000 (tim) |
+| **Money:** dana kampanye terbatas | Tim | Kuota 50 kupon/hari |
+| **Time/effort:** antrean lambat, mencuci tumbler | Ibu S | Tumbler wajib bersih; takaran pakai gelas ukur standar |
+| **Risk:** subsidi tidak dibayar | Ibu S | Hitung bersama dan bayar tunai setiap hari pukul 15.30 |
+| **Effort:** pencatatan kupon ribet | Ibu S dan tim | Kupon fisik dikumpulkan di kasir, lalu dihitung bersama |
+
+### 2. Authority map
+
+| Keputusan | Pemegang wewenang |
+|---|---|
+| Ikut atau tidak, harga, dan cara penyajian di stan | **Ibu S** |
+| Besar subsidi dan penggunaan dana kampanye | **Tim kampanye** |
+| Lokasi booth di selasar kantin | Bagian kemahasiswaan (izin lewat email, lihat Minggu 14) |
+
+Saya tidak menjanjikan hal di luar wewenang tim, misalnya mengatur harga Ibu S. Yang kami tawarkan hanya subsidi dan promosi yang memang kami kendalikan.
+
+### 3. Options dan trade-off yang dibahas
+
+| Opsi | Untuk Ibu S | Untuk tim | Status |
+|---|---|---|---|
+| Potongan Rp2.000 ditanggung stan | Rugi margin | Tanpa biaya | Ditolak Ibu S (Minggu 07) |
+| **Potongan Rp1.500 patungan, kuota 50/hari, bayar tunai harian** | Tidak rugi margin, pembayaran pasti | Subsidi maksimal Rp100.000 | **Disepakati** |
+
+### 4. Perjanjian satu halaman (18–19 November, 09.00–15.00 WIB)
+
+| # | Siapa | Melakukan apa | Kapan | Definisi selesai |
+|---|---|---|---|---|
+| 1 | Tim (booth) | Memberi kupon diskon Rp1.500 kepada pengunjung booth yang menunjukkan **tumbler bersih** | Selama jam acara | Maksimal **50 kupon/hari** |
+| 2 | Ibu S | Menerima kupon dan menyajikan minuman memakai **gelas ukur standar**, lalu menuangnya ke tumbler | Selama jam acara | Kupon fisik terkumpul di kasir |
+| 3 | Ibu S + tim | **Menghitung kupon bersama** | Setiap hari **pukul 15.30 WIB** | Jumlah kupon disepakati berdua |
+| 4 | Tim | Mengganti **Rp1.000 per kupon secara tunai** | Langsung setelah hitung | Ibu S menerima uang hari itu juga |
+| 5 | Tim | Memasang tanda **Tenant Rekanan** dan menyebut stan Ibu S di pengumuman grup angkatan dan story Instagram | Sebelum/selama acara | Tanda terpasang dan stan disebut |
+
+### 5. Lingkar komitmen dan bukti action
+
+| Hari | Kupon terpakai di stan Ibu S | Subsidi dibayar tunai | Dalam kuota? |
+|---|---:|---:|---|
+| Rabu, 18 Nov | 37 | Rp37.000 | Ya (≤ 50) |
+| Kamis, 19 Nov | 45 | Rp45.000 | Ya (≤ 50) |
+| **Total** | **82** | **Rp82.000** | |
+
+- Dari sekitar **140 mahasiswa** yang mampir ke booth selama dua hari, **82** benar-benar memakai kupon di stan Ibu S.
+- Penghitungan bersama pukul 15.30 dan pembayaran tunai di hari yang sama membuat setiap janji tertutup pada hari itu juga, tanpa utang yang menggantung.
+
+### 6. Review dan relationship outcome
+
+- **Review:** Ibu S merespons positif karena **penjualan minumannya ikut terdorong tanpa mengurangi margin per gelas**.
+- **Task outcome:** 82 minuman tersaji di tumbler, bukan di gelas plastik sekali pakai, dan subsidi terpakai Rp82.000 dari batas Rp100.000.
+- **Relationship outcome:** Ibu S yang awalnya menolak menjadi tenant rekanan yang puas, dan semua janji kedua pihak ditepati sesuai jadwal.
+
+### 7. Wish, intention, commitment, agreement, action
+
+| Tahap | Evidence |
+|---|---|
+| Wish | Tim ingin kantin mendukung kampanye tumbler (sebelum Minggu 07) |
+| Intention | Ibu S tertarik, tetapi menolak Rp2.000 (Minggu 07) |
+| Commitment | Ibu S mau ikut dengan tiga syarat (Minggu 09) |
+| Agreement | Perjanjian satu halaman dengan pemilik, waktu, dan definisi selesai (Minggu 10) |
+| Action | 82 kupon terpakai, Rp82.000 dibayar tunai dalam dua hari |
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Perjanjian ditulis dalam bahasa operasional yang cocok untuk pemilik usaha: angka, jam, dan uang tunai. |
+| Objective & state | Gap antara keinginan dan tindakan tertutup: dari "mau dengan syarat" ke pelaksanaan dua hari. |
+| Repertoire & language | Formula siapa → apa → kapan → definisi selesai, ditambah titik cek harian pukul 15.30. |
+| Response & adaptation | Semua syarat Ibu S masuk perjanjian; kuota dipakai juga untuk mengendalikan dana tim. |
+| Agreement/action | Lima butir kesepakatan dijalankan; ada data per hari. |
+| Relationship outcome | Ibu S puas; tidak ada janji yang dilanggar. |
+
+## Penggunaan AI
+
+Tidak menggunakan AI saat menyusun kesepakatan dengan Ibu S. AI (Claude) dipakai kemudian untuk menyusun catatan saya ke format portfolio ini. Angka kupon per hari dan total subsidi berasal dari penghitungan bersama di stan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Ibu S menilai kerja sama ini positif karena penjualannya terdorong tanpa mengurangi margin.
+
+**Batas evidence:** Saya tidak mencatat berapa pembeli yang tetap memakai gelas plastik selama dua hari itu, jadi pengurangan sampah plastik secara keseluruhan belum bisa dihitung. Yang terbukti adalah 82 minuman tersaji di tumbler lewat kupon.
+
+**Next practice:** Menyiapkan lembar hitung sederhana (kupon dan pembeli biasa per jam), supaya review berikutnya punya data pembanding.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Perjanjian mengikuti cara kerja dan kebutuhan Ibu S. |
+| Objective & State | 4 | Desire–action gap tertutup, dengan bukti pelaksanaan. |
+| Repertoire, Language & AI | 4 | Pemilik, waktu, dan definisi selesai di setiap butir; titik cek harian. |
+| Response & Adaptation | 4 | Syarat Ibu S dan batas dana tim sama-sama masuk perjanjian. |
+| Agreement, Action & Relationship | 3 | 82 kupon dan Rp82.000 tercatat; dampak ke sampah plastik total belum terukur. |
+
+**Total: 19/20.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

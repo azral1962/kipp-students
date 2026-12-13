@@ -1,10 +1,10 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
-description: "Current state, desired state, value, evidence, dan risk."
+description: "Skema patungan Rp1.500 yang menjawab margin Ibu S, plus tiga syarat yang ia ajukan sebagai batas keinginannya."
 categories: [TAIDA, Desire]
 ---
 
@@ -22,4 +22,115 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 [Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+::: {.callout-note title="Catatan revisi"}
+Versi sebelumnya halaman ini (kasus laboran "Pak R.") bukan pengalaman saya sendiri, jadi saya ganti dengan kelanjutan nyata dari Minggu 07: negosiasi dengan **Ibu S**, pemilik stan minuman di Kantin Utama.
+:::
+
+## Konteks performance
+
+**Setting:** Pertemuan kedua dengan Ibu S di stannya, setelah tawaran pertama (potongan Rp2.000) ditolak di Minggu 07. Sebelum pertemuan ini, saya membawa keberatan Ibu S ke tim kampanye untuk menyusun skema baru.
+
+**Person:** **Ibu S**, pemilik stan minuman paling ramai di Kantin Utama. Ia sudah tertarik pada ide tenant rekanan, tetapi tidak mau rugi margin atau membuat antrean kacau.
+
+**Objective dan initial state:** Mengubah *Interest* bersyarat menjadi *Desire*: Ibu S benar-benar ingin ikut karena skemanya cocok dengan kondisi usahanya. *Initial state:* tertarik pada promosi, menolak potongan Rp2.000, dan khawatir soal takaran serta antrean.
+
+## Evidence
+
+::: {.evidence-block}
+**Sumber evidence:** catatan saya setelah pertemuan kedua. Tidak direkam.
+
+### 1. Current state dan desired state milik Ibu S
+
+| | Current state | Desired state menurut Ibu S |
+|---|---|---|
+| **Margin** | Potongan Rp2.000 jauh melebihi penghematan gelas (Rp400–Rp500) | Ikut acara **tanpa rugi margin per gelas** |
+| **Operasional** | Khawatir takaran tidak standar dan antrean lambat | Porsi tetap terukur dan antrean jam makan siang tetap lancar |
+| **Administrasi** | Khawatir pencatatan kupon ribet | Kupon terbatas dan uang subsidi cair **tunai di hari yang sama** |
+
+Desired state ini tidak saya tentukan sendiri. Ia terbentuk dari keberatan Ibu S di Minggu 07 dan tiga syarat yang ia ajukan di pertemuan ini.
+
+### 2. Skema revisi yang saya bawa
+
+- **Potongan diturunkan menjadi Rp1.500** dengan skema **patungan**:
+  - **Rp500** dari penghematan gelas plastik pihak stan, kurang lebih sama dengan biaya gelas dan sedotan yang memang tidak terpakai.
+  - **Rp1.000** disubsidi dari dana kampanye tim melalui **sistem kupon**.
+- **Lokasi booth:** booth kami tepat di selasar depan kantin, sehingga pengunjung booth langsung diarahkan membeli minuman di stan Ibu S.
+
+### 3. Rantai fitur → manfaat → nilai → outcome
+
+| Fitur | Manfaat bagi Ibu S | Nilai | Outcome yang diharapkan |
+|---|---|---|---|
+| Patungan Rp500 + Rp1.000 | Potongan yang ia tanggung setara penghematan gelasnya | Ikut kampanye tanpa rugi | Margin per gelas tetap |
+| Kupon dari booth | Pembeli datang membawa kupon yang jelas | Pencatatan sederhana | Subsidi bisa dihitung per kupon |
+| Booth di selasar depan kantin | Arus pengunjung diarahkan ke stannya | Penjualan bertambah | Lebih banyak gelas terjual selama dua hari |
+
+### 4. Response: dari tertarik menjadi ingin, dengan batas
+
+Ibu S **mulai tertarik karena tidak rugi margin**, tetapi masih ragu antrean jadi berantakan dan pencatatan kupon ribet. Ia mengajukan **tiga syarat**:
+
+1. **Takaran tetap memakai gelas ukur standar stannya**, baru dituang ke tumbler pembeli, supaya porsi bahan tidak membengkak.
+2. **Tumbler pembeli harus sudah bersih**, supaya pegawainya tidak perlu mencucikan.
+3. **Kuota maksimal 50 kupon per hari**, dan subsidi **Rp1.000/kupon dicairkan tunai di hari yang sama** setelah acara selesai.
+
+### 5. Risk, evidence threshold, dan adaptation
+
+| Risiko yang dibahas | Siapa yang menanggung | Syarat/penanganan |
+|---|---|---|
+| Rugi margin | Ibu S | Patungan: stan hanya menanggung Rp500 |
+| Porsi membengkak karena tumbler besar | Ibu S | Syarat 1: gelas ukur standar |
+| Antrean lambat karena mencuci tumbler | Ibu S dan pembeli | Syarat 2: tumbler wajib bersih |
+| Subsidi tidak terbayar atau pencatatan kacau | Ibu S | Syarat 3: kuota 50/hari, tunai di hari yang sama |
+| Dana kampanye habis | Tim kampanye | Kuota 50/hari membatasi subsidi maksimal Rp100.000 untuk dua hari |
+
+**Evidence threshold Ibu S:** ia mau ikut **asal** tiga syarat itu dipenuhi. Saya memperlakukan syarat-syarat ini sebagai batas yang harus dihormati, bukan hambatan yang perlu dibujuk supaya hilang.
+
+**Adaptation:** Saya menerima ketiga syarat. Saya tidak menawar kuota ke atas, karena kuota itu juga melindungi dana tim. Syarat-syarat ini kemudian dimasukkan ke perjanjian di Minggu 10.
+
+### 6. Membedakan Interest dan Desire
+
+- **Interest (Minggu 07):** Ibu S menghitung dan bertanya bagaimana skemanya bekerja, tapi menolak.
+- **Desire (Minggu 09):** Ibu S **ingin ikut** dan menyatakan apa yang ia butuhkan supaya mau. Syarat yang spesifik adalah tanda ia sudah membayangkan dirinya menjalankannya.
+- Ibu S tetap memegang pilihan: jika syaratnya tidak bisa kami penuhi, ia bebas tidak ikut.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Skema dirancang dari struktur biaya dan jam sibuk Ibu S, bukan dari keinginan tim. |
+| Objective & state | Dari Interest bersyarat ke Desire dengan tiga syarat eksplisit. |
+| Repertoire & language | Angka konkret (Rp500 + Rp1.000), kupon, dan posisi booth sebagai bukti manfaat yang bisa ia cek. |
+| Response & adaptation | Keraguan soal antrean dan kupon dijawab dengan menerima syarat Ibu S, tanpa membujuknya. |
+| Agreement/action | Belum perjanjian tertulis; syarat-syaratnya menjadi bahan perjanjian Minggu 10. |
+| Relationship outcome | Ibu S terlibat aktif merancang aturan, sehingga posisinya menjadi rekan, bukan objek kampanye. |
+
+## Penggunaan AI
+
+Tidak menggunakan AI saat bernegosiasi dengan Ibu S. AI (Claude) dipakai kemudian untuk menyusun catatan saya ke format portfolio ini. Perhitungan subsidi maksimal (50 kupon × 2 hari × Rp1.000 = Rp100.000) adalah hitungan dari kuota yang disepakati.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Tiga syarat Ibu S adalah feedback langsung tentang apa yang masih kurang dari skema saya, yaitu takaran, kebersihan tumbler, dan kepastian pembayaran.
+
+**Next practice:** Saat merancang tawaran untuk mitra, siapkan jawaban untuk tiga hal sejak awal: biaya, dampak ke jam sibuk, dan cara pembayaran.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Skema berangkat dari struktur biaya dan operasional Ibu S. |
+| Objective & State | 4 | Desired state berasal dari Ibu S dan dikonfirmasi lewat syaratnya. |
+| Repertoire, Language & AI | 4 | Rantai fitur–manfaat–nilai–outcome dengan angka yang bisa dicek. |
+| Response & Adaptation | 3 | Semua syarat diterima; belum ada uji coba sebelum hari H. |
+| Agreement, Action & Relationship | 3 | Desire jelas, perjanjian tertulis baru di Minggu 10. |
+
+**Total: 18/20.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

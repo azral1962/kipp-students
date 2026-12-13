@@ -1,25 +1,110 @@
 ---
 title: "Relationship Conversation"
 week: 3
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
-description: "Evidence listening, boundary, request, atau repair."
+description: "Mendengarkan sahabat tanpa langsung memperbaiki: validasi, parafrasa, dan bertanya kebutuhan."
 categories: [Fondasi, Relationship]
 ---
 
-## Kompetensi target
-
-Melakukan personal conversation dengan listening, clarity, boundary, dan relationship awareness.
-
-## Evidence wajib
-
-- Transcript atau catatan percakapan.
-- Evidence listening dan response.
-- Analisis relationship state sebelum dan sesudah.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 3](../examples/week-03.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Identitas Mahasiswa"}
+Nama: **Muhammad Aquilla Arizqy**  
+Fokus: Mendengarkan sahabat tanpa langsung memperbaiki (*listening without fixing*), validasi tanpa persetujuan otomatis, dan menanyakan kebutuhan sebelum menawarkan bantuan.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks dan relationship state
+
+**Person dan relationship:** **D** (inisial), sahabat dekat saya sejak SMA. Hubungan kami dekat dan saling percaya, tetapi ada satu pola lama dari saya: setiap D bercerita, saya cenderung langsung memberi solusi, misalnya menyuruhnya membuat jadwal belajar.
+
+**Setting:** Percakapan suara malam hari, saat D menghubungi saya untuk bercerita. Tanggal pastinya tidak saya catat.
+
+**Situasi D:** D sedang sangat tertekan dan lelah secara mental karena nilai beberapa mata kuliahnya turun semester ini. Saat menelepon rumah, orang tuanya terus membandingkan pencapaiannya dengan kakaknya.
+
+**State awal:** Nada suara D rendah dan defensif. Dari pola sebelumnya, saya membaca bahwa saran yang datang terlalu cepat bisa terasa seperti tuntutan tambahan, sama seperti yang ia dapat dari rumah.
+
+**Objective saya:** Membuat D merasa didengar dan dipahami lebih dulu, bukan memperbaiki masalahnya malam itu. Saya juga ingin menahan kebiasaan saya langsung memberi solusi.
+
+---
+
+## Potongan percakapan
+
+Kutipan saya dan D di bawah ditulis dari ingatan segera setelah percakapan, bukan dari rekaman.
+
+> **D:** *(bercerita soal nilai yang turun dan dibanding-bandingkan dengan kakaknya saat menelepon rumah)*
+>
+> **Aku:** "Berat banget ya rasanya, D. Jadi selain capek karena nilai turun, kamu juga ngerasa usahamu selama ini kayak nggak dihargai pas dibanding-bandingin begitu? Wajar banget kamu ngerasa kehabisan tenaga."
+>
+> **D:** *(bercerita lebih lanjut)*
+>
+> **Aku:** "Makasih ya udah mau cerita sejujur ini. Malam ini kamu lagi pengen didengerin aja biar lega, atau butuh kita bareng-bareng mikirin langkah ke depannya?"
+>
+> **D:** *(menghela napas panjang)* "Jujur, malam ini aku cuma pengen didengerin aja. Makasih ya nggak langsung nyuruh aku bikin jadwal ini-itu kayak biasanya. Rasanya lebih lega sekarang."
+
+Setelah itu D bercerita lebih lepas selama sekitar **25 menit**. Saya lebih banyak mendengarkan dan memberi respons singkat.
+
+---
+
+## Analisis listening, validation, dan kebutuhan
+
+| Langkah | Yang saya lakukan | Kenapa |
+|---|---|---|
+| **Menahan dorongan memperbaiki** | Tidak menyarankan jadwal belajar atau cara menjawab orang tua, padahal itu kebiasaan lama saya | Solusi terlalu cepat bisa terdengar seperti "kamu kurang usaha", pesan yang sama dengan perbandingan dari rumah |
+| **Parafrasa makna, bukan hanya fakta** | "selain capek karena nilai turun, kamu juga ngerasa usahamu… nggak dihargai" | Menangkap dua lapis: kelelahan karena nilai, dan rasa tidak dihargai karena dibandingkan |
+| **Cek pemahaman dalam bentuk pertanyaan** | Parafrasa saya akhiri dengan tanda tanya | Memberi D ruang mengoreksi kalau tafsiran saya salah |
+| **Validasi tanpa approval** | "Wajar banget kamu ngerasa kehabisan tenaga" | Saya memvalidasi **perasaannya**, tanpa menilai orang tuanya salah atau menyetujui bahwa ia "gagal". Saya tidak ikut menjelekkan keluarganya |
+| **Menanyakan kebutuhan** | "pengen didengerin aja… atau butuh mikirin langkah ke depan?" | D yang memilih jenis bantuan, bukan saya yang menentukan |
+
+**Understanding ≠ agreement:** Saya memahami kenapa D merasa tidak dihargai, tetapi saya tidak menyimpulkan apa pun tentang niat orang tuanya. Fokus saya ada pada pengalaman D, bukan menghakimi pihak yang tidak ada di percakapan.
+
+**Kenapa tidak memakai boundary atau repair:** Pada kasus ini tidak ada pelanggaran batas di antara kami. Yang dibutuhkan adalah mendengarkan, jadi saya tidak memaksakan teknik lain.
+
+---
+
+## Relationship outcome dan evidence
+
+| Sinyal | Sebelum | Sesudah |
+|---|---|---|
+| Nada suara D | Rendah dan defensif | Melunak; D menghela napas panjang |
+| Ucapan D | Bercerita dengan tertahan | "Rasanya lebih lega sekarang" |
+| Keterbukaan | Cerita sepotong-sepotong | Bercerita lebih lepas selama sekitar 25 menit |
+| Feedback tentang cara saya | — | "Makasih ya nggak langsung nyuruh aku bikin jadwal ini-itu kayak biasanya" |
+
+**Tindak lanjut 3 hari:** Setelah emosinya lebih tenang, **D sendiri yang menghubungi saya lebih dulu** untuk meminta pendapat soal pembagian waktu belajar. Saran yang dulu biasa saya paksakan di awal, sekarang justru diminta D sendiri saat ia siap.
+
+**Etika dan privasi:** Nama sahabat saya ditulis dengan inisial. Detail keluarganya hanya saya tulis seperlunya untuk konteks.
+
+---
+
+## Feedback, AI, dan refleksi
+
+**Feedback:** Feedback paling jelas datang dari D sendiri. Ia menyebut perbedaan cara saya dibanding biasanya ("nggak langsung nyuruh… kayak biasanya").
+
+**AI:** Tidak menggunakan AI saat percakapan. AI (Claude) dipakai kemudian untuk merapikan catatan saya ke dalam tabel portfolio ini. Kutipan dan urutan kejadian berasal dari ingatan saya.
+
+**Refleksi:** Saya belajar bahwa niat membantu dengan solusi bisa terasa seperti tekanan tambahan bagi orang yang sedang lelah, apalagi kalau ia sedang dibandingkan oleh keluarganya. Pertanyaan "mau didengar atau mau dicarikan solusi?" membuat D tetap memegang kendali. Batasnya, ini satu percakapan dengan sahabat yang sudah percaya pada saya. Belum tentu cara yang sama langsung berhasil dengan orang yang hubungannya belum sedekat ini.
+
+**Next practice:** Saat seseorang bercerita, saya akan menunggu sampai setidaknya satu parafrasa saya dikonfirmasi sebelum menawarkan saran apa pun.
+
+---
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Membaca D sebagai sahabat yang lelah dan sedang dibandingkan, dan menyadari pola lama saya sendiri yang suka memberi solusi. |
+| **Objective & State** | 4 | Objective didengar dulu; state berubah dari defensif ke "lebih lega", lalu D menghubungi duluan 3 hari kemudian. |
+| **Repertoire, Language & AI** | 4 | Parafrasa dua lapis, validasi tanpa approval, dan pertanyaan kebutuhan. AI hanya untuk dokumentasi. |
+| **Response & Adaptation** | 3 | Mengikuti pilihan D untuk "didengerin aja"; detail respons saya selama 25 menit itu tidak tercatat. |
+| **Agreement, Action & Relationship** | 3 | Relasi menguat dan D meminta bantuan atas inisiatifnya sendiri; tidak ada kesepakatan tindakan eksplisit, karena memang bukan tujuan percakapan ini. |
+
+**Total: 18/20.**
+
+::: assessor-only
+### Assessment dosen
+
+**Skor:** — / 20\
+**Evidence yang mendukung:** —\
+**Prioritas perbaikan:** —\
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

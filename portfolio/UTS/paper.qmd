@@ -1,125 +1,211 @@
----
-title: "[Judul makalah MBTI, komunikasi efektif, dan PASK]"
-subtitle: "[Subjudul jika diperlukan]"
-author: "[Nama mahasiswa - NIM]"
+﻿---
+title: "Komunikasi Efektif & MBTI: Mengenal Tipe Kepribadian untuk Interaksi yang Bermakna"
+subtitle: "Makalah Pra-UTS / Komunikasi Interpersonal dan Publik / II-2100"
+author: "Muhammad Aquilla Arizqy (18225017)"
+date: "2026-10-14"
 lang: id
-status: "Belum dimulai"
 format:
   html:
     toc: true
     toc-depth: 3
     number-sections: true
+categories: [UTS, Makalah, MBTI]
 ---
-
-::: {.callout-tip title="Template makalah pra-UTS"}
-Isi dengan kajian dan argumentasi Anda. [Lihat makalah contoh](../../examples/UTS/paper.qmd) dan [kembali ke portfolio Minggu 8](../week-08.qmd). Pertahankan nama `paper.qmd` sesuai instruksi pra-UTS. Hapus panduan pengisian setelah naskah selesai.
-:::
-
-## Abstrak {.unnumbered}
-
-[Tulis tujuan, metode, pokok pembahasan/hasil kajian, dan kesimpulan setelah isi makalah selesai. Jangan mengklaim penelitian lapangan jika tidak dilakukan.]
-
-**Kata kunci:** [Isi].
 
 ## Pendahuluan
 
-[Latar belakang komunikasi interpersonal, relevansi MBTI dan PASK, masalah, tujuan, dan ruang lingkup.]
+Komunikasi merupakan fondasi dari seluruh interaksi manusia, meski setiap individu memiliki cara yang berbeda dalam menyampaikannya. Perbedaan gaya dan pola komunikasi ini sangat dipengaruhi oleh kepribadian seseorang—terutama bagaimana ia memproses informasi, memandang lingkungan sekitar, dan mengambil keputusan.
 
-Makalah ini menjawab empat pertanyaan:
+Salah satu alat yang paling umum digunakan untuk memetakan perbedaan tersebut adalah Myers-Briggs Type Indicator (MBTI). Melalui empat dimensi utamanya, MBTI membantu kita memahami alasan di balik beragamnya reaksi orang terhadap satu pesan yang sama, sekaligus memberikan panduan untuk menyesuaikan cara berkomunikasi agar lebih tepat sasaran.
 
-1. Apa itu kategori personalitas MBTI dan apa pengaruhnya terhadap pola komunikasi efektif?
-2. Bagaimana cara efektif berkomunikasi dengan orang yang memiliki profil MBTI tertentu?
-3. Bagaimana mengenali kemungkinan preferensi MBTI melalui pola percakapan, beserta batas ketepatannya?
-4. Bagaimana stimulus/peristiwa ditafsirkan melalui SWOT-like dan PASK, serta bagaimana pendidikan membantu pertumbuhan PASK dan pilihan respons refleks, reaktif, responsif, atau apresiatif?
+Makalah ini membahas empat poin utama terkait hubungan MBTI dengan komunikasi efektif, serta mengaitkan teori kepribadian tersebut dengan penerapan komunikasi interpersonal dan upaya pengembangan diri.
 
-## Metode dan Kedudukan Kerangka
+---
 
-[Jelaskan jenis kajian, cara memilih sumber, dan langkah analisis. Pisahkan literatur, bahan percakapan AI, dan usulan sendiri. Jelaskan definisi operasional serta status bukti MBTI, SWOT-like, dan PASK.]
+## 1. MBTI: Kategori Kepribadian dan Pengaruhnya terhadap Komunikasi
 
-## Kategori MBTI dan Komunikasi Efektif
+### 1.1 Empat Dimensi MBTI
 
-### Empat pasangan preferensi
+MBTI mengklasifikasikan kepribadian berdasarkan empat dikotomi:
 
-[Jelaskan E/I, S/N, T/F, J/P dan 16 kombinasi; sertakan sumber.]
-
-| Pasangan | Pengertian preferensi | Implikasi yang mungkin bagi komunikasi | Batas/generalisasi yang dihindari |
+| Dimensi | Kutub A | Kutub B | Pengaruh komunikasi |
 |---|---|---|---|
-| E/I | [Isi] | [Isi] | [Isi] |
-| S/N | [Isi] | [Isi] | [Isi] |
-| T/F | [Isi] | [Isi] | [Isi] |
-| J/P | [Isi] | [Isi] | [Isi] |
+| Sumber energi | E (Extraversion) | I (Introversion) | Ekstravert lebih proaktif membuka dialog; introvert cenderung responsif dan memilih lawan bicara |
+| Pengumpulan informasi | S (Sensing) | N (Intuition) | Tipe Sensing berfokus pada data riil; tipe Intuition tertarik pada gagasan abstrak dan pola |
+| Pengambilan keputusan | T (Thinking) | F (Feeling) | Tipe Thinking berpatokan pada logika netral; tipe Feeling berfokus pada empati dan efek emosional |
+| Gaya hidup | J (Judging) | P (Perceiving) | Tipe Judging mengutamakan keteraturan; tipe Perceiving berfokus pada fleksibilitas |
 
-### Implikasi dan batas ilmiah
+### 1.2 Pengaruh Terhadap Pola Komunikasi
 
-[Definisikan komunikasi efektif; nilai kekuatan dan keterbatasan bukti. Bedakan preferensi, perilaku, kemampuan, serta kematangan.]
+**Dimensi E/I** Ekstravert memproses ide secara lisan, menikmati diskusi kelompok, dan memperoleh energi dari interaksi. Introvert mengolah pemikiran di dalam diri sebelum berpendapat serta lebih menyukai interaksi personal yang mendalam.
 
-## Strategi Komunikasi untuk Profil Tertentu
+**Dimensi S/N** Tipe Sensing mengandalkan data konkret seperti fakta dan angka. Tipe Intuition berfokus pada gambaran besar, proyeksi masa depan, dan berbagai kemungkinan.
 
-[Uraikan cara mengonfirmasi kebutuhan dan menyesuaikan tempo, media, struktur pesan, bukti, dampak manusia, serta kesepakatan. Berikan contoh kombinasi profil tanpa stereotip.]
+**Dimensi T/F** Tipe Thinking memprioritaskan penalaran rasional dan objektivitas. Tipe Feeling menekankan keharmonisan hubungan dan kepekaan sosial.
 
-| Profil/preferensi | Kebutuhan yang perlu dikonfirmasi | Strategi dan contoh ungkapan | Cara memeriksa efektivitas |
-|---|---|---|---|
-| [Isi] | [Isi] | [Isi] | [Isi] |
+**Dimensi J/P** Tipe Judging menyukai alur pembicaraan yang terarah dan keputusan pasti. Tipe Perceiving menyukai percakapan yang dinamis dan pilihan yang tetap terbuka.
 
-### Umpan balik dan konflik
+### 1.3 16 Tipe dan Kelompok Besar
 
-[Analisis cara memberi kritik, mendengarkan, menetapkan batas, dan memperbaiki hubungan.]
+Ke-16 tipe dikelompokkan menjadi empat klaster:
 
-## Mengenali Preferensi melalui Percakapan
+- **Analis (NT):** INTJ, INTP, ENTJ, ENTP — komunikasi berbasis logika dan efisiensi
+- **Diplomat (NF):** INFJ, INFP, ENFJ, ENFP — komunikasi berbasis nilai dan koneksi emosional
+- **Pengawal/Sentinels (SJ):** ISTJ, ISFJ, ESTJ, ESFJ — komunikasi berbasis prosedur dan tanggung jawab
+- **Penjelajah/Explorers (SP):** ISTP, ISFP, ESTP, ESFP — komunikasi berbasis tindakan dan pengalaman langsung
 
-| Pola percakapan | Hipotesis sementara | Penjelasan alternatif | Pertanyaan validasi |
-|---|---|---|---|
-| [Isi] | [Isi] | [Isi] | [Isi] |
+---
 
-[Susun prosedur observasi lintas konteks, klarifikasi kepada individu, serta batas inferensi. Jangan menetapkan tipe seseorang hanya dari satu ujaran.]
+## 2. Cara Efektif Berkomunikasi dengan Profil MBTI Tertentu
 
-## Stimulus, SWOT-like, dan PASK
+### 2.1 Berkomunikasi dengan Tipe Analis (NT)
 
-### Definisi dan hubungan konsep
+Tipe INTJ, INTP, ENTJ, ENTP cenderung menghargai argumen berbasis bukti dan logika, efisiensi dalam komunikasi, kebebasan intelektual, dan otonomi dalam mengambil keputusan.
 
-[Jelaskan persepsi, attitude, skill, knowledge serta kekuatan/keterbatasan internal dan peluang/ancaman eksternal. Bedakan tafsir subjektif dari keadaan nyata; jelaskan faktor konteks.]
+*Contoh pendekatan dengan INTJ:* "Data mencatat metode A 30% lebih efisien daripada metode B. Menurutmu, bagaimana dampaknya untuk jangka panjang?"
 
-| Unsur SWOT-like | Tafsir terhadap stimulus | Hubungan dengan PASK | Bukti/pertanyaan pemeriksaan |
-|---|---|---|---|
-| Strengths | [Isi] | [Isi] | [Isi] |
-| Weaknesses | [Isi] | [Isi] | [Isi] |
-| Opportunities | [Isi] | [Isi] | [Isi] |
-| Threats | [Isi] | [Isi] | [Isi] |
+### 2.2 Berkomunikasi dengan Tipe Diplomat (NF)
 
-### Bentuk respons
+Tipe INFJ, INFP, ENFJ, ENFP menghargai koneksi personal dan makna, penghormatan terhadap nilai-nilai mereka, waktu untuk berpikir (terutama INF), serta kejujuran dan ketulusan.
 
-| Bentuk | Definisi operasional | Contoh | Kapan tepat/tidak tepat |
-|---|---|---|---|
-| Refleks | [Isi] | [Isi] | [Isi] |
-| Reaktif | [Isi] | [Isi] | [Isi] |
-| Responsif | [Isi] | [Isi] | [Isi] |
-| Apresiatif | [Isi] | [Isi] | [Isi] |
+*Contoh pendekatan dengan INFP:* "Aku paham kamu merasa bagian ini belum pas. Mau coba diskusikan hal yang paling krusial buat kamu di proyek ini?"
 
-## Pendidikan untuk Menumbuhkan PASK
+### 2.3 Berkomunikasi dengan Tipe Pengawal (SJ)
 
-| Dimensi | Kebutuhan awal | Intervensi/kegiatan | Penyesuaian preferensi | Bukti pertumbuhan |
-|---|---|---|---|---|
-| Persepsi | [Isi] | [Isi] | [Isi] | [Isi] |
-| Sikap | [Isi] | [Isi] | [Isi] | [Isi] |
-| Keterampilan | [Isi] | [Isi] | [Isi] | [Isi] |
-| Pengetahuan | [Isi] | [Isi] | [Isi] | [Isi] |
+Tipe ISTJ, ISFJ, ESTJ, ESFJ menghargai struktur dan prosedur yang jelas, keandalan dan konsistensi, bukti dan preseden, serta penghormatan terhadap tanggung jawab yang mereka emban.
 
-[Rancang stimulus edukatif, pendampingan, simulasi, refleksi, uji ulang, dan evaluasi transfer. Nyatakan apakah program merupakan usulan atau sudah diuji.]
+*Contoh pendekatan dengan ISTJ:* "Aku tahu kamu selalu patuh pada Prosedur Operasional Standar (SOP). Langkah anyar ini tetap memakai standar lama, cuma ada tambahan satu tahap pemeriksaan di akhir."
 
-## Contoh Integratif
+### 2.4 Berkomunikasi dengan Tipe Penjelajah (SP)
 
-[Analisis satu kasus: peristiwa, dugaan awal, validasi, SWOT/PASK, respons, penyesuaian komunikasi, dan rencana belajar. Tandai ilustrasi sebagai ilustrasi; jangan menganggapnya data penelitian.]
+Tipe ISTP, ISFP, ESTP, ESFP menghargai aksi dan relevansi saat ini, demonstrasi praktis (tunjukkan, jangan hanya jelaskan), fleksibilitas, dan respek terhadap kemampuan mereka.
 
-## Pembahasan dan Keterbatasan
+*Contoh pendekatan dengan ESTP:* "Kita tes dulu aja lima menit, langsung liat hasilnya gimana."
 
-[Sintesis empat pertanyaan; hubungan antar-konsep; alternatif penjelasan, keterbatasan sumber/metode, dan kebutuhan penelitian lanjutan.]
+---
+
+## 3. Mendeteksi Profil MBTI Melalui Pola Percakapan
+
+Deteksi profil MBTI dari percakapan adalah seni interpretasi, bukan diagnosis pasti.
+
+### 3.1 Sinyal Dimensi E/I
+
+| Indikator | Kemungkinan E | Kemungkinan I |
+|---|---|---|
+| Inisiasi topik | Aktif memulai, banyak topik | Menunggu, merespons dengan mendalam |
+| Volume berbicara | Cenderung lebih banyak | Lebih selektif, bicara saat penting |
+| Respons jeda | Mengisi keheningan | Nyaman dengan jeda; butuh waktu menjawab |
+
+### 3.2 Sinyal Dimensi S/N
+
+| Indikator | Kemungkinan S | Kemungkinan N |
+|---|---|---|
+| Referensi fakta | Mengutip angka, tanggal, kejadian spesifik | Berbicara tentang pola, kemungkinan |
+| Pertanyaan | "Apa tepatnya yang terjadi?" | "Apa artinya ini secara keseluruhan?" |
+| Fokus waktu | Masa kini dan masa lalu | Masa depan dan kemungkinan |
+
+### 3.3 Sinyal Dimensi T/F
+
+| Indikator | Kemungkinan T | Kemungkinan F |
+|---|---|---|
+| Argumen | Logika, prinsip, konsistensi | Nilai, dampak terhadap orang, hubungan |
+| Pertanyaan | "Apakah ini benar/salah?" | "Apakah ini baik bagi semua orang?" |
+| Respons konflik | Langsung, fokus pada solusi | Menjaga harmoni |
+
+### 3.4 Sinyal Dimensi J/P
+
+| Indikator | Kemungkinan J | Kemungkinan P |
+|---|---|---|
+| Agenda | Ingin tahu jadwal dan hasil sejak awal | Nyaman dengan diskusi terbuka |
+| Keputusan | Ingin keputusan segera | Menunda keputusan, ingin eksplorasi lebih |
+| Respon perubahan | Tidak nyaman dengan perubahan mendadak | Adaptif, melihat perubahan sebagai peluang |
+
+### 3.5 Catatan Penting
+
+Pola percakapan hanya memberikan *hipotesis awal* tentang preferensi seseorang. Orang yang sama dapat menampilkan perilaku berbeda tergantung konteks, tingkat stres, atau peran sosial. Deteksi MBTI dari percakapan harus diperlakukan sebagai alat orientasi, bukan label permanen.
+
+---
+
+## 4. Stimulasi SWOT-like PASK dan Pertumbuhan Lintas Profil
+
+### 4.1 Kerangka SWOT Subjektif dan PASK
+
+Dalam konteks komunikasi interpersonal, setiap orang memiliki *SWOT subjektif* — bagaimana ia menilai dirinya sendiri:
+
+- **Strengths:** Apa yang dirasakannya sebagai kelebihan
+- **Weaknesses:** Kendala yang ia sadari
+- **Opportunities:** Peluang yang ia lihat
+- **Threats:** Ancaman yang ia rasakan (termasuk ancaman terhadap identitas dan nilai)
+
+Framework **PASK** mendefinisikan empat lapisan kapasitas seseorang:
+
+- **Persepsi (P):** Bagaimana ia menafsirkan situasi dan orang lain
+- **Attitude (A):** Nilai, keyakinan, dan kemauan bertindak
+- **Skill (S):** Kemampuan aktual yang dimiliki
+- **Knowledge (K):** Pemahaman konseptual dan informasi
+
+### 4.2 Respons Bertingkat: Reflek, Reaktif, Responsif, Apresiatif
+
+Ketika seseorang menerima stimulus, responsnya dapat dikategorikan dalam empat level:
+
+1. **Reflek** — Reaksi otomatis tanpa berpikir (berdasarkan A-dasar dan pola lama)
+2. **Reaktif** — Reaksi defensif atau emosional (dipicu oleh ancaman SWOT yang dirasakan)
+3. **Responsif** — Merespons secara terencana dengan mempertimbangkan konteks (menggunakan K dan S)
+4. **Apresiatif** — Merespons dengan memberi nilai tambah, melihat peluang, dan mendorong pertumbuhan bersama
+
+Level respons ini sangat dipengaruhi oleh profil MBTI:
+- **NT** cenderung langsung ke *responsif* secara intelektual, tapi bisa *reaktif* jika otonominya terancam
+- **NF** cenderung *apresiatif* jika nilai-nilainya dihormati, tapi *reflek menghindari konflik* jika merasa terancam
+- **SJ** cenderung *reaktif terhadap perubahan mendadak*, namun *responsif dan konsisten* jika ada prosedur jelas
+- **SP** cenderung *reflek bertindak* (action-oriented), *apresiatif* dalam situasi praktis
+
+### 4.3 Cara Mengedukasi untuk Pertumbuhan PASK
+
+#### Untuk tipe SJ (ISTJ/ISFJ):
+
+- **Persepsi:** Bantu mereka melihat bahwa perubahan bukan ancaman, melainkan evolusi prosedur
+- **Attitude:** Akui kontribusi masa lalu sebelum minta perubahan; bangun jembatan antara "cara lama" dan "cara baru"
+- **Skill:** Berikan langkah-langkah terstruktur dengan tolok ukur yang jelas
+- **Knowledge:** Sajikan bukti konkret, perbandingan, dan preseden yang berhasil
+
+#### Untuk tipe NF (INFP/ISFJ):
+
+- **Persepsi:** Bantu mereka melihat bahwa keraguan adalah wajar dan bukan tanda ketidakmampuan
+- **Attitude:** Akui ketakutan mereka secara empatis; jangan langsung fokus pada solusi teknis
+- **Skill:** Pecah tugas menjadi langkah-langkah kecil yang dapat dicapai; dampingi, jangan tinggalkan
+- **Knowledge:** Jelaskan *mengapa* setiap langkah bermakna bagi mereka dan orang lain
+
+#### Untuk tipe ENFP yang antusias:
+
+- **Persepsi:** Bantu mereka melihat bahwa fokus bukan berarti membatasi kreativitas, melainkan memperkuat dampak
+- **Attitude:** Hubungkan komitmen dengan tujuan besar yang mereka pedulikan
+- **Skill:** Bantu menetapkan lingkup pilot yang kecil dan konkret
+- **Knowledge:** Tunjukkan bagaimana detail operasional mendukung visi besar mereka
+
+### 4.4 Prinsip Umum Pertumbuhan PASK
+
+1. **Diagnosis SWOT yang akurat** — pahami ancaman dan kekuatan yang dirasakan sebelum menawarkan solusi
+2. **Urutan edukasi yang tepat** — biasanya A (kemauan/kepercayaan) harus terbuka sebelum K dan S bisa diserap
+3. **Stimulus yang proporsional** — terlalu banyak informasi sekaligus dapat memunculkan respons defensif
+4. **Konsistensi dan tindak lanjut** — pertumbuhan nyata membutuhkan bukti dari waktu ke waktu
+5. **Menghormati otonomi** — edukasi yang efektif memperluas pilihan, bukan memaksa satu pilihan
+
+---
 
 ## Kesimpulan
 
-[Jawab keempat pertanyaan secara ringkas berdasarkan argumentasi dan sumber yang sudah dibahas.]
+MBTI merupakan sarana yang efektif untuk memahami keberagaman cara manusia berinteraksi. Pemahaman terhadap dimensi E/I, S/N, T/F, dan J/P memungkinkan kita untuk menyesuaikan gaya komunikasi secara lebih tepat dan autentik.
 
-## Daftar Pustaka {.unnumbered}
+Mengenali kepribadian seseorang melalui percakapan memerlukan pengamatan cermat tanpa terburu-buru memberikan label. Tanggapan seseorang dapat berkembang dari sekadar refleks menjadi bentuk apresiasi seiring meningkatnya rasa aman, pemahaman, serta keterampilan—sebagaimana tercermin dalam aspek Attitude, Knowledge, dan Skills (A, K, S) pada kerangka PASK.
 
-[Cantumkan hanya sumber yang benar-benar dibaca/digunakan. Gunakan format konsisten dan tautan/DOI yang tepat; pastikan setiap sitasi memiliki entri.]
+Pada akhirnya, komunikasi yang efektif bukan sekadar menghafal kategori kepribadian lawan bicara, melainkan tentang kesadaran untuk hadir, mendengarkan, dan beradaptasi secara tulus demi menjembatani perbedaan.
 
-{{< include "../../includes/uts-penilaian.md" >}}
+---
+
+## Referensi
+
+1. Myers, I. B., & Briggs, K. C. (1980). Gifts differing: Understanding personality type. Davies-Black Publishing.
+2. Wikipedia. (2024, 15 Maret). Myers–Briggs Type Indicator. https://id.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator
+3. 16Personalities. (2024). 16 tipe kepribadian. https://www.16personalities.com
+4. Keirsey, D. (1998). Please understand me II. Prometheus Nemesis Book Company.
+5. Program Studi Teknik Informatika. (2026). Materi perkuliahan II-2100 komunikasi interpersonal dan publik. Institut Teknologi Bandung.

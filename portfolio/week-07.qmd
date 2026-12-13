@@ -1,10 +1,10 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17/20"
 assessor_score: "—"
-description: "Problem–solution fit dan signal Interest."
+description: "Mengajak Ibu S (stan minuman Kantin Utama) menjadi tenant rekanan kampanye Ngampus Tanpa Plastik; tawaran awal ditolak dan menjadi bahan adaptasi."
 categories: [TAIDA, Interest]
 ---
 
@@ -22,4 +22,101 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 [Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+::: {.callout-note title="Catatan revisi"}
+Versi sebelumnya halaman ini (kasus laboran "Pak R.") bukan pengalaman saya sendiri, jadi saya ganti seluruhnya dengan kasus nyata dari kampanye **"Ngampus Tanpa Plastik"** yang juga dipakai di Minggu 11–15. Minggu 07, 09, dan 10 sekarang mengikuti satu target yang sama: **Ibu S**.
+:::
+
+## Konteks performance
+
+**Tanggal dan setting:** Selasa sore, sekitar pukul 15.30 WIB, di stan minuman Kantin Utama kampus, beberapa minggu sebelum pop-up booth 18–19 November 2026. Saya sengaja datang setelah jam istirahat selesai supaya antrean sudah sepi dan Ibu S bisa diajak mengobrol dengan tenang.
+
+**Persons dan relationship:** **Ibu S** (inisial), pemilik stan minuman (es teh, kopi, jus) yang paling ramai di Kantin Utama. Ia pelaku usaha dengan margin tipis dan antrean padat saat jam makan siang. Saya mahasiswa dari tim kampanye; sebelumnya kami hanya berhubungan sebagai penjual dan pembeli.
+
+**Objective dan initial state:** Membuat Ibu S tertarik (*Interest*) menjadi tenant rekanan: mahasiswa yang membawa tumbler mendapat potongan harga di stannya. *Initial state:* Ibu S belum tahu ada kampanye ini, dan belum punya alasan untuk peduli.
+
+## Evidence
+
+::: {.evidence-block}
+**Sumber evidence:** catatan saya setelah percakapan. Tidak direkam; isi tawaran dan keberatan ditulis dari ingatan.
+
+### 1. Attention dan problem–solution link
+
+| Masalah | Milik siapa | Solusi yang saya tawarkan |
+|---|---|---|
+| Sampah gelas plastik sekali pakai di kantin | Kampanye kami | Mahasiswa membawa tumbler |
+| Biaya gelas plastik dan sedotan untuk setiap minuman | **Ibu S** | Tumbler pembeli mengganti gelas plastik |
+| Perlu pembeli baru atau promosi | **Ibu S** | Promosi di booth selasar kantin dan Instagram kampanye |
+
+Saya membuka dari hal yang relevan bagi Ibu S (biaya gelas dan promosi stan), bukan dari ceramah soal lingkungan.
+
+### 2. Interest pitch (tawaran awal)
+
+- **Feature:** stan Ibu S menjadi tenant rekanan di acara 18–19 November; pembeli dengan tumbler pribadi mendapat **potongan Rp2.000**.
+- **Benefit untuk Ibu S:** promosi di booth selasar kantin dan unggahan Instagram kampanye, ditambah penghematan biaya gelas plastik sekali pakai.
+- **Value:** stannya dikenal sebagai stan yang mendukung kampanye kampus, dan pembeli datang karena alasan yang jelas.
+
+### 3. Response dan hidden concern
+
+Ibu S **menolak potongan Rp2.000** dengan dua alasan konkret:
+
+1. **Margin:** harga minumannya sekitar **Rp6.000–Rp10.000**, sedangkan biaya gelas plastik dan sedotan hanya sekitar **Rp400–Rp500**. Potongan Rp2.000 jauh lebih besar daripada penghematannya.
+2. **Operasional:** ukuran tumbler mahasiswa bermacam-macam, sehingga takaran bisa sulit dan **antrean jam makan siang bisa melambat**.
+
+### 4. State assessment
+
+| Tanda | Pembacaan saya |
+|---|---|
+| Ibu S menghitung margin dengan angka sendiri | Ia **menimbang** tawaran secara serius, bukan menolak tanpa berpikir. Ini tanda *Interest*: ia memikirkan cara kerja dan dampaknya ke usahanya. |
+| Keberatan spesifik (margin, takaran, antrean) | *Hidden concern* yang sebelumnya tidak saya perhitungkan: risiko rugi dan kekacauan saat jam sibuk. |
+| Tidak menolak konsep rekanan atau promosi | Bagian promosi kemungkinan menarik baginya; yang bermasalah adalah **besar potongan** dan **teknis penyajian**. |
+
+**State setelah pitch:** *Interest* bersyarat. Ide tenant rekanan menarik, tapi skema Rp2.000 tidak masuk akal secara bisnis.
+
+### 5. Adaptation
+
+Saya tidak memaksa atau menawar di tempat. Saya menerima bahwa hitungan Ibu S masuk akal, lalu membawa dua keberatannya ke tim untuk menyusun skema baru yang **tidak memotong marginnya**. Skema revisi itu adalah evidence Minggu 09.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Ibu S pelaku usaha yang berpikir dengan angka dan peduli kelancaran antrean. Saya memilih waktu setelah jam sibuk agar ia bisa mendengar. |
+| Objective & state | Dari belum tahu ke *Interest* bersyarat, terlihat dari Ibu S yang menghitung dan mengajukan keberatan spesifik. |
+| Repertoire & language | Pitch dibuka dari benefit untuk stannya (biaya gelas, promosi), bukan dari isu lingkungan. |
+| Response & adaptation | Keberatan dipakai sebagai data. Saya tidak membantah, tapi merancang ulang skema. |
+| Agreement/action | Belum ada kesepakatan; tindak lanjutnya adalah datang lagi dengan skema yang menjawab margin dan antrean. |
+| Relationship outcome | Hubungan tetap baik karena penolakan diterima tanpa tekanan, sehingga pintu untuk pertemuan kedua tetap terbuka. |
+
+## Penggunaan AI
+
+Tidak menggunakan AI saat berbicara dengan Ibu S. AI (Claude) dipakai kemudian untuk menyusun catatan saya ke format portfolio ini. Angka harga dan biaya gelas berasal dari keterangan Ibu S.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Penolakan Ibu S adalah feedback utamanya. Potongan yang lebih besar dari penghematan gelas tidak masuk akal bagi penjual.
+
+**Kesalahan saya:** Saya menyusun potongan Rp2.000 dari sudut pandang pembeli (cukup menarik), bukan dari struktur biaya penjual. Seharusnya saya menanyakan harga dan biaya gelasnya lebih dulu sebelum menawarkan angka.
+
+**Next practice:** Sebelum mengajukan angka kepada mitra usaha, tanyakan dulu struktur biaya dan jam sibuknya.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Waktu dan pembuka pitch dipilih sesuai karakter Ibu S sebagai pelaku usaha. |
+| Objective & State | 3 | *Interest* bersyarat terbaca dari keberatan spesifik; belum ada kesepakatan. |
+| Repertoire, Language & AI | 3 | Fitur–manfaat–nilai jelas, tetapi angka potongan belum diuji ke biaya penjual. |
+| Response & Adaptation | 4 | Hidden concern (margin, antrean) dikenali dan dibawa jadi bahan skema baru. |
+| Agreement, Action & Relationship | 3 | Relasi terjaga; tindak lanjut jelas. |
+
+**Total: 17/20.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

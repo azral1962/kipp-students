@@ -1,25 +1,105 @@
 ---
-title: "Target–Attention Challenge"
+title: "Target-Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
-description: "Target map, attention pitch, response, dan state assessment."
+description: "Memilih Sarah sebagai target, pitch Design Freeze, adaptasi saat ragu, sampai uji coba 2 sprint disetujui Andi."
 categories: [TAIDA, Attention]
 ---
 
 ## Kompetensi target
 
-Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
+Memilih target berdasarkan person, character, situasi, pengaruh, dan kemampuan bertindak, lalu memperoleh Attention yang dibuktikan oleh respons target.
 
-## Evidence wajib
+## Konteks performance
 
-- Target map dan alasan memilih satu target.
-- Problem/opportunity pitch serta evidence.
-- Response, state sesudah pitch, dan adaptation.
+**Setting:** Tim pengembang aplikasi kepanitiaan. Rilis sering terlambat karena desain UI direvisi di tengah *sprint*. Komunikasi lewat WhatsApp, lalu *call* Discord.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+**Persons:** Andi (Project Manager), Sarah (Lead Programmer), Bima (UI/UX Lead), dan aku sebagai anggota tim dev.
+
+**Objective:** Mendapat Attention dari satu target yang tepat atas masalah revisi UI di tengah sprint, lalu membawanya ke pengambil keputusan.
+
+## EVIDENCE MAHASISWA
+
+**1. Target map dan alasan memilih satu target:**
+- **Konteks:** Tim pengembang aplikasi kepanitiaan sering mengalami keterlambatan rilis karena desain antarmuka (UI) sering direvisi di tengah siklus *coding* (*sprint*).
+- **Peta Target:**
+  - *Andi (Project Manager):* Pengambil keputusan utama. Berorientasi pada kepuasan pengguna akhir, sering meminta perubahan mendadak, jarang membaca laporan panjang.
+  - *Sarah (Lead Programmer):* Sangat peduli pada struktur kode yang rapi. Sering mengeluh kelelahan karena harus merombak kode tiap ada perubahan desain. 
+  - *Bima (UI/UX Lead):* Kreatif, tapi fleksibel mengikuti kemauan Andi tanpa memikirkan beban tim programmer.
+- **Pilihan Target:** Sarah (Lead Programmer). 
+- **Alasan:** Sarah paling merasakan dampak langsung (*pain point*) dari masalah ini. Jika saya membidik Andi secara langsung, kemungkinan besar ditolak karena dia pro-fleksibilitas. Membangun koalisi dengan Sarah yang memiliki pengaruh teknis lebih aman dan berpeluang lebih besar untuk disetujui.
+
+**2. Problem/opportunity pitch serta evidence:**
+- **Pitch (Pesan WA ke Sarah):** "Halo Kak Sarah. Aku perhatiin dari *board* Trello kita [Tautan Board], di 3 *sprint* terakhir tiket dev selalu *overdue* karena desain UI dari tim Bima berubah pas kita udah jalan ngoding. Gimana kalau kita usulin kebijakan 'Design Freeze' H-2 sebelum sprint dimulai? Jadi tim dev nggak perlu bongkar pasang kodingan lagi dan progres kita bisa lebih cepat."
+
+**3. Response, state sesudah pitch, dan adaptation:**
+- **Respons (Sarah):** "Bener banget Aquilla, jujur aku capek banget revisi *code* terus. Ide bagus, tapi aku takut Andi nolak karena dia pasti pengen kita tetap lincah nerima *feedback* dadakan dari panitia inti."
+- **State sesudah pitch:** Target mengakui isu sangat relevan (Setuju/Attention tercapai), namun berada dalam state *hesitant/ragu* terkait potensi penolakan struktural (dari Andi).
+- **Adaptation (Balasan Mahasiswa):** "Iya paham Kak. Gimana kalau kita ngga usulkan *freeze* 100%? Kita tawarkan 'Design Freeze' tapi kasih celah kuota revisi minor maksimal 10% pas *mid-sprint*. Jadi Andi tetap merasa kita lincah, tapi batasannya jelas buat tim dev. Biar aku yang susun draft aturannya buat kita pelajari bareng."
+- **Respons Lanjutan (Sarah):** "Wah *make sense* itu. Coba kamu buatin draft kasarnya, besok malam kita *call* berdua buat matengin sebelum dibawa ke Andi."
+
+---
+
+**4. Tindak lanjut: call Discord dengan Sarah**
+- **Persiapan:** aku mengirim draf kasar aturan *Design Freeze* ke Sarah **2 jam sebelum call**, supaya ia bisa membaca lebih dulu.
+- **Call:** keesokan malamnya, sekitar **30 menit** lewat Discord.
+- **Respons Sarah:** sepakat dengan kerangka utamanya, tapi memberi catatan bahwa istilah "revisi minor maksimal 10%" masih terlalu abstrak dan rawan diperdebatkan saat eksekusi.
+- **Adaptasi kedua (definisi operasional yang kami sepakati):**
+
+| Jenis revisi | Definisi | Perlakuan |
+|---|---|---|
+| **Minor** | Perubahan kosmetik (teks/copywriting, warna, ikon, jarak padding), estimasi di bawah 1 jam, tidak mengubah struktur komponen | Boleh masuk di tengah sprint, **maksimal 2 tiket per sprint** |
+| **Mayor** | Perubahan alur halaman, layout besar, atau penambahan fitur/data baru yang menyentuh backend | Otomatis masuk **sprint berikutnya** |
+
+**5. Framing untuk Andi dan hasilnya**
+- Bersama Sarah, kami menyepakati framing yang sesuai dengan karakter Andi yang pro-fleksibilitas. Kami tidak menonjolkan kata "larangan revisi", tapi menekankan bahwa aturan ini membuat tim **tetap bisa menampung masukan mendadak dari panitia inti tanpa membuat jadwal rilis terus molor**.
+- Keesokan harinya, draf final kami bawa ke Andi bersama Bima (UI/UX Lead).
+- **Hasil:** Andi setuju menerapkan kebijakan ini sebagai **uji coba selama 2 sprint ke depan**.
+
+---
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Pemilihan target** | Sarah dipilih karena paling merasakan dampak (*pain point*) dan punya pengaruh teknis. Andi, sebagai pengambil keputusan, kemungkinan menolak kalau didatangi langsung. Bima mengikuti kemauan Andi. |
+| **Attention pitch** | Singkat (satu pesan WA) dan ditopang bukti yang proporsional: board Trello dan tiket yang *overdue* di 3 sprint terakhir. |
+| **Bukti Attention** | Sarah mengakui isunya relevan dengan kata-katanya sendiri ("Bener banget… jujur aku capek banget revisi code terus"), bukan cuma membaca pesan. |
+| **State assessment** | Setelah pitch, Sarah setuju tapi ragu (takut ditolak Andi). Setelah call, keraguannya bergeser ke soal kejelasan definisi, tanda ia sudah masuk ke tahap memikirkan pelaksanaan. |
+| **Adaptation** | Dua kali beradaptasi mengikuti respons: (1) dari freeze 100% ke kuota revisi minor; (2) dari "10%" yang abstrak ke definisi operasional 2 tiket per sprint. |
+| **Hasil dan relationship** | Sarah jadi rekan pengusul, Bima ikut dilibatkan, dan Andi menyetujui uji coba 2 sprint. Tidak ada pihak yang dilangkahi. |
+
+## Penggunaan AI
+
+Tidak menggunakan AI untuk pesan ke Sarah, draf aturan, maupun pertemuan dengan Andi. AI (Claude) dipakai kemudian untuk merapikan catatan aku ke dalam format portfolio ini. Kutipan dan urutan kejadian berasal dari catatan aku.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Sarah menilai "10%" terlalu abstrak, dan masukan ini langsung mengubah draf. Andi menerima framing "tetap lincah tanpa jadwal molor".
+
+**Batas evidence:** Hasil uji coba 2 sprint belum ada di halaman ini. Persetujuan Andi membuktikan Attention dan kesepakatan uji coba, belum membuktikan rilis jadi lebih tepat waktu.
+
+**Next practice:** Sejak draf pertama, menulis aturan dalam definisi yang bisa diukur (jumlah tiket, estimasi jam), bukan persentase abstrak.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Tiga orang dipetakan; pilihan target dan framing untuk Andi mengikuti karakter masing-masing. |
+| Objective & State | 4 | State Sarah dilacak dari ragu, ke detail pelaksanaan, sampai jadi rekan pengusul. |
+| Repertoire, Language & AI | 3 | Pitch singkat dengan bukti Trello; definisi 10% di awal masih abstrak. |
+| Response & Adaptation | 4 | Dua adaptasi yang mengikuti respons Sarah. |
+| Agreement, Action & Relationship | 3 | Uji coba 2 sprint disetujui; hasil uji coba belum tercatat. |
+
+**Total: 18/20.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
-
-{{< include ../includes/evidence-template.md >}}
