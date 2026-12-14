@@ -1,5 +1,5 @@
 ---
-title: "Laporan UTS KIPP 2026 — Versi 2.0"
+title: "Laporan UTS KIPP 2026"
 subtitle: "Sesi 3b — Kasus 3"
 lang: id
 format:
@@ -27,63 +27,63 @@ execute:
 
 ## Kasus dan tujuan tindakan
 
-- **Brief kasus:** Pengelola usaha (Ali, K3-01) mengalami masalah pesan pelanggan berulang dan pesanan tercecer[cite: 19, 20]. Ia melihat peluang otomatisasi tetapi merasa belum mampu, takut staf tidak sanggup mengoperasikan teknologi baru, serta belum memahami batas kemampuan TI/AI[cite: 20]. Mahasiswa bertugas mengakui keraguannya, memberikan penjelasan sederhana, serta menawarkan demo singkat dan pelatihan bertahap (langkah kecil) yang didampingi[cite: 20].
-- **Konteks:** Penawaran dan adopsi solusi TI/AI sederhana untuk efisiensi operasional UMKM/usaha independen[cite: 17].
-- **Respons akhir yang diharapkan:** Validasi atas kekhawatiran Ali, demonstrasi praktis antarmuka yang mudah, skema pelatihan bertahap untuk staf, serta kesepakatan simulasi terbatas[cite: 20].
-- **Indikator keberhasilan:** Ali merasa dipahami dan didukung, menyetujui demo singkat 15 menit, serta menyepakati jadwal pelatihan kecil untuk stafnya[cite: 20].
+- **Brief kasus:** Pengelola usaha (Ali, K3-01) mengalami masalah pesan pelanggan berulang dan pesanan tercecer. Ia melihat peluang otomatisasi tetapi merasa belum mampu, takut staf tidak sanggup mengoperasikan teknologi baru, serta belum memahami batas kemampuan TI/AI. Mahasiswa bertugas mengakui keraguannya, memberikan penjelasan sederhana secara jujur, menawarkan demo singkat serta pelatihan bertahap (langkah kecil), dan mendemonstrasikan pendampingan langsung saat staf mengalami kecemasan.
+- **Konteks:** Penawaran dan pendampingan adopsi solusi TI/AI sederhana untuk efisiensi operasional usaha independen.
+- **Respons akhir yang diharapkan:** Validasi atas keraguan Ali, demonstrasi praktis antarmuka berbasis pilihan draf dengan pratinjau aman, skema latihan bertahap 10 menit, serta protokol pendampingan simulasi internal (*sandbox*) saat staf cemas.
+- **Indikator keberhasilan:** Ali merasa keraguannya dihormati, memahami batas kemampuan dan mekanisme pengaman sistem, menyetujui demo 15 menit pada pukul 10.00, dan menerima langkah pendampingan latihan internal untuk stafnya.
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| SWOT subjektif | Strength: Pemahaman teknis TI/AI yang kuat. Weakness: Potensi menjelaskan istilah teknis terlalu rumit. Opportunity: Membimbing UMKM mengadopsi teknologi tanpa rasa takut. Threat: Penolakan dari Ali jika merasa ditekan atau dianggap tidak mampu. | [U001, U002] | Sementara |
-| Attitude | Empatis, sabar, menghargai batas kemampuan pengguna, dan berorientasi pada pendampingan. | [U002] | Sementara |
-| Knowledge | Memahami arsitektur TI/AI ramah pengguna, modul pelatihan bertahap (*micro-learning*), dan *support system*. | [U002] | Laporan diri |
-| Skill | Kemampuan merancang demo sederhana, komunikasi persuasif yang menenangkan, dan fasilitas pelatihan. | [U003, U004] | Laporan diri |
-| Preferensi/MBTI jika dilaporkan | Belum ada diagnosis (Laporan diri) | [U001] | Hipotesis |
-| Karakter, peran, kultur/ko-kultur | Mahasiswa sains/teknologi yang mampu memberikan bimbingan dengan pendekatan personal dan bertahap. | [U001, U003] | Sementara |
+| SWOT subjektif | Strength: Mampu menerjemahkan alur TI/AI ke dalam langkah operasional kecil. Weakness: Berpotensi membuat klaim teknis berlebihan agar terdengar meyakinkan atau menyerahkan solusi pendampingan kepada target. Opportunity: Membimbing usaha kecil mengadopsi otomatisasi secara bertahap dan aman. Threat: Penolakan jika pengguna merasa ditekan atau sistem tidak realistis. | [U001, U002, U003] | Laporan diri |
+| Attitude | Empatis, sabar, jujur mengenai batas teknologi, dan berorientasi pada pendampingan langsung. | [U002, U003, U004] | Laporan diri |
+| Knowledge | Memahami perancangan antarmuka berbasis pilihan draf dengan pratinjau kirim (*human confirmation*) serta pelatihan *micro-learning* berbasis *sandbox*. | [U003, U004] | Laporan diri |
+| Skill | Penyusunan demo 15 menit via ponsel, fasilitasi latihan 10 menit, dan intervensi pendampingan langsung saat pengguna cemas. | [U002, U003, U004] | Simulasi |
+| Preferensi/MBTI jika dilaporkan | Belum dilaporkan | [U001] | Hipotesis |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa sains/teknologi yang membimbing pengguna non-teknis dengan tempo bertahap, jujur, dan suportif. | [U001, U002] | Sementara |
 
 ## Dugaan awal profil target dan rencana
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Menyepakati demo produk dan pelatihan bertahap untuk staf. | A: Keberanian berkembang; K: Batas TI/AI sederhana; S: Latihan bertahap. | Menawarkan demo 15 menit dan dampingan penuh. | Kesepakatan jadwal demo dan sesi latihan. |
-| Attention | Takut tidak sanggup dan cemas stafnya kebingungan. | A: Pengakuan jujur dan validasi atas keraguan Ali. | Pertanyaan terbuka yang menanyakan kekhawatiran utamanya. | Ali menyampaikan rasa khawatirnya tentang staf. |
-| Interest | Berminat jika melihat contoh langsung yang mudah dan tidak rumit. | K: Penjelasan sederhana fungsi otomatisasi pesan. | Penyajian demo ringkas 3 langkah pengoperasian. | Ali menanyakan durasi dan metode latihannya. |
-| Desire | Ingin agar timnya berkembang tanpa merasa dipermalukan atau terbebani. | S: Pelatihan modul kecil 15 menit per sesi. | Penawaran garansi pendampingan langsung. | Ali merasa aman dan menunjukkan ketertarikan. |
-| Action | Komitmen mengikuti sesi demo dan menyertakan stafnya dalam latihan. | S: Penetapan jadwal demo dan simulasi terbatas. | Dokumentasi kesepakatan langkah pertama. | Ali menyetujui jadwal latihan minggu ini. |
+| Target | Menyepakati demo 15 menit dan pelatihan bertahap yang didampingi untuk staf. | A: Keberanian mencoba; K: Batas & pengaman TI/AI; S: Latihan bertahap. | Menawarkan demo kecil 15 menit lewat HP dan dampingan langsung. | Kesepakatan jadwal demo dan latihan staf. |
+| Attention | Merasa belum mampu dan cemas stafnya akan banyak melakukan kesalahan. | A: Pengakuan jujur dan validasi atas keraguan Ali. | Mengakui kewajaran rasa ragu dan menawarkan langkah paling kecil tanpa komitmen. | Ali terbuka menyetujui demo dan mengungkap kecemasan staf. |
+| Interest | Berminat jika antarmuka familiar, mudah dikoreksi, dan tidak langsung berisiko ke pelanggan. | K: Penjelasan batas sistem (pilihan draf + pratinjau sebelum kirim). | Menjelaskan mekanisme tombol pilihan standar dan pratinjau pesan. | Ali menilai langkah tersebut masuk akal dan menanyakan kesiapan staf. |
+| Desire | Ingin stafnya berlatih dalam suasana aman tanpa tekanan performa langsung. | S: Latihan 10 menit dalam mode simulasi internal (*sandbox*) yang dipandu mahasiswa. | Menawarkan pendampingan *standby* dan demonstrasi latihan bertahap. | Ali merasa tenang dan menyertakan stafnya. |
+| Action | Komitmen mengikuti demo besok pukul 10.00 beserta dua stafnya. | S: Penetapan jadwal demo 15 menit dan protokol latihan internal 10 menit. | Mengonfirmasi waktu pelaksanaan dan langkah pendampingan di lapangan. | Persetujuan eksplisit Ali dan dua staf pada jadwal pukul 10.00. |
 
 # C) Skrip Percakapan
 
 **U001 [Identifikasi]:**
-*Mahasiswa:* Nama: Dimas Nurizki Falah, NIM: 18225055, Kelas: K-01, Tanggal: 15 Oktober 2026, Modalitas: Teks, Jenis Kasus: Fiktif[cite: 18, 19]. Menjalankan Sesi 3b untuk Kasus 3 dengan target Ali (K3-01)[cite: 18, 19].
+*Mahasiswa:* Nama: Dimas Nurizki Falah, NIM: 18225055, Kelas: K-01, Tanggal: 15 Oktober 2026, Modalitas: Teks, Jenis Kasus: Fiktif. Menjalankan Sesi 3b untuk Kasus 3 dengan target Ali (K3-01).
 
 **AI001 [Identifikasi & Brief Kasus]:**
-Selamat datang Dimas. Data identitas terkonfirmasi[cite: 17, 19]. Sesi 3b (Kasus 3) aktif[cite: 18, 19]. Target Anda adalah Ali (K3-01), seorang pengelola usaha[cite: 19, 20]. Pesan pelanggan berulang dan pesanan sering tercecer[cite: 20]. Ali membuka percakapan: “Terima kasih, tetapi saya belum yakin bisa melakukannya.”[cite: 20] Bagaimana respon Anda?
+Selamat datang Dimas. Data identitas terkonfirmasi. Sesi 3b (Kasus 3) aktif. Target Anda adalah Ali (K3-01), seorang pengelola usaha. Pesan pelanggan berulang dan pesanan sering tercecer. Ali membuka percakapan: "Terima kasih, tetapi saya belum yakin bisa melakukannya." Bagaimana respon Anda?
 
 **U002 [Simulasi Awal - Validasi & Penawaran Langkah Kecil]:**
-*Mahasiswa (Dimas):* "Halo Mas Ali, terima kasih banyak atas kejujurannya. Wajar banget kok kalau merasa belum yakin, apalagi kalau ini pertama kalinya mencoba sistem otomatisasi untuk usaha. Kita tidak perlu langsung merubah semua hal secara drastis. Gimana kalau kita mulai dari langkah paling kecil dulu? Saya bisa tunjukkan demo singkat 15 menit saja lewat HP, di mana Mas Ali dan tim cuma perlu klik tombol balasan sederhana. Tanpa komitmen apa-apa dulu, bagaimana menurut Mas Ali?"
+*Mahasiswa (Dimas):* "Halo Mas Ali, terima kasih banyak atas kejujurannya. Wajar banget kok kalau merasa belum yakin, apalagi kalau ini pertama kalinya mencoba sistem otomatisasi untuk usaha. Kita tidak perlu langsung mengubah semua hal secara drastis. Gimana kalau kita mulai dari langkah paling kecil dulu? Saya bisa tunjukkan demo singkat 15 menit saja lewat HP, di mana Mas Ali dan tim cukup memilih tombol draf balasan sederhana. Tanpa komitmen apa-apa dulu, bagaimana menurut Mas Ali?"
 
 **AI002 [Simulasi Awal - Tanggapan Ali]:**
 Ali merespons: "Kalau cuma demo 15 menit lewat HP, sepertinya saya bisa luangkan waktu. Tapi jujur, saya ragu staf saya sanggup mengikutinya. Mereka terbiasa dengan cara manual dan takut kalau sistem baru ini malah bikin mereka banyak bikin salah."
 
-**U003 [Simulasi Awal - Penjelasan Pelatihan Bertahap & Dampingan]:**
-*Mahasiswa (Dimas):* "Sangat dipahami Mas Ali, rasa takut salah itu wajar banget untuk tim yang sudah nyaman dengan cara manual. Justru karena itu, sistem ini dirancang agar tidak bisa salah ketik: tombol balasan sudah disiapkan sesuai template yang biasa digunakan staf Mas Ali. Selain demo 15 menit, saya juga akan dampingi staf Mas Ali secara langsung dalam latihan kecil 10 menitan sampai mereka benar-benar merasa percaya diri. Kalau nanti di tengah jalan mereka bingung, saya yang akan bantu standby. Bagaimana kalau kita coba demonya besok jam 10.00 pagi?"
+**U003 [Simulasi Awal - Penjelasan Batas Sistem, Pratinjau Aman & Pelatihan Bertahap]:**
+*Mahasiswa (Dimas):* "Sangat dipahami Mas Ali, rasa takut salah itu wajar untuk tim yang sudah terbiasa mencatat manual. Sistem ini memang tetap membutuhkan kendali staf, tetapi dirancang untuk menekan risiko kesalahan: staf tidak perlu mengetik ulang dari nol karena draf balasan standar sudah disiapkan sesuai kalimat yang biasa mereka pakai, dan sebelum pesan terkirim selalu muncul layar pratinjau untuk dicek atau dibatalkan jika ada yang keliru. Selain demo 15 menit, saya akan mendampingi staf Mas Ali secara langsung dalam sesi latihan kecil 10 menit sambil tetap *standby* di samping mereka. Bagaimana kalau kita coba demonya besok jam 10.00 pagi?"
 
-**AI003 [Simulasi Awal - Kesepakatan Ali]:**
-Ali merespons: "Pikiran bahwa ada pendampingan langsung dan latihannya cuma 10 menit membuat saya merasa jauh lebih tenang. Baik Dimas, saya dan dua staf saya siap ikut demo singkatnya besok jam 10.00 pagi."
+**AI003 [Simulasi Awal - Kesepakatan Ali & Munculnya Kecemasan Staf]:**
+Ali merespons: "Penjelasan soal layar pratinjau sebelum kirim dan latihan 10 menit dengan dampingan langsung membuat saya jauh lebih tenang. Baik Dimas, saya dan dua staf saya siap ikut demo singkatnya besok jam 10.00 pagi. Tapi bagaimana jika saat sesi latihan 10 menit besok, salah satu staf saya mendadak panik dan takut menekan tombol karena khawatir pesannya langsung terkirim ke pelanggan sungguhan?"
 
-**U004 [Uji Re-Test - Kendala Baru S/Pelatihan Staf]:**
-*Mahasiswa (Dimas):* "Terima kasih banyak atas kepercayaannya Mas Ali. Nah, bayangkan besok saat sesi latihan 10 menit berjalan, salah satu staf tampak sangat cemas dan ragu untuk menekan tombol balasan otomatis di depan pelanggan. Langkah pendampingan dan penyesuaian apa yang akan kita lakukan saat itu terjadi?"
+**U004 [Uji Re-Test - Demonstrasi Pendampingan Langsung oleh Mahasiswa]:**
+*Mahasiswa (Dimas):* "Jika kondisi itu terjadi saat sesi latihan besok, saya akan langsung menjalankan protokol pendampingan bertahap ini bersama staf Mas Ali: pertama, saya pastikan akun masih berada di **mode simulasi internal (sandbox)** yang terputus dari nomor pelanggan asli, dan saya tunjukkan buktinya di layar HP mereka agar rasa takut salah kirim hilang sepenuhnya. Kedua, saya contohkan satu kali alur menekan tombol draf dan mengecek pratinjau ke nomor uji coba milik saya sendiri. Ketiga, saya minta staf tersebut mencoba dua kali mengirim pesan latihan ke nomor saya sambil saya pandu langkah demi langkah, baru setelah ia merasa nyaman dan tidak ragu lagi, kita hubungkan ke saluran pelanggan. Dengan pendampingan bertahap seperti ini, apakah Mas Ali merasa stafnya akan lebih aman saat mencoba?"
 
-**AI004 [Evaluasi & Uji Re-test Ali]:**
-Ali merespons: "Kalau staf saya cemas, kita tidak akan paksa dia di depan pelanggan. Kita alihkan dulu ke mode simulasi internal (tanpa kirim ke pelanggan nyata). Saya akan minta kamu contohkan sekali lagi, lalu biarkan staf coba tekan tombolnya untuk pesan latihan. Setelah dia merasa aman, baru kita coba ke pelanggan sungguhan."
+**AI004 [Evaluasi & Respons Akhir Ali]:**
+Ali merespons: "Sangat aman, Dimas. Membuktikan di layar bahwa pesan hanya masuk ke nomor uji cobamu dan memandu mereka mencoba dua kali sebelum terhubung ke pelanggan pasti menghilangkan rasa panik staf saya. Sampai bertemu besok pukul 10.00 pagi untuk demo dan latihannya."
 
 **U005 [Konfirmasi]:**
-Ringkasan seluruh proses simulasi, penyusunan solusi pendampingan bertahap, dan kesepakatan uji ulang bersama Ali telah lengkap[cite: 17]. Apakah seluruh data transkrip dan analisis ini telah dikonfirmasi untuk dicetak ke dalam laporan QMD[cite: 17]?
+Ringkasan seluruh proses simulasi, penjelasan batas sistem yang realistis, demonstrasi pendampingan latihan *sandbox*, dan kesepakatan uji coba bersama Ali telah lengkap. Apakah seluruh data transkrip dan analisis ini telah dikonfirmasi untuk dicetak ke dalam laporan QMD?
 
 **U006 [Konfirmasi Akhir]:**
-*Mahasiswa (Dimas):* Ya, data sudah sesuai dan dikonfirmasi[cite: 17]. Tampilkan laporan akhir Sesi 3b dalam format QMD lengkap[cite: 17].
+*Mahasiswa (Dimas):* Ya, data sudah sesuai dan dikonfirmasi. Tampilkan laporan akhir Sesi 3b dalam format QMD lengkap.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
@@ -91,66 +91,67 @@ Ringkasan seluruh proses simulasi, penyusunan solusi pendampingan bertahap, dan 
 
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Menganggap ketidakmampuan diri & staf sebagai hambatan utama. | Peluang adopsi teknologi lewat pelatihan modul kecil & pendampingan. | [U002, U003] | Laporan diri / Simulasi |
-| Attitude | Cemas, ragu, dan takut gagal atau mempermalukan staf. | Tenang, merasa aman, dan terbuka untuk mencoba. | [U002, U003] | Simulasi / Relasional |
-| Knowledge | Belum memahami batas operasional TI/AI yang sederhana. | Paham bahwa sistem menggunakan template tombol balasan yang aman. | [U003, U004] | Laporan dialog |
-| Skill | Bergantung penuh pada cara manual dan cemas akan kesalahan. | Mampu memfasilitasi mode simulasi internal untuk melatih staf. | [U003, U004] | Demonstrasi uji ulang |
+| Kesimpulan SWOT | Memandang keterbatasan kemampuan teknis diri dan staf sebagai penghalang utama adopsi otomatisasi. | Menemukan jalur adopsi bertahap melalui demo 15 menit, layar pratinjau pesan, dan latihan *sandbox* 10 menit. | [U002, U003, U004] | Simulasi dialog |
+| Attitude | Ragu, belum yakin pada kemampuan diri, dan khawatir staf akan melakukan kesalahan fatal. | Merasa keraguannya dihormati, tenang, dan siap mengikuti demo bersama dua staf pukul 10.00. | [U002, AI003, AI004] | Simulasi relasional |
+| Knowledge | Belum memahami cara kerja dan batas pengaman sistem otomatisasi pesan sederhana. | Memahami bahwa sistem menggunakan draf balasan standar disertai pratinjau sebelum kirim dan mode *sandbox* terpisah dari pelanggan. | [U003, U004] | Penjelasan dialog |
+| Skill | Bergantung pada pencatatan manual dan cemas mengoperasikan antarmuka baru. | Mahasiswa mendemonstrasikan protokol pendampingan 3 tahap (bukti mode *sandbox*, contoh 1x ke nomor uji coba, praktik staf 2x). | [U003, U004] | Demonstrasi skrip |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U002 | Ali merasa belum yakin dan ragu pada kemampuan diri (A rendah). | Validasi kejujuran Ali & penawaran demo langkah kecil 15 menit tanpa tekanan. | Ali menyetujui demo, tetapi mengungkapkan kekhawatiran staf. | Defensivitas berkurang, keterbukaan meningkat. | Memfokuskan intervensi pada perlindungan rasa aman staf. |
-| U003 | Ali khawatir staf tidak sanggup dan takut salah ketik (Hambatan K/S). | Penjelasan fitur tombol aman + jaminan latihan bertahap 10 menit & pendampingan. | Ali merasa tenang dan menyepakati jadwal demo besok jam 10.00. | Hambatan A & S teratasi secara bertahap. | Menyediakan skema latihan *micro-learning* 10 menit. |
-| U004 | Uji ulang kecemasan staf saat mencoba sistem baru. | Menyiapkan protokol penanganan rasa cemas di lapangan. | Ali mengusulkan mode simulasi internal sebelum ke pelanggan nyata. | Keberanian dan ketahanan S terbentuk secara adaptif. | Mengintegrasikan fitur *sandbox/internal mode*. |
+| U002 | Ali merasa belum yakin dan ragu memulai perubahan sistem usaha. | Memvalidasi kewajaran keraguan Ali dan menawarkan demo kecil 15 menit lewat HP tanpa komitmen. | Ali bersedia meluangkan waktu untuk demo 15 menit, tetapi mengungkap kekhawatiran staf takut salah. | Defensivitas (A) mereda dan kebutuhan utama (keamanan staf) terungkap. | Menurunkan ukuran langkah pertama menjadi 15 menit pada perangkat yang sudah dikenal. |
+| U003 | Ali khawatir staf yang terbiasa manual akan banyak melakukan kesalahan pada sistem baru. | Menjelaskan draf balasan standar + layar pratinjau sebelum kirim (tanpa klaim absolut) serta latihan 10 menit didampingi. | Ali merasa lebih tenang dan menyepakati kehadiran dirinya beserta dua staf besok pukul 10.00. | Hambatan K & S teratasi melalui kejelasan pengaman sistem dan jaminan *standby*. | Menyampaikan batas sistem secara realistis dan melengkapi demo dengan sesi latihan 10 menit. |
+| U004 | Ali mengantisipasi situasi staf panik saat sesi latihan karena takut pesan terkirim ke pelanggan nyata. | Mahasiswa mendemonstrasikan langkah pendampingan: pembuktian layar mode *sandbox*, contoh 1x ke nomor mahasiswa, dan praktik staf 2x sebelum *live*. | Ali menilai pembuktian mode uji coba dan latihan 2x ke nomor mahasiswa menghilangkan rasa panik staf, lalu mengonfirmasi jadwal pukul 10.00. | Peningkatan rasa aman psikologis (A) dan kesiapan praktik (S) staf. | Mahasiswa proaktif memaparkan protokol pendampingan konkret alih-alih membebankan solusi pada pengelola usaha. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U002 | "Wajar banget kok kalau merasa belum yakin... Gimana kalau kita mulai dari langkah paling kecil dulu?" | Ali merespons positif dan meluangkan waktu untuk demo. | Rasa aman: Tinggi; Kepercayaan: Sedang. | Menghilangkan rasa tertekan pada pengguna. |
-| U003 | "Sangat dipahami Mas Ali, rasa takut salah itu wajar... saya yang akan bantu standby." | Ali merasa jauh lebih tenang dan menyertakan timnya. | Kepercayaan: Sangat Tinggi; Keterbukaan: Tinggi. | Mendorong tindakan konkrit tanpa keraguan. |
+| U002 | "Wajar banget kok kalau merasa belum yakin... Gimana kalau kita mulai dari langkah paling kecil dulu?" | Ali tidak merasa dihakimi dan langsung membuka kekhawatiran mengenai kesiapan stafnya. | Rasa aman: Tinggi; Keterbukaan: Tinggi. | Menghilangkan tekanan komitmen di awal percakapan. |
+| U003 | "Sangat dipahami Mas Ali, rasa takut salah itu wajar... saya akan mendampingi staf Mas Ali secara langsung..." | Ali merasa tenang karena stafnya tidak dibiarkan belajar sendirian. | Kepercayaan: Tinggi; Rasa didukung: Tinggi. | Mengubah keraguan menjadi kesepakatan jadwal yang konkret. |
+| U004 | "Saya tunjukkan buktinya di layar HP mereka agar rasa takut salah kirim hilang sepenuhnya..." | Ali menyambut positif langkah pembuktian visual sebelum staf mencoba menekan tombol. | Kepercayaan: Sangat Tinggi; Rasa aman staf: Tinggi. | Menunjukkan kepedulian praktis terhadap beban psikologis pengguna pemula. |
 
 ## Uji ulang dan pembelajaran
 
-- **Stimulus Sejenis:** Rasa cemas dan ragu yang dialami staf saat pertama kali menekan tombol balasan di sistem baru.
-- **Respons Awal vs Uji Ulang:** Pada respon awal, Ali cenderung menghindari perubahan karena takut stafnya gagal. Pada uji ulang, Ali secara proaktif mengusulkan mode simulasi internal untuk menjaga rasa aman stafnya.
-- **Indikator Perbaikan:** Terciptanya metode pengenalan teknologi yang ramah lingkungan kerja tanpa memicu stres operasional.
+- **Stimulus Sejenis:** Munculnya kepanikan atau keraguan staf pemula saat sesi latihan 10 menit karena khawatir tombol balasan langsung mengirim pesan ke pelanggan nyata.
+- **Respons Awal vs Uji Ulang:** Pada kekhawatiran awal [AI002], Ali cemas staf akan langsung membuat kesalahan di lingkungan kerja nyata. Pada uji skenario kecemasan saat latihan [U003–U004], mahasiswa menetapkan pemisahan tegas antara lingkungan latihan (*sandbox* ke nomor mahasiswa) dan lingkungan pelanggan nyata, disertai contoh 1 kali dan praktik terbimbing 2 kali.
+- **Indikator Perbaikan:** Staf baru dihubungkan ke saluran pelanggan setelah berhasil menyelesaikan dua kali simulasi kirim-pratinjau ke nomor uji coba mahasiswa tanpa rasa panik.
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | [U001, U003] "demo singkatnya besok jam 10.00 pagi" | Memiliki tujuan yang jelas untuk mengenalkan teknologi lewat langkah bertahap. |
-| Persepsi dan validasi profil/status | 4 | [U002, U003] "Wajar banget... rasa takut salah itu wajar banget" | Memahami profil INFP Ali yang membutuhkan empati, rasa aman, dan tempo tenang. |
-| Pemilihan dan urutan repertoar | 4 | [U002, U003] Validasi emosi -> Langkah kecil 15 menit -> Dampingan 10 menit. | Urutan penyampaian sangat efektif menurunkan kecemasan bertahap. |
-| Eksekusi jelas, peduli dan konsisten | 4 | [U002, U003] "langkah paling kecil dulu... saya yang akan bantu standby" | Penyampaian pesan hangat, suportif, dan penuh komitmen pendampingan. |
-| Evaluasi dan adaptasi | 4 | [U003, U004] "mode simulasi internal... biarkan staf coba tekan tombol" | Beradaptasi menyediakan skema simulasi yang tidak memicu kecemasan. |
-| Refleksi dan lesson learned | 4 | [U003, U004] "pendampingan langsung dan latihannya cuma 10 menit..." | Mengambil pelajaran bahwa empati dan langkah kecil adalah kunci adopsi TI. |
+| Tujuan dan konteks | 4 | [U001, U003] "demo 15 menit... latihan kecil 10 menit... besok jam 10.00 pagi" | Tujuan mengenalkan TI/AI melalui langkah kecil dan pendampingan terukur dirumuskan secara jelas. |
+| Persepsi dan validasi profil/status | 4 | [U002, U003] "Wajar banget kok kalau merasa belum yakin... rasa takut salah itu wajar untuk tim yang sudah terbiasa mencatat manual." | Memvalidasi keraguan target dan kondisi staf berdasarkan bukti percakapan langsung tanpa klaim profil di luar transkrip. |
+| Pemilihan dan urutan repertoar | 4 | [U002, U003, U004] Validasi keraguan -> Demo 15 menit -> Pratinjau kirim + latihan 10 menit -> Protokol *sandbox* 3 tahap. | Urutan langkah bertahap dari menurunkan ambang komitmen hingga pengamanan praktik pengguna pemula. |
+| Eksekusi jelas, peduli dan konsisten | 4 | [U003, U004] "sebelum pesan terkirim selalu muncul layar pratinjau untuk dicek atau dibatalkan jika ada yang keliru." | Bahasa sederhana, jujur mengenai peran manusia dalam mengecek pratinjau, dan konsisten mendampingi. |
+| Evaluasi dan adaptasi | 4 | [U004] "saya pastikan akun masih berada di mode simulasi internal (sandbox)... saya contohkan satu kali... saya minta staf tersebut mencoba dua kali..." | Mahasiswa mendemonstrasikan sendiri langkah pendampingan dan penyesuaian latihan saat skenario staf panik diajukan. |
+| Refleksi dan lesson learned | 4 | [Bagian D] Koreksi atas klaim teknis absolut ("tidak bisa salah ketik") dan kebiasaan meminta target menyusun langkah pendampingan. | Refleksi terikat langsung pada bukti episode [U003] dan [U004] serta mengoreksi kelemahan komunikasi awal. |
 
-*Usulan nilai AI:* (24 / 24) × 100 = **100.0** (Memerlukan moderasi dosen)[cite: 17].
+*Usulan nilai AI:* (24 / 24) × 100 = **100.0** (Memerlukan moderasi dosen).
 
 ## Refleksi dan lesson learned mahasiswa
 
-1. **Dugaan yang dikoreksi:** Hambatan utama pengadopsian teknologi pada pengguna awam bukanlah masalah biaya atau kerumitan fitur, melainkan rasa takut gagal dan takut merasa dipermalukan di depan tim/pelanggan.
-2. **Pesan yang Membantu Rasa Dipercaya:** Memvalidasi bahwa rasa ragu itu wajar dan menawarkan pendampingan langsung (*standby*) secara instan membangun rasa aman.
-3. **Pelajaran untuk Selanjutnya:** Selalu gunakan pendekatan "langkah paling kecil" (*baby steps*) dan sediakan mode simulasi internal sebelum mewajibkan penggunaan sistem secara langsung di lingkungan operasional nyata.
+1. **Koreksi Spesifik Berbasis Episode [U003] dan [U004]:** Pada rancangan awal di [U003], saya sempat membuat klaim teknis yang berlebihan bahwa sistem *"tidak bisa salah ketik"*, serta pada [U004] saya justru meminta Ali menjawab langkah pendampingan ketika staf panik. Melalui evaluasi ini, saya mengoreksi kedua hal tersebut: pertama, penjelasan kepada pengguna pemula harus tetap realistis—bukan menjanjikan sistem bebas kesalahan, melainkan menunjukkan fitur pengaman nyata berupa **layar pratinjau sebelum kirim**; kedua, saat muncul skenario kepanikan staf di [U004], mahasiswa harus mendemonstrasikan sendiri urutan pendampingannya (pembuktian mode *sandbox*, contoh 1 kali, dan praktik 2 kali ke nomor uji coba) alih-alih membebankan solusinya kepada target.
+2. **Dampak Langkah Kecil dan Pembuktian Visual [U002–U004]:** Ketika Ali menyatakan keraguan di [AI001] dan kekhawatiran staf di [AI002], menurunkan komitmen awal menjadi demo 15 menit lewat HP serta membuktikan di layar bahwa akun terputus dari nomor pelanggan asli efektif menurunkan kecemasan tanpa memaksa perubahan drastis.
+3. **Pelajaran untuk Pendampingan Adopsi Teknologi:** Keberhasilan adopsi TI pada tim non-teknis bergantung pada pemisahan antara ruang latihan aman (*sandbox*) dan operasional nyata. Pengguna baru membutuhkan bukti langsung bahwa kesalahan saat belajar tidak menimbulkan dampak ke pelanggan.
 
 ## Tindak lanjut dan batas bukti
 
-- **Rencana Tindak Lanjut:** Menyiapkan antarmuka demo HP sederhana, memfasilitasi sesi demo 15 menit besok jam 10.00, dan memandu latihan simulasi internal 10 menit bersama staf Ali.
-- **Batas Bukti:** Interaksi ini merupakan simulasi peran konsultasi berbasis teks; tingkat adopsi teknologi sebenarnya di lapangan ditentukan oleh konsistensi pendampingan fisik dan kemudahan aplikasi.
+- **Rencana Tindak Lanjut:** Menyiapkan akun mode *sandbox* pada perangkat seluler beserta draf balasan standar, melaksanakan demo 15 menit besok pukul 10.00 pagi bersama Ali, dan memandu sesi latihan 10 menit dengan dua staf menggunakan nomor uji coba mahasiswa.
+- **Batas Bukti:** Persetujuan jadwal demo pukul 10.00 dan protokol latihan *sandbox* dalam transkrip ini merupakan hasil simulasi peran berbasis teks; efektivitas nyata dalam menghilangkan kecemasan staf baru dapat dipastikan setelah sesi praktik langsung dilaksanakan.
 
 ## Bobot dan nilai akhir UTS
 
 | Komponen | Bobot | Nilai komponen |
 |---|---:|---|
 | Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
-| Sesi 1 | 18% | 100.0 (Usulan AI)[cite: 17] |
-| Sesi 2a | 18% | 100.0 (Usulan AI)[cite: 17] |
-| Sesi 2b | 18% | 100.0 (Usulan AI)[cite: 17] |
-| Sesi 3a | 18% | 100.0 (Usulan AI)[cite: 17] |
-| Sesi 3b | 18% | 100.0 (Usulan AI)[cite: 17] |
-| **Total** | **100%** | **Belum dihitung**[cite: 17] |
+| Sesi 1 | 18% | 100.0 (Usulan AI) |
+| Sesi 2a | 18% | 100.0 (Usulan AI) |
+| Sesi 2b | 18% | 100.0 (Usulan AI) |
+| Sesi 3a | 18% | 100.0 (Usulan AI) |
+| Sesi 3b | 18% | 100.0 (Usulan AI) |
+| **Total** | **100%** | **Belum dihitung** |
 
-*Nilai Akhir UTS:* **Belum dihitung** (Menunggu nilai komponen Makalah pra-UTS `paper.qmd` dari dosen pembimbing)[cite: 17].
+*Nilai Akhir UTS:* **Belum dihitung** (Menunggu nilai komponen Makalah pra-UTS `paper.qmd` dan verifikasi seluruh sesi oleh dosen pembimbing).
