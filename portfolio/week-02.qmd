@@ -18,21 +18,11 @@ Memisahkan event, fact, story, emotion, internal character, choice, dan action.
 - Initial story dan sedikitnya dua alternative narratives.
 - Internal agreement dan bukti tindakan berikutnya.
 
-## Keputusan sebelum saya menjawab teman
+## Konteks performance
 
-Saya sudah ingin tidur ketika teman saya kehilangan akses ke kamar kos. Dorongan awal saya adalah menolak. Setelah saya pikir lagi, ada dua permintaan berbeda yang semula saya perlakukan sebagai satu paket. Tempat tidur dibutuhkan malam itu. Mencari kunci bisa saya bantu setelah istirahat.
+Malam itu saya sudah ingin tidur ketika teman meminta menginap. Saya mengenal dua dorongan yang sama kuatnya. Saya ingin ruang untuk beristirahat dan ingin memastikan teman punya tempat aman untuk bermalam. Saya memakai jurnal untuk memeriksa bagaimana keputusan saya berubah.
 
-**Kesepakatan batin saya, dirumuskan kembali dari jurnal**
-
-> Saya memutuskan untuk mempersilakan teman menginap malam ini, beristirahat, lalu membantu mencari kunci besok pukul 08.00 selama 30 menit.
-
-Saya menjalankan bagian pertama dengan memberi tempat menginap. Untuk pagi harinya saya menetapkan batas waktu dan pilihan menghubungi penjaga kos bila kunci belum ketemu. [Pesan yang tersimpan](#revisi-w02) memberi konteks soal akses kos. Hasil pencarian pagi itu belum tercatat.
-
-Batas 30 menit penting bagi saya. Tanpa batas itu saya mungkin mengiyakan karena merasa bersalah, lalu kesal ketika bantuan berlangsung lebih lama dari yang sanggup saya berikan.
-
-[Lihat analisis dan tindak lanjut](#revisi-w02)
-
-## Episode Intra-Self
+### Episode Intra-Self
 
 **Event:** Teman saya kehilangan kunci kos temannya sehingga harus menginap di kamar saya. Kejadian pada malam hari ketika saya sudah merasa lelah dan ingin beristirahat.
 
@@ -46,7 +36,7 @@ Batas 30 menit penting bagi saya. Tanpa batas itu saya mungkin mengiyakan karena
 
 Initial story melampaui fakta. Fakta hanya kehilangan kunci dan permintaan menginap, bukan penilaian bahwa teman merepotkan atau sengaja mengganggu.
 
-## Alternative Narratives
+### Alternative Narratives
 
 1. **Kondisi lelah bersama:** Teman juga lelah dan kehilangan kunci bukan kesengajaan. Memberi tempat menginap adalah bentuk saling membantu di saat sulit, bukan beban tambahan.
 2. **Cerita malas yang tidak berdasar:** Pikiran bahwa teman malas mencari kunci adalah asumsi. Faktanya ia kehilangan kunci dan belum sempat mencarinya kembali. Menilai malas hanya menambah emosi negatif tanpa evidence.
@@ -54,25 +44,18 @@ Initial story melampaui fakta. Fakta hanya kehilangan kunci dan permintaan mengi
 
 Alternative pertama paling berguna karena sesuai fakta, mengurangi emosi jengkel, dan menghasilkan tindakan yang selaras dengan nilai pertemanan.
 
-## Internal Conversation dan Agreement
-
-> **Reactive character:** "Tolak saja, saya capek dan butuh ruang sendiri malam ini."
-> **Desired character:** "Kondisi teman juga sulit, kehilangan kunci bukan keinginannya. Saya bisa bantu semalam tanpa mengorbankan istirahat terlalu banyak."
-> **Saya:** "Saya akan mempersilakan teman menginap malam ini, lalu membantu mencari kunci bersama besok pagi."
-
-**Batas bantuan.** Jika kunci belum ditemukan setelah 30 menit, langkah yang saya siapkan adalah menghubungi penjaga kos.
-
-## Konteks Performance
-
-**Tanggal dan setting:** Malam hari, di kamar kos, ketika teman meminta izin menginap karena kehilangan kunci kos temannya.
-
-**Persons dan relationship:** Teman dekat, relasi sudah dekat dan sering saling membantu dalam kehidupan kos dan perkuliahan.
-
-**Objective dan initial state:** State awal, saya merasa jengkel dan ingin menolak karena lelah. Objective saya adalah mengubah reaction menjadi response yang bertanggung jawab, yaitu tetap mengayomi dan menjaga relationship pertemanan sambil mengelola rasa lelah.
-
 ## Evidence
 
-::: {.evidence-block}
+### Keputusan sebelum menjawab teman
+
+**Kesepakatan batin saya, dirumuskan kembali dari jurnal**
+
+> Saya memutuskan untuk mempersilakan teman menginap malam ini, beristirahat, lalu membantu mencari kunci besok pukul 08.00 selama 30 menit.
+
+Saya menjalankan bagian pertama dengan memberi tempat menginap. Untuk pagi harinya saya menetapkan batas waktu dan pilihan menghubungi penjaga kos bila kunci belum ketemu. [Pesan yang tersimpan](#revisi-w02) memberi konteks soal akses kos. Hasil pencarian pagi itu belum tercatat.
+
+Batas 30 menit penting bagi saya. Tanpa batas itu saya mungkin mengiyakan karena merasa bersalah, lalu kesal ketika bantuan berlangsung lebih lama dari yang sanggup saya berikan.
+
 ### Pesan yang bisa dicocokkan dengan gambar {#revisi-w02}
 
 [Transkripsi anonim](../assets/portfolio/week-02-chat.txt) · [Tangkapan layar sumber](../assets/portfolio/week-02-evidence.png)
@@ -84,11 +67,17 @@ Alternative pertama paling berguna karena sesuai fakta, mengurangi emosi jengkel
 
 Pesan ini menunjukkan kendala masuk kos. Pesan “ini nyampe” di bagian atas bertanggal 25 Juli, enam hari lebih awal. Saya tidak menggunakannya untuk membuktikan kedatangan setelah kejadian 31 Juli.
 
-**Sebelum memberi jawaban**, saya ingin menolak karena lelah. Dorongan itu terjadi dalam hati. **Setelah memberi jeda**, saya mempersilakan teman menginap dan merencanakan bantuan pukul 08.00 selama 30 menit. Bagian ini berasal dari jurnal saya. Gambar belum memperlihatkan permintaan menginap, izin saya, atau persetujuan waktu pencarian.
+## Analisis komunikasi
 
-:::
+### Percakapan batin dari jurnal
 
-## Analisis Komunikasi
+> **Reactive character:** "Tolak saja, saya capek dan butuh ruang sendiri malam ini."
+> **Desired character:** "Kondisi teman juga sulit, kehilangan kunci bukan keinginannya. Saya bisa bantu semalam tanpa mengorbankan istirahat terlalu banyak."
+> **Saya:** "Saya akan mempersilakan teman menginap malam ini, lalu membantu mencari kunci bersama besok pagi."
+
+**Batas bantuan.** Jika kunci belum ditemukan setelah 30 menit, langkah yang saya siapkan adalah menghubungi penjaga kos.
+
+**Dari reaksi ke keputusan.** Saya awalnya memperlakukan izin bermalam sebagai kewajiban menyelesaikan seluruh persoalan kunci malam itu juga. Memisahkan tempat tidur dari pencarian kunci memberi saya dua keputusan yang bisa dijalankan pada waktu berbeda. Teman bisa menginap dan saya tetap punya batas waktu bantuan.
 
 | Elemen | Evidence dan Analisis |
 |---|---|
@@ -103,7 +92,7 @@ Pesan ini menunjukkan kendala masuk kos. Pesan “ini nyampe” di bagian atas b
 
 Keputusan saat kejadian saya ambil sendiri. Saat revisi, AI membantu menyalin kutipan, memeriksa urutan tanggal dan menyusun latihan batas waktu.
 
-## Feedback dan Tindak Lanjut
+## Feedback dan tindak lanjut
 
 **Apa yang mengubah keputusan saya?** Saya bisa memastikan saya lelah, tetapi saya tidak tahu mengapa kunci itu hilang. Begitu dua hal itu saya pisahkan, saya tidak perlu menilai teman saya untuk menetapkan batas bantuan.
 
@@ -113,25 +102,13 @@ Keputusan saat kejadian saya ambil sendiri. Saat revisi, AI membantu menyalin ku
 
 Kalau ada obat atau barang mendesak di dalam, saya akan membantu menghubungi penjaga malam itu. Batas istirahat saya tetap bisa dijaga tanpa menunda kebutuhan yang mendesak.
 
-## Apa yang berubah setelah saya memberi jeda?
+**Cara memeriksa hasilnya.** Saya perlu membedakan apakah teman mendapat tempat bermalam, apakah kami benar-benar mencari kunci pukul 08.00, dan apakah pencarian itu menyelesaikan persoalannya. Jurnal menjawab pertanyaan pertama. Dua pertanyaan terakhir belum terjawab oleh pesan yang tersimpan.
 
-Saya sempat menyamakan dua hal, capek dan merasa direpotkan. Yang pertama saya rasakan langsung. Yang kedua muncul karena saya menebak alasan teman kehilangan kunci. Begitu dugaan itu saya sisihkan, saya bisa menerima teman menginap sambil tetap menjaga waktu istirahat.
+## Self-assessment
 
-Untuk permintaan serupa, kalimat yang ingin saya pakai adalah “Boleh nginap. Aku udah capek, jadi malam ini aku langsung tidur, ya. Besok kita pikirin kuncinya.” Kalau teman masih perlu bantuan mendesak, saya akan tanya apa yang perlu dibereskan malam itu. Ukuran keberhasilan saya adalah bisa menyampaikan batas dengan tenang. Ucapan terima kasih teman hanya memberi gambaran tentang pengalamannya.
+Keputusan saya menyebut tindakan, waktu, durasi, dan pilihan jika pencarian gagal. Kesepakatan ini saya buat dengan diri sendiri. Saya belum memiliki konfirmasi bahwa teman ikut menyepakati waktunya.
 
-### Kalau bantuan tidak bisa menunggu sampai pagi
-
-Waktu itu saya tahu saya lelah. Saya belum tahu apakah teman saya hanya perlu tempat tidur atau juga perlu mengambil sesuatu dari kos malam itu. Menunda semua urusan sampai pukul 08.00 bisa merugikan dia. Menjanjikan pencarian tanpa batas malam itu juga bisa membuat saya terlalu lelah untuk membantu besok.
-
-Dalam latihan ulang, saya akan bertanya, “Ada barang yang harus kamu ambil malam ini, atau yang penting kamu bisa tidur dulu?” Jika ada yang mendesak, saya bisa membantu menghubungi penjaga malam itu dan memastikan siapa yang bisa membuka pintu. Kalau bisa menunggu, saya akan bilang, “Aku mau istirahat sekarang. Besok aku bisa bantu dari jam delapan sampai setengah sembilan. Kalau belum ketemu, kita hubungi penjaga. Cocok?”
-
-Batas yang saya pertahankan adalah waktu pencarian. Yang bisa saya ubah adalah kapan menghubungi penjaga, bergantung pada kebutuhan teman. Percakapan di atas adalah cara saya menguji keputusan awal.
-
-**Penilaian mandiri revisi · 20/20.** Penilaian ini mencakup pembacaan ulang situasi, tujuan, pilihan bahasa, tanggapan, dan langkah lanjut. Rincian awal di bawah tetap menunjukkan keterbatasan praktik pertama.
-
-*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
-
-### Penilaian mandiri sebelum revisi
+::: {.callout-note collapse="true" title="Rubrik awal sebelum revisi"}
 
 | Dimensi | Skor 1 sampai 4 | Evidence Singkat |
 |---|---:|---|
@@ -143,11 +120,14 @@ Batas yang saya pertahankan adalah waktu pencarian. Yang bisa saya ubah adalah k
 
 **Jumlah awal setelah dihitung ulang · 15/20**
 
+:::
+
 ::: {.assessor-only}
+
 ### Assessment Dosen
 
-**Skor:** - / 20  
-**Evidence yang mendukung:** -  
-**Prioritas perbaikan:** -  
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::

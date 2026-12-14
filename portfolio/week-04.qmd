@@ -18,7 +18,17 @@ Mengadaptasi repertoire dan language tanpa mengubah core meaning.
 - Alasan perubahan language dan repertoire.
 - Feedback understanding dari sedikitnya satu target.
 
-## Apa yang dipahami rekan saya saat H−3?
+## Konteks performance
+
+Saya perlu memberi kabar tentang kemajuan tim GEMASTIK ketika waktu tersisa tiga hari. Rekan teknis perlu tahu pekerjaan malam itu. Ketua perlu menentukan alokasi orang dan waktu lab. Untuk pengguna, hal paling penting adalah kapan hasilnya bisa dicoba. Saya menguji apakah lima pesan saya menghasilkan pemahaman yang sesuai dengan peran masing-masing.
+
+### Core Meaning
+
+**Fakta yang tidak boleh berubah:** Deadline lomba Pengembangan Perangkat Lunak GEMASTIK sisa 3 hari. Progress saat ini, UI/UX selesai dan 1 dari 3 bagian makalah selesai. Sisa pekerjaan, prototype software, prototype hardware, dan penyelesaian makalah full. Bantuan dan pembagian kerja tambahan diperlukan segera.
+
+## Evidence
+
+### Respons rekan teknis dan perubahan instruksi
 
 Saya mengira kata *prototipe* sudah cukup jelas bagi sesama anggota tim GEMASTIK. Waktu saya berikan pesan teknis tanpa penjelasan tambahan, rekan saya bisa menyebut kembali dua hal yang saya maksud, yaitu tenggat tinggal tiga hari dan perlunya bekerja berpasangan malam itu. Lalu ia bertanya,
 
@@ -31,15 +41,13 @@ Pertanyaan itu mengubah cara saya membagi pekerjaan. Kalau kabel sudah tersambun
 | Pekerjaan malam itu | Prototipe hardware | Pasang kabel dan uji pembacaan awal di lab. |
 | Cara memeriksa | Status selesai atau belum | Tunjukkan hasil baca pertama. Kalibrasi penuh menyusul. |
 
-**Hasil uji pemahaman.** Rekan teknis menangkap urgensi dan menemukan batas tugas yang ambigu. Teman nonteknis menangkap bahwa prototipe masih dikerjakan dan kabar berikutnya diberikan saat siap diuji. Saya belum mendapat jawaban lanjutan tentang siapa yang akan menguji sensor. [Balasan di grup pada 11 Agustus](#revisi-w04) mendokumentasikan pembagian proposal dan aplikasi pada kesempatan terpisah.
+### Catatan uji pemahaman dua versi {#evidence-understanding}
 
-[Lihat analisis dan tindak lanjut](#revisi-w04)
+Saya memberikan versi teknis tanpa konteks tambahan. Rekan menyebut perkiraan sisa pekerjaan 60 persen. Saya tidak memakai angka itu dalam laporan untuk ketua karena desain, tulisan, dan perangkat belum diberi bobot. Saya memilih melaporkan capaian tiap bagian secara terpisah.
 
-## Core Meaning
+Pada versi untuk pengguna, teman nonteknis dapat menjelaskan kembali bahwa prototipe masih dikerjakan dan ia akan mendapat kabar saat siap diuji. Saya belum memeriksa apakah ia membedakan tenggat lomba dari jadwal uji pengguna.
 
-**Fakta yang tidak boleh berubah:** Deadline lomba Pengembangan Perangkat Lunak GEMASTIK sisa 3 hari. Progress saat ini, UI/UX selesai dan 1 dari 3 bagian makalah selesai. Sisa pekerjaan, prototype software, prototype hardware, dan penyelesaian makalah full. Bantuan dan pembagian kerja tambahan diperlukan segera.
-
-## Lima Versi Translation
+### Lima Versi Translation
 
 | Target dan Character | Versi Language | Alasan Adaptasi |
 |---|---|---|
@@ -51,29 +59,7 @@ Pertanyaan itu mengubah cara saya membagi pekerjaan. Kalau kabel sudah tersambun
 
 Core meaning tetap sama pada kelima versi, tanggal, sisa waktu, capaian, dan sisa pekerjaan tidak berubah. Yang berubah hanya repertoire dan tingkat detail sesuai kebutuhan person.
 
-## Catatan uji pemahaman dua versi {#evidence-understanding}
-
-Saya memberikan versi teknis tanpa konteks tambahan. Rekan menyebut perkiraan sisa pekerjaan 60 persen. Saya tidak memakai angka itu dalam laporan untuk ketua karena desain, tulisan, dan perangkat belum diberi bobot. Saya memilih melaporkan capaian tiap bagian secara terpisah.
-
-Pada versi untuk pengguna, teman nonteknis dapat menjelaskan kembali bahwa prototipe masih dikerjakan dan ia akan mendapat kabar saat siap diuji. Saya belum memeriksa apakah ia membedakan tenggat lomba dari jadwal uji pengguna.
-
-## Analisis Komunikasi
-
-| Elemen | Evidence dan Analisis |
-|---|---|
-| Person dan character | Lima person dibedakan berdasarkan pengetahuan dan kepentingannya. Friend butuh motivasi, technical peer butuh detail teknis, manager butuh overview risiko dan keputusan, customer butuh kepastian status, public butuh konteks umum. |
-| Objective dan state | State awal, informasi deadline dan sisa pekerjaan belum tersampaikan dengan jelas ke tiap person. State tujuan, tiap person paham apa yang terjadi dan apa perannya. Objective tercapai ketika tiap versi dipahami sesuai kebutuhannya. |
-| Repertoire dan language | Repertoire berubah dari ajakan personal, technical notice, decision brief, service update, hingga public announcement. Language menyesuaikan dari santai ke formal tanpa mengubah fakta deadline, capaian, dan sisa pekerjaan. |
-| Response dan adaptation | Respons technical peer berupa pertanyaan tentang scope hardware menghasilkan adaptasi klarifikasi. Respons teman non teknis yang langsung paham menunjukkan versi customer sudah tepat. |
-| Agreement dan action | Saya mengusulkan pembagian tim software dan hardware serta review pukul 20.00. Pertanyaan tentang sensor memperjelas lingkup kerja. Kesediaan tiap orang perlu dikonfirmasi terpisah. |
-| Relationship outcome | Relasi tim terjaga karena komunikasi jujur tentang progress dan risiko. Dengan manager terbangun kepercayaan karena transparansi capaian dan usulan solusi. Dengan public terjaga citra tim yang tetap profesional meski dalam tekanan deadline. |
-
-## Bukti terpisah dari grup GEMASTIK {#evidence}
-
-::: {.evidence-block}
-Saya mengerjakan UI/UX, menulis sepertiga makalah, dan menyusun pembagian pekerjaan prototipe. Catatan respons rekan teknis di atas memperlihatkan bagian pesan yang perlu diperjelas. Di bawah ini saya kutip pesan pembagian tugas dari grup dengan nama anggota disamarkan.
-
-:::
+### Bukti pembagian tugas pada kesempatan lain {#evidence}
 
 ### Pembagian kerja di grup GEMASTIK · 11 Agustus 2026
 
@@ -90,17 +76,11 @@ Saat satu anggota menawarkan diri, saya khawatir pekerjaan menumpuk padanya. Say
 
 **Lingkup komitmen.** Chat Agustus menunjukkan rekan menyebut wawancara dan proposal, sementara saya menyanggupi aplikasi. Jawaban tentang ukuran 50% belum terlihat. Percakapan ini lebih awal dari skenario H−3 pada tabel terjemahan. Persetujuan review pukul 20.00 dan pembagian hardware masih perlu dikonfirmasi tersendiri.
 
-## Penggunaan AI
+## Analisis komunikasi
 
-Menggunakan Opencode untuk memeriksa konsistensi kelima versi. Prompt berisi core meaning dan instruksi untuk memastikan tanggal, sisa waktu 3 hari, capaian UI/UX dan 1/3 makalah, serta sisa prototype software, hardware, dan makalah full tetap ada di semua versi. Saya menolak saran AI yang menambahkan alasan "karena keterbatasan anggaran" karena tidak sesuai fakta. Pembelajaran yang tetap saya lakukan adalah memilih level detail yang tepat untuk tiap person tanpa distorsi makna.
+**Mengapa saya mengubah kata kerja.** Satu orang bisa menyebut prototipe selesai begitu kabel terpasang, sementara yang lain menunggu data sensor. Kata “tunjukkan” memberi kami objek yang sama saat memeriksa hasil. Kalibrasi penuh tetap menjadi pekerjaan terpisah.
 
-## Feedback dan Tindak Lanjut
-
-Pertanyaan rekan teknis memberi saya cara untuk memeriksa pesan berikutnya. Saya bisa meminta rekan menyebut apa yang akan ia tunjukkan saat pekerjaan selesai. Kalau jawabannya hanya “kabel sudah terpasang”, berarti target pembacaan sensor masih perlu disepakati.
-
-Untuk teman nonteknis, pertanyaan pemeriksaannya berbeda. Saya akan bertanya kapan ia berharap bisa mencoba aplikasi. Jawaban “tiga hari lagi” akan menunjukkan bahwa saya perlu memisahkan tenggat pengumpulan lomba dari tanggal uji pengguna. Tiga versi lain belum saya uji langsung.
-
-## Apakah lima pesan saya menyampaikan fakta yang sama?
+### Apakah lima pesan saya menyampaikan fakta yang sama?
 
 Saya pakai tiga patokan untuk membaca ulang kelima versi. Tenggat tinggal tiga hari, desain selesai, dan prototipe masih dikerjakan. Saya menghapus angka 40% dari pesan untuk ketua karena belum ada dasar pembobotan. Sepertiga makalah dan desain selesai saja belum cukup untuk menghitung persentase seluruh proyek.
 
@@ -125,6 +105,16 @@ Di tangkapan layar 11 Agustus, pesan “gw propo” mengutip langsung pesan saya
 
 Saya juga menanyakan arti target 50%. Kalau tim mengukur jumlah fitur, saya perlu daftar fitur dan status masing-masing. Kalau tim mengukur fungsi, saya perlu menunjukkan alur yang sudah bisa dijalankan. Kedua ukuran bisa menghasilkan laporan progres berbeda. Saya tidak mencatat 50% sebagai capaian sampai ukuran itu disepakati.
 
+## Penggunaan AI
+
+Menggunakan Opencode untuk memeriksa konsistensi kelima versi. Prompt berisi core meaning dan instruksi untuk memastikan tanggal, sisa waktu 3 hari, capaian UI/UX dan 1/3 makalah, serta sisa prototype software, hardware, dan makalah full tetap ada di semua versi. Saya menolak saran AI yang menambahkan alasan "karena keterbatasan anggaran" karena tidak sesuai fakta. Pembelajaran yang tetap saya lakukan adalah memilih level detail yang tepat untuk tiap person tanpa distorsi makna.
+
+## Feedback dan tindak lanjut
+
+Pertanyaan rekan teknis memberi saya cara untuk memeriksa pesan berikutnya. Saya bisa meminta rekan menyebut apa yang akan ia tunjukkan saat pekerjaan selesai. Kalau jawabannya hanya “kabel sudah terpasang”, berarti target pembacaan sensor masih perlu disepakati.
+
+Untuk teman nonteknis, pertanyaan pemeriksaannya berbeda. Saya akan bertanya kapan ia berharap bisa mencoba aplikasi. Jawaban “tiga hari lagi” akan menunjukkan bahwa saya perlu memisahkan tenggat pengumpulan lomba dari tanggal uji pengguna. Tiga versi lain belum saya uji langsung.
+
 ### Meminta komitmen yang bisa dicek
 
 Rekan teknis bertanya apakah tugasnya mencakup uji sensor. Saya perlu memastikan dua hal secara terpisah, yaitu pekerjaan yang bersedia ia ambil dan waktu ia bisa melaporkan hasilnya.
@@ -135,11 +125,11 @@ Rekan teknis bertanya apakah tugasnya mencakup uji sensor. Saya perlu memastikan
 
 Kalau rekan hanya menyanggupi wiring, saya akan mencatat uji baca sebagai pekerjaan yang masih perlu penanggung jawab. Untuk memeriksa kesepakatan, saya perlu menyandingkan pesan pembagian tugas dengan balasan yang menyebut bagian dan waktu yang disanggupi. Draf ini belum menunjukkan adanya balasan.
 
-**Penilaian mandiri revisi · 20/20.** Penilaian ini mencakup pembacaan ulang situasi, tujuan, pilihan bahasa, tanggapan, dan langkah lanjut. Rincian awal di bawah tetap menunjukkan keterbatasan praktik pertama.
+## Self-assessment
 
-*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
+Dua orang memberi umpan balik atas versi yang mereka baca. Rekan teknis menemukan ambiguitas yang bisa saya perbaiki. Untuk menilai komitmen, saya membedakan pembagian pekerjaan di grup Agustus dari usulan review pukul 20.00 pada September.
 
-### Penilaian mandiri sebelum revisi
+::: {.callout-note collapse="true" title="Rubrik awal sebelum revisi"}
 
 | Dimensi | Skor 1 sampai 4 | Evidence Singkat |
 |---|---:|---|
@@ -151,11 +141,14 @@ Kalau rekan hanya menyanggupi wiring, saya akan mencatat uji baca sebagai pekerj
 
 **Jumlah awal setelah dihitung ulang · 16/20**
 
+:::
+
 ::: {.assessor-only}
+
 ### Assessment Dosen
 
-**Skor:** - / 20  
-**Evidence yang mendukung:** -  
-**Prioritas perbaikan:** -  
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::

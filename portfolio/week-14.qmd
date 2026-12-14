@@ -18,28 +18,7 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-## Keputusan saya saat menyunting pesan untuk Asdos
-
-Di W06 Asdos pernah mengoreksi asumsi saya tentang waktu pemeriksaan. Kali ini saya memeriksa asumsi lain dalam draf saya sendiri. Seseorang yang bersedia menerima contoh belum tentu punya waktu untuk mengulasnya.
-
-**Pesan pembuka yang saya pilih**
-
-> Halo, Kak. Aku lagi nyiapin latihan mencari sumber satu klaim dari jurnal. Boleh aku kirim satu contoh fiktif sepanjang satu halaman? Kalau lagi penuh, nggak perlu dibalas, Kak.
-
-Saya keluarkan permintaan ulasan dari pembuka. Bila Asdos mengizinkan satu baris, saya hanya mengirim satu baris. Pertanyaan tentang bagian yang membingungkan baru saya ajukan setelah mendapat izin mengulas.
-
-**Perubahan yang bisa diperiksa pada materi.** Saya memecah kolom kesimpulan menjadi dua pertanyaan. Pada angka latihan 4 dari 6, jawaban yang diharapkan berbeda.
-
-| Pertanyaan baru | Contoh jawaban |
-|---|---|
-| Hasil apa yang didukung data? | Empat dari enam peserta berhasil menunjukkan kalimat sumber. |
-| Apa yang belum dapat disimpulkan? | Semua peserta berhasil atau metode ini pasti efektif di kelas lain. |
-
-Ini hasil penyuntingan saya atas latihan. [Pemeriksaan izin](#revisi-w14) menjelaskan kapan saya harus berhenti. Percakapan aktual dengan Asdos untuk tugas ini belum terlampir.
-
-[Lihat analisis dan tindak lanjut](#revisi-w14)
-
-## 1. Identitas pengguna dan konteks komunikasi
+## Konteks performance
 
 Saya ingin meminta Asdos meninjau contoh workbook untuk bedah jurnal. Ia berhak memilih kapan bisa mengulas dan seberapa banyak waktu yang dapat disediakan. Saya bertanggung jawab menjelaskan konteks dan menyesuaikan cakupan. Usulan workbook berawal dari [wawancara Week 5](week-05.qmd). Kondisi awal calon penerima perlu ditanyakan. Target saya adalah memperoleh jawaban yang jelas tentang kesediaan, batas waktu, dan satu hal yang perlu diperbaiki.
 
@@ -59,29 +38,11 @@ Saya ingin meminta Asdos meninjau contoh workbook untuk bedah jurnal. Ia berhak 
 | Desire | Menjelaskan hasil yang diharapkan dan batas waktu yang bisa disediakan |
 | Action | Menyetujui atau menolak satu langkah secara eksplisit |
 
-## 2–3. Matriks risiko dan spesifikasi kopilot
+Umpan balik [Asdos pada W06](week-06.qmd#respons-asdos) membantu saya memilih contoh tentang penelusuran sumber. Saya belum mendapat izin baru untuk mengirim bahan W14. Karena itu saya menilai apa yang saya ubah dalam teks dan tindakan apa yang boleh saya lakukan pada setiap tahap.
 
-Saya memakai asisten AI sebagai **kopilot penyusun draf pesan**. Data untuk draf pesan hanya konteks generik, peran penerima, satu contoh fiktif, dan tujuan meminta ulasan sukarela. AI berwenang menyusun kalimat. Pilihan penerima, nada akhir, izin, waktu, dan pengiriman saya tentukan sendiri. Saya akan memeriksa apakah bahasa draf sesuai dengan kedekatan relasi setelah memilih orang yang akan dihubungi.
+## Evidence
 
-### Instrumen I · Matriks lampu lalu lintas risiko
-
-| Risiko | Contoh dan batas penggunaan |
-|---|---|
-| Hijau | Meringkas tiga langkah workbook atau mengecek kejelasan kalimat. Saya periksa hasilnya sebelum dipakai. |
-| Kuning | Menyusun pesan bagi Asdos. Saya cek beban yang ditawarkan, nada, fakta, dan ruang untuk menolak. |
-| Merah | Menangani konflik penilaian atau memasukkan percakapan pribadi ke alat AI. Saya tangani langsung melalui kanal manusia yang tepat. |
-
-### Instrumen II · Spesifikasi kopilot komunikasi
-
-| Komponen | Keputusan |
-|---|---|
-| Riwayat relasi | Pengusul menyesuaikan sapaan dengan penerima dan menanyakan kesediaannya. |
-| Peran dan kewenangan | Kopilot menyusun draf. Pengusul memilih bahasa akhir, izin, waktu, dan tindak lanjut. |
-| Data minimum | Peran Asdos, tujuan ulasan, dan satu contoh fiktif. |
-| Batas | Gunakan nada sopan dan hindari penilaian karakter atau janji tanpa persetujuan. |
-| Mitigasi dan tinjauan | Cocokkan isi dengan workbook dan periksa fakta, asumsi, privasi, dan nada sebelum mengirim. |
-
-## 4. Prompt berpusat pada manusia dan revisi pesan
+### Prompt berpusat pada manusia dan revisi pesan
 
 **Prompt untuk asisten AI**
 
@@ -102,32 +63,7 @@ Saya memakai asisten AI sebagai **kopilot penyusun draf pesan**. Data untuk draf
 | Minta satu catatan spesifik tentang instruksi | Permintaan menjadi lebih ringan dan hasilnya bisa dipakai |
 | Biarkan waktu terbuka | Tenggat ditentukan bersama jika Asdos bersedia |
 
-## Bukti pengecekan output AI
-
-Asisten AI membandingkan prompt, output awal, dan usulan revisi. Hasil berikut adalah cek teks sebelum pengguna meninjau pesan.
-
-| Yang diperiksa | Hasil cek |
-|---|---|
-| Data minimum | Kedua pesan memakai sapaan generik dan bahan fiktif. Teks pesan bebas nama penerima, NIM, kontak, dan isi percakapan pribadi. |
-| Wewenang | Kedua pesan meminta satu masukan. Tidak ada klaim persetujuan dosen, janji hasil, atau tenggat sepihak. |
-| Beban penerima | Output awal meminta catatan tentang kejelasan atau waktu. Revisi memberi konteks satu klaim, meminta izin mengirim contoh, dan membatasi permintaan pada satu catatan instruksi. |
-| Pilihan menolak | Revisi memberi ruang menolak, tetapi “bilang saja” masih bisa terasa seperti meminta balasan. Alternatif yang dapat dipilih setelah mengecek kedekatan relasi adalah “Kalau belum sempat, nggak apa-apa, Kak.” |
-
-**Versi yang diperiksa sebelum revisi lanjutan.**
-
-> Halo, Kak. Aku lagi nyiapin satu contoh latihan baca jurnal. Boleh aku kirim satu baris contohnya? Aku pengin tahu, kalau mahasiswa bawa jawaban kayak gini pas asistensi, bagian mana yang masih perlu Kakak tanyain lagi. Kalau belum sempat, gapapa, Kak.
-
-**Alasan revisi.** Saya minta izin sebelum mengirim contoh dan membatasi permintaan pada satu masukan yang bisa dipakai untuk memperjelas instruksi. Saya pakai sapaan “Kak” dan memberi ruang untuk menunda. Ini sejalan dengan masukan R.F. tentang beban waktu dan pemakaian jalur asistensi yang sudah ada. [Masukan R.F.](week-13.qmd#masukan-rekan)
-
-**Tanggapan rekan.** Ia bersedia menerima satu contoh dan memberi satu komentar tentang instruksi. Catatan ini belum membuktikan bahwa Asdos menerima pesan atau memberikan ulasan.
-
-## Verifikasi oleh saya dan tindak lanjut
-
-Sebelum memakai pesan, saya perlu mengecek sapaan, ruang untuk menolak, dan klaim bahwa contoh dipersiapkan sebagai latihan. Saya akan memakai contoh fiktif dan memastikan draf pesan bebas nama, NIM, kontak, data kelas, serta log chat. Bila Asdos mengangkat kebijakan kelas, saya akan meminta izin yang diperlukan langsung kepada dosen. Saya memilih satu tahap bantuan AI karena keputusan tentang relasi, konteks, dan tindak lanjut membutuhkan pengetahuan tentang penerima.
-
-**Tindak lanjut.** Rekan bersedia menerima satu contoh dan memberi satu komentar atas instruksinya. Pengiriman dan hasil ulasan dicatat saat tersedia.
-
-## Keputusan akhir atas draf AI
+### Pesan akhir untuk meminta izin
 
 Saya mencoret “bilang saja ya, Kak” karena kalimat itu tetap menuntut jawaban dari orang yang sedang sibuk. Saya juga memisahkan izin mengirim contoh dari permintaan mengulasnya. Dengan begitu, penerima tahu apa yang sedang ia setujui.
 
@@ -135,7 +71,26 @@ Saya mencoret “bilang saja ya, Kak” karena kalimat itu tetap menuntut jawaba
 
 > Halo, Kak. Aku lagi nyiapin latihan mencari sumber satu klaim dari jurnal. Boleh aku kirim satu contoh fiktif sepanjang satu halaman? Kalau lagi penuh, nggak perlu dibalas, Kak.
 
-Kalau Kakak mengizinkan, baru saya kirim contoh dan menanyakan bagian instruksi yang membingungkan. Tanpa jawaban, saya tahan pengiriman. Sebelum melampirkan file, saya akan cek nama, komentar dokumen, dan izin akses. AI membantu menyusun pilihan kata. Keputusan menghubungi penerima dan isi lampiran tetap saya pegang.
+### Bahan yang siap dikirim setelah mendapat izin
+
+> Makasih, Kak. Ini satu contoh yang tadi aku maksud. Di latihan fiktif ini, empat dari enam peserta berhasil menunjuk kalimat sumber. Instruksinya, “Tandai kata yang perlu dikoreksi dalam klaim semua peserta berhasil, lalu tulis ulang sesuai data.” Cukup dibaca dulu, Kak.
+
+**Draf permintaan ulasan terpisah**
+
+> Kak, bersedia kasih satu catatan tentang instruksinya? Kalau lagi sibuk, cukup sampai sini aja.
+
+Hanya jika Asdos bersedia, saya akan bertanya bagian mana yang membuatnya perlu bertanya ulang kepada mahasiswa. Jika ada masukan, saya akan mencatat kalimat yang dipersoalkan, penggantinya, dan apakah perubahan itu menjawab keberatan Asdos. Sampai ada izin mengutip, saya tidak akan menampilkan percakapan pribadi di sini.
+
+### Revisi pada bahan satu baris
+
+**Perubahan yang bisa diperiksa pada materi.** Saya memecah kolom kesimpulan menjadi dua pertanyaan. Pada angka latihan 4 dari 6, jawaban yang diharapkan berbeda.
+
+| Pertanyaan baru | Contoh jawaban |
+|---|---|
+| Hasil apa yang didukung data? | Empat dari enam peserta berhasil menunjukkan kalimat sumber. |
+| Apa yang belum dapat disimpulkan? | Semua peserta berhasil atau metode ini pasti efektif di kelas lain. |
+
+## Analisis komunikasi
 
 ### Memeriksa batas izin pada setiap pesan {#revisi-w14}
 
@@ -153,25 +108,29 @@ Saya membaca draf awal AI dan menandai dua permintaan yang tercampur. “Boleh b
 
 [Panduan percakapan dan pencatatan untuk W06, W07, W09 dan W14](../assets/portfolio/asdos-panduan.txt)
 
-### Setelah Asdos menjawab
+**Jika jawaban hanya “boleh, satu baris”, apa yang berubah?** Saya mengurangi bahan dari satu halaman menjadi satu baris. Saya berhenti setelah mengirimnya. Kalau saya langsung bertanya bagian mana yang membingungkan, saya diam-diam menambah pekerjaan yang belum disetujui.
 
-| Respons yang mungkin | Tindak lanjut saya |
+### Instrumen I · Matriks lampu lalu lintas risiko
+
+| Risiko | Contoh dan batas penggunaan |
 |---|---|
-| Bersedia melihat contoh | Kirim satu contoh yang diizinkan. Tanyakan secara terpisah apakah Asdos bersedia mengulasnya. |
-| Meminta versi lebih pendek | Kirim satu baris latihan saja dan tanyakan apakah bebannya sudah sesuai. |
-| Menolak atau belum menjawab | Hentikan permintaan dan jangan kirim lampiran. |
+| Hijau | Meringkas tiga langkah workbook atau mengecek kejelasan kalimat. Saya periksa hasilnya sebelum dipakai. |
+| Kuning | Menyusun pesan bagi Asdos. Saya cek beban yang ditawarkan, nada, fakta, dan ruang untuk menolak. |
+| Merah | Menangani konflik penilaian atau memasukkan percakapan pribadi ke alat AI. Saya tangani langsung melalui kanal manusia yang tepat. |
 
-**Bukti yang masih diperlukan.** Simpan pesan izin, jawaban Asdos, dan tindak lanjut saya dalam satu urutan. Jika ada ulasan, sandingkan potongan instruksi sebelum dan sesudah masukan. Minta izin sebelum mengutip dan hapus identitas. Jika Asdos menolak, catat keputusan berhenti tanpa mengklaim ada ulasan.
+### Instrumen II · Spesifikasi kopilot komunikasi
 
-### Bahan yang siap dikirim setelah mendapat izin
+| Komponen | Keputusan |
+|---|---|
+| Riwayat relasi | Pengusul menyesuaikan sapaan dengan penerima dan menanyakan kesediaannya. |
+| Peran dan kewenangan | Kopilot menyusun draf. Pengusul memilih bahasa akhir, izin, waktu, dan tindak lanjut. |
+| Data minimum | Peran Asdos, tujuan ulasan, dan satu contoh fiktif. |
+| Batas | Gunakan nada sopan dan hindari penilaian karakter atau janji tanpa persetujuan. |
+| Mitigasi dan tinjauan | Cocokkan isi dengan workbook dan periksa fakta, asumsi, privasi, dan nada sebelum mengirim. |
 
-> Makasih, Kak. Ini satu contoh yang tadi aku maksud. Di latihan fiktif ini, empat dari enam peserta berhasil menunjuk kalimat sumber. Instruksinya, “Tandai kata yang perlu dikoreksi dalam klaim semua peserta berhasil, lalu tulis ulang sesuai data.” Cukup dibaca dulu, Kak.
+## Penggunaan AI
 
-**Draf permintaan ulasan terpisah**
-
-> Kak, bersedia kasih satu catatan tentang instruksinya? Kalau lagi sibuk, cukup sampai sini aja.
-
-Hanya jika Asdos bersedia, saya akan bertanya bagian mana yang membuatnya perlu bertanya ulang kepada mahasiswa. Jika ada masukan, saya akan mencatat kalimat yang dipersoalkan, penggantinya, dan apakah perubahan itu menjawab keberatan Asdos. Sampai ada izin mengutip, saya tidak akan menampilkan percakapan pribadi di sini.
+AI membantu membuat draf awal, membandingkan permintaan dalam tiap versi dan menyusun ilustrasi. Saya memilih sapaan, membatasi isi lampiran, dan memisahkan izin menerima dari izin mengulas. Saya tidak memberikan akses pengiriman pesan kepada AI.
 
 ### Permintaan izin dan ulasan Asdos
 
@@ -191,37 +150,25 @@ Hanya jika Asdos bersedia, saya akan bertanya bagian mana yang membuatnya perlu 
 
 **Koreksi saya atas ilustrasi.** Pada giliran ketiga saya langsung meminta ulasan, padahal jawaban sebelumnya hanya mengizinkan satu baris. Saya ubah giliran itu menjadi “Ini satu barisnya, Kak. Makasih sudah mau baca.” Permintaan komentar saya pisahkan.
 
-### Memisahkan izin membaca dan izin mengulas
+## Feedback dan tindak lanjut
 
-::: {.callout-note collapse="true" title="Rekonstruksi percakapan dengan bantuan AI"}
-Saya mengingat pokok percakapannya. AI membantu menyusun ulang dialog. Kalimat dan urutan berikut bersifat ilustratif. Urutan pesan menggambarkan perbedaan izin untuk membaca dan izin untuk mengulas.
+### Setelah Asdos menjawab
 
-**Saya** — kak boleh kirim satu contoh latihan baca jurnal ga? satu baris aja
+| Respons yang mungkin | Tindak lanjut saya |
+|---|---|
+| Bersedia melihat contoh | Kirim satu contoh yang diizinkan. Tanyakan secara terpisah apakah Asdos bersedia mengulasnya. |
+| Meminta versi lebih pendek | Kirim satu baris latihan saja dan tanyakan apakah bebannya sudah sesuai. |
+| Menolak atau belum menjawab | Hentikan permintaan dan jangan kirim lampiran. |
 
-**Asdos** — boleh kirim. tp gw blm bisa review skrg ya
+**Bukti yang masih diperlukan.** Simpan pesan izin, jawaban Asdos, dan tindak lanjut saya dalam satu urutan. Jika ada ulasan, sandingkan potongan instruksi sebelum dan sesudah masukan. Minta izin sebelum mengutip dan hapus identitas. Jika Asdos menolak, catat keputusan berhenti tanpa mengklaim ada ulasan.
 
-**Saya** — siap kak. ini contohnya, 4 dr 6 peserta berhasil. klaimnya semua peserta berhasil. kata mana yg mesti diganti?
+**Menilai respons selanjutnya.** Jika penerima hanya menyebut ukuran bahan, saya catat itu sebagai batas pengiriman. Kalau ia memberi komentar tentang kolom tertentu, saya simpan versi kolom sebelum dan sesudah perubahan dengan izin. Tanpa balasan, saya tidak menganggap permintaan saya diterima.
 
-**Saya** — dibaca aja dulu kak, ga perlu dibales skrg
+## Self-assessment
 
-**Asdos** — gw sempet cek bentar. kalo cuma ganti kata semua bisa aja dijawab sebagian
+Ukuran keberhasilan penyuntingan saya adalah penerima bisa menjawab satu permintaan tanpa ikut menyetujui permintaan kedua. Dampak pesan pada Asdos belum bisa saya nilai dari draf.
 
-**Saya** — oh iya kak. gw ganti jd tulis ulang klaimnya pake jumlah yg berhasil sama total pesertanya
-
-**Asdos** — nah itu lebih jelas
-:::
-
-### Batas izin dari percakapan sebelumnya
-
-[Asdos di W06](week-06.qmd#respons-asdos) mengoreksi dugaan saya soal waktu koreksi. Karena itu saya memusatkan contoh pada pencarian kalimat sumber tanpa menjanjikan penghematan waktu. Respons W06 memberi alasan untuk memilih isi pesan. Saya masih perlu izin baru untuk mengirim contoh W14.
-
-Untuk memeriksa keputusan saya, saya perlu mencatat urutan pesan izin, jawaban Asdos, lalu tindakan saya. Jika jawabannya hanya mengizinkan melihat, saya cukup mengirim contoh. Jika Asdos menolak, saya berhenti. Jika belum ada jawaban, statusnya tetap menunggu dan lampiran tidak dikirim. Percakapan W14 yang dapat dibagikan belum tersedia.
-
-**Penilaian mandiri revisi · 20/20.** Skala ini saya gunakan untuk rekap portfolio. Pemeriksaan etika tetap mengikuti daftar periksa LK 14.
-
-*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
-
-## 5–6. Daftar periksa etika dan pernyataan transparansi · LK 14
+### Daftar periksa etika dan pernyataan transparansi · LK 14
 
 | Pemeriksaan LK | Status pada draf |
 |---|---|

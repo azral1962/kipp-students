@@ -18,17 +18,11 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan person
 - Transcript/paraphrase serta problem impact dan constraint.
 - Shared problem statement yang dikonfirmasi partner.
 
-## Ketika jawaban narasumber mengubah pertanyaan saya
+## Konteks performance
 
-Saya masuk ke wawancara dengan dugaan bahwa pendampingan akademik akan menduplikasi pekerjaan GSA. Saat S.N.K. menjelaskan ukuran keberhasilannya, yang muncul justru klik rujukan, pendaftar acara, dan impresi media sosial. Saya mengulang ketiganya untuk memeriksa apakah saya keliru memahami peran itu.
+Saya mewawancarai S.N.K. untuk menguji dugaan bahwa Gemini Academic Fellows akan mengulang pekerjaan GSA. Saya perlu mendengar apa yang benar-benar dikerjakan dan dinilai sebelum menyarankan pembagian peran.
 
-Konfirmasi S.N.K. mengubah pertanyaan saya dari “siapa yang mengerjakan program yang sama?” menjadi “di bagian mana mahasiswa masih perlu didampingi setelah mengenal alatnya?” Dari sini saya memisahkan kegiatan pengenalan dari latihan membaca artikel di kelas.
-
-**Hasil wawancara.** Kami punya rumusan masalah bersama. Untuk menindaklanjutinya saya membawa dugaan tentang kesulitan membaca ke [percakapan dengan Asdos di W06](week-06.qmd#respons-asdos). Kesediaan S.N.K. membahas kerja sama belum menetapkan tanggal kegiatan.
-
-[Lihat analisis dan tindak lanjut](#revisi-w05)
-
-## Initial Assumption dan Rencana Discovery
+### Initial Assumption dan Rencana Discovery
 
 **Initial assumption sebelum interview:** Saya berasumsi Google Student Ambassador (GSA) sudah menjalankan pendampingan akademis mendalam seperti bedah jurnal, metodologi riset, dan kolaborasi dengan dosen di kelas. Saya juga berasumsi solusi lomba BCC Google yang kami usulkan bernama Gemini Academic Fellows akan tumpang tindih dengan peran GSA.
 
@@ -48,7 +42,9 @@ Konfirmasi S.N.K. mengubah pertanyaan saya dari “siapa yang mengerjakan progra
 8. Jika ada program Gemini Academic Fellows yang rekrut Asdos dan Aslab untuk pendampingan riset 100 persen, apakah akan overlap dengan GSA?
 9. Jika GSA fokus Top of Funnel awareness dan Fellows fokus pendampingan mendalam, apakah bisa saling melengkapi?
 
-## Potongan Transcript dan Paraphrase
+## Evidence
+
+### Potongan Transcript dan Paraphrase
 
 > **Saya:** "Boleh cerita sedikit tentang pengalaman kamu selama jadi GSA? Fokusnya lebih ke bikin event promosi umum atau ada program akademis spesifik?"
 > **S.N.K.:** "Kebanyakan bikin konten di YouTube, Instagram, dan TikTok tentang produk Google terutama Gemini, karena setiap minggu pasti ada brief tema konten apa yang harus dibuat. Kalau bikin event promosi offline ga pernah walaupun di encourage dan bisa naikin rank."
@@ -67,7 +63,12 @@ Konfirmasi S.N.K. mengubah pertanyaan saya dari “siapa yang mengerjakan progra
 
 **Paraphrase dan klarifikasi yang saya lakukan:** Setelah jawaban tentang KPI referral dan event, saya memparafrase, "Jadi penilaian utama GSA itu klik referral, jumlah pendaftar event, dan impresi medsos, bukan depth pendampingan akademis?" S.N.K. membenarkan dan menambahkan ada top 10 best GSA per minggu meski KPI tidak sepenuhnya transparan.
 
-## Pembaruan Pembacaan, Impact, dan Constraint
+::: {.evidence-block}
+[Tiga jawaban S.N.K. dari wawancara](week-06.qmd#respons-gsa) memuat pengalaman tentang bedah jurnal, persepsi mahasiswa, dan usulan kegiatan bersama. Saya menggunakan jawaban nomor 9 untuk membedakan dukungan terhadap gagasan dan kesediaan menjalankannya.
+
+:::
+
+### Pembaruan Pembacaan, Impact, dan Constraint
 
 **Initial assumption tidak sepenuhnya didukung.** Evidence interview menunjukkan GSA bukan pendamping akademis. Peran aktual adalah content creator produk Google sesuai brief mingguan, audiens utama mahasiswa, bentuk acara bebas workshop atau booth atau talkshow namun jarang dilakukan offline, KPI berbasis referral dan impresi, dan jarang membahas riset mendalam.
 
@@ -81,14 +82,19 @@ Konfirmasi S.N.K. mengubah pertanyaan saya dari “siapa yang mengerjakan progra
 
 S.N.K. mengonfirmasi pernyataan ini dengan jawaban "saling melengkapi kok" dan saran perlunya event yang melibatkan kedua peran jika memungkinkan, namun tetap aman jika berjalan terpisah karena fokus berbeda. Jawaban ini mendukung kemungkinan kerja sama. Jadwal, izin, dan kesediaan pelaksana masih terbuka.
 
-## Evidence
+## Analisis komunikasi
 
-::: {.evidence-block}
-[Tiga jawaban S.N.K. dari wawancara](week-06.qmd#respons-gsa) memuat pengalaman tentang bedah jurnal, persepsi mahasiswa, dan usulan kegiatan bersama. Saya menggunakan jawaban nomor 9 untuk membedakan dukungan terhadap gagasan dan kesediaan menjalankannya.
+**Titik balik.** Saat saya menyebut kembali indikator yang dipakai untuk menilai GSA, narasumber bisa mengoreksi pemahaman saya. Saya lalu memakai satu kasus untuk menguji batas peran. Jika mahasiswa sudah mengenal alat tetapi belum bisa menunjukkan kalimat yang mendukung tugasnya, siapa yang tepat untuk membantu?
 
-:::
+### Menguji dugaan tentang dua peran
 
-## Analisis Komunikasi
+Awalnya saya mencari contoh pekerjaan yang tumpang tindih. Jawaban S.N.K. tentang target referral dan jarangnya pembahasan akademik justru membuat saya mengganti pertanyaan. Kalau mahasiswa datang dengan masalah tugas, pada titik mana ia perlu diarahkan ke pendamping akademik?
+
+**Rumusan untuk dikonfirmasi kembali**
+
+> Dari ceritamu, GSA lebih sering mengenalkan produk lewat kegiatan dan konten. Kalau mahasiswa minta pendampingan tugas, selama ini kamu arahkan ke siapa? Pernah ada kasus yang kamu tangani sendiri?
+
+Saya perlu jawaban atas pertanyaan kedua sebelum menyebut ada celah rujukan. Usulan acara bersama bisa diuji kalau dua pihak memang kesulitan mengarahkan mahasiswa. Kalau jalurnya sudah berjalan, cukup dokumentasikan kontak dan contoh kasus. Satu wawancara ini belum mewakili kebijakan kelas.
 
 | Elemen | Evidence dan Analisis |
 |---|---|
@@ -103,37 +109,9 @@ S.N.K. mengonfirmasi pernyataan ini dengan jawaban "saling melengkapi kok" dan s
 
 Menggunakan Opencode untuk merapikan transcript dan memberi label fact, interpretation, dan solution suggestion. Prompt berisi transcript asli dengan instruksi untuk tidak mengubah makna. Saya memeriksa ulang setiap label terhadap jawaban asli S.N.K. dan tidak memasukkan nama lengkap atau kontak pribadi. Bagian yang ditolak adalah ringkasan AI yang menyimpulkan GSA tidak efektif, karena evidence hanya menunjukkan fokus berbeda, bukan tidak efektif. Pembelajaran sebagai manusia adalah kemampuan membedakan problem dan solution sebelum proposing.
 
-## Feedback dan Tindak Lanjut
+## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** S.N.K. memberi feedback bahwa struktur dua peran saling melengkapi dan menyarankan adanya event yang melibatkan keduanya secara langsung agar sinergi terlihat.
-
-**Adaptation atau replay:** Saya merevisi problem statement awal yang menyebut "overlap" menjadi "pemisahan peran yang komplementer" setelah mendapat konfirmasi. Saya juga mengeluarkan pertanyaan yang leading tentang apakah GSA ingin jadi pendamping akademis.
-
-**Next practice:** Melakukan dua interview tambahan dengan Asdos dan dosen untuk menguji constraint legitimasi di kelas, serta menanyakan current workaround mahasiswa dalam mendapatkan pendampingan riset sebelum menyebut solusi.
-
-## Menguji dugaan tentang dua peran
-
-Awalnya saya mencari contoh pekerjaan yang tumpang tindih. Jawaban S.N.K. tentang target referral dan jarangnya pembahasan akademik justru membuat saya mengganti pertanyaan. Kalau mahasiswa datang dengan masalah tugas, pada titik mana ia perlu diarahkan ke pendamping akademik?
-
-**Rumusan untuk dikonfirmasi kembali**
-
-> Dari ceritamu, GSA lebih sering mengenalkan produk lewat kegiatan dan konten. Kalau mahasiswa minta pendampingan tugas, selama ini kamu arahkan ke siapa? Pernah ada kasus yang kamu tangani sendiri?
-
-Saya perlu jawaban atas pertanyaan kedua sebelum menyebut ada celah rujukan. Usulan acara bersama bisa diuji kalau dua pihak memang kesulitan mengarahkan mahasiswa. Kalau jalurnya sudah berjalan, cukup dokumentasikan kontak dan contoh kasus. Satu wawancara ini belum mewakili kebijakan kelas.
-
-### Menutup wawancara dengan satu langkah yang jelas
-
-S.N.K. menilai dua peran bisa saling melengkapi dan kegiatan bersama bersifat opsional. Saya bisa menindaklanjuti temuan itu dengan memeriksa satu contoh rujukan terlebih dahulu.
-
-**Ringkasan tindak lanjut dari jawaban 3, 6, dan 9**
-
-| Temuan dari [wawancara S.N.K.](week-06.qmd#respons-gsa) | Keputusan saya untuk draf rujukan |
-|---|---|
-| “setau gw jarang sih, ga fokus ke bahas gituan” | Jangan menjanjikan sesi bedah jurnal sebagai layanan rutin GSA. |
-| “ambassador produk aja sih” | Untuk pertanyaan tentang produk, mulai dengan informasi kegiatan GSA. |
-| “saling melengkapi kok” | Jika mahasiswa perlu menguji klaim jurnal untuk tugas, cek jalur asistensi kelas sebelum mengusulkan kegiatan bersama. |
-
-**Contoh penerapan.** Mahasiswa yang bertanya cara memakai alat untuk meringkas artikel bisa mulai dari pengenalan produk. Jika ia bertanya apakah satu paragraf mendukung kesimpulan tugasnya, saya akan meminta ia membawa paragraf dan klaim tersebut ke sesi asistensi. Saya perlu memastikan dulu siapa pendamping yang tersedia.
+S.N.K. menyarankan kegiatan yang melibatkan kedua peran. Saya menghapus pertanyaan yang mengarahkan narasumber untuk menjadi pendamping akademik. Saya juga membawa persoalan mencari bukti ke [percakapan dengan Asdos](week-06.qmd#respons-asdos). Di sana saya mendapat contoh kesulitan yang lebih spesifik daripada dugaan awal tentang tumpang tindih.
 
 ### Catatan tindak lanjut untuk narasumber {#revisi-w05}
 
@@ -145,11 +123,11 @@ S.N.K. menilai dua peran bisa saling melengkapi dan kegiatan bersama bersifat op
 
 Jika arahan itu keliru, saya akan mengganti jalur rujukan sebelum membagikannya. Kalau isi disetujui tetapi waktunya belum cocok, persetujuan hanya berlaku untuk isi. Saya tidak menjadwalkan pertemuan atas nama narasumber. Kedua tanggal masih usulan.
 
-**Penilaian mandiri revisi · 20/20.** Penilaian ini mencakup pembacaan ulang situasi, tujuan, pilihan bahasa, tanggapan, dan langkah lanjut. Rincian awal di bawah tetap menunjukkan keterbatasan praktik pertama.
+## Self-assessment
 
-*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
+Saya bisa melacak perubahan rumusan masalah ke jawaban narasumber dan menunjukkan pertanyaan lanjutan yang saya gunakan. Jadwal dalam pesan tindak lanjut masih menunggu konfirmasi S.N.K.
 
-### Penilaian mandiri sebelum revisi
+::: {.callout-note collapse="true" title="Rubrik awal sebelum revisi"}
 
 | Dimensi | Skor 1 sampai 4 | Evidence Singkat |
 |---|---:|---|
@@ -161,11 +139,14 @@ Jika arahan itu keliru, saya akan mengganti jalur rujukan sebelum membagikannya.
 
 **Jumlah awal setelah dihitung ulang · 16/20**
 
+:::
+
 ::: {.assessor-only}
+
 ### Assessment Dosen
 
-**Skor:** - / 20  
-**Evidence yang mendukung:** -  
-**Prioritas perbaikan:** -  
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::

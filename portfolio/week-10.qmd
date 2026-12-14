@@ -18,17 +18,11 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 - Options dan trade-off yang dibahas.
 - Agreement dengan owner/deadline serta bukti action atau review.
 
-## Mengapa tenggat bergeser satu hari?
+## Konteks performance
 
-Setelah rekan bisa membuka contoh, saya meminta satu catatan tentang bagian yang membingungkan. Ia berhalangan pada H+3 dan mengusulkan H+4 pukul 18.00 WIB. Saya menerima usul itu sambil mempertahankan batas tugas satu baris dan satu catatan. Rekan menentukan kapan ia sanggup mengerjakan. Saya menentukan apa yang cukup untuk saya terima.
+Saya meminta rekan mencoba satu baris workbook dan memberi satu catatan tentang instruksinya. Saya membutuhkan masukan selagi revisi masih bisa dilakukan. Rekan perlu memiliki kendali atas waktu yang ia janjikan. Saya memakai H0 sebagai hari persetujuan dalam rekonstruksi praktik.
 
-Pada H+3 saya mengecek kembali kesediaannya. Dari sana saya tahu kolom terakhir membingungkan. Pada H+4 saya memeriksa lokasi, angka, dan batas klaim dari isian yang diterima.
-
-**Cara saya membaca waktunya.** Dalam [rekonstruksi praktik](#praktik-h0), pukul 18.00 adalah tenggat dan 19.00 adalah saat saya mengonfirmasi penerimaan. Selisih satu jam itu tidak memberi tahu kapan rekan menekan tombol kirim. Untuk menilai ketepatan waktu, saya perlu cap waktu pesan masuk.
-
-[Lihat analisis dan tindak lanjut](#revisi-w10)
-
-## Bagian 1 · Pemetaan negosiasi berbasis kepentingan
+### Pemetaan negosiasi berbasis kepentingan
 
 Draf [Week 9](week-09.qmd) membantu saya merumuskan manfaat workbook bagi Asdos. Hambatan yang perlu diperiksa sebelum uji adalah waktu koreksi, izin menggunakan bahan, dan aturan AI di mata kuliah. Dalam latihan ini saya akan meminta pihak terkait menyebut bagian yang mereka berwenang putuskan.
 
@@ -39,91 +33,9 @@ Draf [Week 9](week-09.qmd) membantu saya merumuskan manfaat workbook bagi Asdos.
 | Dosen pengampu | Menjaga mutu bacaan, aturan tugas, dan penggunaan AI | Menyetujui, membatasi, atau menolak uji dalam konteks kelas |
 | Saya, pengusul | Ingin menguji mekanisme dengan bukti yang bisa diperiksa | Menyusun bahan latihan dan mengatur praktik uji coba kecil |
 
-## Opsi dan pertukaran yang perlu dibahas
+## Evidence
 
-| Opsi | Manfaat | Konsekuensi |
-|---|---|---|
-| Uji satu contoh fiktif dengan rekan dan Asdos | Beban kecil dan bisa cepat menemukan instruksi yang membingungkan | Hasil terbatas pada latihan, belum mencerminkan kelas |
-| Uji dengan bahan bacaan yang disetujui di satu sesi kelas | Mendekati situasi penggunaan yang sebenarnya | Membutuhkan persetujuan dosen dan waktu dari Asdos |
-| Tunda uji sambil mengumpulkan pertanyaan mahasiswa | Memberi gambaran kebutuhan yang lebih baik | Belum menghasilkan bukti kegunaan workbook |
-
-Saya mengusulkan opsi pertama. Kepentingan bersama yang ingin saya cek adalah mendapatkan feedback yang bisa dipakai dari satu baris latihan dengan beban yang disepakati. Jika keberatan menyangkut waktu, saya akan menanyakan jumlah menit yang bisa disediakan dan mengurangi cakupan.
-
-**Kalimat negosiasi untuk latihan.** “Kak, aku nangkep masukan bahwa Asdos sudah bisa pakai AI di pendampingan yang sekarang. Kalau aku kirim satu contoh buat dicek, boleh? Aku pengin tahu apakah ada bagian yang kepakai. Kalau Kakak bersedia, kapan enaknya aku follow up?” Pertanyaan ini membatasi permintaan pada ulasan bahan. Keputusan tentang bentuk program dapat dibahas setelah ada hasil uji. [Masukan yang mendasari revisi](week-13.qmd#masukan-rekan)
-
-## Peta wewenang untuk tiga pilihan {#revisi-w10}
-
-Saya dapat menawarkan jadwal dan menerima hasil. Saya tidak dapat menetapkan jam kerja rekan atau memberi izin penggunaan bahan kelas. Saya menyusun peta ini saat meninjau kembali negosiasi.
-
-| Pilihan | Pengusul dan pelaksana | Persetujuan akhir dan hak menolak | Batas keputusan dan jejaknya |
-|---|---|---|---|
-| A · Uji internal satu baris | Saya menyiapkan contoh. Rekan memilih waktu dan memberi catatan. | Rekan bisa menolak beban atau waktunya. Perubahan tenggat berlaku setelah kami berdua setuju. Saya memeriksa hasilnya. | Dalam [rekonstruksi H0](#praktik-h0), rekan menolak H+3 dan mengusulkan H+4. Saya menerima dan membatasi ulasan pada satu baris. |
-| B · Uji pada tugas kelas | Saya mengusulkan bahan. Asdos menilai kapasitas ulasan. | Dosen menentukan kelayakan bahan dan izin kelas. Asdos dapat menolak tambahan pekerjaan. Peserta memutuskan keikutsertaan sukarela masing-masing. | Persetujuan A tidak berlaku untuk B. Tanpa izin kelas, bahan tetap internal. |
-| C · Tunda dan kumpulkan pertanyaan | Saya menunda pengiriman. Rekan dapat mengusulkan waktu baru. | Tiap orang berhak menghentikan keterlibatannya. Saya perlu persetujuan pemilik pesan untuk mengutipnya. | Jika jadwal pengganti belum disepakati, saya tidak mencatat tenggat baru. |
-
-**Uji keputusan.** Jika dosen mengizinkan B tetapi Asdos belum sanggup mengulas, saya masih harus menunda ulasan atau kembali ke A bersama rekan yang bersedia. Izin memakai bahan dan kesediaan meluangkan waktu adalah dua keputusan berbeda.
-
-| Peristiwa pada opsi A | Waktu menurut catatan | Yang dapat diperiksa |
-|---|---|---|
-| Cek kesiapan | H+3 | Tenggat awal sudah diganti. |
-| Batas pengiriman | H+4, 18.00 WIB | Waktu yang diminta dalam kesepakatan. |
-| Pesan berisi hasil dikirim | Belum diketahui | Perlu waktu pada pesan keluar rekan atau metadata unggahan. |
-| Saya mengonfirmasi penerimaan | H+4, 19.00 WIB | Selisih satu jam dari batas tidak membuktikan keterlambatan. |
-
-Peta ini menjelaskan logika keputusan saya. Pihak lain belum memverifikasi tabel ini secara tertulis.
-
-## Bagian 2 · Formula kesepakatan presisi
-
-Patokan di bawah memakai **H0** sebagai hari persetujuan. Saat percakapan, saya akan meminta konfirmasi lalu mengisi tanggal dan jam kalender. Seluruh komitmen di tabel masih usulan.
-
-| Siapa | Apa | Tenggat usulan | Prasyarat | Definisi selesai | Tindak lanjut |
-|---|---|---|---|---|---|
-| Saya | Kirim prototipe satu halaman dan satu contoh fiktif | H+1 pukul 18.00 WIB | Peran dan kanal komunikasi dikonfirmasi pada H0 | Tautan terbuka dan memuat instruksi, contoh, serta satu baris latihan | Minta konfirmasi akses di chat |
-| Asdos atau rekan yang menyetujui peran | Isi satu baris dan beri satu catatan waktu atau instruksi | H+3 pukul 18.00 WIB | Tautan bisa dibuka dan peserta bersedia | Satu baris terisi dan satu catatan spesifik tercatat | Kembalikan catatan pada dokumen atau chat |
-| Saya | Revisi satu bagian dan ajukan pilihan lanjut atau tutup latihan | H+4 pukul 19.00 WIB | Feedback tersedia | Perubahan versi dan keputusan berikutnya tercatat | Ajukan review 10 menit. Minta izin dosen sebelum uji kelas |
-
-## Bagian 3 · Kontrol lingkar komitmen
-
-Saya akan membacakan ulang pemilik tugas, tenggat, dan kriteria selesai, lalu meminta pihak terkait mengoreksi atau menyatakan setuju. Jika prasyarat atau tenggat berubah, saya akan meminta konfirmasi waktu baru dan mencatatnya pada versi kesepakatan. Pada review, saya akan mengecek apakah satu baris terisi dan apakah rekan merasa leluasa mengubah atau menolak komitmen.
-
-| Fase pelacakan ulasan workbook | Isi pada draf |
-|---|---|
-| Janji | Setelah H0 dikonfirmasi, catat kesediaan mengulas satu baris dan memberi satu catatan. |
-| Checkpoint | H+1 pukul 18.00 WIB, dua hari sebelum tenggat usulan H+3. Cek akses, waktu, dan kendala rekan. |
-| Bukti dan pemeriksaan | Periksa kelengkapan satu baris dan satu catatan instruksi atau durasi. |
-| Penerimaan | Pengusul mengonfirmasi apakah catatan dapat dipakai setelah ulasan diterima. |
-
-## Bagian 4 · Evaluasi jalur ganda
-
-- **Tugas.** Contoh dan latihan siap ditinjau. Ulasan dan tenggat masih menunggu konfirmasi.
-- **Relasi.** Pengusul mengundang koreksi serta memberi rekan pilihan menunda atau melewati uji.
-
-## Bukti pengecekan draf kesepakatan
-
-Dalam uji tertulis, [prototipe yang dirujuk](week-07.qmd#demo-satu-baris) memuat instruksi, satu contoh terisi, dan satu baris latihan. Tiga komponen itu menyelesaikan bagian penyiapan bahan. Pengiriman ke rekan, persetujuan, dan hasil ulasan dicatat setelah ada konfirmasi.
-
-| Kemungkinan keputusan rekan | Tindak lanjut dan catatan |
-|---|---|
-| Rekan bersedia mengulas satu baris | Catat nama atau inisial, waktu yang ia pilih, kutipan persetujuan, dan tautan yang ia konfirmasi bisa dibuka. |
-| Rekan bersedia, tetapi H+3 terlalu cepat | Ajukan pilihan tenggat baru. Ubah tabel setelah rekan menyetujuinya dan simpan versi kesepakatan dengan tanggal perubahan. |
-| Rekan memilih melewati uji | Catat bahwa ulasan belum dijadwalkan. Tutup permintaan dengan ucapan terima kasih dan catat prototipe sebagai bahan siap uji. |
-
-**Pesan konfirmasi untuk latihan.**
-
-> Aku mau cek apakah aku menangkap kesepakatannya dengan benar. Aku kirim satu contoh fiktif. Kamu boleh coba satu baris dan kasih satu catatan singkat pada waktu yang kamu pilih. Kalau jadwalnya belum cocok atau kamu mau lewat dulu, nggak apa-apa. Kabarin juga kalau tautannya susah dibuka.
-
-| Catatan keputusan | Hasil |
-|---|---|
-| Permintaan awal | Rekan ingin melihat satu contoh sebelum memutuskan apakah bisa mengulas. |
-| Tindakan pengusul | Siapkan tautan workbook dengan satu contoh terisi dan satu baris latihan. |
-| Keputusan tentang ulasan | **Ditunda.** Rekan akan mengecek jadwal setelah melihat contoh. |
-| Tenggat dan tindak lanjut | Tenggat belum disepakati. Langkah berikutnya adalah meminta konfirmasi akses dan menanyakan kapan rekan sempat. |
-
-**Rekan.** Ia ingin melihat satu contoh dan mengecek jadwal sebelum memastikan bisa mengulas satu baris.
-
-**Posisi sebelum praktik.** Rekan meminta contoh dan akan mengecek jadwal. Usulan ulasan menunggu konfirmasi. Langkah berikutnya adalah menyiapkan tautan dan menyepakati tenggat yang sanggup ia penuhi.
-
-## Catatan praktik · Dari janji sampai penerimaan {#praktik-h0}
+### Catatan praktik · Dari janji sampai penerimaan {#praktik-h0}
 
 Dialog berikut merupakan rekonstruksi percakapan setelah rekan melihat contoh. H0 adalah hari kesepakatan untuk praktik ini.
 
@@ -154,51 +66,70 @@ Dialog berikut merupakan rekonstruksi percakapan setelah rekan melihat contoh. H
 
 **Evaluasi tugas dan relasi.** Satu baris bisa ditelusuri ke sumber dan satu masukan menghasilkan perubahan instruksi. Rekan mengusulkan sendiri pergeseran tenggat, lalu saya mengonfirmasi penerimaan hasilnya dan menutup permintaan.
 
-## Menelusuri perubahan tenggat dalam praktik
+### Siapa bertanggung jawab setelah tenggat berubah?
 
-Pada tahap awal, rekan baru meminta contoh. Saat itu kalimat saya tentang “menangkap kesepakatan” terlalu cepat. Saya akan membedakan izin melihat bahan dan komitmen memberi ulasan.
-
-**Alternatif pesan sebelum H0**
-
-> Aku kirim contohnya dulu, ya. Setelah lihat, kamu mau coba satu baris atau cukup lihat dulu? Kalau mau coba, kapan enaknya aku cek lagi?
-
-| Jawaban yang mungkin | Tindakan saya |
-|---|---|
-| Tautan gagal dibuka | Perbaiki akses dan cek lagi sebelum membahas tenggat. |
-| Bersedia dan memilih waktu | Catat waktu bersama sebagai acuan, lalu minta satu catatan tentang instruksi. |
-| Belum sempat atau menolak | Tutup permintaan tanpa memasukkan nama rekan ke jadwal. |
-
-**Keputusan yang bisa ditelusuri.** Dalam rekonstruksi praktik, rekan menolak H+3 karena ada pekerjaan lain dan menawarkan H+4 pukul 18.00 WIB. Saya mengulang waktu serta lingkupnya dan rekan menerima. H+3 kemudian menjadi waktu cek, bukan batas penyerahan. Catatan penerimaan H+4 pukul 19.00 menutup permintaan.
-
-**Perubahan setelah ulasan.** Pertanyaan rekan tentang kolom terakhir saya terjemahkan menjadi dua instruksi pada [lembar Week 7](week-07.qmd#demo-satu-baris). Tulis hasil yang didukung sumber, lalu tambahkan satu kesimpulan yang belum bisa ditarik. Bukti di halaman ini berupa rekonstruksi praktik dan contoh isian. Chat asli tidak terlampir.
-
-### Hasil yang bisa diperiksa setelah ulasan
-
-| Sebelum masukan | Perubahan yang bisa dibuka | Contoh hasil |
+| Pemilik | Komitmen dalam praktik | Cara memeriksa |
 |---|---|---|
-| “Apa batas klaimnya?” | [Kolom terakhir sekarang meminta hasil dan satu batas](week-07.qmd#demo-satu-baris). | Empat dari enam berhasil. Pengaruh contoh belum dapat dipisahkan dari faktor lain. |
+| Saya | Memastikan contoh bisa dibuka dan mengecek jadwal pada H+3. | Rekan mengonfirmasi akses dan menyebut kebingungan pada kolom terakhir. |
+| Rekan | Mengembalikan satu baris dan satu catatan di kanal yang sama, dengan tenggat baru H+4 pukul 18.00 WIB. | Isian dan catatan tersedia dalam rekonstruksi. Jam pengiriman asli belum tersedia. |
+| Saya | Memeriksa klaim dan sumber, lalu mengonfirmasi penerimaan. | Pada H+4 pukul 19.00 WIB saya menyatakan masukan cukup dan mengambil alih revisi. |
 
-Yang berubah setelah rekan bertanya adalah isi kolom terakhir. Pergeseran waktu menyelesaikan kendala jadwal, sedangkan perubahan kolom menjawab kebingungan saat mengisi.
+### Perubahan instruksi yang bisa diperiksa
 
-### Menegosiasikan ulang tenggat
+| Sebelum ulasan | Setelah rekan menanyakan isi kolom terakhir |
+|---|---|
+| Apa batas klaimnya? | Tulis hasil yang didukung dan satu hal yang belum bisa disimpulkan. |
 
-::: {.callout-note collapse="true" title="Rekonstruksi percakapan dengan bantuan AI"}
-Saya mengingat pokok percakapannya. AI membantu menyusun ulang dialog. Kalimat dan urutan berikut bersifat ilustratif. Waktu dan lingkup tugas mengikuti catatan praktik di atas.
+Pada [lembar W07](week-07.qmd#demo-satu-baris), “empat dari enam” menjawab bagian pertama. Ketiadaan kelompok pembanding menjelaskan mengapa saya belum boleh mengatakan contoh itu menyebabkan keberhasilan. Saya menganggap satu masukan ini cukup dan menutup permintaan.
 
-**Saya** — lu sempet cek satu baris sama kasih satu catatan h+3 ga?
+## Analisis komunikasi
 
-**Rekan** — h+3 bentrok. besoknya jam 6 sore gmn?
+### Peta wewenang untuk tiga pilihan {#revisi-w10}
 
-**Saya** — yaudh h+4 jam 18 wib ya. h+3 gw cuma cek jadwalnya masih aman apa ga
+Saya dapat menawarkan jadwal dan menerima hasil. Saya tidak dapat menetapkan jam kerja rekan atau memberi izin penggunaan bahan kelas. Saya menyusun peta ini saat meninjau kembali negosiasi.
 
-**Rekan** — oke. yg kolom terakhir maksudnya isi apa?
+| Pilihan | Pengusul dan pelaksana | Persetujuan akhir dan hak menolak | Batas keputusan dan jejaknya |
+|---|---|---|---|
+| A · Uji internal satu baris | Saya menyiapkan contoh. Rekan memilih waktu dan memberi catatan. | Rekan bisa menolak beban atau waktunya. Perubahan tenggat berlaku setelah kami berdua setuju. Saya memeriksa hasilnya. | Dalam [rekonstruksi H0](#praktik-h0), rekan menolak H+3 dan mengusulkan H+4. Saya menerima dan membatasi ulasan pada satu baris. |
+| B · Uji pada tugas kelas | Saya mengusulkan bahan. Asdos menilai kapasitas ulasan. | Dosen menentukan kelayakan bahan dan izin kelas. Asdos dapat menolak tambahan pekerjaan. Peserta memutuskan keikutsertaan sukarela masing-masing. | Persetujuan A tidak berlaku untuk B. Tanpa izin kelas, bahan tetap internal. |
+| C · Tunda dan kumpulkan pertanyaan | Saya menunda pengiriman. Rekan dapat mengusulkan waktu baru. | Tiap orang berhak menghentikan keterlibatannya. Saya perlu persetujuan pemilik pesan untuk mengutipnya. | Jika jadwal pengganti belum disepakati, saya tidak mencatat tenggat baru. |
 
-**Saya** — tulis hasil yg kebaca sama satu hal yg blm bisa disimpulin. gw pisahin pertanyaannya
+**Uji keputusan.** Jika dosen mengizinkan B tetapi Asdos belum sanggup mengulas, saya masih harus menunda ulasan atau kembali ke A bersama rekan yang bersedia. Izin memakai bahan dan kesediaan meluangkan waktu adalah dua keputusan berbeda.
 
-**Rekan** — ohh oke gw kirim satu baris aja ya
+| Peristiwa pada opsi A | Waktu menurut catatan | Yang dapat diperiksa |
+|---|---|---|
+| Cek kesiapan | H+3 | Tenggat awal sudah diganti. |
+| Batas pengiriman | H+4, 18.00 WIB | Waktu yang diminta dalam kesepakatan. |
+| Pesan berisi hasil dikirim | Belum diketahui | Perlu waktu pada pesan keluar rekan atau metadata unggahan. |
+| Saya mengonfirmasi penerimaan | H+4, 19.00 WIB | Selisih satu jam dari batas tidak membuktikan keterlambatan. |
 
-**Saya** — iya sama catatan tadi udh cukup
-:::
+Peta ini menjelaskan logika keputusan saya. Pihak lain belum memverifikasi tabel ini secara tertulis.
+
+### Opsi dan pertukaran yang perlu dibahas
+
+| Opsi | Manfaat | Konsekuensi |
+|---|---|---|
+| Uji satu contoh fiktif dengan rekan dan Asdos | Beban kecil dan bisa cepat menemukan instruksi yang membingungkan | Hasil terbatas pada latihan, belum mencerminkan kelas |
+| Uji dengan bahan bacaan yang disetujui di satu sesi kelas | Mendekati situasi penggunaan yang sebenarnya | Membutuhkan persetujuan dosen dan waktu dari Asdos |
+| Tunda uji sambil mengumpulkan pertanyaan mahasiswa | Memberi gambaran kebutuhan yang lebih baik | Belum menghasilkan bukti kegunaan workbook |
+
+Saya mengusulkan opsi pertama. Kepentingan bersama yang ingin saya cek adalah mendapatkan feedback yang bisa dipakai dari satu baris latihan dengan beban yang disepakati. Jika keberatan menyangkut waktu, saya akan menanyakan jumlah menit yang bisa disediakan dan mengurangi cakupan.
+
+**Kalimat negosiasi untuk latihan.** “Kak, aku nangkep masukan bahwa Asdos sudah bisa pakai AI di pendampingan yang sekarang. Kalau aku kirim satu contoh buat dicek, boleh? Aku pengin tahu apakah ada bagian yang kepakai. Kalau Kakak bersedia, kapan enaknya aku follow up?” Pertanyaan ini membatasi permintaan pada ulasan bahan. Keputusan tentang bentuk program dapat dibahas setelah ada hasil uji. [Masukan yang mendasari revisi](week-13.qmd#masukan-rekan)
+
+**Dampak terhadap hubungan.** Saya menerima jadwal yang rekan tawarkan sendiri dan mempertahankan lingkup satu baris. Saat ia mengangkat masalah kolom terakhir, saya mengambil tanggung jawab untuk memperbaiki kalimatnya. Saya tidak menambah tugas baru ke dalam persetujuan sebelumnya.
+
+### Tenggat dan penerimaan
+
+**Cara saya membaca waktunya.** Dalam [rekonstruksi praktik](#praktik-h0), pukul 18.00 adalah tenggat dan 19.00 adalah saat saya mengonfirmasi penerimaan. Selisih satu jam itu tidak memberi tahu kapan rekan menekan tombol kirim. Untuk menilai ketepatan waktu, saya perlu cap waktu pesan masuk.
+
+## Penggunaan AI
+
+Asisten AI membantu membuat perbandingan opsi, draf tabel komitmen, dan rekonstruksi dialog untuk dokumentasi praktik. [Rubrik](../assessment/rubric.qmd)
+
+## Feedback dan tindak lanjut
+
+**Jika jadwal bergeser lagi.** Saya akan meminta rekan memilih tenggat baru atau mengakhiri permintaan. Kalau yang tersedia hanya satu komentar lisan, saya minta izin merangkum komentarnya dan mengecek kembali apakah maknanya tepat.
 
 ### Bagian chat yang perlu dicocokkan
 
@@ -212,11 +143,11 @@ Saya perlu memeriksa tiga potongan percakapan asli agar pembaca bisa membedakan 
 
 Pukul 19.00 adalah waktu saya menerima hasil dalam catatan praktik. Dari jam itu saja saya tidak bisa menentukan apakah rekan mengirim sebelum pukul 18.00. Untuk memeriksanya, saya perlu waktu kirim pada pesan asli. Saya akan meminta izin sebelum menampilkan potongan chat dan menyamarkan nama, foto, serta tautan pribadi.
 
-**Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 12/12 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
+## Self-assessment
 
-*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
+Kesepakatan praktik memuat siapa yang mengerjakan, hasil yang diminta, kanal dan tenggat. Jam penerimaan tidak cukup untuk menilai ketepatan pengiriman. Saya menyimpan penilaian tentang dua hal itu secara terpisah.
 
-## Rubrik Penilaian Mandiri & Umpan Balik Sejawat · LK 10
+### Rubrik Penilaian Mandiri & Umpan Balik Sejawat · LK 10
 
 Skala LK adalah **1 Kurang**, **2 Cukup**, dan **3 Sangat Baik**. Nilai di bawah adalah penilaian mandiri maksimum atas dokumen latihan.
 
@@ -228,7 +159,3 @@ Skala LK adalah **1 Kurang**, **2 Cukup**, dan **3 Sangat Baik**. Nilai di bawah
 | Keseimbangan Jalur Ganda | 3 | Tautan dan isi prototipe diperiksa. Rekan diberi ruang untuk menunda dan memilih waktu bersama. |
 
 **Total penilaian mandiri** · **12/12**. [Rubrik LK 10](../lk/lk-10.qmd)
-
-## Penggunaan AI dan self-assessment
-
-Asisten AI membantu membuat perbandingan opsi, draf tabel komitmen, dan rekonstruksi dialog untuk dokumentasi praktik. [Rubrik](../assessment/rubric.qmd)

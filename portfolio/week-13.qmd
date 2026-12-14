@@ -18,23 +18,34 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-## Satu materi, dua risiko salah paham
-
-Saat R.F. membaca usulan Gemini Academic Fellows, ia mengkhawatirkan mahasiswa bingung membedakan program baru dari GSA. Saya membaca [masukannya](#masukan-rekan) sebagai alasan untuk menjelaskan lebih dulu apa yang akan dilakukan mahasiswa. Contohnya, mahasiswa menunjukkan sumber satu klaim dan memeriksa apakah kesimpulannya sesuai.
-
-Ada risiko lain ketika contoh itu dibagikan ke publik. Seseorang yang hanya membaca bagian tentang persepsi belajar bisa mengira kelas aktif menghasilkan nilai lebih rendah. Saya menyandingkan dua hasil pada kartu yang sama.
-
-> Dalam studi kelas fisika ini, kelompok kelas aktif merasa belajar lebih sedikit, tetapi memperoleh skor tes lebih tinggi. Kedua ukuran itu menjawab pertanyaan yang berbeda.
-
-R.F. menilai usulan program. Untuk menguji kartu, saya perlu melihat apakah pembaca baru bisa menemukan Tabel 3 dan menjelaskan kedua ukuran tadi dengan bahasanya sendiri.
-
-[Lihat analisis dan tindak lanjut](#revisi-w13)
-
-## Fase 1 · Pemetaan gagasan inti dan sasaran publik
+## Konteks performance
 
 Saya berperan sebagai mahasiswa yang membagikan cara membaca jurnal kepada teman lintas jurusan. Sasaran pertama adalah mahasiswa yang baru mendapat tugas bacaan. Tujuannya agar mereka bisa mencoba satu langkah yang mudah diperiksa, yaitu memilih klaim, menunjuk bagian sumber, dan menuliskan batasnya. [Week 5](week-05.qmd) memberi konteks mengapa saya memilih pendampingan akademik ini. [Demo Week 7](week-07.qmd#demo-satu-baris) menyediakan contoh fiktif untuk menjelaskan mekanismenya.
 
-## Fase 2 · Detoks jargon
+| Pembaca | Pertanyaan yang mungkin muncul | Cara saya memeriksa pemahaman |
+|---|---|---|
+| Mahasiswa yang baru mendapat artikel | Bagian mana yang harus saya baca dulu? | Minta ia menunjukkan letak satu angka sebelum saya beri petunjuk. |
+| Teman lintas jurusan | Apakah hasil ini berlaku untuk kelas saya? | Dengarkan apakah ia menyebut peserta dan batas studi. |
+| Pembaca yang hanya melihat cuplikan | Apakah merasa belajar lebih sedikit berarti nilai lebih rendah? | Minta ia membedakan persepsi dan skor tes. |
+
+## Evidence
+
+### Uji pembaca atas materi revisi Gemini Academic Fellows {#masukan-rekan}
+
+R.F., rekan dari kelompok lain yang punya pengalaman sebagai GSA, membaca materi revisi kelompok kami tentang Gemini Academic Fellows. Bagian yang ia tanggapi adalah hubungan antara GSA dan usulan pendampingan akademik melalui Asdos, Aslab, workbook baca jurnal, dan klinik bedah jurnal. Berikut dua kutipan dari tanggapannya.
+
+| Bagian usulan yang ditanggapi | Kutipan jawaban R.F. |
+|---|---|
+| Risiko tumpang tindih | “bakal tumpang tindih, as asdos, lu bisa manfaatin ai tanpa program ini. Takutnya bakalan menimbulkan kebingungan di kalanagan mahasiswa, gsa aja belom efisien dan belom semua berprestasi.” |
+| Pilihan struktur | “Mending dicombine aja programnya daripada berdiri sendiri, misal setelah masuk gsa ada recruitment khusus untuk jadi gemini academic follow. Darpada kepisa mending disatuin aja.” |
+
+Dalam jawaban lainnya, R.F. menggambarkan kegiatan GSA berupa konten mingguan, kampanye produk, dan kegiatan kampus. Saat ditanya KPI, ia menyebut tantangan mingguan dan hadiah. Ia juga menceritakan keinginan melibatkan dosen sebagai validator dan mengatakan bahwa ia sendiri belum pernah diundang mengisi sesi kelas. Dua hal yang penting buat usulan saya adalah beban waktu yang ia rasakan selama kuliah dan kemungkinan memakai jalur pendampingan yang sudah dikenal mahasiswa.
+
+**Tanggapan saya untuk revisi materi.** Awalnya saya merasa pembagian GSA dan Fellows sudah jelas karena tugasnya beda. Dari jawaban R.F., saya nangkep bahwa pertanyaan pembaca lebih praktis, yaitu mahasiswa harus datang ke siapa kalau butuh bantuan baca jurnal. Di keterangan materi, saya arahkan mahasiswa untuk membawa latihan ke sesi Asdos yang biasa mereka ikuti. Usul R.F. soal jalur khusus Fellows di dalam GSA saya catat sebagai opsi yang masih perlu dibahas.
+
+**Keterangan pendamping diagram yang sudah direvisi.** “Dapat tugas baca jurnal dan bingung klaim ini asalnya dari mana? Coba isi satu baris dengan klaim, lokasi sumber, dan batas kesimpulannya. Kamu bisa bawa hasilnya ke sesi Asdos yang biasa kamu ikuti.” Keterangan ini bisa dipakai bersama Format D.
+
+### Detoks jargon
 
 | Jargon awal | Bahasa publik |
 |---|---|
@@ -43,8 +54,6 @@ Saya berperan sebagai mahasiswa yang membagikan cara membaca jurnal kepada teman
 | Batas generalisasi | Sebut siapa yang diteliti dan sejauh mana hasilnya berlaku |
 
 Peta TAIDA yang saya rancang adalah **Target** mahasiswa pemula, **Attention** pada kebingungan saat membaca ringkasan, **Interest** lewat demo satu klaim, **Desire** berupa rasa mampu menjelaskan sumber, dan **Action** berupa satu isian yang mereka cek sendiri.
-
-## Fase 3 · Empat bahasa publik
 
 ### Format A · Pitch 30 detik
 
@@ -91,28 +100,9 @@ Tulis klaim yang didukung dan batasnya
 
 **Teks alternatif.** Empat langkah berurutan menuntun pembaca memilih satu klaim, menemukan sumber asli, memeriksa detail, dan menulis kesimpulan beserta batasnya.
 
-## Fase 4 · Evaluasi jalur ganda
+## Analisis komunikasi
 
-### Uji pembaca atas materi revisi Gemini Academic Fellows {#masukan-rekan}
-
-R.F., rekan dari kelompok lain yang punya pengalaman sebagai GSA, membaca materi revisi kelompok kami tentang Gemini Academic Fellows. Bagian yang ia tanggapi adalah hubungan antara GSA dan usulan pendampingan akademik melalui Asdos, Aslab, workbook baca jurnal, dan klinik bedah jurnal. Berikut dua kutipan dari tanggapannya.
-
-| Bagian usulan yang ditanggapi | Kutipan jawaban R.F. |
-|---|---|
-| Risiko tumpang tindih | “bakal tumpang tindih, as asdos, lu bisa manfaatin ai tanpa program ini. Takutnya bakalan menimbulkan kebingungan di kalanagan mahasiswa, gsa aja belom efisien dan belom semua berprestasi.” |
-| Pilihan struktur | “Mending dicombine aja programnya daripada berdiri sendiri, misal setelah masuk gsa ada recruitment khusus untuk jadi gemini academic follow. Darpada kepisa mending disatuin aja.” |
-
-Dalam jawaban lainnya, R.F. menggambarkan kegiatan GSA berupa konten mingguan, kampanye produk, dan kegiatan kampus. Saat ditanya KPI, ia menyebut tantangan mingguan dan hadiah. Ia juga menceritakan keinginan melibatkan dosen sebagai validator dan mengatakan bahwa ia sendiri belum pernah diundang mengisi sesi kelas. Dua hal yang penting buat usulan saya adalah beban waktu yang ia rasakan selama kuliah dan kemungkinan memakai jalur pendampingan yang sudah dikenal mahasiswa.
-
-**Tanggapan saya untuk revisi materi.** Awalnya saya merasa pembagian GSA dan Fellows sudah jelas karena tugasnya beda. Dari jawaban R.F., saya nangkep bahwa pertanyaan pembaca lebih praktis, yaitu mahasiswa harus datang ke siapa kalau butuh bantuan baca jurnal. Di keterangan materi, saya arahkan mahasiswa untuk membawa latihan ke sesi Asdos yang biasa mereka ikuti. Usul R.F. soal jalur khusus Fellows di dalam GSA saya catat sebagai opsi yang masih perlu dibahas.
-
-**Keterangan pendamping diagram yang sudah direvisi.** “Dapat tugas baca jurnal dan bingung klaim ini asalnya dari mana? Coba isi satu baris dengan klaim, lokasi sumber, dan batas kesimpulannya. Kamu bisa bawa hasilnya ke sesi Asdos yang biasa kamu ikuti.” Keterangan ini bisa dipakai bersama Format D.
-
-## Uji publik dan pengecekan konteks
-
-Masukan R.F. memberi bukti bagaimana rekan dari kelompok lain memahami usulan program dan menilai batas perannya. Untuk menjaga konteks saat materi dibagikan ulang, saya menyebut Fellows sebagai **usulan**, memberi label **contoh fiktif** pada angka latihan, dan menyebut aturan kelas ketika membahas penggunaan AI.
-
-## Bukti pemeriksaan materi publik
+### Pemeriksaan ketika materi dibagikan sebagian
 
 Asisten AI membandingkan naskah dan ringkasan dengan [bahan demonstrasi Week 7](week-07.qmd#demo-satu-baris). Angka tujuh dari sepuluh, durasi lima belas menit, dan konteks satu kelompok sesuai dengan bahan latihan. Naskah dan ringkasan sama-sama menyebut contoh fiktif sebelum menyajikan angka dan menjelaskan perlunya data pembanding.
 
@@ -125,7 +115,19 @@ Asisten AI membandingkan naskah dan ringkasan dengan [bahan demonstrasi Week 7](
 
 **Catatan dari tanggapan R.F.** Masukan yang bisa saya catat untuk kejernihan materi adalah mahasiswa perlu tahu jalur pendampingan yang sudah tersedia. Untuk kejujuran batas, saya menuliskan bahwa bentuk kelembagaan Fellows masih usulan. Skor penilaian rekan pada LK diisi oleh pembaca. Dua poin di atas berasal dari penafsiran saya atas tanggapan yang dikutip di bagian uji pembaca.
 
-## Menjaga arti angka saat format berubah
+### Perjalanan pembaca dari perhatian ke tindakan
+
+| Tahap TAIDA | Pilihan dalam materi | Sinyal yang perlu dicari |
+|---|---|---|
+| Target | Mahasiswa dengan tugas bacaan pertama | Ia mengenali masalah menemukan asal klaim. |
+| Attention | Saya buka dengan klaim “semua berhasil”. | Ia mempertanyakan kata *semua*. |
+| Interest | Saya perlihatkan 7 dari 10 dalam satu kelompok latihan. | Ia meminta melihat sumber angka. |
+| Desire | Saya tawarkan cara mengecek klaim tugasnya sendiri. | Ia memilih kalimat yang ingin diperiksa. |
+| Action | Saya sediakan satu baris kosong. | Ia mengisi lokasi dan menulis ulang klaim tanpa arahan. |
+
+Ini peta respons yang saya cari ketika menguji materi. Masukan R.F. berasal dari pembaca yang memahami GSA. Saya belum punya jawaban mahasiswa baru untuk menilai sampai tahap mana mereka mengikuti langkah tersebut.
+
+### Menjaga arti angka saat format berubah
 
 Saya pakai satu pertanyaan untuk memeriksa keempat materi. Apakah pembaca masih bisa membedakan “tujuh dari sepuluh peserta selesai” dan “panduan mempercepat pengerjaan”?
 
@@ -152,6 +154,10 @@ Tabel 3 memisahkan persepsi belajar (FOL, lebih rendah) dari hasil tes (TOL, leb
 
 **Cek saat materi dipotong.** Cuplikan “merasa belajar lebih sedikit” sendiri menghilangkan hasil tes. Karena itu judul, kedua hasil, konteks kelas fisika, dan sumber saya letakkan di kartu yang sama. Uji eksternal masih terbuka. Saya perlu jawaban anonim pembaca baru, lokasi yang ia temukan dan apakah ia meminta petunjuk.
 
+## Penggunaan AI
+
+Asisten AI membantu membuat empat variasi penyajian dari draf proyek dan contoh latihan. Tanggapan atas materi revisi program berasal dari R.F. [Rubrik](../assessment/rubric.qmd)
+
 ### Cara membaca Tabel 3
 
 ![Ilustrasi dialog berbantuan AI. Membedakan persepsi belajar dan skor tes.](../assets/portfolio/week-13-evidence.png){width=320px}
@@ -168,19 +174,7 @@ Tabel 3 memisahkan persepsi belajar (FOL, lebih rendah) dari hasil tes (TOL, leb
 **Saya** — Berarti kita perlu lihat dua ukuran itu sebelum nyimpulin hasilnya.
 :::
 
-### Uji pesan 7 dari 10 dengan mahasiswa baru
-
-Saya menyiapkan [kartu uji angka untuk 2–3 mahasiswa baru](../assets/portfolio/week-13-angka.txt). Saya akan memperlihatkan satu pesan yang sama kepada setiap orang secara terpisah. Kartu ini menguji pemahaman contoh fiktif. Kartu artikel di atas menguji keterampilan mencari sumber.
-
-| Tahap TAIDA | Apa yang saya periksa |
-|---|---|
-| Target | Pembaca adalah mahasiswa baru yang belum ikut menyusun materi. |
-| Attention | Bagian pertama yang ia ingat setelah membaca pesan sekali. |
-| Interest | Pertanyaan yang muncul tentang angka, waktu, atau peserta. |
-| Desire | Apakah ia ingin memeriksa klaim sebelum meneruskannya dan apa alasannya. |
-| Action | Ia menulis satu kalimat untuk teman sekelas dan menyebut informasi yang masih dibutuhkan. |
-
-Saya akan menyimpan jawaban pertama dengan izin, lalu menandai apakah pembaca menganggap panduan mempercepat pekerjaan. Jika iya, saya akan menambahkan “Waktu tanpa panduan belum dicatat” tepat di samping angka dan meminta pembaca menjelaskan ulang dengan bahasanya sendiri. Jawaban asli mahasiswa baru belum dilampirkan. Ilustrasi dialog tidak saya hitung sebagai data uji publik.
+## Feedback dan tindak lanjut
 
 ### Uji dua tahap dengan pembaca di luar tim {#revisi-w13}
 
@@ -222,9 +216,9 @@ Saya mengingat pokok percakapannya. AI membantu menyusun ulang dialog. Kalimat d
 **Saya** — iya, masukin juga kalo itu contoh fiktif ya
 :::
 
-**Penilaian mandiri revisi · 20/20.** Untuk rekap portfolio, saya setarakan skor mandiri 12/12 dengan 20/20. Rubrik LK tetap memakai skala aslinya.
+## Self-assessment
 
-*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
+Koreksi yang sudah saya lakukan bisa dilihat pada keterangan diagram setelah masukan R.F. Untuk menilai pembaca baru, saya masih memerlukan jawaban pertamanya dan hasil setelah ia menerima koreksi. Penilaian rekan berikut berlaku untuk materi yang ia baca.
 
 ### Lembar penilaian rekan sejawat · LK 13
 
@@ -240,7 +234,3 @@ Skala LK adalah **1 Kurang/Membingungkan**, **2 Cukup/Cukup Jelas**, dan **3 San
 **Total penilaian rekan** · **12/12**. **Total penilaian mandiri** · **12/12**. [Rubrik LK 13](../lk/lk-13.qmd)
 
 **Rekomendasi putaran kedua.** Pertahankan label contoh fiktif saat cuplikan dibagikan dan letakkan petunjuk untuk membawa hasil ke sesi Asdos di bawah diagram.
-
-## Penggunaan AI dan self-assessment
-
-Asisten AI membantu membuat empat variasi penyajian dari draf proyek dan contoh latihan. Tanggapan atas materi revisi program berasal dari R.F. [Rubrik](../assessment/rubric.qmd)

@@ -18,17 +18,11 @@ Membedakan person, personality, dan character serta memilih objective, repertoir
 - Objective, responsibility, repertoire, dan risiko tiap character.
 - Satu contoh perubahan language ketika character berubah.
 
-## Dua pesan pendek saat menyusun pertanyaan wawancara
+## Konteks performance
 
-Pukul 09.15 N menulis “gmnhh”. Dua menit kemudian saya sudah menyarankan topik. Ketika N membalas “Okhhhh” pukul 09.21, saya menganggap percakapan bisa diteruskan. Saat membaca ulang, saya melihat dua kemungkinan yang menuntut respons berbeda. N bisa saja kekurangan ide, atau sudah punya ide dan sedang menunggu pembagian kerja.
+Pada 13 September 2026, N dan saya menyusun pertanyaan wawancara Google Student Ambassador lewat WhatsApp untuk keperluan lomba. Kami sudah sering bekerja bersama. Karena akrab, saya cenderung langsung memberi saran saat N mengirim pesan pendek. Kali ini saya membaca ulang kapan kebiasaan itu membantu dan kapan saya terlalu cepat mengambil alih.
 
-**Kalau saya mengulang giliran pukul 09.17**, saya akan bertanya, “Lo mau bahas topiknya dulu atau bagi siapa yang nulis?” Kalau N butuh topik, saya cukup memberi satu contoh pertanyaan terbuka. Kalau yang dibutuhkan pembagian kerja, saya bisa mengambil bagian pembuka dan meminta N memilih bagian berikutnya.
-
-Pukul 09.29 ada tautan Docs. Itu titik pertama saat saya bisa mengecek pemahaman lewat pekerjaan bersama. Saya bisa melihat apakah pertanyaan yang tertulis masih memberi ruang bagi narasumber untuk membantah dugaan kami.
-
-[Lihat analisis dan tindak lanjut](#revisi-w01)
-
-## Lima Character - Peta Karakter Komunikasi Pribadi
+### Lima Character - Peta Karakter Komunikasi Pribadi
 
 | Domain dan Character | Person & Relationship | Objective & Responsibility | Repertoire & Language | Risiko dan Latihan |
 |---|---|---|---|---|
@@ -38,7 +32,29 @@ Pukul 09.29 ada tautan Docs. Itu titik pertama saat saya bisa mengecek pemahaman
 | **Profesional/Akademik - Anggota Kelompok Tugas** | Rekan satu kelompok mata kuliah | **Objective:** Mencapai tujuan bersama, yaitu penyelesaian tugas dengan hasil dan nilai yang optimal. **Responsibility:** Melaksanakan pembagian tugas (jobdesk) sesuai kesepakatan. | Bahasa yang jelas, terstruktur, dan komitmen pada tenggat; mengerjakan jobdesk dengan sungguh-sungguh serta melakukan konfirmasi tertulis. | Tugas berisiko tidak selesai dan nilai kurang optimal jika koordinasi lemah. **Latihan:** Melakukan check-in progres harian dan dokumentasi pembagian kerja. |
 | **Komunitas - Anggota Kepanitiaan** | Rekan panitia dalam sebuah acara/kegiatan | **Objective:** Menyukseskan acara sesuai target bersama. **Responsibility:** Menjalin komunikasi antarpanitia dan bekerja sama dalam menjalankan jobdesk. | Bahasa profesional yang tetap santai dan kekeluargaan; mengedepankan kolaborasi, musyawarah, dan saling menghargai peran. | Acara dapat berjalan tidak lancar akibat miskomunikasi. **Latihan:** Menggunakan forum koordinasi yang jelas (grup kerja, briefing singkat) dan menyampaikan update secara berkala. |
 
-## Perubahan Language ketika Character Berbeda
+## Evidence
+
+Saya menyusun daftar masalah dan mengembangkan pertanyaan. N merangkumnya di Google Docs. Urutan di bawah menunjukkan apa yang bisa saya simpulkan pada setiap giliran.
+
+::: {.evidence-block}
+![Chat WhatsApp diskusi perumusan pertanyaan interview Google Student Ambassador bersama N](../assets/portfolio/week-01-evidence.png)
+:::
+
+### Membaca jeda dalam chat tim {#revisi-w01}
+
+Saya membaca ulang [percakapan 13 September](../assets/portfolio/week-01-evidence.png) dan menandai dua tempat saya bisa mengubah arah sebelum memberikan saran berikutnya.
+
+| Sinyal yang terlihat | Dua kemungkinan | Yang saya lakukan dan yang bisa diperbaiki |
+|---|---|---|
+| 09.15 · “gmnhh” | N perlu pertanyaan pembuka atau hanya menunggu pembagian kerja. | Pukul 09.17 saya langsung menyarankan topik. Sebelum menyarankan GPT, saya seharusnya mengecek bagian yang belum jelas. |
+| 09.21 · “Okhhhh” | N mungkin memahami usulan atau sekadar mengakui sudah membaca. | Saya sudah mengirim beberapa instruksi. Balasan pendek itu belum memberi tahu saya mana yang berguna. |
+| 09.29 · Tautan Docs | Ada bahan untuk diperiksa bersama. | Sekarang saya bisa beralih dari memberi instruksi ke meninjau satu pertanyaan di dokumen. |
+
+## Analisis komunikasi
+
+**Perubahan peran.** Pukul 09.15 saya menempatkan diri sebagai pemberi ide. Ketika tautan Docs muncul pukul 09.29, ada pekerjaan bersama yang bisa diperiksa. Di titik itu saya bisa berganti peran menjadi pembaca dan menanyakan alasan N memilih satu pertanyaan. Balasan pendek pukul 09.21 saja belum memberi saya dasar untuk menyimpulkan N setuju.
+
+### Perubahan Language ketika Character Berbeda
 
 Tujuan yang sama jika disampaikan dari character yang berbeda akan menuntut language yang berbeda, meski nilai inti tetap sama.
 
@@ -47,24 +63,6 @@ Tujuan yang sama jika disampaikan dari character yang berbeda akan menuntut lang
 **Sebagai Anggota Kelompok Tugas:** "Tim butuh kepastian progres sebelum jam 15.00. Opsi A kita bagi ulang, opsi B kita perpendek scope, mana yang paling realistis buat kamu?"
 
 Nilai kepedulian tetap ada pada keduanya. Sebagai teman, language lebih hangat dan memberi ruang. Sebagai anggota kelompok, language lebih terstruktur dan berorientasi pada tenggat dan opsi yang konkret.
-
-## Konteks Performance
-
-**Tanggal dan setting:** 13 September 2026, diskusi persiapan lomba via chat WhatsApp.
-
-**Persons dan relationship:** N, rekan lomba, relasi sudah dekat dan sering berkolaborasi.
-
-**Objective dan initial state:** State awal, kami belum mengetahui pertanyaan apa yang perlu diajukan untuk interview Google Student Ambassador sebagai kebutuhan data lomba. Objective saya adalah membantu merumuskan pertanyaan tersebut dengan melayout pain points yang perlu ditanyakan, lalu menggunakan bantuan AI untuk mengelaborasikannya. State akhir, pertanyaan interview terumuskan dengan baik dan siap digunakan.
-
-## Evidence
-
-::: {.evidence-block}
-Berikut adalah bukti chat WhatsApp saat saya membantu melayout pain points dan merumuskan pertanyaan interview bersama N. Kontribusi saya adalah menyusun daftar pain points, memberi saran perumusan, dan mengelaborasikan daftar tersebut dengan bantuan AI sebelum N merangkumnya di Google Docs.
-
-![Chat WhatsApp diskusi perumusan pertanyaan interview Google Student Ambassador bersama N](../assets/portfolio/week-01-evidence.png)
-:::
-
-## Analisis Komunikasi
 
 | Elemen | Evidence dan Analisis |
 |---|---|
@@ -79,29 +77,9 @@ Berikut adalah bukti chat WhatsApp saat saya membantu melayout pain points dan m
 
 Menggunakan Opencode untuk merangkum dan membuat list apa saja yang harus dikerjakan terkait perumusan pertanyaan interview. Prompt yang digunakan berisi pain points awal yang saya layout, dengan instruksi untuk mengelaborasi menjadi daftar pertanyaan yang terstruktur. Bagian output yang digunakan adalah struktur pertanyaan yang dielaborasi, yang kemudian saya saring dan sesuaikan sebelum diberikan kepada N. Saya memeriksa akurasi dengan memastikan pertanyaan relevan dengan kebutuhan data lomba, menjaga privacy dengan tidak memasukkan data pribadi N, dan tetap memastikan authority dari pertanyaan tetap berasal dari kebutuhan tim. Pembelajaran yang tetap saya lakukan sebagai manusia adalah kemampuan melayout pain points dan menilai relevansi pertanyaan secara kontekstual.
 
-## Feedback dan Tindak Lanjut
+## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** "Ya udah oke sih kayak gitu mah" dari M.A.
-
-**Adaptation atau replay:** Tidak ada perubahan besar yang dilakukan karena feedback menyatakan hasil sudah oke. Saya mempertahankan pendekatan melayout pain points terlebih dahulu sebelum mengelaborasi.
-
-**Next practice:** Saat teman sedang bercerita, saya akan menahan diri untuk tidak langsung memotong atau memberi solusi selama beberapa saat. Saya akan merangkum maknanya dan memvalidasi perasaannya terlebih dahulu, lalu menahan diri sekitar 5 detik sebelum memberikan saran.
-
-## Kapan saya perlu berhenti memberi saran?
-
-Waktu N dan saya menyiapkan wawancara GSA, saya langsung menyusun daftar masalah. Cara itu membantu kami mulai bekerja, tapi ada risikonya. Kalau pertanyaan saya sudah berisi dugaan penyebab, narasumber tinggal mengiyakan. Misalnya, “Apa peran GSA tumpang tindih dengan pendamping akademik?” sudah mengarahkan jawaban.
-
-Sekarang saya akan mulai dengan “Terakhir kali ada mahasiswa minta bantuan akademik, kamu menanganinya sampai tahap apa?” Setelah N merangkum di Docs, kami bisa menandai mana pengalaman narasumber dan mana dugaan kami. Ucapan terima kasih N menunjukkan bantuan saya diterima. Mutu pertanyaannya baru bisa dinilai dari ruang yang tersedia untuk jawaban berbeda.
-
-### Membaca jeda dalam chat tim {#revisi-w01}
-
-Saya membaca ulang [percakapan 13 September](../assets/portfolio/week-01-evidence.png) dan menandai dua tempat saya bisa mengubah arah sebelum memberikan saran berikutnya.
-
-| Sinyal yang terlihat | Dua kemungkinan | Yang saya lakukan dan yang bisa diperbaiki |
-|---|---|---|
-| 09.15 · “gmnhh” | N perlu pertanyaan pembuka atau hanya menunggu pembagian kerja. | Pukul 09.17 saya langsung menyarankan topik. Sebelum menyarankan GPT, saya seharusnya mengecek bagian yang belum jelas. |
-| 09.21 · “Okhhhh” | N mungkin memahami usulan atau sekadar mengakui sudah membaca. | Saya sudah mengirim beberapa instruksi. Balasan pendek itu belum memberi tahu saya mana yang berguna. |
-| 09.29 · Tautan Docs | Ada bahan untuk diperiksa bersama. | Sekarang saya bisa beralih dari memberi instruksi ke meninjau satu pertanyaan di dokumen. |
+M.A. memberi tanggapan “Ya udah oke sih kayak gitu mah”. Komentar itu menilai hasil secara umum. Untuk mengetahui kebutuhan N tepat saat ia mengetik “gmnhh”, saya perlu memeriksa maksudnya sebelum memberi daftar topik.
 
 **Latihan mengulang keputusan pukul 09.17**
 
@@ -111,11 +89,17 @@ Jika N butuh topik, cukup satu pertanyaan terbuka tentang pengalaman terakhir GS
 
 Saya terlalu cepat membaca persetujuan dari panjang balasan. Ukuran yang lebih berguna adalah apakah N bisa menjelaskan pilihannya atau mengoreksi usulan saya. Pertanyaan klarifikasi di atas saya susun setelah membaca ulang chat.
 
-**Penilaian mandiri revisi · 20/20.** Penilaian ini mencakup pembacaan ulang situasi, tujuan, pilihan bahasa, tanggapan, dan langkah lanjut. Rincian awal di bawah tetap menunjukkan keterbatasan praktik pertama.
+### Kapan saya perlu berhenti memberi saran?
 
-*Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
+Waktu N dan saya menyiapkan wawancara GSA, saya langsung menyusun daftar masalah. Cara itu membantu kami mulai bekerja, tapi ada risikonya. Kalau pertanyaan saya sudah berisi dugaan penyebab, narasumber tinggal mengiyakan. Misalnya, “Apa peran GSA tumpang tindih dengan pendamping akademik?” sudah mengarahkan jawaban.
 
-### Penilaian mandiri sebelum revisi
+Sekarang saya akan mulai dengan “Terakhir kali ada mahasiswa minta bantuan akademik, kamu menanganinya sampai tahap apa?” Setelah N merangkum di Docs, kami bisa menandai mana pengalaman narasumber dan mana dugaan kami. Ucapan terima kasih N menunjukkan bantuan saya diterima. Mutu pertanyaannya baru bisa dinilai dari ruang yang tersedia untuk jawaban berbeda.
+
+## Self-assessment
+
+Saya bisa menunjukkan perbedaan bahasa untuk lima karakter dan urutan chat tim. Bagian yang masih perlu diuji langsung adalah apakah satu pertanyaan klarifikasi mendorong N mengoreksi arah kerja sebelum saya memberi instruksi.
+
+::: {.callout-note collapse="true" title="Rubrik awal sebelum revisi"}
 
 | Dimensi | Skor 1 sampai 4 | Evidence Singkat |
 |---|---:|---|
@@ -127,11 +111,14 @@ Saya terlalu cepat membaca persetujuan dari panjang balasan. Ukuran yang lebih b
 
 **Jumlah awal setelah dihitung ulang · 15/20**
 
+:::
+
 ::: {.assessor-only}
+
 ### Assessment Dosen
 
-**Skor:** - / 20  
-**Evidence yang mendukung:** -  
-**Prioritas perbaikan:** -  
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
