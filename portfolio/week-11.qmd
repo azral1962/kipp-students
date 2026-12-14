@@ -8,8 +8,6 @@ description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
 
-*Tindak lanjut tiket 1695 · [Lihat bagian yang direvisi](#revisi-w11)*
-
 ## Kompetensi target
 
 Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
@@ -19,6 +17,16 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 - Stakeholder person map dan multi-state TAIDA.
 - Position–interest analysis, common ground, dan options.
 - Negotiation evidence, agreement/dissent, dan relationship review.
+
+## Satu komentar mengubah pilihan demo
+
+Dalam latihan negosiasi lima peran, awalnya saya ingin membawa workbook ke sesi asistensi. Mahasiswa meminta contoh terisi supaya tahu harus mulai dari mana. Asdos sanggup memberi satu komentar dan keberatan bila harus memeriksa semua isian saat asistensi. Keduanya sama-sama ingin tahu apakah satu contoh cukup untuk membuat mahasiswa bisa mulai sendiri.
+
+**Mengapa demo internal dipilih?** Uji di kelas memberi gambaran lebih dekat dengan tugas sebenarnya, sekaligus memakai waktu asistensi dan memerlukan persetujuan dosen. Demo internal tetap memberi mahasiswa contoh dan memberi Asdos kesempatan menguji satu instruksi tanpa komitmen memeriksa sekelas. Saya menerima keterbatasannya karena saat itu kami masih menguji cara memulai.
+
+**Refleksi hubungan setelah keputusan.** Sebelum pembahasan, permintaan saya bisa membuat Asdos merasa harus menanggung seluruh koreksi. Sesudahnya, batas satu komentar menjadi bagian dari rancangan. Kalau uji diperluas, saya perlu meminta persetujuan baru. Saya bisa menunjukkan perubahan tanggung jawab ini dari [perbandingan opsi](#revisi-w11), sedangkan dampak jangka panjangnya pada hubungan belum tercatat.
+
+[Lihat analisis dan tindak lanjut](#revisi-w11)
 
 ## Bagian 1 · Matriks peta pemangku kepentingan
 

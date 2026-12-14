@@ -8,8 +8,6 @@ description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
 ---
 
-*Tindak lanjut tiket 1689 · [Lihat bagian yang direvisi](#revisi-w06)*
-
 ## Kompetensi target
 
 Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
@@ -19,6 +17,16 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 - Target map dan alasan memilih satu target.
 - Problem/opportunity pitch serta evidence.
 - Response, state sesudah pitch, dan adaptation.
+
+## Saat Asdos mengoreksi pembuka pitch saya
+
+Saya membuka pitch dengan dugaan bahwa membaca ringkasan mahasiswa menyita waktu Asdos. Jawabannya membuat saya berhenti di situ. Lama koreksi bergantung pada jenis tugas. Kalau saya terus menanyakan jumlah menit, saya justru akan mengarahkan Asdos untuk menyetujui dugaan saya.
+
+Saya beralih menanyakan bagian yang membuat mahasiswa kesulitan. Menurut Asdos, mahasiswa bisa meringkas, tetapi kesulitan menemukan kalimat yang mendukung kesimpulannya. [Catatan percakapan](#respons-asdos) memuat urutannya dalam bentuk parafrase.
+
+**Tindakan saya setelah pitch.** Di [demo W07](week-07.qmd#cek-cepat), saya menempatkan klaim dan lokasi sumber dalam satu baris agar keduanya bisa dicocokkan. Asdos membantu saya menentukan masalah yang layak diuji. Keputusan memakai latihan di kelas masih terbuka.
+
+[Lihat analisis dan tindak lanjut](#revisi-w06)
 
 ## Langkah 1–2 · Masalah kampus dan peta tiga pihak
 

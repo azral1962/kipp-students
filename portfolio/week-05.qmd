@@ -8,8 +8,6 @@ description: "Discovery menuju shared problem statement."
 categories: [Professional, Discovery]
 ---
 
-*Tindak lanjut tiket 1688 · [Lihat bagian yang direvisi](#revisi-w05)*
-
 ## Kompetensi target
 
 Mendengar sebelum proposing dan membangun shared problem statement dengan person.
@@ -19,6 +17,16 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan person
 - Initial assumption dan pertanyaan discovery.
 - Transcript/paraphrase serta problem impact dan constraint.
 - Shared problem statement yang dikonfirmasi partner.
+
+## Ketika jawaban narasumber mengubah pertanyaan saya
+
+Saya masuk ke wawancara dengan dugaan bahwa pendampingan akademik akan menduplikasi pekerjaan GSA. Saat S.N.K. menjelaskan ukuran keberhasilannya, yang muncul justru klik rujukan, pendaftar acara, dan impresi media sosial. Saya mengulang ketiganya untuk memeriksa apakah saya keliru memahami peran itu.
+
+Konfirmasi S.N.K. mengubah pertanyaan saya dari “siapa yang mengerjakan program yang sama?” menjadi “di bagian mana mahasiswa masih perlu didampingi setelah mengenal alatnya?” Dari sini saya memisahkan kegiatan pengenalan dari latihan membaca artikel di kelas.
+
+**Hasil wawancara.** Kami punya rumusan masalah bersama. Untuk menindaklanjutinya saya membawa dugaan tentang kesulitan membaca ke [percakapan dengan Asdos di W06](week-06.qmd#respons-asdos). Kesediaan S.N.K. membahas kerja sama belum menetapkan tanggal kegiatan.
+
+[Lihat analisis dan tindak lanjut](#revisi-w05)
 
 ## Initial Assumption dan Rencana Discovery
 

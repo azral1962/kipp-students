@@ -8,8 +8,6 @@ description: "Framing, deliberation, sufficient agreement, dan collective action
 categories: [Community, Deliberation]
 ---
 
-*Tindak lanjut tiket 1696 · [Lihat bagian yang direvisi](#revisi-w12)*
-
 ## Kompetensi target
 
 Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
@@ -19,6 +17,20 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 - Community person map dan fact/story/value/position.
 - Sedikitnya tiga frames dan lima options.
 - Deliberation evidence, safeguard, action, dan review plan.
+
+## Saat peserta mengatakan jadwalnya bentrok
+
+Saya semula melihat persoalannya sebagai pilihan jam pertemuan. Begitu seorang peserta menyebut benturan jadwal, saya mengembalikan pertanyaan kepadanya.
+
+> Baik, kita cari dulu jalan tengahnya, kamu bisa kapan?
+
+Kami membahas pilihan waktu sampai menemukan titik tengah. Saya mengingat kalimat saya dan hasil pembicaraan itu. Saya tidak punya catatan kata demi kata atas jawaban peserta.
+
+**Perubahan peran.** Sebelum saya bertanya, peserta hanya bisa menanggapi jadwal yang tersedia. Sesudahnya ia ikut menentukan waktu yang memungkinkan. Permintaan untuk membaca contoh lebih awal juga mengubah rancangan saya. Bahan bisa dibuka sebelum sesi, sementara pertemuan tetap menyediakan waktu bertanya bagi pemula.
+
+[Catatan musyawarah](#catatan-musyawarah) menjelaskan keputusan tersebut. Angka keberhasilan dan lama ulasan di bagian pilot dipakai untuk menguji aturan keputusan. Keduanya belum menjadi hasil pengamatan peserta.
+
+[Lihat analisis dan tindak lanjut](#revisi-w12)
 
 ## Fase 1 · Fakta, interpretasi, nilai, dan posisi
 
@@ -171,7 +183,9 @@ Saya coba dua kondisi yang hanya berbeda satu menit. Dengan tiga dari empat pese
 
 ### Uji aturan pilot dengan angka contoh
 
-::: {.callout-note collapse="true" title="Ilustrasi dialog yang disusun dengan AI"}
+![Ilustrasi dialog berbantuan AI. Menguji ambang pilot dengan angka contoh.](../assets/portfolio/week-12-evidence.png){width=320px}
+
+::: {.callout-note collapse="true" title="Teks ilustrasi dialog"}
 **Saya** — Misalnya cuma 2 dari 4 orang nemu sumber dan ulasannya 18 menit. Lanjut?
 
 **Kelompok latihan** — Belum. Target kita 3 dari 4 dan maksimal 15 menit.

@@ -8,8 +8,6 @@ description: "Evidence person, personality, character, objective, repertoire, la
 categories: [Fondasi, Person]
 ---
 
-*Tindak lanjut tiket 1686 · [Lihat bagian yang direvisi](#revisi-w01)*
-
 ## Kompetensi target
 
 Membedakan person, personality, dan character serta memilih objective, repertoire, dan language yang sesuai.
@@ -19,6 +17,16 @@ Membedakan person, personality, dan character serta memilih objective, repertoir
 - Lima character dari sedikitnya tiga domain kehidupan.
 - Objective, responsibility, repertoire, dan risiko tiap character.
 - Satu contoh perubahan language ketika character berubah.
+
+## Dua pesan pendek saat menyusun pertanyaan wawancara
+
+Pukul 09.15 N menulis “gmnhh”. Dua menit kemudian saya sudah menyarankan topik. Ketika N membalas “Okhhhh” pukul 09.21, saya menganggap percakapan bisa diteruskan. Saat membaca ulang, saya melihat dua kemungkinan yang menuntut respons berbeda. N bisa saja kekurangan ide, atau sudah punya ide dan sedang menunggu pembagian kerja.
+
+**Kalau saya mengulang giliran pukul 09.17**, saya akan bertanya, “Lo mau bahas topiknya dulu atau bagi siapa yang nulis?” Kalau N butuh topik, saya cukup memberi satu contoh pertanyaan terbuka. Kalau yang dibutuhkan pembagian kerja, saya bisa mengambil bagian pembuka dan meminta N memilih bagian berikutnya.
+
+Pukul 09.29 ada tautan Docs. Itu titik pertama saat saya bisa mengecek pemahaman lewat pekerjaan bersama. Saya bisa melihat apakah pertanyaan yang tertulis masih memberi ruang bagi narasumber untuk membantah dugaan kami.
+
+[Lihat analisis dan tindak lanjut](#revisi-w01)
 
 ## Lima Character - Peta Karakter Komunikasi Pribadi
 

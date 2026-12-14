@@ -8,8 +8,6 @@ description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
 ---
 
-*Tindak lanjut tiket 1692 · [Lihat bagian yang direvisi](#revisi-w07)*
-
 ## Kompetensi target
 
 Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
@@ -19,6 +17,16 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 - Attention evidence dan problem–solution link.
 - Interest pitch dengan evidence atau demonstration.
 - Response, state assessment, hidden concern, dan adaptation.
+
+## Apa yang membuat satu baris sulit dikoreksi?
+
+Saya menemukan masalahnya saat membaca kembali tabel *Knowledge* di laporan UTS 2a. Jika saya hanya menulis nama baris, pemeriksa bisa membaca dugaan awal saya tentang manajemen waktu, padahal yang saya maksud adalah kesimpulan akhir tentang pembagian kerja.
+
+Karena rekan juga mempertanyakan beban pemeriksaan, saya memisahkan dua tugas. Penulis menyebut tabel, baris, dan kolom. Pemeriksa cukup mengecek lokasi dan angka, lalu menulis koreksi bila ada yang keliru.
+
+**Hasil yang bisa diulang.** Pada [30 sasaran di lima laporan](#revisi-w07), menambahkan kolom mengubah jumlah rujukan unik dari 0 menjadi 30. Itu menjawab pertanyaan tentang ketepatan lokasi. Untuk mengetahui apakah rekan lebih cepat memeriksa, saya masih perlu membandingkan waktu pengerjaan kedua format.
+
+[Lihat analisis dan tindak lanjut](#revisi-w07)
 
 ## Bagian 1 · Pernyataan masalah sasaran
 
@@ -134,7 +142,9 @@ Jika ada yang belum dicentang, tandai satu bagian yang perlu diperbaiki. Perubah
 
 ### Keberatan tentang waktu koreksi
 
-::: {.callout-note collapse="true" title="Ilustrasi dialog yang disusun dengan AI"}
+![Ilustrasi dialog berbantuan AI. Meringkas pemeriksaan menjadi dua centang dan satu koreksi bila perlu.](../assets/portfolio/week-07-evidence.png){width=320px}
+
+::: {.callout-note collapse="true" title="Teks ilustrasi dialog"}
 **Saya** — Menurut lo, bagian mana yang bikin lama?
 
 **Rekan latihan** — Kalau tiap baris harus nulis alasan, gue bakal lama ngeceknya.

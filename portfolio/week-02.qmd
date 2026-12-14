@@ -8,8 +8,6 @@ description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
 ---
 
-*Tindak lanjut tiket 1687 · [Lihat bagian yang direvisi](#revisi-w02)*
-
 ## Kompetensi target
 
 Memisahkan event, fact, story, emotion, internal character, choice, dan action.
@@ -19,6 +17,20 @@ Memisahkan event, fact, story, emotion, internal character, choice, dan action.
 - Satu episode komunikasi dengan diri sendiri.
 - Initial story dan sedikitnya dua alternative narratives.
 - Internal agreement dan bukti tindakan berikutnya.
+
+## Keputusan sebelum saya menjawab teman
+
+Saya sudah ingin tidur ketika teman saya kehilangan akses ke kamar kos. Dorongan awal saya adalah menolak. Setelah saya pikir lagi, ada dua permintaan berbeda yang semula saya perlakukan sebagai satu paket. Tempat tidur dibutuhkan malam itu. Mencari kunci bisa saya bantu setelah istirahat.
+
+**Kesepakatan batin saya, dirumuskan kembali dari jurnal**
+
+> Saya memutuskan untuk mempersilakan teman menginap malam ini, beristirahat, lalu membantu mencari kunci besok pukul 08.00 selama 30 menit.
+
+Saya menjalankan bagian pertama dengan memberi tempat menginap. Untuk pagi harinya saya menetapkan batas waktu dan pilihan menghubungi penjaga kos bila kunci belum ketemu. [Pesan yang tersimpan](#revisi-w02) memberi konteks soal akses kos. Hasil pencarian pagi itu belum tercatat.
+
+Batas 30 menit penting bagi saya. Tanpa batas itu saya mungkin mengiyakan karena merasa bersalah, lalu kesal ketika bantuan berlangsung lebih lama dari yang sanggup saya berikan.
+
+[Lihat analisis dan tindak lanjut](#revisi-w02)
 
 ## Episode Intra-Self
 
@@ -48,7 +60,7 @@ Alternative pertama paling berguna karena sesuai fakta, mengurangi emosi jengkel
 > **Desired character:** "Kondisi teman juga sulit, kehilangan kunci bukan keinginannya. Saya bisa bantu semalam tanpa mengorbankan istirahat terlalu banyak."
 > **Saya:** "Saya akan mempersilakan teman menginap malam ini, lalu membantu mencari kunci bersama besok pagi."
 
-**Internal agreement:** Pada malam kejadian saya mempersilakan teman menginap di kamar. Keesokan harinya pukul 08.00 saya akan membantu teman mencari kunci kos temannya selama 30 menit. Jika tidak ditemukan, kami akan menghubungi penjaga kos untuk solusi lanjutan.
+**Batas bantuan.** Jika kunci belum ditemukan setelah 30 menit, langkah yang saya siapkan adalah menghubungi penjaga kos.
 
 ## Konteks Performance
 
@@ -93,11 +105,13 @@ Keputusan saat kejadian saya ambil sendiri. Saat revisi, AI membantu menyalin ku
 
 ## Feedback dan Tindak Lanjut
 
-**Feedback yang diterima:** Belum ada feedback eksternal spesifik untuk episode ini. Evaluasi dilakukan secara internal dengan membandingkan fact dan story.
+**Apa yang mengubah keputusan saya?** Saya bisa memastikan saya lelah, tetapi saya tidak tahu mengapa kunci itu hilang. Begitu dua hal itu saya pisahkan, saya tidak perlu menilai teman saya untuk menetapkan batas bantuan.
 
-**Adaptation atau replay:** Saya mengubah reaction jengkel menjadi response mengayomi dengan memberi jeda sebelum menjawab. Replay berikutnya, saya akan memberi jeda lebih eksplisit sebelum merespons permintaan mendadak.
+**Pertanyaan yang masih perlu saya ajukan saat kejadian serupa**
 
-**Next practice:** Saat merasa jengkel karena permintaan mendadak, saya akan menulis tiga kolom fact, story, dan next question selama 5 menit sebelum menjawab. Saya juga akan melatih jeda 5 detik, merangkum makna, dan memvalidasi perasaan lawan bicara sebelum memberi solusi.
+> Ada barang penting yang mesti diambil malam ini, atau aman kalau kita cari kuncinya besok pagi?
+
+Kalau ada obat atau barang mendesak di dalam, saya akan membantu menghubungi penjaga malam itu. Batas istirahat saya tetap bisa dijaga tanpa menunda kebutuhan yang mendesak.
 
 ## Apa yang berubah setelah saya memberi jeda?
 
@@ -125,7 +139,7 @@ Batas yang saya pertahankan adalah waktu pencarian. Yang bisa saya ubah adalah k
 | Objective dan State | 3 | State awal jengkel dan state tujuan memberi tempat dijelaskan eksplisit, evidence perubahan dari ingin menolak menjadi mempersilakan. |
 | Repertoire, Language dan AI | 3 | Repertoire pause dan internal narrative digunakan, language hangat dan sopan, deklarasi tidak menggunakan AI jelas. |
 | Response dan Adaptation | 3 | Respons positif teman dicatat, adaptasi dari nada menolak menjadi suportif terlihat setelah memeriksa fact. |
-| Agreement, Action dan Relationship | 3 | Internal agreement spesifik dengan waktu 08.00 dan aksi membantu mencari kunci, bukti menginap dan relasi yang terjaga tercatat. |
+| Agreement, Action dan Relationship | 3 | Internal agreement spesifik dengan waktu 08.00 dan aksi membantu mencari kunci, keputusan menginap tercatat di jurnal. Pencarian pagi hari masih berupa rencana. |
 
 **Jumlah awal setelah dihitung ulang · 15/20**
 

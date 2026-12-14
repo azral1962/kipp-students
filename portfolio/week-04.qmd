@@ -8,8 +8,6 @@ description: "Satu meaning untuk lima person atau character."
 categories: [Fondasi, Language]
 ---
 
-*Tindak lanjut tiket 1691 · [Lihat bagian yang direvisi](#revisi-w04)*
-
 ## Kompetensi target
 
 Mengadaptasi repertoire dan language tanpa mengubah core meaning.
@@ -19,6 +17,23 @@ Mengadaptasi repertoire dan language tanpa mengubah core meaning.
 - Lima versi untuk friend, technical peer, manager, customer, dan public.
 - Alasan perubahan language dan repertoire.
 - Feedback understanding dari sedikitnya satu target.
+
+## Apa yang dipahami rekan saya saat H−3?
+
+Saya mengira kata *prototipe* sudah cukup jelas bagi sesama anggota tim GEMASTIK. Waktu saya berikan pesan teknis tanpa penjelasan tambahan, rekan saya bisa menyebut kembali dua hal yang saya maksud, yaitu tenggat tinggal tiga hari dan perlunya bekerja berpasangan malam itu. Lalu ia bertanya,
+
+> Hardware sudah termasuk uji sensor atau baru wiring?
+
+Pertanyaan itu mengubah cara saya membagi pekerjaan. Kalau kabel sudah tersambung tetapi sensor belum terbaca, kami berdua bisa memberi jawaban berbeda saat ditanya apakah tugasnya selesai.
+
+| Bagian pesan | Sebelum saya perjelas | Setelah saya perjelas |
+|---|---|---|
+| Pekerjaan malam itu | Prototipe hardware | Pasang kabel dan uji pembacaan awal di lab. |
+| Cara memeriksa | Status selesai atau belum | Tunjukkan hasil baca pertama. Kalibrasi penuh menyusul. |
+
+**Hasil uji pemahaman.** Rekan teknis menangkap urgensi dan menemukan batas tugas yang ambigu. Teman nonteknis menangkap bahwa prototipe masih dikerjakan dan kabar berikutnya diberikan saat siap diuji. Saya belum mendapat jawaban lanjutan tentang siapa yang akan menguji sensor. [Balasan di grup pada 11 Agustus](#revisi-w04) mendokumentasikan pembagian proposal dan aplikasi pada kesempatan terpisah.
+
+[Lihat analisis dan tindak lanjut](#revisi-w04)
 
 ## Core Meaning
 
@@ -36,13 +51,11 @@ Mengadaptasi repertoire dan language tanpa mengubah core meaning.
 
 Core meaning tetap sama pada kelima versi, tanggal, sisa waktu, capaian, dan sisa pekerjaan tidak berubah. Yang berubah hanya repertoire dan tingkat detail sesuai kebutuhan person.
 
-## Evidence Understanding
+## Catatan uji pemahaman dua versi {#evidence-understanding}
 
-Saya menguji versi technical peer kepada satu rekan tim teknis tanpa menjelaskan konteks tambahan di luar tabel. Rekan menjawab bahwa ia memahami bahwa H-3 tersisa 60 persen pekerjaan dan perlu pair programming malam ini. Namun ia bertanya apakah prototype hardware sudah termasuk pengujian sensor atau hanya wiring awal.
+Saya memberikan versi teknis tanpa konteks tambahan. Rekan menyebut perkiraan sisa pekerjaan 60 persen. Saya tidak memakai angka itu dalam laporan untuk ketua karena desain, tulisan, dan perangkat belum diberi bobot. Saya memilih melaporkan capaian tiap bagian secara terpisah.
 
-Berdasarkan pertanyaan tersebut saya menambahkan klarifikasi pada versi technical peer, "wiring plus uji baca sensor awal di lab, belum kalibrasi penuh". Adaptasi ini memperjelas scope hardware tanpa mengubah core meaning dan mengurangi risiko salah ekspektasi.
-
-Untuk versi customer, satu teman non teknis memahami bahwa tim masih mengerjakan prototype dan akan ada update setelah siap uji. Ia tidak menanyakan detail teknis. Saya masih perlu mengecek apakah ia membedakan tenggat pengumpulan dan jadwal uji.
+Pada versi untuk pengguna, teman nonteknis dapat menjelaskan kembali bahwa prototipe masih dikerjakan dan ia akan mendapat kabar saat siap diuji. Saya belum memeriksa apakah ia membedakan tenggat lomba dari jadwal uji pengguna.
 
 ## Analisis Komunikasi
 
@@ -55,7 +68,7 @@ Untuk versi customer, satu teman non teknis memahami bahwa tim masih mengerjakan
 | Agreement dan action | Saya mengusulkan pembagian tim software dan hardware serta review pukul 20.00. Pertanyaan tentang sensor memperjelas lingkup kerja. Kesediaan tiap orang perlu dikonfirmasi terpisah. |
 | Relationship outcome | Relasi tim terjaga karena komunikasi jujur tentang progress dan risiko. Dengan manager terbangun kepercayaan karena transparansi capaian dan usulan solusi. Dengan public terjaga citra tim yang tetap profesional meski dalam tekanan deadline. |
 
-## Evidence
+## Bukti terpisah dari grup GEMASTIK {#evidence}
 
 ::: {.evidence-block}
 Saya mengerjakan UI/UX, menulis sepertiga makalah, dan menyusun pembagian pekerjaan prototipe. Catatan respons rekan teknis di atas memperlihatkan bagian pesan yang perlu diperjelas. Di bawah ini saya kutip pesan pembagian tugas dari grup dengan nama anggota disamarkan.
@@ -83,11 +96,9 @@ Menggunakan Opencode untuk memeriksa konsistensi kelima versi. Prompt berisi cor
 
 ## Feedback dan Tindak Lanjut
 
-**Feedback yang diterima:** Rekan technical peer bertanya, "Hardware sudah termasuk uji sensor atau baru wiring?" Teman non teknis memberi feedback versi customer sudah jelas dan tidak membingungkan.
+Pertanyaan rekan teknis memberi saya cara untuk memeriksa pesan berikutnya. Saya bisa meminta rekan menyebut apa yang akan ia tunjukkan saat pekerjaan selesai. Kalau jawabannya hanya “kabel sudah terpasang”, berarti target pembacaan sensor masih perlu disepakati.
 
-**Adaptation atau replay:** Saya menambahkan kalimat klarifikasi pada versi technical peer tentang uji baca sensor awal dan memperjelas bahwa kalibrasi belum penuh. Tiga versi lainnya masih perlu diuji langsung.
-
-**Next practice:** Pada pengumuman deadline berikutnya, saya akan selalu menyertakan tiga elemen, fakta, dampak, dan aksi yang diminta, serta menguji satu versi kepada perwakilan audiens sebelum disebar luas.
+Untuk teman nonteknis, pertanyaan pemeriksaannya berbeda. Saya akan bertanya kapan ia berharap bisa mencoba aplikasi. Jawaban “tiga hari lagi” akan menunjukkan bahwa saya perlu memisahkan tenggat pengumpulan lomba dari tanggal uji pengguna. Tiga versi lain belum saya uji langsung.
 
 ## Apakah lima pesan saya menyampaikan fakta yang sama?
 
@@ -136,7 +147,7 @@ Kalau rekan hanya menyanggupi wiring, saya akan mencatat uji baca sebagai pekerj
 | Objective dan State | 4 | Core meaning konsisten di semua versi, state awal dan tujuan translasi eksplisit dengan fakta yang tidak berubah. |
 | Repertoire, Language dan AI | 4 | Lima repertoire dengan rationale yang jelas, AI digunakan untuk fact check dan ditolak jika menambah informasi yang tidak ada. |
 | Response dan Adaptation | 3 | Pertanyaan rekan tentang scope hardware menghasilkan perbaikan klarifikasi yang spesifik. |
-| Agreement, Action dan Relationship | 2 | Agreement pembagian sub tim dan review jam 20.00 sudah ada, namun belum ada bukti tanda tangan atau komitmen tertulis dari semua pihak. |
+| Agreement, Action dan Relationship | 2 | Pembagian sub tim dan review jam 20.00 masih berupa usulan. Balasan Agustus hanya mengonfirmasi bagian proposal dan aplikasi. |
 
 **Jumlah awal setelah dihitung ulang · 16/20**
 

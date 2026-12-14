@@ -8,8 +8,6 @@ description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
-*Tindak lanjut tiket 1697 · [Lihat bagian yang direvisi](#revisi-w13)*
-
 ## Kompetensi target
 
 Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
@@ -19,6 +17,18 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public character, target, objective, dan TAIDA map.
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
+
+## Satu materi, dua risiko salah paham
+
+Saat R.F. membaca usulan Gemini Academic Fellows, ia mengkhawatirkan mahasiswa bingung membedakan program baru dari GSA. Saya membaca [masukannya](#masukan-rekan) sebagai alasan untuk menjelaskan lebih dulu apa yang akan dilakukan mahasiswa. Contohnya, mahasiswa menunjukkan sumber satu klaim dan memeriksa apakah kesimpulannya sesuai.
+
+Ada risiko lain ketika contoh itu dibagikan ke publik. Seseorang yang hanya membaca bagian tentang persepsi belajar bisa mengira kelas aktif menghasilkan nilai lebih rendah. Saya menyandingkan dua hasil pada kartu yang sama.
+
+> Dalam studi kelas fisika ini, kelompok kelas aktif merasa belajar lebih sedikit, tetapi memperoleh skor tes lebih tinggi. Kedua ukuran itu menjawab pertanyaan yang berbeda.
+
+R.F. menilai usulan program. Untuk menguji kartu, saya perlu melihat apakah pembaca baru bisa menemukan Tabel 3 dan menjelaskan kedua ukuran tadi dengan bahasanya sendiri.
+
+[Lihat analisis dan tindak lanjut](#revisi-w13)
 
 ## Fase 1 · Pemetaan gagasan inti dan sasaran publik
 
@@ -144,7 +154,9 @@ Tabel 3 memisahkan persepsi belajar (FOL, lebih rendah) dari hasil tes (TOL, leb
 
 ### Cara membaca Tabel 3
 
-::: {.callout-note collapse="true" title="Ilustrasi dialog yang disusun dengan AI"}
+![Ilustrasi dialog berbantuan AI. Membedakan persepsi belajar dan skor tes.](../assets/portfolio/week-13-evidence.png){width=320px}
+
+::: {.callout-note collapse="true" title="Teks ilustrasi dialog"}
 **Saya** — Bisa cari bukti di artikel ini tanpa petunjuk dari gue?
 
 **Pembaca latihan** — Ketemu di Tabel 3. Gue bandingin kelas aktif sama kelas biasa.

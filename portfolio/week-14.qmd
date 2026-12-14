@@ -8,8 +8,6 @@ description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
 
-*Tindak lanjut tiket 1698 · [Lihat bagian yang direvisi](#revisi-w14)*
-
 ## Kompetensi target
 
 Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
@@ -19,6 +17,27 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - Persons, characters, objective, dan state.
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+
+## Keputusan saya saat menyunting pesan untuk Asdos
+
+Di W06 Asdos pernah mengoreksi asumsi saya tentang waktu pemeriksaan. Kali ini saya memeriksa asumsi lain dalam draf saya sendiri. Seseorang yang bersedia menerima contoh belum tentu punya waktu untuk mengulasnya.
+
+**Pesan pembuka yang saya pilih**
+
+> Halo, Kak. Aku lagi nyiapin latihan mencari sumber satu klaim dari jurnal. Boleh aku kirim satu contoh fiktif sepanjang satu halaman? Kalau lagi penuh, nggak perlu dibalas, Kak.
+
+Saya keluarkan permintaan ulasan dari pembuka. Bila Asdos mengizinkan satu baris, saya hanya mengirim satu baris. Pertanyaan tentang bagian yang membingungkan baru saya ajukan setelah mendapat izin mengulas.
+
+**Perubahan yang bisa diperiksa pada materi.** Saya memecah kolom kesimpulan menjadi dua pertanyaan. Pada angka latihan 4 dari 6, jawaban yang diharapkan berbeda.
+
+| Pertanyaan baru | Contoh jawaban |
+|---|---|
+| Hasil apa yang didukung data? | Empat dari enam peserta berhasil menunjukkan kalimat sumber. |
+| Apa yang belum dapat disimpulkan? | Semua peserta berhasil atau metode ini pasti efektif di kelas lain. |
+
+Ini hasil penyuntingan saya atas latihan. [Pemeriksaan izin](#revisi-w14) menjelaskan kapan saya harus berhenti. Percakapan aktual dengan Asdos untuk tugas ini belum terlampir.
+
+[Lihat analisis dan tindak lanjut](#revisi-w14)
 
 ## 1. Identitas pengguna dan konteks komunikasi
 
@@ -156,7 +175,9 @@ Hanya jika Asdos bersedia, saya akan bertanya bagian mana yang membuatnya perlu 
 
 ### Permintaan izin dan ulasan Asdos
 
-::: {.callout-note collapse="true" title="Ilustrasi dialog yang disusun dengan AI"}
+![Ilustrasi dialog berbantuan AI. Membagi kolom terakhir menjadi dua pertanyaan.](../assets/portfolio/week-14-evidence.png){width=320px}
+
+::: {.callout-note collapse="true" title="Teks ilustrasi dialog"}
 **Saya** — Kak, boleh aku kirim satu contoh latihan baca jurnal?
 
 **Asdos latihan** — Boleh, satu baris aja ya.
@@ -167,6 +188,8 @@ Hanya jika Asdos bersedia, saya akan bertanya bagian mana yang membuatnya perlu 
 
 **Saya** — Siap, Kak. Aku pecah jadi dua pertanyaan. Makasih!
 :::
+
+**Koreksi saya atas ilustrasi.** Pada giliran ketiga saya langsung meminta ulasan, padahal jawaban sebelumnya hanya mengizinkan satu baris. Saya ubah giliran itu menjadi “Ini satu barisnya, Kak. Makasih sudah mau baca.” Permintaan komentar saya pisahkan.
 
 ### Memisahkan izin membaca dan izin mengulas
 

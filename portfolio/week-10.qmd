@@ -8,8 +8,6 @@ description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
 
-*Tindak lanjut tiket 1694 · [Lihat bagian yang direvisi](#revisi-w10)*
-
 ## Kompetensi target
 
 Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
@@ -19,6 +17,16 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 - Barrier dan authority map.
 - Options dan trade-off yang dibahas.
 - Agreement dengan owner/deadline serta bukti action atau review.
+
+## Mengapa tenggat bergeser satu hari?
+
+Setelah rekan bisa membuka contoh, saya meminta satu catatan tentang bagian yang membingungkan. Ia berhalangan pada H+3 dan mengusulkan H+4 pukul 18.00 WIB. Saya menerima usul itu sambil mempertahankan batas tugas satu baris dan satu catatan. Rekan menentukan kapan ia sanggup mengerjakan. Saya menentukan apa yang cukup untuk saya terima.
+
+Pada H+3 saya mengecek kembali kesediaannya. Dari sana saya tahu kolom terakhir membingungkan. Pada H+4 saya memeriksa lokasi, angka, dan batas klaim dari isian yang diterima.
+
+**Cara saya membaca waktunya.** Dalam [rekonstruksi praktik](#praktik-h0), pukul 18.00 adalah tenggat dan 19.00 adalah saat saya mengonfirmasi penerimaan. Selisih satu jam itu tidak memberi tahu kapan rekan menekan tombol kirim. Untuk menilai ketepatan waktu, saya perlu cap waktu pesan masuk.
+
+[Lihat analisis dan tindak lanjut](#revisi-w10)
 
 ## Bagian 1 · Pemetaan negosiasi berbasis kepentingan
 

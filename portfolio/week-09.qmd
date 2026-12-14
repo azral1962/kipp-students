@@ -8,8 +8,6 @@ description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
 ---
 
-*Tindak lanjut tiket 1693 · [Lihat bagian yang direvisi](#revisi-w09)*
-
 ## Kompetensi target
 
 Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
@@ -19,6 +17,16 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 - Current dan desired state milik person.
 - Feature–benefit–value–outcome chain.
 - Risk, evidence threshold, response, dan adaptation.
+
+## Apa yang ingin berubah menurut rekan saya?
+
+Sebelum demo, rekan menceritakan bahwa ia kerap harus bertanya ulang kalimat mana yang dimaksud mahasiswa. Saat saya gali hasil yang ia inginkan, ia menyebut satu kutipan dan satu pertanyaan spesifik supaya pembicaraan bisa langsung masuk ke bagian yang sulit. Ini parafrase saya atas jawaban rekan yang berperan sebagai Asdos.
+
+Saya lalu memperagakan satu baris dengan teks contoh. Pertanyaan berikutnya justru mengenai kemandirian mahasiswa dan lama pemeriksaan. Saya mengubah usulan uji agar mahasiswa mengisi tanpa petunjuk lisan dan pemeriksa mencatat waktunya.
+
+**Dua ukuran yang perlu dipisahkan.** Mahasiswa bisa berhasil menunjuk kalimat yang tepat walaupun pemeriksa masih perlu waktu lama. Saya memakai kebutuhan pertama sebagai tujuan demo dan menyimpan yang kedua sebagai syarat sebelum memperluas penggunaan.
+
+[Lihat analisis dan tindak lanjut](#revisi-w09)
 
 ## Fase I · Pemetaan jembatan batin
 
