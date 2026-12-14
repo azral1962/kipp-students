@@ -88,8 +88,8 @@ S.N.K. mengonfirmasi pernyataan ini dengan jawaban "saling melengkapi kok" dan s
 | Objective dan state | State awal berasumsi GSA sudah akademis dan akan overlap. State tujuan adalah mendapat kejelasan peran aktual dan validasi feasibility. Objective tercapai karena mendapat konfirmasi bahwa GSA promo dan Fellows pendampingan bisa komplementer. |
 | Repertoire dan language | Repertoire berupa open question, paraphrase, dan confirmation. Language yang digunakan santai namun terstruktur, menyesuaikan konteks mahasiswa ke mahasiswa, tanpa jargon lomba yang berlebihan di awal. |
 | Response dan adaptation | Respons S.N.K. yang menyatakan jarang bahas riset dan hanya ambassador produk membuat saya menahan solusi dan menggali lebih dalam tentang KPI dan persepsi. Adaptasi berupa perubahan assumption dari overlap menjadi komplementer. |
-| Agreement dan action | S.N.K. mengakui dua peran bisa saling melengkapi. Saya membawa temuan ini ke wawancara pembanding dan pitch Asdos. Jadwal kegiatan bersama masih terbuka. |
-| Relationship outcome | S.N.K. memberikan saran kegiatan bersama sekaligus membuka kemungkinan berjalan terpisah. Saya mempertahankan kedua pilihan dalam rangkuman. |
+| Agreement dan action | Agreement berupa shared problem statement yang dikonfirmasi S.N.K. Action selanjutnya adalah melanjutkan perancangan Gemini Academic Fellows dengan fokus di kelas dan lab, serta merancang opsi event kolaboratif GSA dan Fellows. |
+| Relationship outcome | Relasi profesional terjaga dengan baik, interviewee merasa didengar dan memberi saran konstruktif. Memberi fondasi untuk follow up interview tambahan dengan dosen atau Asdos untuk validasi lanjutan. |
 
 ## Penggunaan AI
 
@@ -128,13 +128,6 @@ S.N.K. menilai dua peran bisa saling melengkapi dan kegiatan bersama bersifat op
 **Contoh penerapan.** Mahasiswa yang bertanya cara memakai alat untuk meringkas artikel bisa mulai dari pengenalan produk. Jika ia bertanya apakah satu paragraf mendukung kesimpulan tugasnya, saya akan meminta ia membawa paragraf dan klaim tersebut ke sesi asistensi. Saya perlu memastikan dulu siapa pendamping yang tersedia.
 
 ### Catatan tindak lanjut untuk narasumber {#revisi-w05}
-
-Saya menelusuri apa yang saya lakukan setelah wawancara. Ada dua langkah yang sudah punya catatan.
-
-1. [R.F. memberi sudut pandang lain](week-13.qmd#masukan-rekan). Menambah program bisa membingungkan mahasiswa jika jalur bantuan sudah tersedia. Saya mengubah pertanyaan dari “siapa yang bisa mengadakan acara?” menjadi “bagian mana yang belum tertangani?”
-2. [Asdos menyebut kesulitan melacak kalimat sumber](week-06.qmd#respons-asdos). Saya mempersempit usulan menjadi satu baris latihan yang bisa dipakai di pendampingan yang sudah berjalan.
-
-Keduanya menunjukkan tindak lanjut saya. Hanya S.N.K. yang bisa mengonfirmasi apakah ia sendiri bersedia ikut pada tahap berikutnya.
 
 **Keputusan sementara.** Saya menahan usulan acara bersama sampai ada contoh mahasiswa yang kesulitan memilih jalur bantuan. Saya menyiapkan [ringkasan satu kasus dan permintaan konfirmasi](../assets/portfolio/week-05-konfirmasi.txt) agar narasumber bisa memeriksa satu keputusan konkret.
 

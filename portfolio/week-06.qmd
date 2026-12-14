@@ -127,16 +127,6 @@ Saya mengingat pokok percakapannya. AI membantu menyusun ulang dialog. Kalimat d
 
 ### Menutup pitch dengan satu keputusan {#revisi-w06}
 
-**Tindakan sesudah pitch.** Saya menguji koreksi dari Asdos pada satu kalimat. Semula saya akan menanyakan lama koreksi. Sekarang saya mulai dengan “Kalau mahasiswa bilang hasilnya naik, bagian mana dari artikelnya yang biasanya Kakak minta mereka tunjuk?” Pertanyaan baru ini memberi Asdos ruang untuk menyebut kalimat, tabel, atau alasan lain.
-
-| Giliran | Keputusan yang berubah |
-|---|---|
-| Asdos menjelaskan bahwa lama koreksi tergantung tugas. | Saya membatalkan klaim bahwa workbook pasti menghemat waktu. |
-| Asdos menunjukkan kesenjangan antara meringkas dan menunjuk sumber. | Saya menambahkan lokasi bukti pada lembar latihan. |
-| Rekan kemudian menanyakan tabel. | Saya menambah pilihan baris dan kolom, lalu [memeriksanya pada 30 sel](week-07.qmd#revisi-w07). |
-
-Urutan ini membedakan masukan Asdos, pengujian bersama rekan, dan tindakan yang berada dalam kendali saya.
-
 Koreksi Asdos mengubah pekerjaan saya. Saya semula mengangkat waktu koreksi, lalu mengubah latihan supaya mahasiswa menunjukkan letak bukti. Perubahan itu bisa diperiksa pada [kolom sumber di W07](week-07.qmd#demo-satu-baris). Saya sudah menyiapkan contoh yang bisa ditinjau. Kesediaan Asdos untuk meninjau perlu saya tanyakan terpisah.
 
 **Penutup yang saya siapkan setelah Asdos menjelaskan kesulitannya**

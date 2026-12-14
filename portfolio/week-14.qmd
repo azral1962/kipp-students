@@ -125,7 +125,7 @@ Saya membaca draf awal AI dan menandai dua permintaan yang tercampur. “Boleh b
 | Keadaan | Tindakan dan contoh redaksi saya | Bukti untuk mengecek keputusan |
 |---|---|---|
 | Belum ada izin | Kirim pertanyaan izin saja. Tahan contoh. | Pesan pertama tanpa lampiran. |
-| Hanya boleh satu baris | “Siap Kak, satu baris aja. Empat dari enam berhasil, tetapi ringkasannya menyebut semua berhasil. Cukup dibaca dulu.” | Satu contoh dalam badan pesan, tanpa dokumen tambahan. |
+| Hanya boleh satu baris | “Siap Kak, satu baris aja. Empat dari enam berhasil. Klaimnya ‘semua berhasil’. Kata mana yang perlu diganti?” | Satu contoh dalam badan pesan, tanpa dokumen tambahan. |
 | Bersedia membaca, sedang sibuk | “Makasih Kak, cukup dibaca kalau sempat. Aku tunggu sampai Kakak siap kalau mau bahas.” | Tidak ada permintaan ulasan atau tenggat baru. |
 | Menolak | “Siap Kak, makasih udah ngabarin.” | Tidak ada pengiriman bahan lanjutan. |
 | Bersedia mengulas | Minta satu bagian instruksi yang perlu diubah, lalu kirim kembali hanya bagian yang direvisi. | Masukan, versi awal, versi baru dan tanggapan jika ada. |
@@ -146,7 +146,7 @@ Saya membaca draf awal AI dan menandai dua permintaan yang tercampur. “Boleh b
 
 ### Bahan yang siap dikirim setelah mendapat izin
 
-> Makasih, Kak. Ini satu contoh yang tadi aku maksud. Di latihan fiktif ini, empat dari enam peserta berhasil menunjuk kalimat sumber. Ringkasannya menyebut semua peserta berhasil. Cukup dibaca dulu, Kak.
+> Makasih, Kak. Ini satu contoh yang tadi aku maksud. Di latihan fiktif ini, empat dari enam peserta berhasil menunjuk kalimat sumber. Instruksinya, “Tandai kata yang perlu dikoreksi dalam klaim semua peserta berhasil, lalu tulis ulang sesuai data.” Cukup dibaca dulu, Kak.
 
 **Draf permintaan ulasan terpisah**
 
@@ -197,18 +197,6 @@ Untuk memeriksa keputusan saya, saya perlu mencatat urutan pesan izin, jawaban A
 **Penilaian mandiri revisi · 20/20.** Skala ini saya gunakan untuk rekap portfolio. Pemeriksaan etika tetap mengikuti daftar periksa LK 14.
 
 *Catatan revisi.* AI membantu menelaah bukti dan menyusun alternatif pesan serta cara pengujiannya.
-
-### Uji batas perintah untuk kopilot
-
-Draf saya sebelumnya mengatakan “cukup dibaca” tetapi mengakhiri contoh dengan pertanyaan. Kalimat terakhir tetap memberi beban menjawab. Saya menguji draf dengan menghapus seluruh pertanyaan dari pesan tahap baca.
-
-| Izin yang tersedia | Draf yang saya tahan | Versi yang saya pilih |
-|---|---|---|
-| Boleh melihat satu baris | “Kata mana yang perlu diganti?” | “Ini contohnya, Kak. Data latihan 4 dari 6 berhasil, sementara ringkasannya menyebut semua berhasil. Cukup dibaca dulu.” |
-| Boleh memberikan satu komentar | “Tolong cek semuanya.” | “Di bagian mana mahasiswa bisa salah paham kalau hanya membaca instruksi ini?” |
-| Izin memakai komentar belum dibahas | Menampilkan percakapan sebagai lampiran. | “Boleh aku kutip bagian saran tadi tanpa nama di portofolio publik?” |
-
-Contoh masih dapat dipahami setelah pertanyaannya dihapus. Asdos dapat menolak publikasi sekalipun sebelumnya bersedia mengulas.
 
 ## 5–6. Daftar periksa etika dan pernyataan transparansi · LK 14
 

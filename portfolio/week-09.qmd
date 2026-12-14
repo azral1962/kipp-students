@@ -55,16 +55,6 @@ Saya akan menunggu contoh dari Asdos, mengulang prioritasnya dengan kata-katanya
 
 [Uji W07](week-07.qmd#revisi-w07) hanya mendukung ketepatan rujukan. Saya belum memiliki kutipan Asdos yang mengurutkan ketiga prioritas ini.
 
-### Menguji apakah saya terlalu cepat menyimpulkan
-
-Jika mahasiswa sudah mencantumkan sel yang tepat tetapi Asdos tetap harus meminta penjelasan, menambah kolom kutipan hanya menambah pekerjaan. Jika penjelasannya baik tetapi sumber sulit ditemukan, petunjuk lokasi lebih berguna.
-
-**Putaran pertama dalam latihan** — “Kalau mahasiswa bawa kutipan pasti lebih enak, kan?” Saya mengarahkan jawaban ke fitur yang saya buat.
-
-**Setelah dikritik** — “Kak, dari diskusi yang tadi Kakak ceritain, kapan pertama kali Kakak merasa harus turun tangan?” Saya akan meminta Asdos menyebut satu hal yang ingin mahasiswa lakukan sendiri, lalu mengulang jawabannya untuk dikoreksi.
-
-Saya menahan demo sampai Asdos menyebut contoh keberhasilan menurut ukurannya sendiri. Kalau masalahnya ada di penalaran, saya mengganti tugas menyalin kutipan dengan pertanyaan “Apa hubungan angka ini dengan kesimpulanmu?”
-
 ## Fase II · Tangga bukti dan batasnya
 
 1. **Tingkat 1, mekanisme.** Meminta lokasi paragraf membuat asal klaim bisa diperiksa. Ini alasan logis untuk mencoba workbook. Pengaruh pada waktu pendampingan masih perlu diukur.

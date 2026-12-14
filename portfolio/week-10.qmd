@@ -64,16 +64,6 @@ Saya dapat menawarkan jadwal dan menerima hasil. Saya tidak dapat menetapkan jam
 
 Peta ini menjelaskan logika keputusan saya. Pihak lain belum memverifikasi tabel ini secara tertulis.
 
-### Menelusuri siapa yang mengubah keputusan H+3
-
-| Usulan | Siapa yang bisa mengubahnya? | Hasil dalam [catatan negosiasi](#praktik-h0) |
-|---|---|---|
-| Serahkan pada H+3 | Rekan menolak karena ada pekerjaan lain. | Ia mengusulkan H+4 pukul 18.00. Saya menyetujuinya. |
-| Satu catatan tentang instruksi | Saya menentukan kebutuhan. Rekan bebas membatasi kesediaan. | Pertanyaan tentang isi kolom terakhir memenuhi kebutuhan itu. |
-| Perbaiki instruksi | Saya bertanggung jawab mengubah workbook. | [Kolom terakhir](week-07.qmd#demo-satu-baris) sekarang meminta satu hasil dan satu batas kesimpulan. |
-
-Saya bisa menerima hasil tanpa meminta isian kedua. Jika hasil baru saya lihat pukul 19.00, saya perlu mengecek jam kirim sebelum menilai kepatuhan. Itu mencegah saya membebankan keterlambatan membaca kepada rekan.
-
 ## Bagian 2 · Formula kesepakatan presisi
 
 Patokan di bawah memakai **H0** sebagai hari persetujuan. Saat percakapan, saya akan meminta konfirmasi lalu mengisi tanggal dan jam kalender. Seluruh komitmen di tabel masih usulan.

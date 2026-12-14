@@ -113,18 +113,6 @@ Saya mengingat pokok percakapannya. AI membantu menyusun ulang dialog. Kalimat d
 **Peserta A** — kalo gitu gw bisa baca dulu terus ikut pas bahas
 :::
 
-### Meninjau giliran saya sebagai fasilitator
-
-Jawaban “kamu bisa kapan?” memberi peserta ruang mengusulkan waktu. Namun saya masih meminta orang yang keberatan menyelesaikan bentroknya sendiri, padahal pengurus bisa mengubah cara bahan dibagikan.
-
-| Giliran yang saya evaluasi | Perubahan dalam latihan ulang | Cara memeriksa dampak |
-|---|---|---|
-| Peserta mengungkap jadwal bentrok. | Saya tawarkan membaca bahan lebih awal atau menyampaikan pertanyaan tertulis sebelum pertemuan. | Minta peserta menyebut bagian yang masih sulit diikuti. |
-| Pengurus ingin segera menetapkan waktu. | Saya sisihkan satu putaran untuk membacakan keberatan tanpa menyebut identitas. | Tanya apakah rangkumannya tepat dan izinkan koreksi privat. |
-| Tidak ada yang langsung merespons. | Saya tunda penutupan dan tentukan kapan masukan diterima. | Catat jumlah jawaban dan peran yang belum terwakili. |
-
-Untuk chat asinkron saya hanya memakai pesan, urutan dan waktu yang tersedia. Saya tidak menebak nada suara dari jeda.
-
 ### Rencana fasilitasi untuk sesi berikutnya
 
 Jika jadwal kembali jadi keberatan, saya akan bertanya, “Kalau contohnya bisa dibaca lebih awal, bagian mana yang masih sulit kamu ikuti?” Sebelum menyimpulkan, saya akan memberi kesempatan kepada peserta yang belum bicara untuk menanggapi secara tertulis. Saya akan mengecek kembali usulan yang berubah dengan peserta yang menyampaikan keberatan.

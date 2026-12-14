@@ -8,7 +8,7 @@ description: "Evidence person, personality, character, objective, repertoire, la
 categories: [Fondasi, Person]
 ---
 
-*Tindak lanjut tiket 1715 · [Lihat bagian yang direvisi](#revisi-w01)*
+*Tindak lanjut tiket 1686 · [Lihat bagian yang direvisi](#revisi-w01)*
 
 ## Kompetensi target
 
@@ -73,13 +73,17 @@ Menggunakan Opencode untuk merangkum dan membuat list apa saja yang harus dikerj
 
 ## Feedback dan Tindak Lanjut
 
-**Umpan balik.** M.A. menilai draf sudah cukup. Komentar tentang draf itu tidak menjawab apakah N merasa punya ruang untuk menentukan arah wawancara. Saya mencari contoh lain ketika saya benar-benar berhenti dan menanyakan maksud teman sebelum melanjutkan.
+**Feedback yang diterima:** "Ya udah oke sih kayak gitu mah" dari M.A.
 
-### Saat saya berhasil mengubah pertanyaan
+**Adaptation atau replay:** Tidak ada perubahan besar yang dilakukan karena feedback menyatakan hasil sudah oke. Saya mempertahankan pendekatan melayout pain points terlebih dahulu sebelum mengelaborasi.
 
-Pada [diskusi GEMASTIK](week-04.qmd#revisi-w04), teman memberi sinyal singkat, “Ohh gw aja deh”. Saya bisa saja langsung mengiyakan. Saya justru meminta pembagian tugas dan menambahkan “jangan lu semua”. Ia kemudian menyebut proposal serta dua pekerjaan yang belum disentuh. Saya mengambil aplikasi dan bertanya apa arti target 50%.
+**Next practice:** Saat teman sedang bercerita, saya akan menahan diri untuk tidak langsung memotong atau memberi solusi selama beberapa saat. Saya akan merangkum maknanya dan memvalidasi perasaannya terlebih dahulu, lalu menahan diri sekitar 5 detik sebelum memberikan saran.
 
-Urutan itu memperlihatkan perbedaan antara memberi instruksi dan membuka kesempatan untuk memperjelas kebutuhan. Saat saya bertanya, teman memberi informasi yang mengubah pembagian kerja. Saya memakai episode Agustus ini sebagai pembanding untuk membaca ulang chat September dengan N. Kedua percakapan terjadi dalam tim dan waktu yang berbeda.
+## Kapan saya perlu berhenti memberi saran?
+
+Waktu N dan saya menyiapkan wawancara GSA, saya langsung menyusun daftar masalah. Cara itu membantu kami mulai bekerja, tapi ada risikonya. Kalau pertanyaan saya sudah berisi dugaan penyebab, narasumber tinggal mengiyakan. Misalnya, “Apa peran GSA tumpang tindih dengan pendamping akademik?” sudah mengarahkan jawaban.
+
+Sekarang saya akan mulai dengan “Terakhir kali ada mahasiswa minta bantuan akademik, kamu menanganinya sampai tahap apa?” Setelah N merangkum di Docs, kami bisa menandai mana pengalaman narasumber dan mana dugaan kami. Ucapan terima kasih N menunjukkan bantuan saya diterima. Mutu pertanyaannya baru bisa dinilai dari ruang yang tersedia untuk jawaban berbeda.
 
 ### Membaca jeda dalam chat tim {#revisi-w01}
 
