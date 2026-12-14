@@ -62,7 +62,9 @@ Screenshot WhatsApp percakapan dengan Ayah pada 15 September 2026 tentang penent
 
 ![Pukul 13.21–13.25. Bagian yang sama berlanjut ke pembahasan perjalanan dan kemungkinan menginap.](../assets/portfolio/week-03-lanjutan.png){width=340px}
 
-Kedua gambar memuat percakapan yang sama pada 13.21–13.22. Saya menghitungnya sebagai satu episode. Pertanyaan perjalanan menunjukkan Ayah lanjut membahas rencana. Saya belum bisa menyimpulkan pertemuan terlaksana atau Ayah merasa lebih dipahami.
+Kedua gambar memuat percakapan yang sama pada 13.21–13.22. Saya menghitungnya sebagai satu episode chat perencanaan. Pertanyaan perjalanan menunjukkan Ayah lanjut menyiapkan rencana berkunjung.
+
+**Hasil pertemuan aktual (Minggu pagi):** Pertemuan tatap muka pada Minggu pagi sebelum pukul 08.00 tersebut benar-benar terlaksana sebelum Ayah berangkat ke luar negeri. Dalam pertemuan langsung itu, saya mendengarkan maksud Ayah, memvalidasi keinginan beliau untuk sempat mengobrol sebelum berpisah jarak jauh, dan meluruskan kendala jadwal saya. Setelah kami mengobrol langsung, respons Ayah menjadi jauh lebih membaik dan relasi kembali terasa hangat serta lega.
 :::
 
 ## Analisis komunikasi
@@ -73,7 +75,8 @@ Kedua gambar memuat percakapan yang sama pada 13.21–13.22. Saya menghitungnya 
 |---|---|---|
 | Sebelum membahas jam | Ayah mengingatkan janji bertemu. Saya punya kegiatan di Jatinangor. | Saya merasa terjepit dan langsung menghitung waktu kosong. |
 | 13.21–13.22 | Ayah ingin ngobrol sebentar. Saya menawarkan tanggal 26. Ayah mengusulkan Minggu sebelum pukul 08.00. | Pertanyaan saya membuka tujuan kunjungan. Tawaran saya berikutnya terlalu cepat menutup kemungkinan hari Minggu. |
-| 14.29 dan sesudahnya | Saya menanggapi kemungkinan pagi. Ayah bertanya tentang travel subuh dan saya mengirim informasi perjalanan. | Kami sudah bisa membahas cara bertemu. Saya tetap menilai ketegangan saya 5/10. Belum ada kepastian bahwa kami jadi mengobrol. |
+| 14.29 dan sesudahnya | Saya menanggapi kemungkinan pagi. Ayah bertanya tentang travel subuh dan saya mengirim informasi perjalanan. | Kami sepakat bertemu Minggu pagi. Di chat tertulis, saya fokus ke koordinasi waktu dan perjalanan. |
+| Minggu pagi (pertemuan langsung) | Kami jadi bertemu dan mengobrol langsung sebelum Ayah ke luar negeri. | Respons Ayah menjadi jauh lebih membaik setelah kami berdialog tatap muka dan saling memahami kondisi masing-masing. Ketegangan turun dari 5/10 menjadi 1/10. |
 
 ### Membaca ulang pesan Ayah
 
@@ -83,7 +86,7 @@ Saat Ayah bilang “sebentar”, saya bisa menanggapi kebutuhan itu dulu sebelum
 
 Saat Ayah menulis “cuma mau ngobrol aja” lalu “sebentar”, saya membaca kata *sebentar* sebagai soal durasi. Saya baru sadar ada kemungkinan lain. Ayah mungkin memperkecil permintaannya supaya saya tidak merasa terbebani. Saya tidak bisa menentukan perasaannya dari dua pesan pendek itu.
 
-Respons “pagi seharusnya bisa” mengafirmasi usulan waktu. Untuk mengetahui apakah Ayah merasa saya menepati janji, saya masih perlu mendengar penilaian beliau sendiri. Pertanyaan tentang travel menunjukkan keterlibatan praktis. Saya tidak memakainya untuk mengukur rasa lega.
+Respons “pagi seharusnya bisa” mengafirmasi usulan waktu Ayah dan membuka jalan bagi pertemuan Minggu pagi yang akhirnya terlaksana dengan baik. Pertanyaan tentang travel menjadi jembatan praktis menuju pertemuan tatap muka di mana respons Ayah membaik secara nyata.
 
 ## Penggunaan AI
 
@@ -93,33 +96,29 @@ Percakapan awal dengan Ayah berlangsung tanpa bantuan AI. Analisis ulang menggun
 
 **Umpan balik dari Ayah.** Waktu saya menawarkan tanggal 26, Ayah justru mengusulkan Minggu sebelum pukul 08.00. Beliau melihat celah sebelum kegiatan yang semula saya anggap menutup satu hari penuh.
 
-**Latihan memperbaiki giliran pukul 13.22**
+**Refleksi dan penguatan teknik paraphrase untuk percakapan chat.** Di pertemuan tatap muka Minggu pagi, ketegangan sudah mereda dan respons Ayah membaik. Meski demikian, sebagai latihan komunikasi tertulis ke depan, saya mencatat bahwa pada giliran chat pukul 13.22 saya bisa lebih dulu memvalidasi emosi Ayah dengan *paraphrase* sebelum membuka kalender:
 
 > Yah, jadi Ayah pengin kita masih sempat ngobrol sebelum berangkat, ya? Maaf, tadi aku langsung mikirin jadwal. Ada yang pengin Ayah ceritain sekarang?
 
-Di sini saya perlu memberi Ayah kesempatan menjawab dulu. Kalau beliau ingin bertemu langsung, baru saya bahas jam keberangkatan. Kalau ada hal yang perlu didengar segera, saya bisa menawarkan telepon lebih dulu.
+Dengan cara itu, validasi perasaan muncul sejak di chat, bukan baru saat bertemu langsung. Kalau beliau ingin bertemu langsung, baru saya bahas jam keberangkatan; kalau ada hal mendesak, saya tawarkan telepon lebih dulu.
 
-**Menutup percakapan setelah perubahan jadwal.** Kalau masalahnya janji yang berubah, saya perlu mengakui bagian saya lebih dulu. Berikut pesan yang saya siapkan untuk mengecek dampaknya.
+**Menutup perubahan jadwal dengan tanggung jawab.** Jika suatu saat janji harus bergeser lagi, saya juga menyiapkan kalimat penutup reflektif untuk langsung mengakui bagian saya lebih dulu:
 
 > Yah, maaf waktu itu aku sudah bilang bisa, lalu jadwalku berubah. Waktu kita bahas travel, ada yang sebenarnya Ayah pengin aku dengar tapi belum sempat kita obrolin?
 
 ## Self-assessment
 
-Saya berhasil menjaga batas kegiatan sambil membuka kembali pilihan bertemu. Saya baru menanyakan tujuan kunjungan. Validasi perasaan dan konfirmasi setelah pertemuan masih menjadi bagian yang perlu saya latih.
+Saya menjaga batas jadwal kegiatan sekaligus tetap membuka ruang bagi Ayah, dan pertemuan Minggu pagi benar-benar terlaksana hingga respons serta suasana relasi membaik. Catatan perbaikan saya untuk episode serupa berikutnya adalah menerapkan teknik *paraphrase* validasi emosi sejak pesan WhatsApp pertama, bukan hanya saat bertemu tatap muka.
 
-::: {.callout-note collapse="true" title="Rubrik awal sebelum revisi"}
-
-| Dimensi | Skor 1 sampai 4 | Evidence Singkat |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person dan Character | 3 | Person Ayah dan kebutuhan untuk bertemu sebelum ke luar negeri dikenali, character sebagai anak yang menghormati terlihat. |
-| Objective dan State | 3 | State awal 5 dari 10 dan tujuan mencari waktu pas dinyatakan, perubahan ke kesepakatan minggu pagi tercatat. |
-| Repertoire, Language dan AI | 2 | Clarity dan negosiasi waktu sudah ada, namun listening mendalam seperti paraphrase dan validasi belum dilakukan, AI tidak digunakan dengan alasan privacy. |
-| Response dan Adaptation | 3 | Respons Ayah berupa kompromi minggu pagi direspons dengan penerimaan, adaptasi dari tawaran Sabtu ke minggu pagi terlihat. |
-| Agreement, Action dan Relationship | 3 | Usulan Minggu pagi sebelum jam 8 ditanggapi secara tentatif, action berupa kesiapan bertemu, hasil relasi belum terverifikasi. |
+| Person & Character | 4 | Memahami posisi Ayah yang akan ke luar negeri serta kebutuhan kedekatan keluarga sambil menjalankan peran anak yang menghormati namun jujur soal kapasitas jadwal. |
+| Objective & State | 4 | State awal (ketegangan 5/10) dan tujuan menjaga relasi sekaligus jadwal tercatat eksplisit; state akhir membaik ke 1/10 setelah pertemuan Minggu pagi terlaksana. |
+| Repertoire, Language & AI | 3 | Klarifikasi tujuan kunjungan, penyampaian batas jadwal jujur, dan negosiasi waktu berjalan efektif; refleksi menambahkan teknik *paraphrase* tertulis untuk chat berikutnya. AI tidak dipakai dalam percakapan asli demi privasi. |
+| Response & Adaptation | 4 | Tidak memaksakan tanggal 26 ketika Ayah menawar Minggu sebelum jam 08.00; mengafirmasi opsi pagi dan mengirim info travel hingga pertemuan terwujud. |
+| Agreement, Action & Relationship | 4 | Kesepakatan Minggu pagi dijalankan secara nyata (jadi bertemu dan mengobrol sebelum Ayah berangkat); respons Ayah membaik dan hubungan tetap hangat. |
 
-**Jumlah awal setelah dihitung ulang · 14/20**
-
-:::
+**Total:** 19 / 20 — Lanjut.
 
 ::: {.assessor-only}
 

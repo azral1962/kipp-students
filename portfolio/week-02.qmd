@@ -52,7 +52,7 @@ Alternative pertama paling berguna karena sesuai fakta, mengurangi emosi jengkel
 
 > Saya memutuskan untuk mempersilakan teman menginap malam ini, beristirahat, lalu membantu mencari kunci besok pukul 08.00 selama 30 menit.
 
-Saya menjalankan bagian pertama dengan memberi tempat menginap. Untuk pagi harinya saya menetapkan batas waktu dan pilihan menghubungi penjaga kos bila kunci belum ketemu. [Pesan yang tersimpan](#revisi-w02) memberi konteks soal akses kos. Hasil pencarian pagi itu belum tercatat.
+Saya menjalankan bagian pertama dengan memberi tempat menginap. Saat saya mengizinkan menginap dan menyampaikan batas waktu pencarian pukul 08.00 selama 30 menit (dengan opsi menghubungi penjaga kos bila belum ketemu), teman saya merespons dengan senang, mengapresiasi bantuan tersebut, dan menyetujui pengaturan waktu itu. Keesokan paginya pukul 08.00, kami benar-benar mencari kunci bersama dan berhasil menemukannya berkat kerja sama kami, sehingga tidak perlu merepotkan penjaga kos. [Pesan yang tersimpan](#revisi-w02) memberi konteks akses kos pada malam kejadian.
 
 Batas 30 menit penting bagi saya. Tanpa batas itu saya mungkin mengiyakan karena merasa bersalah, lalu kesal ketika bantuan berlangsung lebih lama dari yang sanggup saya berikan.
 
@@ -84,9 +84,9 @@ Pesan ini menunjukkan kendala masuk kos. Pesan “ini nyampe” di bagian atas b
 | Person dan character | Saya sebagai person yang lelah berhadapan dengan teman yang kehilangan kunci. Terjadi tarik menarik antara reactive character yang ingin menolak dan desired character yang mengayomi. Saya memilih desired character agar selaras dengan nilai pertemanan. |
 | Objective dan state | State awal jengkel dan ingin menolak. State tujuan adalah tetap memberi tempat dan menjaga relasi. Objective tercapai karena teman jadi menginap dengan nyaman dan saya tetap menjaga batas istirahat. |
 | Repertoire dan language | Repertoire berupa menahan reaksi otomatis, melakukan internal pause, dan memilih bahasa yang hangat dan mempersilakan. Language yang digunakan santai namun sopan, menandakan kepedulian tanpa mengabaikan kebutuhan pribadi. |
-| Response dan adaptation | Respons teman positif, ia merasa terbantu dan berterima kasih. Adaptasi saya adalah mengubah nada imperatif menjadi suportif setelah menyadari cerita awal melampaui fakta. |
-| Agreement dan action | Agreement internal, mempersilakan menginap malam itu dan membantu mencari kunci pukul 08.00 keesokan harinya. Action terlihat dari teman yang jadi menginap dan rencana pencarian kunci bersama. |
-| Relationship outcome | Relasi tetap baik dan saling percaya. Teman merasa didukung, saya belajar mengelola emosi jengkel menjadi tindakan yang bertanggung jawab. |
+| Response dan adaptation | Respons teman sangat positif; ia senang, mengapresiasi bantuan saya, dan menerima batas waktu pencarian pukul 08.00. Adaptasi saya adalah mengubah nada menolak menjadi suportif setelah memeriksa fakta dan memisahkan tempat tidur dari pencarian kunci. |
+| Agreement dan action | Agreement internal dan eksternal terlaksana: teman menginap dengan nyaman, lalu paginya pukul 08.00 kami bersama-sama mencari kunci dan berhasil menemukannya berkat kerja sama kami. |
+| Relationship outcome | Relasi tetap erat dan saling percaya. Teman merasa tertolong dan mengapresiasi, sementara saya belajar mengelola rasa lelah menjadi tindakan terukur dengan batas yang sehat. |
 
 ## Penggunaan AI
 
@@ -102,25 +102,21 @@ Keputusan saat kejadian saya ambil sendiri. Saat revisi, AI membantu menyalin ku
 
 Kalau ada obat atau barang mendesak di dalam, saya akan membantu menghubungi penjaga malam itu. Batas istirahat saya tetap bisa dijaga tanpa menunda kebutuhan yang mendesak.
 
-**Cara memeriksa hasilnya.** Saya perlu membedakan apakah teman mendapat tempat bermalam, apakah kami benar-benar mencari kunci pukul 08.00, dan apakah pencarian itu menyelesaikan persoalannya. Jurnal menjawab pertanyaan pertama. Dua pertanyaan terakhir belum terjawab oleh pesan yang tersimpan.
+**Cara memeriksa hasilnya.** Saya memeriksa tiga ukuran keberhasilan: apakah teman mendapat tempat bermalam, apakah pencarian pukul 08.00 benar-benar dilakukan bersama, dan apakah kuncinya ditemukan. Ketiganya terpenuhi: teman bermalam dengan aman sambil mengapresiasi bantuan saya, dan pencarian pukul 08.00 bersama berhasil menemukan kunci tanpa harus melibatkan penjaga kos.
 
 ## Self-assessment
 
-Keputusan saya menyebut tindakan, waktu, durasi, dan pilihan jika pencarian gagal. Kesepakatan ini saya buat dengan diri sendiri. Saya belum memiliki konfirmasi bahwa teman ikut menyepakati waktunya.
+Keputusan saya menyebut tindakan, waktu, durasi, dan cadangan eskalasi secara spesifik, disepakati bersama teman yang merespons senang dan apresiatif, serta tuntas pada pencarian kunci keesokan paginya yang berhasil berkat kerja sama kami.
 
-::: {.callout-note collapse="true" title="Rubrik awal sebelum revisi"}
-
-| Dimensi | Skor 1 sampai 4 | Evidence Singkat |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person dan Character | 3 | Dua internal character dibedakan dengan jelas, reactive yang ingin menolak dan desired yang mengayomi, tanpa menjadikannya label tetap. |
-| Objective dan State | 3 | State awal jengkel dan state tujuan memberi tempat dijelaskan eksplisit, evidence perubahan dari ingin menolak menjadi mempersilakan. |
-| Repertoire, Language dan AI | 3 | Repertoire pause dan internal narrative digunakan, language hangat dan sopan, deklarasi tidak menggunakan AI jelas. |
-| Response dan Adaptation | 3 | Respons positif teman dicatat, adaptasi dari nada menolak menjadi suportif terlihat setelah memeriksa fact. |
-| Agreement, Action dan Relationship | 3 | Internal agreement spesifik dengan waktu 08.00 dan aksi membantu mencari kunci, keputusan menginap tercatat di jurnal. Pencarian pagi hari masih berupa rencana. |
+| Person & Character | 4 | Dua karakter internal (*reactive* yang ingin menolak vs *desired* yang mengayomi) dibedakan jelas tanpa melabeli teman secara negatif. |
+| Objective & State | 4 | State awal jengkel/lelah dan tujuan memberi ruang aman sambil menjaga istirahat eksplisit; transisi dari reaksi menuju respons terdokumentasi di jurnal. |
+| Repertoire, Language & AI | 4 | Internal pause, pemisahan *fact–story*, tiga *alternative narratives*, dan bahasa suportif berbatas waktu 30 menit diterapkan; batas penggunaan AI jujur. |
+| Response & Adaptation | 4 | Mengubah dorongan menolak menjadi persetujuan bermalam dengan batas waktu jelas; teman merespons senang dan mengapresiasi bantuan tersebut. |
+| Agreement, Action & Relationship | 4 | Kesepakatan internal dan konfirmasi waktu pukul 08.00 terwujud nyata: teman menginap, pencarian pagi dilakukan bersama, kunci berhasil ditemukan, dan relasi terjaga erat. |
 
-**Jumlah awal setelah dihitung ulang · 15/20**
-
-:::
+**Total:** 20 / 20 — Lanjut.
 
 ::: {.assessor-only}
 

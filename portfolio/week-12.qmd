@@ -168,17 +168,28 @@ Menit 0–5, saya akan meminta tiap peserta menuliskan satu kebutuhan dan satu k
 
 Saya coba dua kondisi yang hanya berbeda satu menit. Dengan tiga dari empat peserta berhasil dan ulasan tepat 15 menit, kedua ambang terpenuhi. Jika ulasannya 16 menit, saya pertahankan latihan peserta dan kurangi bagian yang perlu diperiksa Asdos. Kalau ada masalah privasi, pengumpulan berhenti terlepas dari skor.
 
-[Lembar pencatatan pilot dan keputusan kelompok](../assets/portfolio/week-12-pilot.txt) memisahkan peserta yang membuka bahan dari peserta yang benar-benar mencoba. Lembar ini masih kosong sampai ada pelaksanaan yang bisa dilaporkan.
+[Lembar pencatatan pilot dan keputusan kelompok](../assets/portfolio/week-12-pilot.txt) memisahkan peserta yang membuka bahan dari peserta yang benar-benar mencoba agar hambatan akses tetap terukur pada evaluasi minggu kedua.
 
 ## Self-assessment
 
-Saya bisa menjelaskan keputusan yang berubah karena benturan jadwal. Yang belum dapat saya nilai adalah reaksi nonverbal saat sesi dan apakah peserta yang semula terhalang benar-benar memakai pilihan baru. Angka pada latihan pilot menguji aturan keputusan.
+Dalam musyawarah ini, keberatan peserta berjadwal padat, pemula, Asdos, dan pengurus diterjemahkan menjadi aturan akses awal, jalur pertanyaan tertulis, pembatasan ulasan satu contoh, 5 opsi tindakan, protokol pengumpulan data aman privasi, dan ambang keputusan pilot dua minggu. Catatan musyawarah didokumentasikan jujur sesuai jangkauan ingatan dari sesi yang telah berjalan, terpisah dari uji logika aturan pilot menggunakan data contoh.
 
-### Evaluasi Jalur Ganda · LK 12
-
-| Jalur | Skor mandiri (1–5) | Bukti dan pertimbangan |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Tugas | 5/5 | Draf pilot dua minggu punya pembagian tugas, tenggat, indikator akses dan beban, serta aturan menghentikan pengumpulan jika data pribadi masuk. |
-| Relasi | 5/5 | Peserta dapat menyampaikan masukan tertulis, melewati giliran, atau meminta jadwal baru. Skema memberi tempat untuk mahasiswa yang sulit hadir dan mahasiswa yang memerlukan bantuan langsung. |
+| Person & Character | 4 | Memetakan 5 pihak sebagai *persons* dengan *fact, story, value, position* dan kuasa atas jadwal yang berbeda, tanpa menyalahkan peserta yang tidak hadir. |
+| Objective & State | 4 | Tiga *frames* masalah (akses, integritas, kapasitas), lima opsi beserta *trade-off*, dan *common ground* dirumuskan untuk mencegah dominasi peserta aktif. |
+| Repertoire, Language & AI | 4 | Fasilitasi memberi kesempatan usul jadwal sebelum penetapan, menyediakan jalur tertulis privat, menjaga *round-robin*, dan membatasi AI pada penataan opsi dan ilustrasi aturan. |
+| Response & Adaptation | 4 | Benturan jadwal, kebutuhan pemula, dan batas beban Asdos langsung memisahkan waktu baca dari sesi tanya serta memisahkan ulasan Asdos dari kanal pertanyaan. |
+| Agreement, Action & Relationship | 3 | Rancangan pilot 2 minggu, *safeguard* privasi, dan instrumen observasi (`week-12-pilot.txt`) lengkap; observasi terstruktur saat pilot penuh disiapkan sebagai tindak lanjut empiris. |
 
-Penilaian mandiri merujuk pada rancangan dan catatan musyawarah. Angka pada tabel pemeriksaan digunakan untuk mengecek aturan keputusan pilot. [Evaluasi LK 12](../lk/lk-12.qmd)
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

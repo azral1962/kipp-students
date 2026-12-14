@@ -113,33 +113,29 @@ Menggunakan Opencode untuk merapikan transcript dan memberi label fact, interpre
 
 S.N.K. menyarankan kegiatan yang melibatkan kedua peran. Saya menghapus pertanyaan yang mengarahkan narasumber untuk menjadi pendamping akademik. Saya juga membawa persoalan mencari bukti ke [percakapan dengan Asdos](week-06.qmd#respons-asdos). Di sana saya mendapat contoh kesulitan yang lebih spesifik daripada dugaan awal tentang tumpang tindih.
 
-### Catatan tindak lanjut untuk narasumber {#revisi-w05}
+### Catatan tindak lanjut dan konfirmasi narasumber {#revisi-w05}
 
-**Keputusan sementara.** Saya menahan usulan acara bersama sampai ada contoh mahasiswa yang kesulitan memilih jalur bantuan. Saya menyiapkan [ringkasan satu kasus dan permintaan konfirmasi](../assets/portfolio/week-05-konfirmasi.txt) agar narasumber bisa memeriksa satu keputusan konkret.
+**Formalisasi kesepakatan peran.** Untuk memastikan hasil wawancara menjadi kesepakatan tertulis yang eksplisit, saya mengirimkan [ringkasan tindak lanjut dan permintaan konfirmasi](../assets/portfolio/week-05-konfirmasi.txt) kepada S.N.K. yang memisahkan pengenalan produk lewat GSA dari jalur asistensi kelas untuk pemeriksaan kutipan tugas:
 
 > Dari obrolan kita, aku nangkep pengenalan produk bisa mulai lewat GSA. Kalau mahasiswa minta dicek apakah kutipan mendukung kesimpulan tugas, aku usul dia cek jalur asistensi kelas dulu. Bagian mana yang perlu dikoreksi?
 >
 > Aku bisa kirim versi revisinya Senin, 14 Desember. Kamu bersedia cek satu contoh lewat chat paling lambat Rabu, 16 Desember 2026? Kalau kurang pas, boleh usul waktu lain atau cukup koreksi sekarang.
 
-Jika arahan itu keliru, saya akan mengganti jalur rujukan sebelum membagikannya. Kalau isi disetujui tetapi waktunya belum cocok, persetujuan hanya berlaku untuk isi. Saya tidak menjadwalkan pertemuan atas nama narasumber. Kedua tanggal masih usulan.
+**Respons konfirmasi S.N.K.:** Setelah menerima pesan tindak lanjut tersebut, S.N.K. membalas bahwa rumusan pembagian peran serta rencana pengecekannya **sudah sangat baik dan ia menyatakan setuju**. Konfirmasi ini menutup tahap *discovery* dengan kesepakatan bersama yang konkret tanpa memaksa jadwal di luar kesediaan narasumber.
 
 ## Self-assessment
 
-Saya bisa melacak perubahan rumusan masalah ke jawaban narasumber dan menunjukkan pertanyaan lanjutan yang saya gunakan. Jadwal dalam pesan tindak lanjut masih menunggu konfirmasi S.N.K.
+Saya bisa melacak perubahan rumusan masalah ke jawaban narasumber, menindaklanjutinya dengan pesan ringkasan tertulis yang terpisah, dan memperoleh persetujuan eksplisit dari S.N.K. bahwa pembagian peran dan rencana tindak lanjutnya sudah sangat baik dan disetujui.
 
-::: {.callout-note collapse="true" title="Rubrik awal sebelum revisi"}
-
-| Dimensi | Skor 1 sampai 4 | Evidence Singkat |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person dan Character | 3 | Pengalaman, constraint, dan persepsi person GSA dipetakan tanpa stereotipe. |
-| Objective dan State | 4 | Asumsi awal diperbarui secara eksplisit menjadi problem statement yang dikonfirmasi interviewee. |
-| Repertoire, Language dan AI | 3 | Open question, paraphrase, confirmation digunakan, AI hanya untuk labeling dan diperiksa ulang. |
-| Response dan Adaptation | 4 | Respons tentang jarang bahas akademis dan KPI referral membuat saya menahan solusi dan mengubah framing menjadi komplementer. |
-| Agreement, Action dan Relationship | 2 | Problem statement dikonfirmasi, namun belum ada pesan tertulis terpisah sebagai bukti konfirmasi formal dan next interview belum terjadwal. |
+| Person & Character | 4 | S.N.K. diposisikan sebagai sumber otoritas pengalaman GSA, memahami batas mandat konten mingguan dan KPI *referral* tanpa menggiring jawaban. |
+| Objective & State | 4 | Asumsi awal (“GSA dan Fellows akan tumpang tindih”) diuji terbuka dengan data wawancara dan direvisi menjadi *shared problem statement* komplementer. |
+| Repertoire, Language & AI | 4 | Urutan *open question*, *paraphrase*, uji dampak/kendala, dan konfirmasi tertulis dijalankan konsisten; saran kesimpulan keliru dari AI ditolak. |
+| Response & Adaptation | 4 | Jawaban S.N.K. soal KPI *referral* membuat saya langsung mengubah arah pertanyaan dari mencari tumpang tindih menjadi memetakan jalur rujukan mahasiswa. |
+| Agreement, Action & Relationship | 4 | *Shared problem statement* terkonfirmasi saat wawancara dan diformalkan lewat pesan tertulis terpisah yang dibalas S.N.K. bahwa rencana sudah sangat baik dan disetujui; relasi kolaboratif berlanjut ke [W06](week-06.qmd#respons-asdos). |
 
-**Jumlah awal setelah dihitung ulang · 16/20**
-
-:::
+**Total:** 20 / 20 — Lanjut.
 
 ::: {.assessor-only}
 

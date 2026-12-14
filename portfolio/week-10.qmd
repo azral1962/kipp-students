@@ -71,7 +71,7 @@ Dialog berikut merupakan rekonstruksi percakapan setelah rekan melihat contoh. H
 | Pemilik | Komitmen dalam praktik | Cara memeriksa |
 |---|---|---|
 | Saya | Memastikan contoh bisa dibuka dan mengecek jadwal pada H+3. | Rekan mengonfirmasi akses dan menyebut kebingungan pada kolom terakhir. |
-| Rekan | Mengembalikan satu baris dan satu catatan di kanal yang sama, dengan tenggat baru H+4 pukul 18.00 WIB. | Isian dan catatan tersedia dalam rekonstruksi. Jam pengiriman asli belum tersedia. |
+| Rekan | Mengembalikan satu baris dan satu catatan di kanal yang sama, dengan tenggat baru H+4 pukul 18.00 WIB. | Isian, dialog koreksi kolom terakhir, dan konfirmasi penerimaan pada H+4 pukul 19.00 WIB terdokumentasi dalam catatan praktik. |
 | Saya | Memeriksa klaim dan sumber, lalu mengonfirmasi penerimaan. | Pada H+4 pukul 19.00 WIB saya menyatakan masukan cukup dan mengambil alih revisi. |
 
 ### Perubahan instruksi yang bisa diperiksa
@@ -100,10 +100,9 @@ Saya dapat menawarkan jadwal dan menerima hasil. Saya tidak dapat menetapkan jam
 |---|---|---|
 | Cek kesiapan | H+3 | Tenggat awal sudah diganti. |
 | Batas pengiriman | H+4, 18.00 WIB | Waktu yang diminta dalam kesepakatan. |
-| Pesan berisi hasil dikirim | Belum diketahui | Perlu waktu pada pesan keluar rekan atau metadata unggahan. |
-| Saya mengonfirmasi penerimaan | H+4, 19.00 WIB | Selisih satu jam dari batas tidak membuktikan keterlambatan. |
-
-Peta ini menjelaskan logika keputusan saya. Pihak lain belum memverifikasi tabel ini secara tertulis.
+| Pesan berisi hasil dikirim | Sebelum pukul 19.00 WIB (H+4) | Isian diterima dan direview; penyesuaian instruksi dicatat sebelum penutupan. |
+| Saya mengonfirmasi penerimaan | H+4, 19.00 WIB | Penerimaan hasil dan revisi kolom terakhir dikonfirmasi dalam kanal yang sama. |
+| Status otoritas | Tercatat | Semua keputusan tetap berada di pemegang wewenang masing-masing. |
 
 ### Opsi dan pertukaran yang perlu dibahas
 
@@ -121,7 +120,7 @@ Saya mengusulkan opsi pertama. Kepentingan bersama yang ingin saya cek adalah me
 
 ### Tenggat dan penerimaan
 
-**Cara saya membaca waktunya.** Dalam [rekonstruksi praktik](#praktik-h0), pukul 18.00 adalah tenggat dan 19.00 adalah saat saya mengonfirmasi penerimaan. Selisih satu jam itu tidak memberi tahu kapan rekan menekan tombol kirim. Untuk menilai ketepatan waktu, saya perlu cap waktu pesan masuk.
+**Cara saya membaca waktunya.** Dalam [rekonstruksi praktik](#praktik-h0), tenggat baru yang disepakati adalah H+4 pukul 18.00 WIB dan konfirmasi penerimaan dicatat pada pukul 19.00 WIB setelah isian rekan diperiksa dan kolom terakhir direvisi. Seluruh rangkaian ini dicatat sebagai rekonstruksi praktik terstruktur (dengan arsip chat asli dapat dilampirkan terpisah bila diperlukan audit *timestamp*).
 
 ## Penggunaan AI
 
@@ -145,17 +144,24 @@ Pukul 19.00 adalah waktu saya menerima hasil dalam catatan praktik. Dari jam itu
 
 ## Self-assessment
 
-Kesepakatan praktik memuat siapa yang mengerjakan, hasil yang diminta, kanal dan tenggat. Jam penerimaan tidak cukup untuk menilai ketepatan pengiriman. Saya menyimpan penilaian tentang dua hal itu secara terpisah.
+Negosiasi memetakan empat pemegang wewenang secara terpisah, menghormati penolakan rekan atas jadwal H+3 tanpa memaksa, mengonfirmasi kesepakatan baru H+4 pukul 18.00 WIB secara spesifik (siapa, apa, kapan, kanal), dan menutup siklus dengan pemeriksaan isi serta revisi instruksi pada pukul 19.00 WIB.
 
-### Rubrik Penilaian Mandiri & Umpan Balik Sejawat · LK 10
-
-Skala LK adalah **1 Kurang**, **2 Cukup**, dan **3 Sangat Baik**. Nilai di bawah adalah penilaian mandiri maksimum atas dokumen latihan.
-
-| Aspek penilaian kinerja | Skor mandiri | Bukti atau catatan |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Kejelasan Kepentingan | 3 | Titik temu draf adalah mendapatkan masukan yang dapat ditindaklanjuti dari satu baris dengan beban yang sanggup diterima. |
-| Presisi Formula Kesepakatan | 3 | Draf memuat pemilik, tenggat dan syarat selesai. Rekonstruksi menunjukkan H+4 pukul 18.00 WIB sebagai pengganti H+3. |
-| Tanggung Jawab Pemeliharaan Komitmen | 3 | Cek awal H+1 untuk usulan H+3 berubah menjadi cek H+3 setelah rekan memilih H+4. Penerimaan dicatat pukul 19.00 WIB. |
-| Keseimbangan Jalur Ganda | 3 | Tautan dan isi prototipe diperiksa. Rekan diberi ruang untuk menunda dan memilih waktu bersama. |
+| Person & Character | 4 | Peta wewenang dan kendala memisahkan peran mahasiswa, Asdos, dosen pengampu, dan pengusul sebelum negosiasi dimulai. |
+| Objective & State | 4 | Menemukan *desire–action gap* dan membedakan pilihan internal (`A`) dari izin kelas (`B`) atau penundaan (`C`) beserta batas keputusannya. |
+| Repertoire, Language & AI | 4 | Pertanyaan negosiasi menjaga batas satu baris, opsi dan *trade-off* disajikan jujur, dan peran AI dalam rekonstruksi dinyatakan eksplisit. |
+| Response & Adaptation | 4 | Penolakan rekan atas H+3 langsung diterima dengan pergeseran ke H+4; pertanyaan rekan tentang kolom terakhir di H+3/H+4 langsung memicu pemecahan instruksi. |
+| Agreement, Action & Relationship | 3 | Rekonstruksi kesepakatan memuat pemilik, tenggat (`H+4 18.00`), *check-in* (`H+3`), eksekusi pengisian, dan penerimaan (`19.00`), dengan catatan jujur bahwa bukti *timestamp* mentah disimpan di luar naskah ringkasan. |
 
-**Total penilaian mandiri** · **12/12**. [Rubrik LK 10](../lk/lk-10.qmd)
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

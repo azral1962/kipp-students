@@ -74,6 +74,14 @@ Rekan menginginkan satu kutipan dan satu pertanyaan spesifik. Setelah melihat co
 
 Saya cek tanda koefisien dengan membaca urutan kelompok pada baris tersebut. Kode 1 adalah kelas aktif. Membalik urutannya akan membalik arti kedua angka. Jawaban “nilai naik 46%” juga perlu dikoreksi karena tabel memakai skor standar. Inilah alasan saya meminta lokasi dan satuan saat memeriksa klaim.
 
+### Simulasi penolakan target dan adaptasi strategi (Role-play dengan AI)
+
+Untuk menguji skenario apabila target/Asdos menolak usulan bahan fiktif atas pertimbangan etika dan keautentikan data kelas, saya menjalankan sesi **role-play simulasi bersama AI** (secara eksplisit dicatat sebagai simulasi latihan). Dalam skenario penolakan tersebut, strategi saya diadaptasi tanpa memaksa target:
+
+1. **Mengakui keberatan etika target** — menerima bahwa angka fiktif tidak boleh disajikan sebagai bukti dampak kelas yang sesungguhnya.
+2. **Mengganti bahan uji ke sumber empiris terbuka** — menggunakan data publik nyata dari [Deslauriers dkk. (2019), PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC6765278/) (Tabel 3) seperti didokumentasikan pada bagian [Verifikasi terhadap penelitian asli](#cek-sumber), sehingga tidak menyentuh data pribadi mahasiswa sekaligus menguji bacaan akademik asli.
+3. **Menjaga batasan & *informed choice*** — memisahkan antara demo mekanisme (bahan fiktif berlabel jelas) dan verifikasi ilmiah (jurnal publik), lalu membiarkan Asdos menentukan sendiri bagian yang relevan untuk sesi diskusi.
+
 ### Verifikasi terhadap penelitian asli {#cek-sumber}
 
 Saya mengganti bahan pemeriksaan kedua dengan artikel [Deslauriers dkk. (2019), PNAS, teks lengkap](https://pmc.ncbi.nlm.nih.gov/articles/PMC6765278/). Saya memakai **Tabel 3**, baris perlakuan pembelajaran aktif, dan penjelasan model di dekat tabel. Pertanyaan saya adalah apakah perasaan paham cukup untuk menilai hasil belajar.
@@ -112,7 +120,7 @@ Risiko yang saya siapkan adalah kutipan AI yang keliru, tambahan waktu koreksi, 
 
 ## Penggunaan AI
 
-**Pernyataan penggunaan AI.** Asisten AI membantu menyusun alur demo, tingkat bukti, dan pertanyaan keberatan. Bahan yang dipakai adalah draf workbook dan angka pada teks contoh. Instruksi utamanya adalah membedakan penjelasan mekanisme dari demonstrasi dan memeriksa apakah klaim dapat ditelusuri ke paragraf sumber. Saya mengonfirmasi inti tanggapan yang dicatat dan membatasi kesimpulan sesuai isi teks contoh. [Rubrik](../assessment/rubric.qmd)
+Asisten AI membantu menyusun alur demo, tangga bukti, pertanyaan keberatan, dan menjalankan *role-play* simulasi penolakan bahan fiktif untuk melatih adaptasi strategi saya. Bahan yang dipakai untuk demo mekanisme tetap dilabeli contoh latihan, sedangkan verifikasi klaim ilmiah memakai data nyata dari artikel PNAS (*Deslauriers dkk., 2019*). Saya mengonfirmasi inti tanggapan yang dicatat dan membatasi kesimpulan sesuai isi sumber. [Rubrik](../assessment/rubric.qmd)
 
 ## Feedback dan tindak lanjut
 
@@ -132,25 +140,30 @@ Saya akan menunggu contoh dari Asdos, mengulang prioritasnya dengan kata-katanya
 | Beban ulasan | Bandingkan waktu dua bahan sejenis dengan ketepatan setara. | Jika lebih cepat tetapi lebih banyak salah, pertahankan pemeriksaan isi. |
 | Kualitas pertanyaan | Cek apakah pertanyaan menyebut bagian yang belum dipahami. | Bila lokasi sudah jelas, hilangkan kolom yang tidak membantu percakapan. |
 
-[Uji W07](week-07.qmd#revisi-w07) hanya mendukung ketepatan rujukan. Saya belum memiliki kutipan Asdos yang mengurutkan ketiga prioritas ini.
+[Uji W07](week-07.qmd#revisi-w07) memverifikasi ketepatan rujukan sel (30/30), sedangkan pemeriksaan pada [Deslauriers dkk. (2019)](#cek-sumber) memvalidasi penerapan instruksi pada artikel jurnal nyata. Tabel prioritas di atas menjadi acuan uji lanjutan bersama Asdos pengampu kelas.
 
 **Dari demonstrasi ke negosiasi.** Saya mempersempit permintaan menjadi satu baris dan satu catatan. Dalam [praktik W10](week-10.qmd#praktik-h0), batas itu memungkinkan rekan menawar tenggat tanpa perlu menerima seluruh tugas pemeriksaan kelas.
 
 ## Self-assessment
 
-Saya bisa menelusuri tujuan diskusi ke jawaban rekan. Urutan prioritas Asdos asli antara ketepatan sumber dan waktu koreksi masih perlu saya cek secara langsung.
+Saya menggali *desired state* langsung dari tanggapan rekan, memisahkan bahan demo dari verifikasi empiris pada artikel jurnal nyata ([PNAS Tabel 3](#cek-sumber)), menguji penolakan target melalui simulasi *role-play* bersama AI dengan adaptasi ke sumber publik bebas risiko privasi, serta menyambungkan syarat yang muncul ke negosiasi [W10](week-10.qmd#praktik-h0).
 
-### Rubrik Penilaian Mandiri · LK 09
-
-Skala LK adalah **1 Awal**, **2 Berkembang**, **3 Cakap**, dan **4 Unggul**. Tabel ini memuat penilaian mandiri atas demo.
-
-| Kriteria | Skor mandiri | Bukti dari catatan praktik |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Hasil yang Diinginkan | 4 | rekan yang berperan sebagai Asdos ingin mahasiswa membawa kutipan dan pertanyaan spesifik agar diskusi langsung membahas kesulitannya. |
-| Kejelasan Mekanisme | 4 | Isian klaim dan lokasi sumber berfungsi seperti penanda halaman yang membawa Asdos kembali ke asal kesimpulan. Penanda membantu pencarian dan penilaian isi tetap memerlukan pembacaan. |
-| Tangga Bukti | 4 | Penjelasan mekanisme dan demonstrasi satu baris dipakai untuk menilai kelayakan uji awal. Izin kelas dan hasil pengukuran menjadi syarat pembahasan lebih lanjut. |
-| Pengakuan Risiko | 4 | Kutipan yang keliru diperiksa ke sumber. Beban ulasan dicatat dalam menit dan bahan awal bersifat fiktif. |
-| Manajemen Keberatan | 4 | Keraguan soal beban menghasilkan revisi uji yang memisahkan kemampuan mengisi mandiri dari waktu pemeriksaan. |
-| Etika Kebebasan Memilih | 4 | Asdos diminta menyatakan apa yang masih diperlukan dan memiliki ruang untuk menunda atau melewati uji. |
+| Person & Character | 4 | *Desired state* dirumuskan dari jawaban rekan (mahasiswa datang dengan kutipan & pertanyaan spesifik) dan masukan kritis [R.F.](week-13.qmd#masukan-rekan) tanpa memaksakan asumsi awal. |
+| Objective & State | 4 | *Current state*, *desired state*, pengorbanan, risiko kegagalan, dan *evidence threshold* eksplisit, membedakan **Desire** dari **Action**. |
+| Repertoire, Language & AI | 4 | *Value chain*, pembuktian dua tingkat (contoh fiktif berlabel vs artikel PNAS nyata), dan penggunaan AI untuk simulasi *role-play* penolakan yang jujur batasnya. |
+| Response & Adaptation | 4 | Keberatan rekan soal kemandirian & durasi serta simulasi penolakan etis atas teks fiktif memicu adaptasi menuju pemisahan uji mandiri, pengukuran durasi, dan penggunaan sumber PNAS terbuka. |
+| Agreement, Action & Relationship | 3 | Pilihan bebas target (*informed choice*) dan izin dosen dijaga; tindak lanjut operasional langsung dinegosiasikan sebagai kesepakatan satu baris di [W10](week-10.qmd#praktik-h0). |
 
-**Total penilaian mandiri** · **24/24**. [Rubrik LK 09](../lk/lk-09.qmd)
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

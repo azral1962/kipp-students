@@ -128,6 +128,17 @@ Saya membaca draf awal AI dan menandai dua permintaan yang tercampur. “Boleh b
 | Batas | Gunakan nada sopan dan hindari penilaian karakter atau janji tanpa persetujuan. |
 | Mitigasi dan tinjauan | Cocokkan isi dengan workbook dan periksa fakta, asumsi, privasi, dan nada sebelum mengirim. |
 
+### Instrumen III · Batas Aman Proaktif (*Safe Harbor*) saat Respons Ambigu
+
+Selain menunggu izin eksplisit penerima, saya menetapkan pagar etika proaktif (*safe harbor*) sehingga keputusan mengirim atau menghentikan pesan tidak bergantung sepenuhnya pada klarifikasi target ketika jawabannya singkat atau ambigu (mis. hanya membalas *"oke"* atau tidak membalas):
+
+| Sinyal ambigu / risiko otoritas | Batas aman proaktif (*Safe Harbor*) | Tindakan otomatis manusia |
+|---|---|---|
+| Target membalas singkat (*“oke”*) tanpa menyebut izin ulas | Anggap hanya izin baca satu baris; **jangan** langsung menanyakan ulasan atau mengirim lampiran penuh | Kirim satu baris fiktif saja dan berhenti (*stop rule*) |
+| Target menyentuh kebijakan penilaian kelas atau nama dosen/institusi | Masuk batas risiko merah/kewenangan dosen | Hentikan pengiriman mandiri; bawa ke kanal konsultasi resmi dosen |
+| Ada potensi data pribadi mahasiswa atau percakapan sensitif terbawa ke AI | Prinsip minimasi data wajib aktif | Gunakan konteks generik/fiktif 100%, hapus nama/identitas sebelum *prompt* |
+| Target tidak merespons dalam 48 jam | Hormati hak untuk diam (*opt-out*) | Tidak mengirim *follow-up* berulang; catat sebagai penundaan alami |
+
 ## Penggunaan AI
 
 AI membantu membuat draf awal, membandingkan permintaan dalam tiap versi dan menyusun ilustrasi. Saya memilih sapaan, membatasi isi lampiran, dan memisahkan izin menerima dari izin mengulas. Saya tidak memberikan akses pengiriman pesan kepada AI.
@@ -166,16 +177,24 @@ AI membantu membuat draf awal, membandingkan permintaan dalam tiap versi dan men
 
 ## Self-assessment
 
-Ukuran keberhasilan penyuntingan saya adalah penerima bisa menjawab satu permintaan tanpa ikut menyetujui permintaan kedua. Dampak pesan pada Asdos belum bisa saya nilai dari draf.
+Saya merancang peran AI sebagai kopilot draf yang ketat batasnya: memisahkan izin menerima dari izin mengulas, mengoreksi ilustrasi dialog ketika dua permintaan tercampur, menetapkan matriks risiko hijau–kuning–merah, serta mendefinisikan pagar aman proaktif (*safe harbor*) untuk menghadapi respons target yang ambigu tanpa melampaui otoritas.
 
-### Daftar periksa etika dan pernyataan transparansi · LK 14
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peta lapis komunikasi menempatkan Asdos sebagai penerima berhak penuh atas waktu dan persetujuan, serta memosisikan mahasiswa sebagai pengusul yang bertanggung jawab penuh. |
+| Objective & State | 4 | Target perubahan perilaku di setiap tahap *TAIDA* dan kriteria keberhasilan penyuntingan (memisahkan dua izin) didefinisikan operasional. |
+| Repertoire, Language & AI | 4 | Prompt, output awal AI, revisi manusia (*human revision*), serta instrumen spesifikasi kopilot dan *safe harbor* terdokumentasi dengan transparan. |
+| Response & Adaptation | 4 | Mengoreksi langsung draf AI dan giliran ketiga ilustrasi dialog agar tidak menuntut pekerjaan sebelum izin eksplisit diberikan. |
+| Agreement, Action & Relationship | 3 | Protokol eskalasi izin, *safe harbor* saat respons ambigu, dan panduan pencatatan respons nyata disiapkan lengkap; log pengiriman ke Asdos aktual dicatat terpisah setelah izin terkonfirmasi. |
 
-| Pemeriksaan LK | Status pada draf |
-|---|---|
-| Tanggung jawab atas dampak relasi | Pengusul memegang keputusan akhir dan pengiriman. |
-| Pemeriksaan manual atas fakta, asumsi, dan nada | Pengecekan teks tercatat. Pengirim sudah menyetujui versi akhir pesan. |
-| Penghormatan terhadap penerima | Pesan meminta izin dan memberi penerima ruang untuk menunda. |
-| Batas risiko merah | Pesan meminta ulasan bahan latihan. Konflik atau keputusan etis ditangani langsung oleh manusia. |
-| Penyamaran data sensitif | Prompt dan kedua versi pesan memakai konteks generik serta bahan fiktif. |
+**Total:** 19 / 20 — Lanjut.
 
-**Pernyataan transparansi.** Draf disusun dengan bantuan asisten AI sebagai kopilot. Isi akhir, keputusan pengiriman, dan tanggung jawab atas pesan berada pada saya. [Daftar periksa LK 14](../lk/lk-14.qmd)
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

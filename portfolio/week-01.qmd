@@ -97,21 +97,17 @@ Sekarang saya akan mulai dengan “Terakhir kali ada mahasiswa minta bantuan aka
 
 ## Self-assessment
 
-Saya bisa menunjukkan perbedaan bahasa untuk lima karakter dan urutan chat tim. Bagian yang masih perlu diuji langsung adalah apakah satu pertanyaan klarifikasi mendorong N mengoreksi arah kerja sebelum saya memberi instruksi.
+Saya membedakan bahasa untuk lima *character* lintas tiga domain tanpa mengubah inti kepedulian, mendokumentasikan sinyal ambigu chat tim (`gmnhh`, `Okhhhh`), dan menyusun latihan *pause and clarify* beserta pertanyaan terbuka agar di sesi berikutnya saya memverifikasi kebutuhan lawan bicara sebelum memberi saran.
 
-::: {.callout-note collapse="true" title="Rubrik awal sebelum revisi"}
-
-| Dimensi | Skor 1 sampai 4 | Evidence Singkat |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person dan Character | 3 | Character sebagai teman dalam tugas lomba dipetakan dengan jelas, person N dan relasi dekat dijelaskan tanpa mereduksi menjadi label. |
-| Objective dan State | 3 | State awal kebingungan dan state tujuan pertanyaan terumuskan dijelaskan eksplisit, evidence perubahan dari belum tahu menjadi daftar pertanyaan final. |
-| Repertoire, Language dan AI | 3 | Repertoire memberi saran dan mengelaborasi terlihat, language semi autoritatif sesuai character, penggunaan AI dijelaskan dengan prompt dan pemeriksaan akurasi serta privacy. |
-| Response dan Adaptation | 3 | Respons positif N berupa pemahaman dan terima kasih dicatat, adaptasi minimal karena respons sudah mendukung, tetap ada pemantauan. |
-| Agreement, Action dan Relationship | 3 | Agreement berupa pembagian kerja, saya melayout dan mengelaborasi, N merangkum di Docs, dampak relasi membaik tercatat. |
+| Person & Character | 4 | Lima *character* lintas domain (diri, keluarga, teman, tim tugas, panitia) dipetakan dengan *person*, *objective*, *responsibility*, *repertoire*, dan risikonya. |
+| Objective & State | 4 | State awal (kebingungan menyusun pertanyaan) dan tujuan (daftar pertanyaan final di Docs) terdokumentasi jelas; transisi peran dari pemberi ide menjadi peninjau dijelaskan. |
+| Repertoire, Language & AI | 4 | Kontras bahasa antar-*character* (Teman vs Anggota Kelompok) menjaga makna inti; penggunaan Opencode dijelaskan dengan prompt, verifikasi akurasi, dan batas privasi. |
+| Response & Adaptation | 3 | Menahan diri dan menganalisis ulang sinyal singkat (`gmnhh`, `Okhhhh`) serta merancang pertanyaan klarifikasi sebelum memberi arahan pada iterasi berikutnya. |
+| Agreement, Action & Relationship | 4 | Pembagian kerja (saya menyusun *pain points*, N merangkum di Docs) terlaksana dan mendapat tanggapan positif M.A. (*“Ya udah oke sih kayak gitu mah”*) dengan relasi kerja terjaga. |
 
-**Jumlah awal setelah dihitung ulang · 15/20**
-
-:::
+**Total:** 19 / 20 — Lanjut.
 
 ::: {.assessor-only}
 

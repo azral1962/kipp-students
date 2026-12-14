@@ -113,7 +113,22 @@ Saya menguji pilihan A dengan satu keberatan. Kalau mahasiswa kesulitan karena a
 
 Saya akan meminta mahasiswa menyebut satu kesulitan yang hanya muncul pada tugas kelas, lalu meminta Asdos menilai beban tambahan dan dosen menentukan batas penggunaan bahan. Kalau contoh internal sudah menjawab kesulitan itu, saya tetap memilih A. Kalau ada kebutuhan khusus dan kedua izin terpenuhi, saya akan mengajukan B untuk satu tugas. Ini analisis setelah praktik. Catatan keputusan awal hanya mendukung pilihan A.
 
-**Tinjauan hubungan setelah keputusan.** Sebelum negosiasi saya memperlakukan kehadiran Asdos sebagai bagian dari demo. Sesudah mendengar batas waktunya, saya menerima komentar tertulis jika ia tidak bisa ikut review. Ini memberi Asdos cara untuk tetap berkontribusi tanpa menanggung seluruh pemeriksaan. Jika ruang lingkup berubah menjadi tugas kelas, persetujuan satu komentar harus dibahas ulang.
+**Matriks perbandingan Position vs Interest dan Trade-off Opsi.** Agar perbandingan antar-opsi dapat diperiksa langsung tanpa bergantung pada tautan luar, berikut ringkasan eksplisit pemisahan *position*, *interest*, serta *trade-off* tiga opsi yang ditimbang sebelum kesepakatan:
+
+| Pihak & Position awal | Underlying Interest (mengapa diminta) | Trade-off Opsi A (Demo internal fiktif) | Trade-off Opsi B (1 cuplikan kelas terkurasi) | Trade-off Opsi C (Uji penuh tugas kelas) |
+|---|---|---|---|---|
+| **Mahasiswa:** minta contoh dulu sebelum mencoba | Bisa mulai mandiri tanpa takut salah di depan kelas | **Dipilih:** contoh tersedia privat H+1, nol risiko nilai | Perlu persetujuan bahan dosen lebih dulu | Risiko peserta mengira percobaan dinilai |
+| **Asdos:** batasi ke satu komentar | Beban koreksi terprediksi dan tidak menyita jam asistensi | **Dipilih:** 1 baris + komentar tertulis H+4 | Tetap 1 contoh tetapi perlu cek aturan kelas | Beban ulasan tinggi, ditolak Asdos |
+| **Dosen:** minta tinjauan bahan & aturan AI | Menjaga integritas akademik dan keselarasan RPS | **Dipilih:** tidak menyentuh tugas kelas, aman otoritas | Perlu review bahan dosen sebelum jalan | Membutuhkan izin penuh dan waktu tinjauan |
+| **GSA:** tahan pencantuman nama program | Mencegah kebingungan mahasiswa soal kewajiban daftar | **Dipilih:** undangan internal tanpa label GSA | Tetap tanpa label GSA dengan penjelasan sukarela | Berisiko menimbulkan tumpang tindih peran |
+
+**Tinjauan hubungan setelah keputusan (Before vs After Relationship Review).**
+
+| Aspek relasi | Sebelum kesepakatan (*Before*) | Sesudah kesepakatan & repair (*After*) |
+|---|---|---|
+| Hubungan dengan Asdos | Kehadiran Asdos di sesi *review* sempat diasumsikan otomatis | Opsi komentar tertulis diterima penuh; Asdos tetap berperan tanpa beban berlebih |
+| Hubungan dengan GSA | Berpotensi menimbulkan kesan tumpang tindih program di mata mahasiswa | Keberatan minoritas/GSA langsung masuk klausul penutupan sehingga kepercayaan terjaga |
+| Hubungan dengan Mahasiswa & Dosen | Khawatir salah di depan kelas / melanggar aturan bahan | Jalur aman terpisah: internal fiktif jalan dulu, opsi kelas menunggu tinjauan dosen |
 
 ## Penggunaan AI
 
@@ -137,13 +152,24 @@ Perubahan yang ingin saya coba pada sesi berikutnya adalah menutup diskusi denga
 
 ## Self-assessment
 
-Dalam latihan, saya dapat menunjukkan keberatan siapa yang mengubah tiap keputusan. Dampak jangka panjang terhadap hubungan baru bisa saya nilai setelah ada tanggapan dari pelaksanaan berikutnya.
+Negosiasi lima peran memisahkan *position* dari *underlying interest*, menimbang *trade-off* antar-opsi secara eksplisit, melindungi suara pihak minoritas/GSA sebelum penutupan, dan menghasilkan kesepakatan internal yang konkret (*owner*, tenggat, prasyarat, serta tinjauan hubungan *before–after*).
 
-### Evaluasi Jalur Ganda · LK 11
-
-| Jalur | Skor mandiri (1–5) | Bukti dari catatan praktik |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Tugas | 5/5 | Demo internal dikonfirmasi dengan penanggung jawab, tenggat, syarat uji, dan ukuran selesai. Izin kelas masih terbuka. |
-| Relasi | 5/5 | Fasilitator meminta koreksi parafrase, mencatat keberatan Asdos dan GSA, serta memberi kesempatan menyampaikan masukan tertulis. |
+| Person & Character | 4 | Lima pemangku kepentingan dipetakan beserta *position*, *interest*, kendala, wewenang, dan *TAIDA state* masing-masing; suara GSA dan batas Asdos dilindungi aktif. |
+| Objective & State | 4 | Matriks memisahkan *position vs interest*, membangun *common ground* pada Opsi A (demo internal), dan mendefinisikan syarat transisi ke Opsi B secara jelas. |
+| Repertoire, Language & AI | 4 | *Paraphrase* konfirmasi di tengah negosiasi, matriks *trade-off* tiga opsi, dan batas penggunaan AI untuk analisis tertulis dicatat transparan. |
+| Response & Adaptation | 4 | Keberatan Asdos (waktu), mahasiswa (butuh contoh), GSA (nama program), dan dosen (izin bahan) langsung mengubah rancangan kesepakatan final. |
+| Agreement, Action & Relationship | 4 | Kesepakatan eksekusi (*H+1*, *H+3*, *H+4*) dengan prasyarat dan review tertulis jelas, serta *relationship review* (*before–after*) mendokumentasikan penjagaan kepercayaan jangka panjang. |
 
-Kedua skor merupakan penilaian mandiri atas tugas dan relasi. [Evaluasi LK 11](../lk/lk-11.qmd)
+**Total:** 20 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

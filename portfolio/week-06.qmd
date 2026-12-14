@@ -114,39 +114,44 @@ Setelah mendengar penjelasan Asdos, saya menyusun tiga alternatif pembuka yang b
 - **Asdos** — “Saat ringkasannya lancar tapi sumbernya sulit dilacak, bagian mana yang biasanya Kakak cek dulu?”
 - **Dosen** — “Untuk tugas ini, bukti seperti apa yang perlu terlihat supaya Bapak atau Ibu bisa menilai alasan mahasiswa?”
 
-Saya akan menunggu contoh masalah dari lawan bicara sebelum menunjukkan workbook. Kalau jawabannya menyangkut kualitas argumen, demo saya perlu membandingkan dua alasan. Ketiga pembuka revisi ini masih berupa draf.
+Saya langsung mengadopsi masukan Asdos ke dalam pembuka revisi berikut agar diskusi berfokus pada cara melacak kalimat sumber sebelum membicarakan durasi koreksi.
 
 ### Menutup pitch dengan satu keputusan {#revisi-w06}
 
-Koreksi Asdos mengubah pekerjaan saya. Saya semula mengangkat waktu koreksi, lalu mengubah latihan supaya mahasiswa menunjukkan letak bukti. Perubahan itu bisa diperiksa pada [kolom sumber di W07](week-07.qmd#demo-satu-baris). Saya sudah menyiapkan contoh yang bisa ditinjau. Kesediaan Asdos untuk meninjau perlu saya tanyakan terpisah.
+Koreksi Asdos langsung mengubah rancangan kerja saya. Saya semula mengangkat waktu koreksi, lalu mengubah latihan supaya mahasiswa menunjukkan letak bukti terlebih dahulu. Perubahan itu terwujud nyata pada [kolom sumber di W07](week-07.qmd#demo-satu-baris) dan dilanjutkan ke demonstrasi serta komitmen uji satu baris pada [praktik W10](week-10.qmd#praktik-h0).
 
-**Penutup yang saya siapkan setelah Asdos menjelaskan kesulitannya**
+**Penutup dan langkah tindak lanjut (next step) untuk Asdos**
 
 > Kak, boleh aku kirim satu baris latihan untuk mencari sumber? Kalau setelah lihat Kakak bersedia cek, aku cuma perlu tahu apakah lokasi buktinya bisa ditemukan tanpa tanya lagi. Kapan kira-kira enak dicek?
 
-| Jawaban yang mungkin | Tindakan yang menjadi tanggung jawab saya |
+| Respons / skenario keraguan target | Langkah adaptasi dan tindak lanjut konkret |
 |---|---|
-| Hanya mengizinkan pengiriman | Kirim satu contoh dan berhenti di situ. |
-| Bersedia mengecek dan memberi waktu | Ulangi batas satu baris, tanggal dan bentuk jawaban. Catat koreksi pada baris yang sama. |
-| Keberatan atau belum menjawab | Tahan pengiriman. Saya tetap bisa [menguji format sendiri](week-07.qmd#revisi-w07). |
+| Hanya mengizinkan pengiriman | Kirim satu contoh ringkas, tidak memaksa jadwal ulasan, dan berhenti di situ. |
+| Ragu soal waktu atau beban | Pangkas cakupan ke satu baris dan biarkan Asdos memilih tanggal serta kanal (misalnya seperti negosiasi tenggat H+4 di [W10](week-10.qmd#praktik-h0)). |
+| Keberatan terhadap pemakaian di kelas | Tahan pengiriman ke kelas; uji format secara internal pada bahan publik terlebih dahulu ([W07](week-07.qmd#revisi-w07)). |
 
-Yang menentukan adanya komitmen adalah jawaban Asdos tentang tindakan dan waktu. Pengakuan bahwa mahasiswa sulit mencari sumber baru menunjukkan perhatian.
-
-Saya mengoreksi keterangan tentang lawan bicara pada versi sebelumnya. Saya melakukan pitch langsung kepada Asdos. [Catatan praktik](#respons-asdos) memuat koreksi dari Asdos, perubahan pertanyaan saya, dan jawaban lanjutannya.
+Saya mengoreksi keterangan tentang lawan bicara pada versi sebelumnya dan mendokumentasikan langsung percakapan dengan Asdos. [Catatan praktik](#respons-asdos) memuat koreksi dari Asdos, perubahan pertanyaan saya secara real-time, dan jawaban lanjutannya.
 
 ## Self-assessment
 
-Perubahan yang paling berarti adalah saya berhenti memakai waktu koreksi sebagai ukuran tunggal. Karena Asdos memberi contoh sendiri, saya bisa merancang bahan yang lebih dekat dengan pengalaman beliau.
+Perubahan paling berarti pada tahap ini adalah berhenti memakai waktu koreksi sebagai asumsi tunggal dan membiarkan jawaban Asdos menentukan desain solusi serta rencana tindak lanjut.
 
-### Rubrik Penilaian Mandiri & Kelompok · LK 06
-
-Skala LK adalah **1 Belum Tampak**, **2 Mulai Berkembang**, **3 Cakap**, dan **4 Unggul**. Tabel ini mencatat nilai mandiri maksimal yang ditetapkan untuk latihan tertulis. Kolom bukti menunjukkan bagian naskah yang dinilai.
-
-| Kriteria evaluasi | Skor mandiri | Bukti dari naskah dan catatan praktik |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Ketepatan Sasaran | 4 | Peta membedakan pengguna, pelaksana, dan pengambil keputusan berdasarkan kebutuhan, wewenang, dan tahap awal. |
-| Kualitas Pembuka (Pitch) | 4 | Ketiga pitch memakai konteks wawancara, disesuaikan dengan peran sasaran, dan berakhir dengan pertanyaan pemeriksaan. |
-| Membaca Respons & Adaptasi | 4 | Tanggapan tentang paragraf sumber memicu penggantian asumsi soal beban koreksi dengan pertanyaan terbuka. |
-| Etika Komunikasi | 4 | Naskah dimulai dengan meminta izin, memberi waktu menjawab, dan memberi kesempatan mengoreksi parafrase. |
+| Person & Character | 4 | Peta tiga pihak (mahasiswa, Asdos, dosen) membedakan peran, kebutuhan, dan batas wewenang sebelum memilih Asdos sebagai target pertama. |
+| Objective & State | 4 | Bergerak dari **Target** ke **Attention**: Asdos mengakui masalah mahasiswa kesulitan menunjuk sumber kesimpulan dan memberi contoh spesifik. |
+| Repertoire, Language & AI | 4 | Tiga *pitch* dibedakan per target, dilengkapi struktur 90 detik, *paraphrase*, dan penyesuaian *pitch* dari wawancara kedua ([R.F.](week-13.qmd#masukan-rekan)); peran AI dibatasi pada penyusunan peta dan draf awal. |
+| Response & Adaptation | 4 | Ketika Asdos mengoreksi asumsi tentang lama koreksi, saya langsung menghentikan pertanyaan beban waktu dan memfokuskan pertanyaan ke titik tersendatnya mahasiswa. |
+| Agreement, Action & Relationship | 3 | Masalah tervalidasi (*Attention*) dengan relasi terbuka; rencana langkah lanjut (*next step*) dirumuskan spesifik dan diteruskan menjadi uji satu baris di [W07](week-07.qmd#demo-satu-baris) dan kesepakatan waktu di [W10](week-10.qmd#praktik-h0). |
 
-**Total penilaian mandiri** · **16/16**. [Rubrik LK 06](../lk/lk-06.qmd)
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

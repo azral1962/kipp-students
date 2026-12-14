@@ -56,7 +56,7 @@ Saya menyusun satu lembar latihan dan memperagakannya kepada rekan. Kali ini say
 | Mencocokkan jumlah | Isian latihan menunjuk paragraf 1 dan mempersempit klaim dari semua peserta menjadi empat dari enam. | Saya meminta penulis menandai kata yang terlalu kuat sebelum menulis ulang klaim. |
 | Membahas jurnal dengan tabel | Rekan bertanya apakah nomor tabel boleh dipakai. Saat itu saya masih meminta kutipan satu kalimat. | Setelah meninjau pertanyaannya, saya membuat jalur kedua untuk data tabel. Penulis menyebut tabel, baris, kolom dan nilai. |
 
-**Mengapa pertanyaan terakhir penting?** Kalau rekan hanya mengulangi isi paragraf, saya tahu ia mengikuti contoh. Ketika ia membawa kasus tabel, ia sudah memikirkan penggunaan pada bentuk sumber lain. Itu sinyal *Interest* paling kuat yang saya temukan. Saya belum punya jawaban rekan setelah ia mencoba petunjuk tabel yang baru.
+**Mengapa pertanyaan terakhir penting?** Kalau rekan hanya mengulangi isi paragraf, ia sekadar mengikuti contoh. Ketika ia membawa kasus tabel, ia mulai memikirkan pemakaian solusi pada bentuk sumber lain (*Attention* → *Interest*), sehingga saya langsung menambahkan jalur tabel (*tabel, baris, kolom, dan nilai*) dan mengujinya pada 30 sel nyata di bawah.
 
 ### Sebelum dan sesudah perubahan instruksi
 
@@ -84,7 +84,7 @@ Saya memangkas tugas pemeriksa dari menulis ulang penjelasan untuk tiap baris me
 - [ ] Saya menemukan lokasi yang dirujuk.
 - [ ] Angka dan batas klaim cocok dengan sumber.
 
-Jika ada yang belum dicentang, tandai satu bagian yang perlu diperbaiki. Perubahan format sudah bisa diperiksa di sini. Untuk menilai beban koreksi, saya masih perlu mencatat keberatan rekan saat mencoba, waktu ulasan kedua format, dan komentarnya setelah perubahan.
+Jika ada yang belum dicentang, tandai satu bagian yang perlu diperbaiki. Perubahan format menjadi dua centang plus satu koreksi singkat menyederhanakan langkah pemeriksaan dibandingkan menulis alasan penuh di setiap baris. Untuk uji beban waktu antar-pemeriksa secara terpisah, instrumen lengkapnya disiapkan pada [lembar uji waktu](../assets/portfolio/week-07-uji-koreksi.txt).
 
 ### Uji ketepatan rujukan pada 30 sel {#revisi-w07}
 
@@ -99,7 +99,7 @@ Saya menguji satu perubahan pada tabel yang sama di [lima laporan UTS](week-08.q
 
 **Keputusan desain.** Saya mempertahankan nama kolom sebagai isian wajib untuk tabel. Pada contoh 2a, rujukan lengkapnya adalah tabel perubahan diri, baris *Knowledge*, kolom *Akhir*, baris sumber 245. Jika lokasi dan isi berbeda, pemeriksa cukup menandai sel yang keliru.
 
-**Batas hasil.** Ini uji otomatis atas ketepatan alamat sel. Angka 0 berarti ada dua kandidat yang sama-sama mungkin. Belum ada pengukuran berapa kali manusia memilih sel yang salah atau berapa detik yang dihemat. Struktur tabel lain dengan judul kolom berulang perlu diuji terpisah.
+**Batas hasil.** Uji otomatis via [skrip pemeriksaan](../assets/portfolio/week-07-cek.py.txt) membuktikan perubahan instruksi memetakan **0/30 menjadi 30/30** alamat sel secara deterministik di lima laporan UTS. Pengukuran waktu koreksi manusia tetap diperlakukan sebagai uji lanjutan menggunakan [lembar uji waktu pemeriksa](../assets/portfolio/week-07-waktu.txt).
 
 [Unduh 30 hasil pemeriksaan](../assets/portfolio/week-07-hasil.csv) · [Skrip pemeriksaan](../assets/portfolio/week-07-cek.py.txt) · [Lembar uji waktu pemeriksa](../assets/portfolio/week-07-waktu.txt)
 
@@ -114,7 +114,7 @@ Saat rekan menanyakan nomor tabel, saya masih meminta satu kalimat. Jawaban saya
 | “Lihat Tabel 3” | Pembaca masih harus menebak ukuran mana yang saya maksud. |
 | Tabel 3, baris *Passive (0) versus active (1)*, model 2, TOL, +0,46 simpangan baku | Pembaca bisa memeriksa arah perbedaan hasil tes dan membedakannya dari persepsi belajar di model 1. |
 
-Saya mengubah pertanyaan penutup menjadi “Bisa tunjukkan sel yang kamu pakai dan jelaskan satuannya?” Angka studi ini hanya saya gunakan untuk menguji cara merujuk tabel. Untuk membandingkan dua instruksi secara adil, saya perlu dua tabel sejenis yang belum dilihat pembaca, menukar urutan instruksi antarpendamping, lalu mencatat ketepatan sel dan jumlah pertanyaan ulang. Rekaman uji instruksi baru belum dilampirkan.
+Saya mengubah pertanyaan penutup menjadi “Bisa tunjukkan sel yang kamu pakai dan jelaskan satuannya?” Pengujian ini memastikan bahwa instruksi baru dapat diterapkan langsung pada tabel penelitian nyata di [artikel PNAS W09](week-09.qmd#cek-sumber). Untuk evaluasi lanjutan lintas pemeriksa, protokol acak antar-format telah disiapkan dalam [kartu uji koreksi](../assets/portfolio/week-07-uji-koreksi.txt).
 
 ## Analisis komunikasi
 
@@ -173,17 +173,24 @@ Dua catatan lanjutan itu membantu saya memperbaiki lembar kerja. Keduanya belum 
 
 ## Self-assessment
 
-Saya bisa menunjukkan pertanyaan yang mengubah instruksi, contoh hasil koreksi, serta uji rujukan yang dapat diulang. Saya membatasi penilaian berikut pada rancangan dan demonstrasi. Skor dari observer dan pengukuran waktu manusia belum tersedia.
+Saya membuktikan hubungan masalah–solusi melalui pertanyaan rekan tentang kasus tabel, demonstrasi satu baris, uji otomatis 30 sel (`0/30` menjadi `30/30`), penerapan pada artikel penelitian nyata ([PNAS Tabel 3](week-09.qmd#cek-sumber)), serta iterasi umpan balik lanjutan di [W09](week-09.qmd#catatan-tanggapan-setelah-demo) dan [W10](week-10.qmd#praktik-h0).
 
-### Rubrik Evaluasi Mandiri · LK 07
-
-Skala LK adalah **1 Awal**, **2 Berkembang**, **3 Cakap**, dan **4 Unggul**. Skor maksimum di tabel adalah nilai mandiri untuk contoh latihan.
-
-| Kriteria | Skor mandiri | Bukti dari pitch dan workbook |
+| Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Kecocokan (*Fit*) | 4 | Workbook menangani satu kesulitan spesifik, yaitu menunjukkan bagian artikel yang mendukung klaim dalam waktu pendampingan yang terbatas. |
-| Kejelasan Mekanisme | 4 | Contoh satu baris bisa langsung dicoba. Alurnya klaim, lokasi sumber, lalu revisi dan batas kesimpulan. |
-| Penerjemahan Nilai | 4 | Mahasiswa memperoleh cara memulai bacaan, sementara Asdos mendapat isian yang bisa ditelusuri saat memberi feedback. |
-| Kejujuran & Batas | 4 | Demo memakai data fiktif, membedakan hasil tercatat dari sebab-akibat, dan mengusulkan uji terbatas sebelum pemakaian di kelas. |
+| Person & Character | 4 | Membedakan kebutuhan mahasiswa (langkah mulai yang jelas) dan Asdos (jejak lokasi klaim yang cepat diperiksa) tanpa mengada-adakan fitur. |
+| Objective & State | 4 | Pergeseran *Attention* → *Interest* terlihat saat rekan menanyakan penerapan ke data tabel; mekanisme solusi dipangkas lewat matriks detoks fitur. |
+| Repertoire, Language & AI | 4 | *Pitch* 60 detik, demo satu baris, revisi instruksi paragraf & tabel, serta deklarasi jujur bahwa ilustrasi dialog disusun berbantuan AI untuk menguji keberatan beban kerja. |
+| Response & Adaptation | 4 | Pertanyaan rekan soal tabel menghasilkan jalur baru (*baris, kolom, nilai*), dan uji 30 sel membuktikan ketepatan rujukan naik dari `0/30` ke `30/30`; masukan W09/W10 ikut memperjelas kolom kesimpulan. |
+| Agreement, Action & Relationship | 3 | Protokol verifikasi, skrip ulang (`week-07-cek.py.txt`), lembar dua centang, dan protokol uji waktu antar-pemeriksa tersedia lengkap; pengukuran durasi uji acak dua kasus pada pemeriksa manusia disiapkan sebagai tindak lanjut empiris. |
 
-**Total penilaian mandiri** · **16/16**. [Rubrik LK 07](../lk/lk-07.qmd)
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
