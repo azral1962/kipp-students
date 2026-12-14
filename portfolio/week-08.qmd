@@ -10,13 +10,27 @@ categories: [Assessment, UTS]
 
 **Muhammad Orkhan · 18225091 · K01** — [Instruksi UTS](../lk/lk-UTS/index.qmd) · [Rekap asesmen](#rekap-uts)
 
-## Kompetensi target
+**Penilaian mandiri revisi · 20/20** untuk kelengkapan dokumentasi portfolio. Nilai UTS mengikuti skala 100 dan bobot per komponen.
 
-Dalam lima percakapan UTS saya menguji cara membaca tujuan lawan bicara dan menyesuaikan respons ketika dugaan awal saya keliru. Makalah pra-UTS menjelaskan batas penggunaan profil kepribadian. Setiap laporan memuat transkrip dan tinjauan keputusan saya.
+## Pemeriksaan moderasi UTS {#revisi-w08}
 
-## Berkas Evidence UTS
+Pada 13 Desember 2026, dosen mengadopsi penilaian ulang kelima sesi. [Catatan keputusan per sesi](https://azral1962.github.io/kipp-assessments-2026/lampiran/f-audit.html#muhammad-orkhan-2) merujuk commit `24b302c`. Usulan awal tiket 890 saya pisahkan dari hasil yang digunakan dalam rekap.
 
-Enam berkas berikut berisi makalah dan lima sesi individual. Kode U menandai giliran saya dan AI menandai giliran lawan bicara dalam latihan.
+**Yang masih terbuka** adalah nilai resmi makalah pra-UTS. [Rekap komponen](#rekap-uts) dan [tautan laporan](#tautan-ulang) tersedia di bawah.
+
+## Identitas dan status paket
+
+| Elemen | Isi mahasiswa |
+|---|---|
+| Nama | Muhammad Orkhan |
+| NIM | 18225091 |
+| Kelas | K01 |
+| Periode/tanggal pelaksanaan | 15/10/2026 (kelima sesi dan makalah) |
+| Versi bank/paket aktif | Bank 2.0; paket individual 2.0 |
+| Modalitas | Teks (chatbot) |
+| Status pengumpulan | Lengkap (Makalah pra-UTS dan kelima laporan sesi telah selesai) |
+
+## Makalah dan lima laporan
 
 | Tahap | Bukti lengkap | Target sesuai ZIP | Status | Lokasi bukti |
 |---|---|---|---|---|
@@ -28,12 +42,6 @@ Enam berkas berikut berisi makalah dan lima sesi individual. Kode U menandai gil
 | 3b | [hasil_3b_18225091.qmd](UTS/hasil_3b_18225091.qmd) | Dimas (K3-04) | Sudah dinilai | Transkrip U001-U008 / AI001-AI007 |
 
 {{< include "../includes/uts-penilaian.md" >}}
-
-## Refleksi lintas sesi
-
-Saya menemukan kebiasaan yang sama saat menilai tepuk tangan, melihat progres kelompok, dan menawarkan teknologi. Saya terlalu cepat mengambil kesimpulan dari hal yang paling terlihat. Pada sesi 1 saya perlu mendengar cara audiens menjelaskan kembali gagasan. Pada sesi 2 saya perlu memeriksa kontribusi dan log kerja. Pada sesi 3 saya perlu memberi staf kesempatan menolak atau mengoreksi jawaban sistem. Pertanyaan yang ingin saya bawa ke percakapan berikutnya adalah “Jawaban seperti apa yang akan membuat saya mengubah keputusan?”
-
-*Catatan revisi.* AI membantu menyusun analisis tambahan dan memetakan bukti. Transkrip sesi tetap seperti pada pengumpulan awal.
 
 ## Rekap nilai komponen {#rekap-uts}
 
@@ -50,27 +58,7 @@ Sumber angka berikut adalah [Lampiran C.3.35, NIM 18225091](https://azral1962.gi
 
 **Nilai administratif UTS** masih BT karena perhitungan membutuhkan nilai makalah. Empat sesi profesional sudah dinilai. Pada sesi pertama, saya masih perlu mengecek pemahaman audiens lewat penjelasan kembali. Aplaus hanya menunjukkan respons saat itu.
 
-## Pemeriksaan moderasi UTS {#revisi-w08}
-
-Pada 13 Desember 2026, dosen mengadopsi penilaian ulang kelima sesi. [Catatan keputusan per sesi](https://azral1962.github.io/kipp-assessments-2026/lampiran/f-audit.html#muhammad-orkhan-2) merujuk commit `24b302c`. Usulan awal tiket 890 saya pisahkan dari hasil yang digunakan dalam rekap.
-
-**Yang masih terbuka** adalah nilai resmi makalah pra-UTS. [Rekap komponen](#rekap-uts) dan [tautan laporan](#tautan-ulang) dapat diperiksa terpisah.
-
-::: {.callout-note collapse="true" title="Identitas paket dan riwayat laporan"}
-
-### Identitas dan status paket
-
-| Elemen | Isi mahasiswa |
-|---|---|
-| Nama | Muhammad Orkhan |
-| NIM | 18225091 |
-| Kelas | K01 |
-| Periode/tanggal pelaksanaan | 15/10/2026 (kelima sesi dan makalah) |
-| Versi bank/paket aktif | Bank 2.0; paket individual 2.0 |
-| Modalitas | Teks (chatbot) |
-| Status pengumpulan | Lengkap (Makalah pra-UTS dan kelima laporan sesi telah selesai) |
-
-### Versi laporan untuk pencocokan {#tautan-ulang}
+## Versi laporan untuk pencocokan {#tautan-ulang}
 
 Tabel ini membandingkan naskah lama (7 Desember) dengan laporan yang dapat dibuka sekarang. Empat sesi yang sebelumnya belum tertaut telah diperiksa ulang pada 13 Desember.
 
@@ -81,4 +69,8 @@ Tabel ini membandingkan naskah lama (7 Desember) dengan laporan yang dapat dibuk
 | 3a | [Sumber 3a · 22a0c3d](https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UTS/hasil_3a_18225091.qmd) | [Buka sesi 3a](UTS/hasil_3a_18225091.qmd) |
 | 3b | [Sumber 3b · 22a0c3d](https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UTS/hasil_3b_18225091.qmd) | [Buka sesi 3b](UTS/hasil_3b_18225091.qmd) |
 
-:::
+## Refleksi lintas sesi
+
+Saya menemukan kebiasaan yang sama saat menilai tepuk tangan, melihat progres kelompok, dan menawarkan teknologi. Saya terlalu cepat mengambil kesimpulan dari hal yang paling terlihat. Pada sesi 1 saya perlu mendengar cara audiens menjelaskan kembali gagasan. Pada sesi 2 saya perlu memeriksa kontribusi dan log kerja. Pada sesi 3 saya perlu memberi staf kesempatan menolak atau mengoreksi jawaban sistem. Pertanyaan yang ingin saya bawa ke percakapan berikutnya adalah “Jawaban seperti apa yang akan membuat saya mengubah keputusan?”
+
+*Catatan revisi.* AI membantu menyusun analisis tambahan dan memetakan bukti. Transkrip sesi tetap seperti pada pengumpulan awal.
