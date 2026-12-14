@@ -1,12 +1,42 @@
 ---
 aliases: ["/portfolio/UAS/03-showcase.html"]
 title: "Showcase dan Hasil"
+status: "Revisi 13 Desember 2026"
 ---
 
-[Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
+[Indeks dan matriks bukti](index.qmd)
 
+## Demonstrasi lima menit
 
-**Status.** Paper dan deck tersedia sebagai bahan showcase untuk peninjauan penulis. Tanggal, materi final yang dipakai, dan bukti pelaksanaan showcase Tim 02 masih perlu ditautkan. [Panduan showcase Triune](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/assessments/showcase-guide.md) · [Bab 6 panduan resmi](https://azral1962.github.io/kipp-uas-2026/chapters/06-diseminasi-paper-dan-slide.html)
+Untuk mahasiswa yang sudah bisa menghitung persentase, saya mulai dengan satu pertanyaan. Sebuah tes mendeteksi 90% orang sakit. Jika hasil seseorang positif, cukupkah informasi itu untuk menghitung peluang ia sakit?
+
+**Menit 0–1.** Minta peserta menulis kelompok yang menjadi acuan angka 90%. Tahan dulu jawaban numerik. [Masukan pada #64](https://github.com/azral1962/kipp-triune-academic-commons/pull/64#discussion_r4820601551) mengingatkan bahwa angka 22% belum bisa dihitung dari satu persentase.
+
+**Menit 1–2.** Buka [Form A, soal 2](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L156-L166). Dari 1.000 orang, 3% sakit. Tes mendeteksi 90% yang sakit dan keliru menandai 10% yang sehat. Minta peserta menunjuk semua hasil positif.
+
+| Kelompok | Positif | Negatif | Total |
+|---|---:|---:|---:|
+| Sakit | 27 | 3 | 30 |
+| Sehat | 97 | 873 | 970 |
+| Total | 124 | 876 | 1.000 |
+
+**Menit 2–3.** Bandingkan 27/30 dengan 27/124 ≈ 21,8%. Pembilangnya sama. Minta peserta menjelaskan mengapa 97 orang sehat tetap masuk hitungan kedua. Jika jawabannya 27/1.000, coret kolom negatif sebelum mengulang.
+
+**Menit 3–4.** Peragakan kritik pada [K-L02](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd#L93-L118). Dalam contoh inspeksi kedua, chatbot simulasi menjawab 80%. Minta dua kalimat yang membedakan arah peluang dan memasukkan 16 tanda keliru. Jawaban 16/32 saja belum menunjukkan kedua alasan.
+
+**Menit 4–5.** Sampaikan bahwa [dua dari empat peserta](02-review-dan-uji.qmd) memenuhi target paket, tetapi tidak ada yang mendapat nilai penuh pada kritik. Ajak peserta mencoba latihan K-L02 selama 15 menit dan menyimpan jawaban awal untuk teman pemeriksa. Soal berikut dikerjakan terpisah setelah tes kelas.
+
+## Tiket keluar tanpa AI {#kiriman}
+
+Dari 200 kiriman, 40 terlambat. Sistem memberi peringatan pada 75% kiriman terlambat dan 10% kiriman tepat waktu. Jika ada peringatan, berapa peluang kiriman itu terlambat? Jelaskan perbedaan hasilmu dengan 75%. Tulis jawaban sebelum membuka pemeriksaan.
+
+::: {.callout-note collapse="true"}
+## Kunci dan keputusan teman pemeriksa
+
+Ada 30 peringatan dari 40 kiriman terlambat dan 16 dari 160 yang tepat waktu. Jawabannya 30/46 ≈ 65,22%. Angka 75% memakai semua kiriman terlambat sebagai acuan. Beri satu tanda untuk nilai benar dan satu lagi untuk asal kedua kelompok serta arah 75%. Jika kurang dari dua tanda, pilih [latihan perbaikan](01-penugasan-kontribusi.qmd) dan coba situasi lain. Soal sintetis ini belum diuji pada peserta.
+:::
+
+## Bahan dan status pelaksanaan
 
 | Artefak | Paper | Bahan showcase 5 menit |
 |---|---|---|
@@ -14,26 +44,4 @@ title: "Showcase dan Hasil"
 | S-L02 | [Paper kuis formatif](paper-s-l02.qmd) | [Deck S-L02](deck-s-l02.qmd) |
 | P-L02 | [Paper prompt penguji](paper-p-l02.qmd) | [Deck P-L02](deck-p-l02.qmd) |
 
-Deck mengikuti urutan dilema dan target, akar masalah, mekanisme, bukti dan batasan, serta ajakan mencoba. Masing-masing memakai lima slide dengan diagram Mermaid dan catatan pembicara. Alur di bawah bisa dipakai untuk demo paket bersama. Tautkan materi C-L01 yang dipakai setelah Tim 01 dan Tim 02 menyepakatinya.
-
-## Alur demo TAIDA
-
-| Tahap | Isi demo | Bukti |
-|---|---|---|
-| Target | Mahasiswa yang belum belajar probstat mampu membedakan peluang positif jika sakit dengan peluang sakit jika hasil tes positif. Ukur lewat tabel 2×2 dan soal transfer tanpa AI. | [C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files) |
-| Attention | Buka dengan contoh tes yang mendeteksi 90% orang sakit. Ajak audiens menebak peluang seseorang benar-benar sakit jika hasilnya positif, lalu tunjukkan sekitar 22% pada contoh Form A. | [Form A C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files) |
-| Interest | Tunjukkan cara tabel 2×2 memperjelas penyebut, lalu gunakan pertanyaan K-L02 untuk mengecek apakah audiens bisa menerangkan alasannya dengan kata sendiri. | [K-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files) · [Alur belajar](https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files) |
-| Desire | Peragakan satu latihan formatif S-L02 dan satu contoh input–output P-L02. Tunjukkan cara membandingkan umpan balik AI dengan rujukan dan hitungan manual. | [S-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files) · [P-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files) |
-| Action | Minta audiens mencoba satu soal transfer tanpa AI dan menunjukkan letak kesalahan pada jawaban chatbot. Tutup dengan hasil uji dan satu perbaikan untuk putaran berikutnya. | [Skor dan tindak lanjut C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files) |
-
-**Hasil yang bisa ditampilkan.** Pada empat pengguna luar tim, skor rata-rata naik dari 3 menjadi 7,5/10. Dua peserta memenuhi seluruh kriteria, sementara tidak ada yang mendapat skor penuh pada S4. Rencana perbaikannya adalah memberi waktu tambahan atau mempersingkat S4, lalu menguji ulang. Laporkan hasil sebagai temuan dari alur ringkas dan sampaikan keterbatasannya. [Review, uji, dan revisi](02-review-dan-uji.qmd)
-
-## Peran individu, tim, dan AI
-
-- **II · Individu.** Orkhan menulis materi metakognisi, Cecilia menyiapkan latihan formatif, dan Daffa menyusun prompt penguji. Winda ikut menetapkan rute belajar dan menilai jawaban. Virdhi mendokumentasikan TAIDA serta membantu sesi uji. [Jejak kontribusi](01-penugasan-kontribusi.qmd)
-- **CI · Tim.** Tim 01–02 menyepakati rute dan kriteria sebelum pengujian. Instrumen, hasil pilot, penilaian bersama, dan masukan pengguna menjadi bahan evaluasi. [C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files)
-- **AI · Alat bantu.** Gemini web dipakai sebagai tutor pada alur ringkas dengan P-L01 v0.4. AI juga membantu penyusunan materi. Penilai manusia memeriksa kunci dan skor. Contoh keluaran P-L02 dapat dipakai untuk demo dengan label contoh. [Deklarasi dan batas uji](02-review-dan-uji.qmd)
-
-**Konfirmasi dengan Winda.** Komentar PR #61 menyebut Winda mengoordinasikan slide showcase Tim 02. Tautkan bahan final yang disepakati dan catat deck yang digunakan. [Komentar PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7469131490)
-
-**Lengkapi setelah showcase.** Tambahkan tanggal, nama presenter dan perannya, tautan slide atau rekaman, satu pertanyaan substantif dan satu saran dari tim lain, jawaban Tim 02, serta tindakan atau revisi yang disepakati.
+[Pembagian penyaji](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/showcase-tim-01.md) mencantumkan Rosianna dan Winda. [Komentar #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7469131490) memberi konteks koordinasi. Halaman ini merupakan naskah demonstrasi individual. Belum ada bukti yang saya gunakan untuk menyatakan saya mempresentasikannya, menerima pertanyaan audiens atau mengamati hasil tiket keluar.

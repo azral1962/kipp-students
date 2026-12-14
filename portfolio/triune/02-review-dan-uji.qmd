@@ -1,42 +1,64 @@
 ---
 aliases: ["/portfolio/UAS/02-review-dan-uji.html"]
 title: "Review, Uji Pengguna, dan Revisi"
+status: "Revisi 13 Desember 2026"
 ---
 
-[Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
+[Indeks dan matriks bukti](index.qmd)
 
+## Dua putaran review K-L01
 
-## Review lintas tim
+**6 Desember · Membuka kesempatan menjawab.** Pada [versi yang saya ulas](https://github.com/azral1962/kipp-triune-academic-commons/blob/ec1f6c3225e02a89546db2acfda4c723bc894799/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd), kunci langsung mengikuti soal. Saya memperoleh 9/108 ≈ 8,33% dan 40/135 ≈ 29,63%, sama dengan penulis. Masalahnya ada pada urutan membaca. Kalau kunci sudah terlihat, sulit menilai apakah mahasiswa bisa memilih kelompok acuan sendiri. Dalam [review 6211025180](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6211025180) saya [mengusulkan kunci lipat dan jawaban awal tertulis](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4817041339).
 
-| Karya | Bukti per 7 Desember 2026 | Yang perlu dilengkapi |
+[Farrel menanggapi](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4817378533) dan [16966b5](https://github.com/azral1962/kipp-triune-academic-commons/commit/16966b5b0d18bb12a7e04586c320e4f1763c7905) memperlihatkan dua kunci lipat. Soal kedua meminta kelompok penyebut dan alasannya sebelum menghitung. Dalam [review ulang 6214436378](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6214436378) pada 7 Desember saya mengonfirmasi keduanya. Kunci tetap bisa dibuka lebih awal. Pembuktian belajar mandiri masih memerlukan jawaban pertama.
+
+**7 Desember · Memeriksa akses pembaca.** Saat membaca ulang, saya bisa mencocokkan angka melalui PR lain, tetapi pembaca yang mengikuti tautan relatif di versi #23 sampai ke templat. Saya meminta sasaran eksplisit dan menandai [transkrip](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898990), [tabel uji](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898994) serta [riwayat review](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898996). [Rosianna menjawab](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#issuecomment-7473675881) bahwa #23 sudah digabung sehingga tindak lanjut masuk [#71](https://github.com/azral1962/kipp-triune-academic-commons/pull/71). Ia menulis [a6d3593](https://github.com/azral1962/kipp-triune-academic-commons/commit/a6d3593faf610b5c28be421b1950dd2dcebbac81).
+
+**Pemeriksaan dokumen 13 Desember.** Perbandingan berkas dengan bantuan Codex menghasilkan catatan berikut. Ini pemeriksaan sumber setelah penggabungan, tanpa review GitHub ketiga.
+
+| Yang diminta | Yang ditemukan pada versi gabungan | Konsekuensi bagi pembaca |
 |---|---|---|
-| K-L02, S-L02, P-L02 | Ketiga PR meminta review Tim 03. Belum ada komentar review atau tanggapan yang tercatat di ketiganya saat pemeriksaan. [#53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53) · [#52](https://github.com/azral1962/kipp-triune-academic-commons/pull/52) · [#54](https://github.com/azral1962/kipp-triune-academic-commons/pull/54) | Tautkan masukan substantif dari reviewer tim lain, tanggapan penulis, commit revisi, dan pemeriksaan ulang. |
-| C-L01 | PR draft menunggu review. Komentar akun `ambreluee` meneruskan refleksi Winda dan meminta pembaruan tabel kontribusi. [Komentar #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7469131490) | Tautkan review substantif atas isi kasus dan bukti tindak lanjut. |
-| Alur belajar bersama | Pada 7 Desember, Maura (`MOorrRRrr`) meminta bagian sumber dengan nama, tahun, serta DOI atau tautan. Thread masih terbuka dan tindak lanjut belum terlihat pada revisi yang diperiksa. Ini bukti kontribusi review dari Tim 02 pada karya bersama. [Komentar #63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286) | Tautkan commit penambahan sumber dan tanggapan reviewer setelah diperiksa ulang. |
+| Sasaran dan prasyarat | [Tahun 1–2, pecahan dan persentase](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd#L13-L16) | Pemula dapat menilai kecocokan materi. |
+| Jawaban sebelum kunci | [Dua bagian lipat dan instruksi soal 2](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd#L108-L135) | Alasan awal bisa dibandingkan dengan kunci. |
+| Contoh aktual | [Rujukan K-L01](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd#L104-L106) menuju [transkrip S-L01](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/02-skills/01-02-01-s-l01.qmd#L89-L105) | Percakapan penyusun dapat dibedakan dari ilustrasi. |
+| Data dan atribusi | [Catatan reviewer dan lima tindak lanjut](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd#L151-L161) serta [baris U01–U04](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L131-L134) | Pembaca dapat menghitung ulang rerata dan melihat siapa yang mengubah berkas. |
 
-**Validasi otomatis K-L02.** PR #53 sudah masuk `main`. Riwayat workflow `Validate source artifacts` untuk PR tersebut selesai dengan kesimpulan `failure`. [Riwayat CI #53](https://github.com/azral1962/kipp-triune-academic-commons/actions/runs/47650025943)
+## Batas peran pada PR lain
 
-**Tautan validasi artefak lain.** [Check #52](https://github.com/azral1962/kipp-triune-academic-commons/actions/runs/47649799822) · [Check #54](https://github.com/azral1962/kipp-triune-academic-commons/actions/runs/47650031416) · [Check #61](https://github.com/azral1962/kipp-triune-academic-commons/actions/runs/47701945500)
+- [#53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53) diajukan ambreluee untuk tulisan saya. [#76](https://github.com/azral1962/kipp-triune-academic-commons/pull/76) ditutup tanpa digabung. [#78](https://github.com/azral1962/kipp-triune-academic-commons/pull/78) menggabungkan revisi saya dan memuat permintaan mencoba soal kedua. Tidak ditemukan review substantif Tim 03 di #53 atau #78. Perbaikan ini revisi mandiri.
+- Di [#63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286), MOorrRRrr meminta sumber. [7db754d](https://github.com/azral1962/kipp-triune-academic-commons/commit/7db754dc1f8bc8aeb3e3104d97e9fea6dd9f5e18) menambahkannya melalui #71. Usulan alur saya baru tampak di [#77](https://github.com/azral1962/kipp-triune-academic-commons/pull/77/files).
+- Di [#64](https://github.com/azral1962/kipp-triune-academic-commons/pull/64#pullrequestreview-6215299375), shadydaeler menyoroti data Bayes dan pembagian penyaji. [0ef967b](https://github.com/azral1962/kipp-triune-academic-commons/commit/0ef967be0b5a172408111c69b4f131d3a89eba83) mengisi penyaji. [Naskah tim](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/showcase-tim-01.md) masih menyingkat kasus 22%. [Demo tertulis](03-showcase.qmd) menyajikan data lengkap. Saya tidak menemukan review atas nama saya di #63, #64 atau #71.
 
-**Cek lokal Triune.** `python scripts/check_artifacts.py` dan `python scripts/check_portal.py` menghasilkan PASS pada checkout lokal. Cek pertama mencakup struktur 42 artefak dan 6 alur belajar, sedangkan cek kedua mencakup jalur dan binding portal. Untuk Learning Path, validasi PR #63 juga masih menunggu maintainer. [Check #63](https://github.com/azral1962/kipp-triune-academic-commons/actions/runs/47685149349) · [SOP validasi](https://azral1962.github.io/kipp-uas-2026/chapters/07-sop-github-dan-build-lokal.html)
+## Hasil uji dan batas penggunaan
 
-## Wawancara, pilot, dan uji pengguna
+**Sumber kebutuhan dan pilot.** [Wawancara R01–R03](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L49-L55) membantu memilih contoh. [Pilot P01–P05](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L125) pada 6 Desember menunjukkan S4 paling membingungkan. Tim belum mengubah waktu maupun instrumen sebelum uji utama.
 
-| Bukti | Cakupan dan hasil | Tindak lanjut |
-|---|---|---|
-| Wawancara · 6 Desember | R01–R03 membutuhkan contoh konkret untuk memahami peluang bersyarat. Catatan kasus bersama memenuhi jumlah tiga responden. | Konfirmasi apakah catatan bersama dapat dipakai untuk kuota Tim 02. Jika diperlukan, tautkan ringkasan kebutuhan yang dikumpulkan Tim 02. |
-| Pilot Form A · 6 Desember | Lima orang di luar tim pembuat mencoba instrumen. S4, yaitu soal menemukan kesalahan penalaran chatbot, paling membingungkan. | Soal dan waktu belum diubah sebelum uji utama karena keterbatasan waktu. |
-| Uji alur ringkas · 6 Desember | Empat peserta dari luar Tim 01–02 mengerjakan pre-test, belajar Bayes melalui tabel 2×2 dan bantuan tutor saat buntu, lalu mengerjakan post-test tanpa AI. Rata-rata naik dari 3 menjadi 7,5/10. *Normalized gain* rata-rata 0,64 dan 2 dari 4 peserta mencapai seluruh kriteria yang ditetapkan. | Tidak ada peserta mencapai 2/2 pada S4. Tim mengusulkan waktu tambahan atau S4 yang lebih ringkas, lalu uji ulang pada 1–2 peserta baru. Bukti revisi dan uji ulang belum tersedia. |
+**Uji alur ringkas C-L01, 6 Desember.** [Tim pelaksana](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L19-L32) menguji paket dengan P-L01 v0.4 di Gemini. Berikut hitung ulang dari [empat baris sumber](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L128-L135). Gain dihitung per orang dengan (akhir − awal)/(10 − awal).
 
-Sumber menyediakan kode anonim dan skor per peserta. Empat pengguna luar tim memenuhi ambang jumlah minimal dua untuk alur versi ringkas. Ukuran sampel kecil dan dua form paralel memiliki perbedaan konteks soal. Angka ini menggambarkan sesi tersebut. [Data dan instrumen C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files) · [Cakupan Learning Path](https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files)
+| Peserta | Form | Awal → akhir /10 | Gain | S4 awal → akhir /2 | S5 akhir /2 | Semua syarat |
+|---|---|---|---|---|---|---|
+| U01 | A → B | 4 → 7 | 0,50 | 1 → 1 | 1 | Belum |
+| U02 | B → A | 1 → 8 | 0,78 | 0 → 1 | 2 | Ya |
+| U03 | A → B | 2 → 6 | 0,50 | 0 → 0 | 1 | Belum |
+| U04 | B → A | 5 → 9 | 0,80 | 0 → 1 | 2 | Ya |
 
-**Cakupan model.** Data uji menyebut P-L01 v0.4 pada Gemini web. Protokol dan bagian etika C-L01 juga menyebut penggunaan P-L02, sementara PR #54 masih mencatat belum ada hasil uji khusus prompt tersebut. Lampirkan log anonim dan versi P-L02 untuk mengonfirmasi bagian yang benar-benar dijalankan. Uji alur lengkap tiga sesi dan prompt gabungan masih perlu dibuktikan. [P-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files) · [Agent Package](https://github.com/azral1962/kipp-triune-academic-commons/pull/64/files)
+Rerata 12/4 = 3 menjadi 30/4 = 7,5. Rerata gain sekitar 0,64. Hanya U02 dan U04 memenuhi ketiganya sekaligus, nilai akhir minimal 8, gain minimal 0,5 dan S5 penuh. Keduanya juga sama-sama mendapat Form A di akhir. Dengan dua orang per urutan, pengaruh bentuk soal dan urutan belum bisa dipisahkan.
 
-## Penggunaan AI dan verifikasi manusia
+Pada S4, rata-rata bergerak dari 0,25 menjadi 0,75 dari 2. U01 membutuhkan waktu lama dan U03 memprioritaskan soal lain. Karena itu saya memisahkan kritik dari latihan hitung dan mengalokasikan lima menit untuk S4. Efek perubahan waktu, latihan ulang, penggunaan P-L02 per peserta dan kontribusi khusus K-L02 belum terukur.
 
-- **K-L02.** Codex membantu menyiapkan draf, contoh sintetis, dan latihan. Verifikasi rujukan dan peninjauan penulis masih dalam proses menurut PR. [#53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files)
+**Uji baca K-L02, 12 Desember.** Menurut [ringkasan saya](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/docs/k-l02-bukti.md#L25-L31), dua teman di luar Tim 01–02 membaca dan mengerjakan latihan. Keduanya menilai modul baik dan mudah dipahami. Saya mempertahankan urutannya karena tidak ada bagian tertentu yang dilaporkan menghambat. Ringkasan itu parafrasa. Tidak tersedia jawaban per butir, waktu, bantuan atau skor. Dua pembaca ini merupakan bukti uji baca K-L02 yang sama, sehingga tidak dihitung lagi sebagai sampel tambahan.
+
+**Pemeriksaan mandiri.** Dengan 8 cacat dan 18 baik yang ditandai, hasilnya 8/26. Untuk yang tidak ditandai hasilnya 2/74. Saat prevalensi berubah, hasilnya 16/32. [Pemeriksaan kunci sintetis](bukti/cek-angka.py) dengan bantuan Codex juga menghasilkan 15/35 lalu 30/45 pada A dan 20/35 lalu 10/30 pada B. Tidak ada peserta dalam pemeriksaan ini.
+
+**Protokol khusus K-L02, belum ada hasil.** [Rancangan 33 menit](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/docs/k-l02-bukti.md#L33-L78) memakai [A](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/docs/k-l02-tes-a.md) dan [B](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/docs/k-l02-tes-b.md) bergantian, tanpa AI. Tes awal 5 menit, latihan 15, kritik 5, tes akhir 5 dan dialog 3. Ini dua bentuk tes silang, tanpa kelompok kontrol. [CSV](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/docs/k-l02-hasil.csv) baru memuat judul kolom. Target akhir minimal 5/6 dengan butir 1 dan 2 penuh tanpa bantuan. Transfer perlu dilaporkan sendiri karena peserta dapat mencapai 5/6 dengan butir transfer belum penuh. Jika satu dari dua peserta pertama gagal, revisi petunjuk pada butir itu dan uji dengan peserta baru.
+
+Minta persetujuan sebelum mulai dan izin tersendiri untuk ringkasan anonim. Konfirmasikan parafrasa, catat bantuan dan simpan jawaban mentah secara terbatas. Pisahkan latihan 4 poin, kritik formatif, tes modul 6 poin dan tes paket 10 poin.
+
+## Penggunaan AI dan verifikasi
+
+
+
+- **K-L02.** Codex membantu menyiapkan draf, contoh sintetis, dan latihan. Pada revisi ini Codex membantu membandingkan versi, menghitung ulang dan menyusun draf. [Refleksi](04-refleksi-individual.qmd) membedakan cek terdahulu dan tinjauan yang masih diperlukan. [#53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files)
 - **S-L02.** Claude membantu membuat draf soal dan distraktor. Penulis mencatat hitungan dan kunci diperiksa manual. [#52](https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files)
 - **P-L02.** Contoh input–output menunjukkan bentuk umpan balik. Artefak meminta cek manusia terhadap rujukan, ketepatan koreksi, dan kemungkinan petunjuk membocorkan jawaban. [#54](https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files)
 - **C-L01.** Claude membantu membuat draf instrumen dan rubrik serta memeriksa konsistensi. Kasus mencatat Rosianna dan Winda memeriksa ulang kunci dan angka pada 7 Desember. Data peserta dilaporkan secara anonim. [#61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files)
-
-Lengkapi catatan pribadi tentang keluaran AI yang dipakai, diubah, atau ditolak dan cara memeriksanya di [refleksi individual](04-refleksi-individual.qmd).

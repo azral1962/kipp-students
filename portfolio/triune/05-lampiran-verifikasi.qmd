@@ -1,0 +1,55 @@
+---
+title: "Lampiran pemeriksaan kontribusi K-L02"
+status: "Bukti teknis dan pemeriksaan aturan"
+---
+
+[Portofolio Muhammad Orkhan · 18225091](index.qmd) · [Analisis review dan data pengguna](02-review-dan-uji.qmd)
+
+Lampiran ini menyajikan hasil pemeriksaan dokumen dengan bantuan Codex. Riwayat GitHub mencatat interaksi penulis dan pengulas. Pemeriksaan otomatis di bawah tidak menambahkan tanggapan, persetujuan atau peserta baru.
+
+## Apa yang berubah setelah review?
+
+| Waktu UTC | Akun | Rekaman GitHub |
+|---|---|---|
+| 2026-12-06 13:47 | vescentongit | [Memeriksa hitungan dan mengusulkan jawaban mandiri](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6211025180) |
+| 2026-12-06 15:14 | Fargudd | [Menanggapi usulan kunci lipat](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4817378533) |
+| 2026-12-07 01:14 | vescentongit | [Mengonfirmasi perubahan dan meminta akses bukti](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6214436378) |
+| 2026-12-07 06:18 | rosianna-maria | [Menunjukkan tindak lanjut di #71](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#issuecomment-7473675881) |
+
+Pada [versi awal](https://github.com/azral1962/kipp-triune-academic-commons/blob/ec1f6c3225e02a89546db2acfda4c723bc894799/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd), kedua jawaban langsung terlihat. Pemeriksaan sumber menemukan nol bagian lipat. Pada [revisi Farrel](https://github.com/azral1962/kipp-triune-academic-commons/blob/16966b5b0d18bb12a7e04586c320e4f1763c7905/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd), terdapat dua bagian lipat dan instruksi untuk menuliskan kelompok penyebut sebelum menghitung. Kedua kunci masih terlipat pada [versi gabungan](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd#L108-L135).
+
+Perbandingan [akhir #23](https://github.com/azral1962/kipp-triune-academic-commons/blob/5aca88caf2ef19f51750aea281b0ee870d663b55/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd) dengan [tindak lanjut Rosianna](https://github.com/azral1962/kipp-triune-academic-commons/blob/a6d3593faf610b5c28be421b1950dd2dcebbac81/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd) menemukan empat tambahan yang diminta dalam review kedua. Berkas K-L01 pada a6d3593 dan 67a5d29 identik.
+
+| Tambahan yang diperiksa | Bukti setelah penggabungan |
+|---|---|
+| Sasaran pembaca | [Tahun studi dan prasyarat](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd#L13-L16) |
+| Akses ke percakapan | [Tautan transkrip](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd#L106) |
+| Akses ke data uji | [Tautan hasil per peserta](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd#L154) |
+| Atribusi | [Nama akun, tanggal dan tindak lanjut](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd#L151-L161) |
+
+## Bagian alur yang saya usulkan
+
+[Usulan 7fdfbc6](https://github.com/azral1962/kipp-triune-academic-commons/blob/7fdfbc673265f6a88ee1779b81fe0fb7f86c5bf0/learning-paths/01-ai-learning.qmd#L79-L89) masih memberi satu petunjuk untuk 8/10 dan 8/100. [Selisih lengkap terhadap draf lokal](bukti/perubahan-alur.txt) memperlihatkan pemisahan tiga jalur dan penambahan soal kiriman. Tanda minus menunjukkan teks lama, tanda tambah menunjukkan revisi. [PR #77](https://github.com/azral1962/kipp-triune-academic-commons/pull/77) ditutup tanpa penggabungan.
+
+| Jawaban awal dalam contoh sintetis | Tugas pada draf lokal | Bukti yang dicari |
+|---|---|---|
+| 8/10 | Balik pertanyaan | Dapat menjelaskan kapan 10 relevan. |
+| 8/100 | Coret 74 yang tidak ditandai | Dapat membedakan kejadian bersama dan peluang bersyarat. |
+| 8/8 | Cari tanda keliru | Dapat menjelaskan mengapa 18 masuk ke penyebut. |
+
+## Pemeriksaan angka
+
+[Hasil eksekusi](bukti/hasil-hitung.txt) dari [skrip pemeriksa](bukti/cek-angka.py) mencocokkan empat baris C-L01 dan sembilan kunci sintetis. Rerata tes paket berubah dari 3 menjadi 7,5. Rerata akhir S4 hanya 0,75 dari 2. Pada soal kiriman, 30 peringatan benar dan 16 keliru menghasilkan 30/46. Belum ada hasil pengerjaan soal kiriman oleh pengguna.
+
+## Pemeriksaan aturan penilaian A/B
+
+[Tabel 27 kombinasi](bukti/pemeriksaan-aturan.csv) dibuat secara otomatis dari semua kemungkinan skor tiga butir, masing-masing 0, 1 atau 2. Baris tabel menunjukkan kombinasi skor, bukan rekaman jawaban peserta. [Aturan modul](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/docs/k-l02-bukti.md#L51-L60) mensyaratkan pengerjaan mandiri, nilai minimal 5 dan dua butir pertama penuh.
+
+| Penyebut | Kritik | Transfer | Keputusan jika mandiri |
+|---|---|---|---|
+| 2 | 2 | 1 | Memenuhi ambang modul. Transfer masih sebagian. |
+| 2 | 1 | 2 | Belum memenuhi ambang karena kritik belum lengkap. |
+| 1 | 2 | 2 | Belum memenuhi ambang karena alasan penyebut belum lengkap. |
+| 2 | 2 | 2 | Memenuhi ambang dan transfer penuh pada soal tersebut. |
+
+Dua kombinasi memenuhi aturan. Angka ini tidak dapat dipakai sebagai tingkat keberhasilan peserta. Karena skor total 5 bisa mengarah pada tiga keputusan tindak lanjut yang berbeda, hasil uji kelak perlu menampilkan setiap butir dan bantuan yang diterima.
