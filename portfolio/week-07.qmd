@@ -28,6 +28,25 @@ Saya menyusun satu lembar latihan dan memperagakannya kepada rekan. Kali ini say
 
 ## Evidence
 
+### Hasil uji waktu dan ketepatan koreksi bersama S.N.K. {#hasil-uji-snk}
+
+Saya meminta S.N.K. memeriksa dua klaim dengan [dua format instruksi](#uji-koreksi). Pada Kartu X, S.N.K. menulis alasan untuk setiap penilaian. Pada Kartu Y, ia menandai kecocokan lokasi dan jumlah, lalu menuliskan koreksi. **Kedua koreksi tepat. S.N.K. menyelesaikan Kartu Y 23 detik lebih cepat tanpa pertanyaan ulang.**
+
+| Kartu | Waktu yang saya catat | Pemeriksaan lokasi dan jumlah | Koreksi S.N.K. |
+|---|---:|---|---|
+| [X · Instruksi A](../assets/portfolio/week-07-kartu-x.txt) | 48 detik | Lokasi benar di paragraf 1. Kata “semua” keliru karena hanya 5 dari 8 mahasiswa yang berhasil. | “5 dari 8 mahasiswa menunjukkan sel yang tepat.” |
+| [Y · Instruksi B](../assets/portfolio/week-07-kartu-y.txt) | 25 detik | S.N.K. mencentang “Lokasi cocok” dan membiarkan “Jumlah sesuai” kosong. | “6 dari 9 mahasiswa menunjukkan titik yang tepat.” |
+
+**Komentar S.N.K. setelah mencoba kedua kartu**
+
+> Menurut gue, Kartu Y lebih cepat dan jelas karena tinggal centang sesuai kondisi dan tulis bagian yang salah. Kalau Kartu X, gue harus mikir dulu seberapa detail alasan yang perlu ditulis.
+>
+> Pertanyaan ulang: Tidak ada.
+
+![Jawaban dan komentar S.N.K. untuk Kartu X dan Kartu Y melalui WhatsApp.](../assets/portfolio/week-07-uji-snk.png)
+
+**Apa yang saya pelajari.** Pada Kartu X, S.N.K. perlu memutuskan seberapa rinci alasan yang harus ditulis. Format dua centang pada Kartu Y memperjelas kapan ia perlu menulis. Dalam uji ini, ia tetap menemukan kesalahan jumlah dan menuliskan angka yang tepat meski waktu pengerjaannya lebih singkat.
+
 ### Draf pitch 60 detik setelah revisi
 
 > Kak, kalau ada mahasiswa bawa ringkasan tapi nggak bisa nunjukin sumbernya, biasanya mulai ngecek dari mana? Aku coba bikin satu baris latihan. Mahasiswa yang cari sumbernya. Kakak cukup cek lokasi dan angkanya. Misalnya, di sini dia menulis “semua berhasil”, padahal teksnya bilang empat dari enam. Begitu letaknya ketemu, kita bisa bahas kenapa kata “semua” perlu diganti. Kalau sumbernya tabel, mahasiswa tulis baris dan kolomnya. Angkanya cuma contoh latihan. Aku belum tahu apakah cara ini menghemat waktu. Kalau Kakak coba satu baris, bagian mana yang masih bikin harus tanya ulang?
