@@ -9,7 +9,7 @@ categories: [Assessment, UTS]
 ---
 
 ::: {.callout-tip title="Portfolio UTS KIPP Selesai"}
-Seluruh rangkaian asesmen UTS KIPP (Pra-UTS, Sesi 1, 2a, 2b, 3a, dan 3b) telah berhasil diselesaikan dan disusun presisi sesuai templat resmi. Anda dapat membuka setiap berkas laporan melalui tautan di bawah ini.
+Seluruh rangkaian asesmen UTS KIPP (Pra-UTS, Sesi 1, 2a, 2b, 3a, dan 3b) telah diperbarui menggunakan transkrip dialog multi-giliran, uji ulang adaptif, serta batas bukti sesuai templat resmi. Anda dapat membuka setiap berkas laporan melalui tautan di bawah ini.
 :::
 
 ## Identitas dan status paket
@@ -22,18 +22,18 @@ Seluruh rangkaian asesmen UTS KIPP (Pra-UTS, Sesi 1, 2a, 2b, 3a, dan 3b) telah b
 | Periode/tanggal pelaksanaan | 13 Oktober 2026 |
 | Versi bank/paket aktif | Bank 2.0; paket individual 2.0 |
 | Modalitas | Teks |
-| Status pengumpulan | Siap diunggah ke repositori GitHub |
+| Status pengumpulan | Sudah diperbarui dan diunggah ke portal GitHub |
 
 ## Makalah dan lima laporan
 
 | Tahap | Template untuk diisi | Target sesuai ZIP | Status | Bukti/ID atau bagian yang masih kurang |
 |---|---|---|---|---|
 | Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Selesai | Lengkap sesuai kajian konseptual |
-| 1 | [hasil_1_18225033.qmd](UTS/hasil_1_18225033.qmd) | Product & Project Management Data/AI & Networking | Selesai | Lengkap (Skor: 22/24) |
-| 2a | [hasil_2a_18225033.qmd](UTS/hasil_2a_18225033.qmd) | Rekan Kelompok (Kasus 2a - Target Pertama) | Selesai | Lengkap (Skor: 23/24) |
-| 2b | [hasil_2b_18225033.qmd](UTS/hasil_2b_18225033.qmd) | Rekan Kelompok (Kasus 2b - Tokoh Kedua) | Selesai | Lengkap (Skor: 24/24) |
-| 3a | [hasil_3a_18225033.qmd](UTS/hasil_3a_18225033.qmd) | Pemilik Usaha / Klien (Kasus 3a - Target Pertama) | Selesai | Lengkap (Skor: 24/24) |
-| 3b | [hasil_3b_18225033.qmd](UTS/hasil_3b_18225033.qmd) | Pemilik Usaha / Klien (Kasus 3b - Tokoh Kedua) | Selesai | Lengkap (Skor: 24/24) |
+| 1 | [hasil_1.qmd](UTS/hasil_1.qmd) | Product & Project Management Data/AI & Networking | Selesai | Lengkap (Usulan AI: 24/24) |
+| 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | Rekan Kelompok (Kasus 2a - Target Pertama) | Selesai | Lengkap (Usulan AI: 24/24) |
+| 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | Rekan Kelompok (Kasus 2b - Tokoh Kedua) | Selesai | Lengkap (Usulan AI: 24/24) |
+| 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | Pemilik Usaha / Klien (Kasus 3a - Target Pertama) | Selesai | Lengkap (Usulan AI: 24/24) |
+| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | Pemilik Usaha / Klien (Kasus 3b - Tokoh Kedua) | Selesai | Lengkap (Usulan AI: 24/24) |
 
 {{< include "../includes/uts-penilaian.md" >}}
 
@@ -41,9 +41,9 @@ Seluruh rangkaian asesmen UTS KIPP (Pra-UTS, Sesi 1, 2a, 2b, 3a, dan 3b) telah b
 
 | Komponen | Bobot | Self-assessment /100 | Usulan AI /100 | Nilai resmi dosen /100 | Status bukti |
 |---|---:|---|---|---|---|
-| Makalah | 10% | 100,00 | 100,00 | — | Lengkap |
-| Sesi 1 | 18% | 91,67 | 91,67 | — | Lengkap |
-| Sesi 2a | 18% | 95,83 | 95,83 | — | Lengkap |
+| Makalah | 10% | 100,00 | BT | — | Lengkap |
+| Sesi 1 | 18% | 100,00 | 100,00 | — | Lengkap |
+| Sesi 2a | 18% | 100,00 | 100,00 | — | Lengkap |
 | Sesi 2b | 18% | 100,00 | 100,00 | — | Lengkap |
 | Sesi 3a | 18% | 100,00 | 100,00 | — | Lengkap |
 | Sesi 3b | 18% | 100,00 | 100,00 | — | Lengkap |
