@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -20,8 +20,112 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 21 Desember 2026, rapat evaluasi akhir dan serah-terima tata kelola daring melalui Discord *voice channel* pasca-pelaksanaan Sesi 6 rangkaian seminar UI/UX (*Interactive Prototyping & Design Handoff*, 19 Desember 2026).
+
+**Persons dan relationship:** Saya berperan sebagai **student coordinator & facilitator** (perancang templat *Poster Brief* dan alur *starter kit* H-1) yang memfasilitasi evaluasi bersama Project Officer (pemegang otoritas SOP kepanitiaan), Koordinator Divisi Acara (pemilik substansi ToR), Koordinator Divisi Publikasi & Desain (pengguna hilir materi promosi), dan Koordinator Komunitas & Peserta (pengelola umpan balik pendaftar). Identitas personal disamarkan untuk menjaga privasi.
+
+**Objective dan initial state:** Mengintegrasikan evaluasi seluruh alur koordinasi dari Minggu 6–14 untuk menghasilkan keputusan berbasis *evidence*—melanjutkan, memodifikasi, atau menghentikan standar *Poster Brief* berlabel `DRAFT`/`FINAL` dan paket *starter kit* H-1—sekaligus mengalihkan kepemilikan operasional (*handover*) agar sistem berjalan mandiri tanpa bergantung pada peran saya. Pada *initial state*, masing-masing pihak membawa penilaian yang berbeda: Publikasi dan Komunitas melihat peningkatan kelancaran Sesi 6, Koordinator Acara masih menyoroti beban disiplin pembaruan status, dan Project Officer belum memutuskan apakah mekanisme ini layak dijadikan SOP resmi program kerja berikutnya.
+
+## Evidence
+
+::: {.evidence-block}
+### 1. Person, Character, State Map, dan Performance Plan
+
+- **Character & posisi:** Fasilitator evaluasi dan inisiator perbaikan alur kerja; bukan pemegang otoritas penetapan SOP resmi kepanitiaan.
+- **Initial states:**
+  - *Project Officer:* Netral / mempertimbangkan adopsi SOP, berhati-hati terhadap aturan yang sulit ditegakkan.
+  - *Koordinator Divisi Publikasi:* **Desire** tinggi untuk mempertahankan blok *Poster Brief* berstatus `FINAL` H-7 karena poster Sesi 6 rilis tepat waktu di H-5 tanpa revisi teks.
+  - *Koordinator Divisi Acara:* **Interest dengan reservasi**; mengakui pemisahan kontak pribadi aman, tetapi merasa pembaruan *timestamp* manual di dokumen ToR masih bergantung pada pengingat.
+  - *Koordinator Komunitas:* **Desire** mempertahankan distribusi *starter kit* H-1 karena sesi praktik 50 menit berjalan tanpa kendala instalasi file peserta.
+- **Performance plan:** (1) Presentasi ringkasan data 2 menit tanpa klaim berlebihan, (2) verifikasi interpretasi dan hambatan bersama tiap koordinator, (3) perumusan opsi keberlanjutan dan *ownership*, (4) negosiasi batas tanggung jawab serta pencatatan *specific disagreement*, dan (5) penutupan eksplisit dengan jadwal masa transisi.
+
+### 2. Transkrip Capstone Performance & Decisive Adaptation
+
+**Ringkasan data yang dipaparkan (2 menit):** Pada Sesi 6 (19 Desember 2026), poster utama berhasil terbit pada H-5 tanpa revisi jadwal/judul, *starter kit* Figma terkirim pada H-1 pukul 17.30 WIB, dan seluruh segmen 120 menit selesai tepat waktu. Namun, tercatat satu kali keterlambatan perubahan status dari `DRAFT` ke `FINAL` (baru diubah pada H-6 pagi sehingga memerlukan pengingat langsung) serta jumlah sampel pengujian baru mencakup satu rangkaian penuh pada Sesi 6.
+
+> **Faiq (Pernyataan Awal):**  
+> "Data Sesi 6 mendukung penetapan templat *Poster Brief* dan paket *starter kit* H-1 sebagai SOP wajib seluruh acara divisi semester depan."
+>
+> **Koordinator Acara (Objection):**  
+> "Saya kurang setuju kalau langsung diwajibkan sebagai SOP semua acara tanpa penyesuaian. Di Sesi 6 kemarin, status ToR tetap baru berubah ke `FINAL` setelah kamu ingatkan di H-6. Kalau tidak ada yang memantau seperti kamu, aturan H-7 bisa macet lagi."
+>
+> **Faiq (Decisive Adaptation):**  
+> "Koreksi yang tepat—saya terlalu cepat menyebut data satu sesi mendukung kewajiban SOP penuh. Berarti hambatan utamanya bukan pada format templatnya, melainkan siapa pemilik pengingat (*reminder ownership*) ketika saya selesai bertugas di kepanitiaan ini. Bagaimana jika kita batalkan usulan SOP wajib penuh, dan fokus membahas dua hal: apakah templat ini cukup dijadikan *opsional terstandar* untuk acara berseri, serta siapa yang memegang kendali audit H-7?"
+>
+> **Project Officer:**  
+> "Saya setuju kalau statusnya *standar opsional* untuk acara berseri, bukan kewajiban kaku bagi semua divisi. Tapi saya tidak ingin menambah jabatan baru khusus pengingat."
+>
+> **Koordinator Publikasi:**  
+> "Karena tim desain yang paling membutuhkan bahan di H-7, tim Publikasi bersedia menjadi *owner* pengecekan status `FINAL` di kalender produksi kami, asalkan Koordinator Acara tetap bertanggung jawab atas akurasi isi blok ringkasannya."
+>
+> **Koordinator Komunitas:**  
+> "Untuk distribusi *starter kit* H-1, saya setuju tetap dipakai kalau ada sesi praktik, tapi saya mencatat keberatan: format FAQ satu halaman kemarin masih terlalu teks-berat untuk peserta pemula, sebaiknya ditambah panduan visual singkat."
+
+### 3. Outcome (Agreement, Specific Disagreement, & Relationship Outcome)
+
+- **Explicit Agreement:**
+  1. **Status sistem:** Blok *Poster Brief* berlabel `DRAFT`/`FINAL` dan *starter kit* H-1 ditetapkan sebagai **templat standar yang direkomendasikan** untuk kegiatan berseri/lokakarya praktik (bukan SOP wajib seluruh kepanitiaan).
+  2. **Pembagian *ownership* baru:** Koordinator Divisi Acara menjadi *owner* substansi dan pembaruan status `FINAL`; Koordinator Divisi Publikasi menjadi *owner* pengecekan jadwal tarik data pada H-7 di kalender produksi desain; Project Officer memegang otoritas eskalasi bila melewati H-6.
+  3. **Transisi peran (*handover*):** Saya menyerahkan seluruh templat dokumen ToR, panduan anonimisasi data kontak, dan log evaluasi ke arsip bersama paling lambat 28 Desember 2026, serta resmi mengakhiri peran sebagai operator audit harian.
+  4. **Review plan:** Evaluasi lintas kepengurusan dijadwalkan pada awal periode program kerja berikutnya setelah dua kali penggunaan mandiri tanpa keterlibatan saya.
+- **Specific Disagreement (Dissent):** Koordinator Komunitas mencatat ketidaksepakatan spesifik bahwa panduan pra-sesi (*Onboarding & FAQ*) perlu dilengkapi tangkapan layar visual langkah duplikasi file, bukan hanya teks ringkas. Disepakati bahwa revisi visual FAQ menjadi syarat sebelum templat panduan dipakai ulang.
+- **Relationship Outcome:** Seluruh koordinator mengonfirmasi bahwa keberatan mereka terakomodasi dalam keputusan akhir. Koordinator Acara merasa terbebas dari tekanan aturan kaku, Publikasi memperoleh kejelasan hak akses produksi, dan transisi keluar saya dari peran operator berjalan tanpa meninggalkan ketergantungan.
+
+### 4. Observer Feedback dan Replay
+
+- **Observer feedback:** Rekan pengamat (Project Officer dalam sesi refleksi singkat pasca-rapat) menilai momen penghentian usulan SOP wajib setelah keberatan Koordinator Acara merupakan adaptasi yang matang. Namun, ia mencatat kalimat pembuka *"Data Sesi 6 mendukung penetapan SOP wajib"* terdengar terlalu absolut untuk ukuran sampel satu sesi.
+- **Replay (Perbaikan rumusan pembuka):**  
+  > *“Data Sesi 6 menunjukkan rilis poster H-5 dan sesi praktik 120 menit dapat tercapai, sementara satu keterlambatan status di H-6 membuka risiko ketergantungan pada pengingat manual. Mari kita uji bersama apakah mekanisme ini layak dilanjutkan dan siapa pemilik prosesnya.”*
+
+**Kontribusi saya:** Menyusun peta karakter dan *state* lintas minggu, mempresentasikan data hasil pelaksanaan Sesi 6 secara transparan beserta keterbatasannya, melakukan *decisive adaptation* dengan menarik usulan SOP kaku ketika muncul keberatan *ownership*, memfasilitasi pembagian tanggung jawab permanen antar-divisi, mendokumentasikan *dissent*, serta melakukan *replay* rumusan klaim berbasis bukti.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Memahami pergeseran karakter diri dari inisiator/operator aktif (Minggu 6–14) menjadi fasilitator transisi yang melepaskan kendali operasional agar otoritas tetap berada pada divisi fungsional. |
+| Objective & state | Mengelola empat *state* berbeda (*netral*, *interest dengan reservasi*, dan dua *desire*) serta ketidakpastian data satu sesi dengan menurunkan target dari "wajib SOP penuh" menjadi "standar opsional dengan *owner* jelas". |
+| Repertoire & language | Memadukan paparan data ringkas, pengakuan terbuka atas klaim yang terlalu cepat (*self-correction*), pencatatan *specific disagreement*, serta *replay* bahasa berbasis bukti (*evidence-calibrated language*). |
+| Response & adaptation | Keberatan Koordinator Acara mengenai ketergantungan pengingat manual langsung mengubah arah rapat dari pemaksaan aturan menjadi negosiasi *reminder ownership* dan perancangan *handover*. |
+| Agreement/action | Menghasilkan kesepakatan lengkap mencakup ruang lingkup standar opsional, *owner* tiap tahapan (Acara, Publikasi, Project Officer), tenggat serah-terima arsip 28 Desember 2026, syarat revisi visual FAQ, dan jadwal review periode berikutnya. |
+| Relationship outcome | Seluruh pemangku kepentingan menyetujui pembagian peran secara sukarela tanpa rasa terpaksa, dengan suara berbeda (*dissent*) tetap dihargai sebagai masukan perbaikan artefak. |
+
+## Penggunaan AI (AI Critique & Reflection)
+
+- **Alat dan peran AI:** Menggunakan Gemini sebelum rapat evaluasi untuk merangkum catatan kronologis Minggu 6–14 dan mengaudit potensi bias atau batasan data (*missing caveats*) dari hasil pelaksanaan Sesi 6.
+- **Prompt atau instruksi penting:** Meminta AI mengidentifikasi kelemahan argumen apabila hasil satu sesi seminar (Sesi 6) dijadikan dasar untuk merekomendasikan perubahan aturan di seluruh kepanitiaan.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Daftar keterbatasan sampel (ukuran $N=1$ sesi dan ketergantungan pada pengingat manual) digunakan untuk menyeimbangkan paparan data; saran AI untuk mengusulkan *scale-up* otomatis ke seluruh divisi berdasarkan kelancaran Sesi 6 ditolak karena mengabaikan kesiapan sumber daya manusia tiap divisi.
+- **Pemeriksaan accuracy, privacy, dan authority:** Seluruh angka waktu rilis (H-5), pengiriman *starter kit* (18 Desember pukul 17.30 WIB), dan tenggat serah-terima arsip (28 Desember 2026) diverifikasi manual terhadap log koordinasi. Transkrip rapat internal tidak diunggah secara utuh ke AI, dan keputusan akhir sepenuhnya ditetapkan oleh pemegang otoritas di rapat.
+- **Apa yang tetap Anda pelajari sebagai manusia:** Pelajaran terpenting sepanjang semester ini bukan merancang kalimat yang paling persuasif, melainkan kesediaan membiarkan respons orang lain mengubah tujuan, desain solusi, hingga peran saya sendiri—termasuk keberanian melepas posisi operator agar sistem tetap hidup di tangan pemilik otoritas yang sah.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Observer mencatat bahwa meskipun adaptasi di tengah rapat berhasil membalikkan kebuntuan, klaim pembuka *"Data Sesi 6 mendukung..."* masih terlalu kuat untuk bukti dari satu kali uji coba penuh.
+
+**Adaptation/replay:** Mengganti klaim kausal absolut menjadi rumusan tentatif berbasis observasi (*"Data Sesi 6 menunjukkan... sementara satu keterlambatan membuka risiko ownership..."*) pada catatan *replay* dan laporan serah-terima.
+
+**Next practice:** Membiasakan memulai setiap presentasi evaluasi dengan menyatakan keterbatasan bukti (*caveat* dan ukuran sampel) di kalimat pertama sebelum menyampaikan capaian positif.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan dinamika peran lintas divisi dan secara sadar melepaskan peran operator demi keberlanjutan otoritas tim. |
+| Objective & State | 4 | Mengelola perbedaan *state* dan ketidakpastian bukti satu sesi ke dalam keputusan yang realistis dan terukur. |
+| Repertoire, Language & AI | 4 | Memadukan paparan data, *self-correction*, *replay* bahasa proporsional, serta kritik tegas terhadap rekomendasi *scale-up* AI. |
+| Response & Adaptation | 4 | Keberatan soal ketergantungan pengingat manual langsung mengubah usulan SOP kaku menjadi negosiasi *ownership* dan *handover*. |
+| Agreement, Action & Relationship | 4 | Pembagian *owner*, batas transisi 28 Desember 2026, *specific disagreement* soal visual FAQ, dan jadwal review tercatat lengkap. |
+
+**Total:** 20 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

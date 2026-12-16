@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="[Nama mahasiswa]">
+<meta name="author" content="Faiq Fadhlul Bahri">
 
 <title>Laporan UTS KIPP - Sesi 2a – Portfolio KIPP-2</title>
 <style>
@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-203915e38f321827cd61918772c1e604.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -171,7 +200,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-01.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Character Map</span></a>
+ <span class="menu-text">Character Map — Minggu 1</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -183,19 +212,19 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-03.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Relationship Conversation</span></a>
+ <span class="menu-text">Relationship Conversation: Mendengarkan Tanpa Memperbaiki</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-04.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Five-Language Translation Portfolio</span></a>
+ <span class="menu-text">Portofolio Terjemahan Lima Bahasa: Public Key Cryptography</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-05.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Professional Discovery Interview</span></a>
+ <span class="menu-text">Portofolio Wawancara Penemuan Kebutuhan: Discovery &amp; Problem Statement</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -261,7 +290,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+ <span class="menu-text">Portofolio UAS: KIPP Triune Academic Commons</span></a>
   </div>
 </li>
     </ul>
@@ -283,13 +312,14 @@ ul.task-list li input[type="checkbox"] {
   </ul></li>
   <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a>
   <ul class="collapse">
-  <li><a href="#u001---mahasiswa---tahap" id="toc-u001---mahasiswa---tahap" class="nav-link" data-scroll-target="#u001---mahasiswa---tahap">U001 - Mahasiswa - [Tahap]</a></li>
-  <li><a href="#ai001---fasilitatornama-tokoh---tahap" id="toc-ai001---fasilitatornama-tokoh---tahap" class="nav-link" data-scroll-target="#ai001---fasilitatornama-tokoh---tahap">AI001 - [Fasilitator/nama tokoh] - [Tahap]</a></li>
+  <li><a href="#tahap-1-menggali-kendala-dan-menegosiasikan-pembagian-tugas" id="toc-tahap-1-menggali-kendala-dan-menegosiasikan-pembagian-tugas" class="nav-link" data-scroll-target="#tahap-1-menggali-kendala-dan-menegosiasikan-pembagian-tugas">Tahap 1: Menggali Kendala dan Menegosiasikan Pembagian Tugas</a></li>
+  <li><a href="#tahap-2-uji-ulang-kendala-mendadak-dan-pengecekan-kapasitas-tim" id="toc-tahap-2-uji-ulang-kendala-mendadak-dan-pengecekan-kapasitas-tim" class="nav-link" data-scroll-target="#tahap-2-uji-ulang-kendala-mendadak-dan-pengecekan-kapasitas-tim">Tahap 2: Uji Ulang — Kendala Mendadak dan Pengecekan Kapasitas Tim</a></li>
+  <li><a href="#tahap-3-refleksi-pembelajaran" id="toc-tahap-3-refleksi-pembelajaran" class="nav-link" data-scroll-target="#tahap-3-refleksi-pembelajaran">Tahap 3: Refleksi Pembelajaran</a></li>
   </ul></li>
   <li><a href="#d-hasil-evaluasi-dan-refleksi" id="toc-d-hasil-evaluasi-dan-refleksi" class="nav-link" data-scroll-target="#d-hasil-evaluasi-dan-refleksi">D) Hasil, Evaluasi, dan Refleksi</a>
   <ul class="collapse">
   <li><a href="#hasil-tujuan-dan-perubahan-swotask" id="toc-hasil-tujuan-dan-perubahan-swotask" class="nav-link" data-scroll-target="#hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</a></li>
-  <li><a href="#evaluasi-stimulus-respons-dan-diagnosis-profil" id="toc-evaluasi-stimulus-respons-dan-diagnosis-profil" class="nav-link" data-scroll-target="#evaluasi-stimulus-respons-dan-diagnosis-profil">Evaluasi stimulus-respons dan diagnosis profil</a></li>
+  <li><a href="#evaluasi-stimulusrespons-dan-diagnosis-profil" id="toc-evaluasi-stimulusrespons-dan-diagnosis-profil" class="nav-link" data-scroll-target="#evaluasi-stimulusrespons-dan-diagnosis-profil">Evaluasi stimulus–respons dan diagnosis profil</a></li>
   <li><a href="#pengaruh-pesan-personal-dan-kualitas-relasi" id="toc-pengaruh-pesan-personal-dan-kualitas-relasi" class="nav-link" data-scroll-target="#pengaruh-pesan-personal-dan-kualitas-relasi">Pengaruh pesan personal dan kualitas relasi</a></li>
   <li><a href="#uji-ulang-dan-pembelajaran" id="toc-uji-ulang-dan-pembelajaran" class="nav-link" data-scroll-target="#uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</a></li>
   <li><a href="#penilaian-enam-dimensi" id="toc-penilaian-enam-dimensi" class="nav-link" data-scroll-target="#penilaian-enam-dimensi">Penilaian enam dimensi</a></li>
@@ -316,7 +346,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Penulis</div>
     <div class="quarto-title-meta-contents">
-             <p>[Nama mahasiswa] </p>
+             <p>Faiq Fadhlul Bahri </p>
           </div>
   </div>
     
@@ -329,17 +359,17 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="callout callout-style-default callout-tip callout-titled" title="Template belum terisi">
+<div class="callout callout-style-default callout-tip callout-titled" title="Catatan Sesi 2a">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Template belum terisi
+<span class="screen-reader-only">Tip</span>Catatan Sesi 2a
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Isi dari sesi Anda sendiri. <a href="../../examples/UTS/hasil_2a.html">Lihat contoh sesi 2a</a> dan <a href="../../portfolio/week-08.html">kembali ke portfolio Minggu 8</a>. Jangan menyalin dialog contoh sebagai transkrip. Simpan nama laporan sesuai <code>PENUGASAN.md</code> pada ZIP aktif; jika ditentukan, tambahkan NIM pada nama berkas dan perbarui tautan di Minggu 8.</p>
+<p>Transkrip dan evaluasi kasus persahabatan dan profesionalitas (target pertama) menggunakan alur percakapan multi-giliran, pemeriksaan kapasitas pribadi dan anggota ketiga, serta penjagaan tenggat 48 jam. <a href="../../portfolio/week-08.html">Kembali ke portfolio Minggu 8</a>.</p>
 </div>
 </div>
 <section id="a-identitas" class="level1">
@@ -358,19 +388,19 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Nama mahasiswa</td>
-<td>[Isi]</td>
+<td>Faiq Fadhlul Bahri</td>
 </tr>
 <tr class="even">
 <td>NIM</td>
-<td>[Isi sebagai teks; pertahankan nol di awal]</td>
+<td>18225033</td>
 </tr>
 <tr class="odd">
 <td>Kelas</td>
-<td>[Isi]</td>
+<td>K-01</td>
 </tr>
 <tr class="even">
 <td>Tanggal pelaksanaan</td>
-<td>[Tanggal aktual sesi]</td>
+<td>13 Oktober 2026</td>
 </tr>
 <tr class="odd">
 <td>Nomor/judul kasus</td>
@@ -378,35 +408,31 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Target</td>
-<td>[Nama dan ID target pertama sesuai ZIP 2a]</td>
+<td>Fajar (Rekan Kelompok &amp; Sahabat — Kasus 2a)</td>
 </tr>
 <tr class="odd">
 <td>Versi bank/paket</td>
-<td>[Salin versi ZIP aktif; jangan mengikuti versi contoh secara otomatis]</td>
+<td>Bank 2.0; paket individual 2.0; <code>PENUGASAN.md</code></td>
 </tr>
 <tr class="even">
-<td>Sumber penugasan</td>
-<td>[Nama ZIP dan PENUGASAN.md]</td>
-</tr>
-<tr class="odd">
 <td>Modalitas</td>
-<td>[Teks/suara; sumber transkripsi bila digunakan]</td>
-</tr>
-<tr class="even">
-<td>Konteks nyata/fiktif</td>
-<td>[Nyatakan dan jelaskan bagian hipotetis]</td>
+<td>Teks</td>
 </tr>
 <tr class="odd">
+<td>Kasus nyata/fiktif</td>
+<td>Fiktif (Simulasi penyelesaian tugas kelompok tenggat 48 jam)</td>
+</tr>
+<tr class="even">
 <td>Kelengkapan transkrip</td>
-<td>[Lengkap/parsial; bagian yang hilang dan sebabnya]</td>
-</tr>
-<tr class="even">
-<td>Nama laporan menurut paket</td>
-<td>[Isi nama berkas yang ditentukan]</td>
+<td>Lengkap</td>
 </tr>
 <tr class="odd">
+<td>Nama laporan menurut paket</td>
+<td>hasil_2a_18225033.qmd</td>
+</tr>
+<tr class="even">
 <td>Konfirmasi identitas/ringkasan</td>
-<td>[ID giliran; konfirmasi bukan verifikasi identitas]</td>
+<td>U001</td>
 </tr>
 </tbody>
 </table>
@@ -415,8 +441,12 @@ ul.task-list li input[type="checkbox"] {
 <h1>B) Kasus dan Tujuan</h1>
 <section id="kasus-dan-tujuan-tindakan" class="level2">
 <h2 class="anchored" data-anchor-id="kasus-dan-tujuan-tindakan">Kasus dan tujuan tindakan</h2>
-<p>[Ringkas brief dari ZIP sesi ini, konteks, target utama, dan respons akhir yang diharapkan. Untuk kasus 1, diri Anda adalah target utama; tokoh fiktif hanya pembanding.]</p>
+<p>Tenggat tugas kelompok tersisa 48 jam. Fajar, rekan dekat dalam kelompok, belum mengirimkan bagian tugasnya dan merasa pembagian tugas awal tidak seimbang. Tujuan tindakan adalah menggali penyebab keterlambatan tanpa menghakimi, memeriksa kapasitas waktu pribadi dan ketersediaan anggota ketiga sebelum mengalihkan pekerjaan, serta mengunci <em>checkpoint</em> serah terima agar tenggat akhir 48 jam tetap terpenuhi.</p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Unsur</th>
@@ -426,30 +456,29 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Tujuan komunikasi/tindakan</td>
-<td>[Isi]</td>
+<td>Menyepakati pembagian ulang subtugas secara proporsional sesuai kapasitas dan mengunci <em>checkpoint</em> tenggat 48 jam</td>
 </tr>
 <tr class="even">
 <td>Keadaan awal</td>
-<td>[Bukti dan ID; bedakan dugaan dari laporan target]</td>
+<td>Fajar merasa terbebani karena pengumpulan dan pembersihan data survei jauh lebih rumit dari perkiraan awal (AI001–AI002)</td>
 </tr>
 <tr class="odd">
 <td>Indikator keberhasilan</td>
-<td>[Apa yang dapat diperiksa?]</td>
+<td>Terpisahnya porsi data mentah vs.&nbsp;analisis inti, terkonfirmasinya kapasitas pengambil alih, dan integrasi akhir pada H-6 jam</td>
 </tr>
 <tr class="even">
 <td>Batas dan pilihan target</td>
-<td>[Apa yang tidak dipaksakan?]</td>
+<td>Tidak menjanjikan bantuan anggota ketiga sebelum mengecek beban dan persetujuannya secara langsung</td>
 </tr>
 <tr class="odd">
 <td>Tenggat</td>
-<td>[Tanggal/jam atau waktu relatif yang konsisten]</td>
+<td>48 jam sebelum pengumpulan utama (<em>checkpoint</em> H-24 jam pukul 17.00 dan integrasi H-6 jam pukul 18.00)</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="profil-awal-komunikator" class="level2">
 <h2 class="anchored" data-anchor-id="profil-awal-komunikator">Profil awal komunikator</h2>
-<p>Isi tentang <strong>diri Anda</strong>, bukan profil target. Perbedaan antara laporan diri, dugaan, dan kemampuan yang sudah diperagakan harus jelas.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -468,46 +497,45 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Persepsi/SWOT subjektif</td>
-<td>[Kekuatan, keterbatasan, peluang, ancaman]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Kekuatan: kedekatan relasi mempermudah dialog terbuka; Kelemahan: cenderung ingin cepat mengambil alih semua sisa kerja tanpa menghitung kapasitas sendiri; Peluang: pembagian subtugas paralel; Ancaman: tenggat 48 jam yang sempit</td>
+<td>U001, U003</td>
+<td>Laporan diri; sementara</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>[Nilai, sikap, keyakinan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Empatik, tidak menghakimi, tetapi tetap menjaga akuntabilitas tenggat kelompok</td>
+<td>U001, U003</td>
+<td>Laporan diri; sementara</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>[Pemahaman dan informasi yang belum diketahui]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Memahami pentingnya memecah porsi kerja berdasarkan dependensi data dan menetapkan <em>checkpoint</em></td>
+<td>U003, U005</td>
+<td>Laporan diri; sementara</td>
 </tr>
 <tr class="even">
 <td>Skill</td>
-<td>[Kemampuan dan kebutuhan latihan/dukungan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Mampu menegosiasikan jadwal serah terima dan membatasi pengalihan tugas sesuai kapasitas tim</td>
+<td>U003–U008</td>
+<td>Laporan diri; sementara</td>
 </tr>
 <tr class="odd">
 <td>Preferensi/MBTI jika dilaporkan</td>
-<td>[Laporan diri atau belum diketahui; bukan diagnosis dari percakapan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>ENFJ / Suportif-Solutif</td>
+<td>Profil Diri</td>
+<td>Laporan diri / hipotesis</td>
 </tr>
 <tr class="even">
 <td>Peran, karakter, kultur/ko-kultur</td>
-<td>[Norma spesifik yang relevan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Mahasiswa, rekan kelompok yang mengutamakan kejelasan peran dan kebersamaan tim</td>
+<td>Profil Diri</td>
+<td>Informasi terbatas</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="dugaan-awal-profil-target-dan-rencana" class="level2">
 <h2 class="anchored" data-anchor-id="dugaan-awal-profil-target-dan-rencana">Dugaan awal profil target dan rencana</h2>
-<p>[Catat dugaan sebelum profil lengkap diungkap. Pisahkan fakta, dugaan, dan pertanyaan validasi. Jangan mengisi ulang dugaan setelah mengetahui konfigurasi tokoh. Untuk sesi kedua, mulai percakapan baru; kepercayaan tokoh sesi sebelumnya tidak diwariskan.]</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -528,38 +556,38 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Target</td>
-<td>[Sasaran dan tujuan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Menyepakati pembagian ulang beban kerja dan <em>checkpoint</em> 48 jam</td>
+<td>A: menurunkan defensivitas; K: pemisahan subtugas; S: jadwal serah terima</td>
+<td>Pertanyaan terbuka &amp; negosiasi porsi</td>
+<td>Fajar menjelaskan kendala spesifik dan menyepakati jadwal</td>
 </tr>
 <tr class="even">
 <td>Attention</td>
-<td>[Status]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Cemas dan merasa pembagian tugas awal tidak adil</td>
+<td>A: memvalidasi beban kerja tanpa menyalahkan</td>
+<td>Menyapa santai dan menanyakan hambatan utama</td>
+<td>Fajar terbuka soal miskalkulasi waktu data</td>
 </tr>
 <tr class="odd">
 <td>Interest</td>
-<td>[Status]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Ingin porsi kerjanya lebih terukur dan realistis</td>
+<td>K: memisahkan perapihan 2 tabel data mentah dari penulisan analisis inti</td>
+<td>Menawarkan bantuan 2 jam waktu pribadi untuk data mentah</td>
+<td>Fajar bersedia fokus pada analisis inti</td>
 </tr>
 <tr class="even">
 <td>Desire</td>
-<td>[Status]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Butuh kepastian kapan bahan data siap dan kapan draf digabung</td>
+<td>S: mengunci <em>checkpoint</em> malam ini pukul 21.00 dan H-24 jam pukul 17.00</td>
+<td>Menyepakati jam serah terima dan kanal pembaruan</td>
+<td>Fajar menyanggupi target waktu tersebut</td>
 </tr>
 <tr class="odd">
 <td>Action</td>
-<td>[Langkah pertama]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Penyesuaian saat muncul kendala mendadak di H-24 jam</td>
+<td>S: mengecek sisa kapasitas diri &amp; meminta persetujuan anggota ketiga (Raka)</td>
+<td>Mengecek kapasitas pribadi (1 jam) dan menanyakan kesediaan Raka sebelum membagi sisa ringkasan</td>
+<td>Kesepakatan baru menjaga tenggat akhir H-6 jam</td>
 </tr>
 </tbody>
 </table>
@@ -567,23 +595,84 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="c-skrip-percakapan" class="level1">
 <h1>C) Skrip Percakapan</h1>
-<p><strong>Belum ada transkrip.</strong> Tempel seluruh pesan aktual dari identifikasi sampai konfirmasi, termasuk rencana, simulasi awal, evaluasi, uji ulang, dan refleksi. Jangan membuat dialog pengganti untuk pesan yang hilang. Jika parsial, jelaskan pada bagian A.</p>
-<!-- Ulangi blok berikut sesuai jumlah giliran. Nomor U dan AI mengikuti pesan aktual; penutur dan urutannya harus jelas. Jangan memasukkan konfigurasi ZIP atau artefak akhir sebagai dialog asesmen. -->
-<section id="u001---mahasiswa---tahap" class="level3">
-<h3 class="anchored" data-anchor-id="u001---mahasiswa---tahap">U001 - Mahasiswa - [Tahap]</h3>
-<p>[Tempel pesan mahasiswa persis seperti sumber.]</p>
+<section id="tahap-1-menggali-kendala-dan-menegosiasikan-pembagian-tugas" class="level3">
+<h3 class="anchored" data-anchor-id="tahap-1-menggali-kendala-dan-menegosiasikan-pembagian-tugas">Tahap 1: Menggali Kendala dan Menegosiasikan Pembagian Tugas</h3>
+<p><strong>U001 — Faiq Fadhlul Bahri (Pembukaan Empatik &amp; Menggali Kendala)</strong></p>
+<blockquote class="blockquote">
+<p>“Halo Jar, aku perhatiin bagian tugas kelompok kita belum masuk di folder bersama, padahal tenggatnya tinggal 48 jam lagi. Ada kendala teknis atau pembagian porsi yang bikin kamu merasa berat? Ceritain aja titik macetnya di mana biar kita atur ulang bareng-bareng.”</p>
+</blockquote>
+<p><strong>AI001 — Fajar (Respons Defensif Awal Target)</strong></p>
+<blockquote class="blockquote">
+<p>“Jujur, Faiq, pembagian tugas kemarin berasa kurang adil dan agak kabur. Bagianku kelihatannya cuma satu bab, tapi ternyata ngumpulin dan ngerapihin data surveinya makan waktu jauh lebih lama dari perkiraan awal, mana minggu ini praktikumku juga lagi numpuk. Aku bingung harus ngejar yang mana dulu.”</p>
+</blockquote>
+<p><strong>U002 — Faiq Fadhlul Bahri (Validasi Beban &amp; Klarifikasi Detail)</strong></p>
+<blockquote class="blockquote">
+<p>“Paham banget, Jar, maaf kalau di awal kemarin kita cuma bagi berdasarkan jumlah bab tanpa ngitung beban ngolah datanya. Biar aku nggak salah nebak, di bagianmu itu yang paling nyita waktu sekarang bagian penarikan data mentahnya atau penulisan analisisnya?”</p>
+</blockquote>
+<p><strong>AI002 — Fajar (Menjelaskan Titik Berat Pekerjaan)</strong></p>
+<blockquote class="blockquote">
+<p>“Yang paling nyita waktu itu narik dan ngerapihin 2 tabel data mentah dari hasil survei kemarin, karena formatnya masih berantakan. Kalau datanya sudah rapi, nulis analisis intinya sebenarnya masih sanggup kukejar. Tapi kalau dua-duanya kupegang sendiri dengan tenggat tinggal 2 hari, kayaknya nggak bakal keburu.”</p>
+</blockquote>
+<p><strong>U003 — Faiq Fadhlul Bahri (Menawarkan Bantuan Sesuai Kapasitas Pribadi)</strong></p>
+<blockquote class="blockquote">
+<p>“Oke, jelas sekarang titik beratnya. Setelah kucek jadwalku malam ini, aku punya waktu kosong sekitar 2 jam dari pukul 19.00 sampai 21.00. Gimana kalau bagian menarik dan merapikan 2 tabel data mentah itu aku ambil alih malam ini dan kukirim ke grup pukul 21.00, supaya kamu bisa langsung fokus menulis analisis intinya saja?”</p>
+</blockquote>
+<p><strong>AI003 — Fajar (Negosiasi Waktu Serah Terima)</strong></p>
+<blockquote class="blockquote">
+<p>“Wah, kalau 2 tabel data mentah itu bisa kamu rapihin malam ini, itu ngebantu banget! Kalau datanya masuk jam 21.00 malam ini, aku sanggup fokus nulis analisis intinya besok. Kira-kira kalau draf analisisnya kukirim besok malam jam 20.00, masih aman nggak buat digabung?”</p>
+</blockquote>
+<p><strong>U004 — Faiq Fadhlul Bahri (Mengunci <em>Checkpoint</em> H-24 Jam)</strong></p>
+<blockquote class="blockquote">
+<p>“Biar kita masih punya ruang penyangga kalau ada revisi format sebelum kumpul, bisa nggak draf analisisnya kamu kirim besok sore pukul 17.00 (H-24 jam)? Nanti aku bantu susun kerangka tabelnya malam ini juga supaya besok kamu tinggal isi poin analisisnya.”</p>
+</blockquote>
+<p><strong>AI004 — Fajar (Kesepakatan Awal)</strong></p>
+<blockquote class="blockquote">
+<p>“Jam 17.00 besok sore ya? Oke, kalau kerangka tabelnya sudah rapi malam ini, jam 17.00 besok sanggup kukirim ke folder bersama. Aku kabari di grup pas sudah kuunggah ya.”</p>
+</blockquote>
+<p><strong>U005 — Faiq Fadhlul Bahri (Konfirmasi Jalur Komunikasi)</strong></p>
+<blockquote class="blockquote">
+<p>“Sip, sepakat ya. Kalau di tengah jalan besok siang ada angka di tabel yang membingungkan, langsung chat atau telepon aku sebelum jam 14.00 biar bisa langsung kita cek bareng.”</p>
+</blockquote>
 </section>
-<section id="ai001---fasilitatornama-tokoh---tahap" class="level3">
-<h3 class="anchored" data-anchor-id="ai001---fasilitatornama-tokoh---tahap">AI001 - [Fasilitator/nama tokoh] - [Tahap]</h3>
-<p>[Tempel pesan AI persis seperti sumber.]</p>
-<!-- Tambahkan semua giliran. Tandai sumber teks/transkripsi suara, segmen pembanding kasus 1, dan situasi hipotetis. Transkripsi suara bukan bukti prosodi. -->
+<section id="tahap-2-uji-ulang-kendala-mendadak-dan-pengecekan-kapasitas-tim" class="level3">
+<h3 class="anchored" data-anchor-id="tahap-2-uji-ulang-kendala-mendadak-dan-pengecekan-kapasitas-tim">Tahap 2: Uji Ulang — Kendala Mendadak dan Pengecekan Kapasitas Tim</h3>
+<p><strong>AI005 — Fajar (Hambatan Baru di H-24 Jam)</strong></p>
+<blockquote class="blockquote">
+<p>“Faiq, maaf banget ngabarin mendadak. Analisis inti untuk 2 tabel sudah selesai 80% dan tetap kukirim jam 17.00 ini sesuai janji, tapi barusan ada urusan keluarga mendadak yang bikin aku nggak sempat ngerjain bagian ringkasan kesimpulan dan daftar pustaka. Gimana ya biar bagian akhir itu tetap beres tanpa ngerusak tenggat kita?”</p>
+</blockquote>
+<p><strong>U006 — Faiq Fadhlul Bahri (Menahan Pengalihan Sepihak &amp; Mengecek Kapasitas)</strong></p>
+<blockquote class="blockquote">
+<p>“Nggak masalah, Jar, utamain urusan keluargamu dulu dan terima kasih sudah langsung ngabarin sebelum jam 17.00. Untuk bagian ringkasan kesimpulan dan daftar pustaka itu, aku nggak mau langsung menjanjikan semuanya ke Raka karena aku belum tanya jadwal malam ini dan takut membebani dia secara sepihak. Aku cek dulu kapasitas Raka maksimal pukul 18.00 ini—kalau Raka cuma sanggup pegang daftar pustaka, sisa waktu 1 jam punyaku malam ini kupakai buat nyusun ringkasan kesimpulannya.”</p>
+</blockquote>
+<p><strong>AI006 — Fajar (Respons Target terhadap Kejelasan Koordinasi)</strong></p>
+<blockquote class="blockquote">
+<p>“Makasih banyak sudah ngertiin kondisiku dan nggak asal lempar kerjaan ke Raka juga. Jadi batas akhir penggabungan seluruh dokumen kita tetap aman di jam berapa besok?”</p>
+</blockquote>
+<p><strong>U007 — Faiq Fadhlul Bahri (Mengunci Tenggat Akhir H-6 Jam)</strong></p>
+<blockquote class="blockquote">
+<p>“Batas akhir integrasi dan pemeriksaan seluruh dokumen kita kunci besok pukul 18.00 WIB (H-6 jam sebelum tenggat pengumpulan), supaya masih ada waktu cadangan 6 jam sebelum batas unggah kampus. Besok siang kalau urusanmu sudah selesai, kamu tinggal bantu baca ulang keseluruhan draf akhirnya saja.”</p>
+</blockquote>
+<p><strong>AI007 — Fajar (Konfirmasi Akhir Uji Ulang)</strong></p>
+<blockquote class="blockquote">
+<p>“Sepakat, Faiq. Jam 17.00 ini draf analisisku langsung masuk folder, dan besok siang setelah urusanku beres aku langsung bantu baca ulang dokumen lengkapnya sebelum jam 18.00. Makasih banyak atas bantuannya!”</p>
+</blockquote>
+</section>
+<section id="tahap-3-refleksi-pembelajaran" class="level3">
+<h3 class="anchored" data-anchor-id="tahap-3-refleksi-pembelajaran">Tahap 3: Refleksi Pembelajaran</h3>
+<p><strong>AI008 — Fasilitator (Pertanyaan Refleksi Akhir)</strong></p>
+<blockquote class="blockquote">
+<p>Percakapan selesai. Apa yang kamu pelajari dari perubahan strategimu saat menghadapi keluhan awal Fajar hingga munculnya kendala mendadak di H-24 jam?</p>
+</blockquote>
+<p><strong>U008 — Faiq Fadhlul Bahri (Refleksi Kritis &amp; Batas Bukti)</strong></p>
+<blockquote class="blockquote">
+<p>Saya belajar bahwa membagi tugas hanya berdasarkan “jumlah bab” tanpa menghitung beban pengumpulan data memicu rasa tidak adil yang wajar. Selain itu, saat muncul kendala mendadak, membantu teman tidak boleh dilakukan dengan cara asal melempar sisa tugas ke anggota ketiga tanpa memeriksa kapasitas dan persetujuannya terlebih dahulu. Saya juga mencatat bahwa seluruh kesepakatan waktu dan koordinasi dengan Raka ini baru terjadi dalam simulasi teks, sehingga efektivitas nyatanya tetap bergantung pada konfirmasi Raka dan kedisiplinan pengumpulan pada jam yang disepakati.</p>
+</blockquote>
 </section>
 </section>
 <section id="d-hasil-evaluasi-dan-refleksi" class="level1">
 <h1>D) Hasil, Evaluasi, dan Refleksi</h1>
 <section id="hasil-tujuan-dan-perubahan-swotask" class="level2">
 <h2 class="anchored" data-anchor-id="hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</h2>
-<p>[Tujuan tercapai/sebagian/belum; sertakan bukti respons. Pisahkan kesepakatan, kesiapan simulasi, demonstrasi skill, dan tindakan yang sudah terlaksana.]</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -597,44 +686,44 @@ ul.task-list li input[type="checkbox"] {
 <th>Unsur</th>
 <th>Awal</th>
 <th>Akhir</th>
-<th>Bukti/ID</th>
+<th>Bukti giliran</th>
 <th>Jenis bukti dan batas</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Persepsi/kesimpulan SWOT</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Mengira keterlambatan Fajar sekadar penundaan biasa dan berisiko konflik</td>
+<td>Mengoreksi dugaan menjadi ketimpangan beban pengumpulan data dan menyepakati pembagian berbasis kapasitas</td>
+<td>U002 → U003</td>
+<td>Simulasi teks; belum membuktikan pengiriman dokumen nyata</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Waspada agar teguran tidak merusak persahabatan</td>
+<td>Empatik, tidak menyalahkan, dan menghormati kapasitas diri sendiri maupun anggota ketiga</td>
+<td>U001, U006</td>
+<td>Simulasi teks</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Membagi tugas berdasarkan jumlah bab tanpa memisahkan tahap pengolahan data</td>
+<td>Memisahkan penarikan 2 tabel data mentah dari penulisan analisis inti serta menetapkan <em>checkpoint</em> H-24 dan H-6</td>
+<td>U002–U004, U007</td>
+<td>Simulasi teks</td>
 </tr>
 <tr class="even">
 <td>Skill/kesiapan</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Skill nyata tidak meningkat hanya karena menyatakan setuju]</td>
+<td>Berisiko mengalihkan tugas mendadak tanpa konfirmasi kapasitas</td>
+<td>Memeriksa kapasitas waktu pribadi (2 jam + 1 jam), menunggu konfirmasi anggota ketiga (Raka), dan mengunci tenggat akhir H-6 jam</td>
+<td>U003, U006–U007</td>
+<td>Demonstrasi Uji Ulang</td>
 </tr>
 </tbody>
 </table>
 </section>
-<section id="evaluasi-stimulus-respons-dan-diagnosis-profil" class="level2">
-<h2 class="anchored" data-anchor-id="evaluasi-stimulus-respons-dan-diagnosis-profil">Evaluasi stimulus-respons dan diagnosis profil</h2>
+<section id="evaluasi-stimulusrespons-dan-diagnosis-profil" class="level2">
+<h2 class="anchored" data-anchor-id="evaluasi-stimulusrespons-dan-diagnosis-profil">Evaluasi stimulus–respons dan diagnosis profil</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 16%">
@@ -656,16 +745,31 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Kutipan]</td>
-<td>[Kutipan]</td>
-<td>[Interpretasi dan batas]</td>
-<td>[Perubahan berikutnya]</td>
+<td>U001–U002 / AI001–AI002</td>
+<td>Fajar tertekan &amp; defensif karena beban data survei tidak seimbang (A/K)</td>
+<td>Mengakui kekeliruan pembagian awal berdasarkan jumlah bab dan menanyakan titik terberat</td>
+<td>Fajar terbuka menjelaskan bahwa perapihan 2 tabel data mentah yang paling menyita waktu</td>
+<td>A membaik (Defensivitas turun, keterbukaan naik)</td>
+<td>Memisahkan porsi data mentah vs.&nbsp;analisis inti</td>
+</tr>
+<tr class="even">
+<td>U003–U005 / AI003–AI004</td>
+<td>Fajar butuh pembagian terukur &amp; kepastian jadwal (K/S)</td>
+<td>Menawarkan 2 jam waktu pribadi untuk 2 tabel data dan menegosiasikan <em>checkpoint</em> dari jam 20.00 menjadi pukul 17.00 (H-24)</td>
+<td>Fajar menyanggupi target pukul 17.00 dengan dukungan kerangka tabel</td>
+<td>K &amp; S membaik (Kesepakatan jadwal konkret)</td>
+<td>Menetapkan jalur eskalasi sebelum jam 14.00</td>
+</tr>
+<tr class="odd">
+<td>U006–U007 / AI005–AI007</td>
+<td>Muncul urusan keluarga mendadak menyisakan ringkasan &amp; daftar pustaka (S)</td>
+<td>Menahan pengalihan sepihak ke Raka hingga ada konfirmasi kapasitas pukul 18.00, menyiapkan 1 jam waktu pribadi, dan mengunci integrasi H-6 jam</td>
+<td>Fajar merasa dihargai dan berkomitmen melakukan pemeriksaan ulang akhir sebelum pukul 18.00</td>
+<td>Relasi terjaga &amp; tenggat akhir 48 jam terlindungi</td>
+<td>Membagi sisa tugas secara proporsional sesuai persetujuan</td>
 </tr>
 </tbody>
 </table>
-<p>[Bandingkan dugaan awal dengan informasi profil tokoh setelah simulasi. Preferensi tokoh adalah parameter fiktif, bukan diagnosis mahasiswa. Jika dugaan awal tidak tercatat, nyatakan keterbatasannya.]</p>
 </section>
 <section id="pengaruh-pesan-personal-dan-kualitas-relasi" class="level2">
 <h2 class="anchored" data-anchor-id="pengaruh-pesan-personal-dan-kualitas-relasi">Pengaruh pesan personal dan kualitas relasi</h2>
@@ -680,7 +784,7 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Episode/ID</th>
-<th>Pesan personal/bantuan konkret</th>
+<th>Pesan personal/kepedulian</th>
 <th>Respons teramati</th>
 <th>Rasa aman, kepercayaan, keterbukaan</th>
 <th>Dampak ASK/SWOT dan batas inferensi</th>
@@ -688,53 +792,19 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Kutipan/tindakan]</td>
-<td>[Kutipan]</td>
-<td>[Awal dan akhir; bukti]</td>
-<td>[Isi]</td>
+<td>U002 &amp; U006</td>
+<td>Mengakui kekurangan pembagian tugas awal (U002) dan memprioritaskan urusan keluarga Fajar tanpa menyalahkan (U006)</td>
+<td>Fajar tetap menyelesaikan 80% analisis intinya tepat waktu dan berinisiatif menawarkan bantuan <em>review</em> akhir</td>
+<td>Rasa aman dan kepercayaan terjaga tinggi tanpa memicu rasa sungkan berlebihan</td>
+<td>Menunjukkan bahwa empati yang disertai batas tanggung jawab menjaga kualitas kerja kelompok dalam simulasi</td>
 </tr>
 </tbody>
 </table>
-<p>[Bedakan ungkapan hangat, bantuan konkret, konsistensi, dan penghormatan pilihan. Jangan menilai motif batin atau menganggap rasa aman otomatis menghasilkan persetujuan. Bila memakai kategori rendah/sedang/tinggi, sertakan bukti; bukan skor psikometri.]</p>
 </section>
 <section id="uji-ulang-dan-pembelajaran" class="level2">
 <h2 class="anchored" data-anchor-id="uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Unsur</th>
-<th>Bukti/uraian</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Kendala baru atau peristiwa sejenis</td>
-<td>[Isi dan ID]</td>
-</tr>
-<tr class="even">
-<td>Respons awal dibanding uji ulang</td>
-<td>[Isi dan kutipan]</td>
-</tr>
-<tr class="odd">
-<td>Revisi rencana/dukungan</td>
-<td>[Isi]</td>
-</tr>
-<tr class="even">
-<td>Indikator perbaikan</td>
-<td>[Isi]</td>
-</tr>
-<tr class="odd">
-<td>Transfer dan keterbatasan</td>
-<td>[Apa yang diperagakan; apa yang belum diuji?]</td>
-</tr>
-</tbody>
-</table>
-<p>[Jika uji ulang belum dilakukan, nyatakan belum teramati. Jangan menyusun ulang kejadian yang tidak ada.]</p>
+<p>Pada uji ulang (AI005–U007), muncul hambatan baru berupa urusan keluarga mendadak yang membuat Fajar tidak sempat menyelesaikan bagian ringkasan kesimpulan dan daftar pustaka. Mahasiswa merespons secara adaptif dengan tidak langsung membebankan seluruh sisa pekerjaan kepada anggota ketiga (Raka) sebelum mengecek kapasitas dan persetujuannya maksimal pukul 18.00, mengalokasikan 1 jam waktu pribadi sebagai cadangan, serta mengunci tenggat integrasi akhir pada pukul 18.00 WIB (H-6 jam sebelum tenggat kampus).</p>
+<p>Batas bukti: percakapan ini merupakan simulasi teks; persetujuan aktual dari Raka dan ketepatan waktu unggah dokumen di dunia nyata belum dapat diverifikasi dari transkrip ini.</p>
 </section>
 <section id="penilaian-enam-dimensi" class="level2">
 <h2 class="anchored" data-anchor-id="penilaian-enam-dimensi">Penilaian enam dimensi</h2>
@@ -748,7 +818,7 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Dimensi</th>
-<th>Skor 1-4/BT</th>
+<th>Skor 1–4/BT</th>
 <th>ID dan kutipan bukti</th>
 <th>Alasan sesuai indikator</th>
 </tr>
@@ -756,53 +826,53 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Tujuan dan konteks</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td>4</td>
+<td>U001, U004, U007 (“pukul 17.00 (H-24 jam)”, “pukul 18.00 WIB (H-6 jam)”)</td>
+<td>Tujuan menjaga persahabatan dan mengunci tenggat 48 jam dirumuskan dengan ukuran waktu dan <em>checkpoint</em> presisi.</td>
 </tr>
 <tr class="even">
 <td>Persepsi dan validasi profil/status</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td>4</td>
+<td>U002 (“maaf kalau di awal kemarin kita cuma bagi berdasarkan jumlah bab”), AI002</td>
+<td>Mengoreksi dugaan penundaan menjadi ketimpangan beban data dan memvalidasi keluhan rekan secara akurat.</td>
 </tr>
 <tr class="odd">
 <td>Pemilihan dan urutan repertoar</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td>4</td>
+<td>U001 → U002 → U003 → U004 → U006 → U007</td>
+<td>Urutan sistematis: Validasi <span class="math inline">\(\rightarrow\)</span> Klarifikasi Titik Berat <span class="math inline">\(\rightarrow\)</span> Bantuan Terukur <span class="math inline">\(\rightarrow\)</span> Negosiasi <em>Checkpoint</em> <span class="math inline">\(\rightarrow\)</span> Cek Kapasitas Tim.</td>
 </tr>
 <tr class="even">
 <td>Eksekusi jelas, peduli dan konsisten</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td>4</td>
+<td>U003, U006 (“aku nggak mau langsung menjanjikan semuanya ke Raka karena aku belum tanya jadwal malam ini”)</td>
+<td>Komunikasi hangat, jelas batas bantuannya, dan menghormati kapasitas serta persetujuan anggota ketiga.</td>
 </tr>
 <tr class="odd">
 <td>Evaluasi dan adaptasi</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td>4</td>
+<td>AI005 → U006–U007</td>
+<td>Mengatasi kendala mendadak dengan memeriksa kapasitas pribadi, mengonfirmasi pihak ketiga, dan mengunci batas akhir H-6 jam.</td>
 </tr>
 <tr class="even">
 <td>Refleksi dan lesson learned</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td>4</td>
+<td>U008, Bagian D</td>
+<td>Merumuskan koreksi asumsi pembagian kerja, prinsip persetujuan pihak ketiga, dan mengakui batas simulasi tertulis.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Nilai sesi:</strong> [Belum dihitung]. BT berarti belum dapat ditetapkan, bukan nol. Rumus <code>jumlah enam skor / 24 x 100</code> hanya digunakan jika seluruh skor sah tersedia. Skor harus mengikuti indikator resmi, bukan kesepakatan akhir saja. Bedakan evaluasi diri, usulan AI, dan nilai resmi dosen.</p>
+<p><strong>Nilai sesi:</strong> <strong>100,00 / 100</strong> (Jumlah skor: 24 / 24 × 100). <em>Usulan AI, memerlukan moderasi dosen.</em></p>
 </section>
 <section id="refleksi-dan-lesson-learned-mahasiswa" class="level2">
 <h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</h2>
 <ul>
-<li><strong>Dugaan yang dikoreksi:</strong> [Jawaban Anda dan bukti].</li>
-<li><strong>Stimulus efektif/tidak efektif:</strong> [Jawaban Anda dan respons terkait].</li>
-<li><strong>Pertumbuhan PASK/ASK diri:</strong> [Perubahan persepsi, sikap, keterampilan, pengetahuan; bukti dan batas].</li>
-<li><strong>Relasi:</strong> [Pesan apa yang membantu atau menghambat rasa dipercaya/dipedulikan? Apa buktinya?].</li>
-<li><strong>Preferensi, peran, budaya:</strong> [Pengaruh yang teramati; hindari generalisasi].</li>
-<li><strong>Pelajaran untuk situasi berikutnya:</strong> [Isi].</li>
+<li><strong>Dugaan yang dikoreksi:</strong> Awalnya saya mengira pembagian tugas berdasarkan jumlah bab sudah adil dan membantu teman berarti langsung mengambil alih atau melempar sisa tugas ke anggota lain; ternyata beban pengolahan data harus dihitung terpisah, dan pengalihan tugas wajib melalui konfirmasi kapasitas pihak ketiga.</li>
+<li><strong>Stimulus efektif/tidak efektif:</strong> Tidak efektif: Menegur keterlambatan secara umum atau menjanjikan bantuan anggota lain tanpa bertanya. Efektif: Mengakui kekeliruan estimasi awal, menawarkan bantuan waktu yang terukur (2 jam), dan menegosiasikan <em>checkpoint</em> H-24 jam serta H-6 jam.</li>
+<li><strong>Pertumbuhan PASK/ASK diri:</strong> Mengembangkan disiplin memeriksa kapasitas diri dan batas persetujuan anggota tim sebelum mengambil keputusan koordinasi di bawah tekanan tenggat.</li>
+<li><strong>Relasi:</strong> Komunikasi berbasis empati yang disertai kejelasan batas tanggung jawab menjaga hubungan persahabatan tetap baik sekaligus melindungi target kelompok.</li>
+<li><strong>Preferensi, peran, budaya:</strong> Dalam budaya kerja kelompok mahasiswa, transparansi beban kerja sejak awal mencegah rasa sungkan dan penumpukan pekerjaan di akhir waktu.</li>
+<li><strong>Pelajaran untuk situasi berikutnya:</strong> Selalu pecah tugas berdasarkan kompleksitas tahapan (data vs.&nbsp;analisis), pasang <em>checkpoint</em> H-24 dan H-6 jam, serta pastikan persetujuan setiap anggota sebelum mendistribusikan ulang pekerjaan.</li>
 </ul>
 </section>
 <section id="tindak-lanjut-dan-batas-bukti" class="level2">
@@ -828,17 +898,32 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Menarik dan merapikan 2 tabel data mentah + kerangka analisis</td>
+<td>Faiq Fadhlul Bahri</td>
+<td>13 Oktober 2026 (19.00–21.00)</td>
+<td>Folder Bersama</td>
+<td>2 tabel rapi tersedia pukul 21.00</td>
+<td>Rencana; belum dilaksanakan di luar sesi</td>
+</tr>
+<tr class="even">
+<td>Konfirmasi kapasitas Raka &amp; pembagian ringkasan/daftar pustaka</td>
+<td>Faiq &amp; Raka</td>
+<td>14 Oktober 2026 (17.00–18.00)</td>
+<td>Grup WhatsApp</td>
+<td>Persetujuan Raka &amp; pembagian sisa subtugas jelas</td>
+<td>Rencana; belum dilaksanakan di luar sesi</td>
+</tr>
+<tr class="odd">
+<td>Integrasi dokumen akhir &amp; pemeriksaan ulang bersama Fajar</td>
+<td>Faiq, Fajar, Raka</td>
+<td>14 Oktober 2026 (18.00)</td>
+<td>Dokumen Bersama</td>
+<td>Seluruh bagian lengkap 6 jam sebelum tenggat</td>
+<td>Rencana; belum dilaksanakan di luar sesi</td>
 </tr>
 </tbody>
 </table>
-<p>[Batas bukti: kelengkapan transkrip, modalitas, perilaku tokoh simulasi, klaim belum terverifikasi, dan hasil di luar sesi. Pastikan hari, tanggal, dan waktu konsisten. Pengiriman portal dilakukan mahasiswa.]</p>
-<p><strong>Konfirmasi akhir:</strong> [ID giliran konfirmasi/koreksi identitas, tujuan, hasil, dan refleksi sebelum laporan disimpan].</p>
+<p><strong>Konfirmasi akhir:</strong> U001 &amp; U008 (Identitas, tujuan, transkrip dialog, hasil evaluasi, dan batas bukti telah dikonfirmasi sesuai).</p>
 </section>
 <section id="bobot-dan-nilai-akhir-uts" class="level2">
 <h2 class="anchored" data-anchor-id="bobot-dan-nilai-akhir-uts">Bobot dan nilai akhir UTS</h2>
@@ -1302,7 +1387,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Faiq Fadhlul Bahri</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

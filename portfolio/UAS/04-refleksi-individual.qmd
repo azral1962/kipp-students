@@ -4,12 +4,9 @@ title: "Refleksi Individual"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
+## Faiq Fadhlul Bahri — 18225033
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
-
-## [Nama — NIM]
-
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+- **Kontribusi:** Bertanggung jawab menyusun artefak **Knowledge (`K-W01` / kode `03.01.01`)** pada **Tema 03 (*AI for Academic Writing*)** berjudul *Struktur Karya Ilmiah dan Argumentasi* di repositori `kipp-triune-academic-commons`. Saya merancang penjelasan konsep inti (struktur IMRaD dan model argumentasi Toulmin), pemetaan miskonsepsi penulisan akademik, serta latihan analisis argumen berbasis sumber rujukan. Seluruh pengerjaan dikelola melalui alur kerja GitHub hingga pengajuan **PR #38**, termasuk menyelesaikan *peer review* terhadap artefak **K-W02** (`03.01.02`) milik rekan peninjau pada **PR #41**.
+- **Komunikasi dan kolaborasi:** Awalnya saya berfokus pada kelengkapan pemaparan konsep teoretis agar artefak **K-W01** terasa komprehensif. Namun, melalui proses *peer review* bersama Muhammad Rizqi Azhar pada **PR #38** (6 Desember 2026), saya menerima masukan teknis bahwa ketepatan detail sitasi dan konsistensi metadata sama pentingnya dengan substansi materi—khususnya koreksi rentang halaman rujukan Sollaci & Pereira (2004) menjadi halaman `364–367` serta penyelarasan status *YAML frontmatter* dengan `ARTIFACT_REGISTER.csv` agar lolos pengecekan CI otomatis. Masukan tersebut mengubah cara saya meninjau dokumen dari sekadar "lengkap secara isi" menjadi "terverifikasi secara rujukan dan siap diintegrasikan secara teknis".
+- **Integritas AI:** Saya menggunakan AI (Gemini) secara terbatas untuk menyusun kerangka awal pemetaan miskonsepsi dan memeriksa kejelasan alur kalimat penjelasan agar mudah dipahami pembaca. Saya menolak saran draf AI yang menghasilkan nomor halaman atau detail kutipan pustaka tanpa verifikasi langsung, serta memeriksa secara manual setiap referensi primer (Sollaci & Pereira, 2004; Booth et al., 2008; Toulmin, 2003; serta Alsena et al., 2026), format *YAML frontmatter*, dan hasil validasi skrip CI sebelum melakukan *push* pembaruan ke **PR #38**.
+- **Pembelajaran:** Pelajaran terpenting dari pengerjaan ini adalah bahwa kualitas kontribusi dalam proyek kolaboratif terbuka tidak hanya ditentukan oleh kedalaman materi yang ditulis, tetapi juga oleh ketelitian verifikasi sumber dan kepatuhan terhadap standar integrasi repositori bersama. Sebagai langkah perbaikan terukur berikutnya, saya akan selalu menjalankan pemeriksaan silang (*cross-check*) nomor halaman referensi primer dan validasi metadata lokal sebelum membuka *Pull Request* agar proses *review* dapat lebih fokus pada kualitas pedagogis materi.

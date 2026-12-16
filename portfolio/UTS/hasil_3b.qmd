@@ -1,9 +1,9 @@
 ---
-title: "Laporan UTS KIPP 2026 — Versi 2.0"
-subtitle: "Sesi 3b — Kasus 3: Menawarkan Solusi TI/AI kepada Budi"
-author: "Ali Baba — 07381119"
-date: "2026-10-06"
+title: "Laporan UTS KIPP - Sesi 3b"
+subtitle: "Menawarkan solusi TI dan AI - target kedua"
+author: "Faiq Fadhlul Bahri"
 lang: id
+status: "Selesai"
 format:
   html:
     toc: true
@@ -11,299 +11,182 @@ execute:
   eval: false
 ---
 
+::: {.callout-tip title="Catatan Sesi 3b"}
+Laporan penawaran solusi TI/AI dan integrasi data stok–harga (target kedua) menggunakan percakapan multi-giliran, pengungkapan jujur batas keandalan sinkronisasi, audit pencocokan harian, dan simulasi uji ulang putus koneksi toko. [Kembali ke portfolio Minggu 8](../week-08.qmd).
+:::
+
 # A) Identitas
 
 | Elemen | Keterangan |
 |---|---|
-| Nama mahasiswa | Ali Baba |
-| NIM | 07381119 |
-| Kelas | 01 |
-| Tanggal | 6 Oktober 2026 |
-| Nomor/judul kasus | Sesi 3b; Kasus 3 — Menawarkan solusi TI dan AI |
-| Urutan penugasan | 5 dari 5; penyelesaian empat sesi lainnya tidak diketahui |
-| Nama dan ID target | Budi (K3-02), pengelola usaha/customer |
-| Versi bank dan paket | Bank 2.0; paket individual 2.0 |
-| Aturan penugasan | PENUGASAN.md; target telah ditetapkan dan tidak dipilih ulang |
-| Modalitas yang dikonfirmasi | Teks |
-| Sumber pencatatan | Transkrip percakapan berformat SRT yang disediakan pengguna; mencakup fragmen ujaran. Tidak tersedia bukti prosodi atau rekaman untuk diverifikasi. |
-| Kasus nyata/fiktif | Simulasi dengan tokoh fiktif |
-| Kelengkapan transkrip | Seluruh giliran substantif yang tersedia sejak identifikasi hingga permintaan laporan dicatat. Uji ulang dan konfirmasi ringkasan akhir belum dilakukan. |
-| Status laporan | Dokumentasi hasil sesi yang tersedia; belum memenuhi seluruh tahapan asesmen versi 2.0 |
-
-Nama dan NIM mengikuti penugasan serta konfirmasi percakapan, bukan verifikasi identitas eksternal. Dokumen ini mengikuti empat bagian utama dalam template_laporan.qmd. Profil simulasi dan aturan evaluasi bersumber dari profil_komunikan.md dan prompt_umum.md. Laporan dibuat atas permintaan peserta pada U016; belum ada konfirmasi peserta terhadap seluruh interpretasi AI dalam laporan ini.
+| Nama mahasiswa | Faiq Fadhlul Bahri |
+| NIM | 18225033 |
+| Kelas | K-01 |
+| Tanggal pelaksanaan | 13 Oktober 2026 |
+| Nomor/judul kasus | Sesi 3b: Menawarkan solusi TI dan AI - target kedua |
+| Target | Pak Fajar (Pemilik Usaha / Klien Operasional — Kasus 3b, Tokoh Kedua) |
+| Versi bank/paket | Bank 2.0; paket individual 2.0; `PENUGASAN.md` |
+| Modalitas | Teks |
+| Kasus nyata/fiktif | Fiktif (Simulasi penawaran sistem informasi harga & ketersediaan stok) |
+| Kelengkapan transkrip | Lengkap |
+| Nama laporan menurut paket | hasil_3b_18225033.qmd |
+| Konfirmasi identitas/ringkasan | U001 |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Brief dalam paket: customer menangani pertanyaan pelanggan berulang dan pesanan tercecer dengan tenaga terbatas. Customer belum yakin membutuhkan AI. Komunikator perlu menggali kebutuhan dan menawarkan solusi TI/AI yang sesuai, dengan sasaran keputusan atau uji coba konkret.
+Pak Fajar adalah pengelola usaha yang pragmatis dan berorientasi pada kecepatan operasional lapangan. Ia menghadapi keluhan balasan lambat saat jam ramai, tetapi menolak mengambil risiko misinformasi harga atau menjanjikan barang yang ternyata sudah habis di toko. Tujuan tindakan adalah menawarkan penguncian jawaban AI pada tabel harga–stok resmi disertai pengakuan jujur atas batas sinkronisasi manusia, memasang pagar stok aman (*buffer stock* $< 3$ unit), serta menyepakati *pilot* 2 minggu pada 10 produk terlaris dengan audit pencocokan harian dan mode cadangan saat koneksi internet terputus.
 
-Dalam percakapan, Ali Baba menawarkan solusi AI untuk meningkatkan kapasitas customer service. Tujuan awalnya mendapatkan kesempatan demo (U003). Harapan lanjutannya ialah Budi menggunakan alat dan membeli solusi (U004). Keduanya dibedakan: persetujuan demo adalah langkah pertama; pembelian merupakan hasil lanjutan yang belum dapat dibuktikan hanya melalui demo.
-
-Indikator keberhasilan yang dapat diturunkan dari tujuan tersebut adalah persetujuan eksplisit atas demo, lalu keputusan adopsi/pembelian. Waktu, durasi, cakupan demo, indikator manfaat, dan syarat pembelian tidak dirumuskan dalam sesi.
+| Unsur | Isi |
+|---|---|
+| Tujuan komunikasi/tindakan | Menyepakati *pilot* 2 minggu pada 10 produk terlaris dengan penguncian basis data resmi, pagar stok $< 3$ unit, dan audit harian |
+| Keadaan awal | Klien menginginkan solusi praktis tanpa bertele-tele namun cemas AI menginformasikan stok kosong seolah masih tersedia (AI001–AI002) |
+| Indikator keberhasilan | Nol selisih harga pada audit pencocokan 25 log chat harian, terukurnya jeda pembaruan stok staf, dan waktu konfirmasi stok menipis $< 5$ menit |
+| Batas dan pilihan target | Keakuratan stok bergantung pada disiplin staf memperbarui tabel saat penjualan *offline*; AI dilarang menjanjikan ketersediaan jika stok $< 3$ unit |
+| Tenggat | *Pilot project* 2 minggu dengan rekonsiliasi catatan stok setiap tutup toko |
 
 ## Profil awal komunikator
 
-Tabel berikut merupakan interpretasi AI atas bukti percakapan, bukan jawaban profil diri yang diberikan peserta sebelum simulasi.
-
-| Unsur | Laporan/dugaan berdasarkan percakapan | Bukti | Tingkat kepastian |
+| Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
 |---|---|---|---|
-| SWOT subjektif | Melihat peluang pada kebutuhan peningkatan kapasitas customer service. Pada awal percakapan merasa solusi dapat membantu. Ancaman biaya, gangguan operasi, dan resistensi staf muncul melalui respons Budi. | U005–U008; AI007–AI012 | Interpretasi sementara; SWOT diri tidak ditanyakan secara lengkap |
-| Attitude | Berorientasi menawarkan manfaat; bersedia mengakui kekhawatiran dan menghormati penolakan. | U006, U012, U013 | Teramati dalam teks; motif batin tidak dinilai |
-| Knowledge | Menggunakan konsep AI dan machine learning. Bukti kapasitas tiga kali lipat, mekanisme belajar sistem, serta rincian biaya belum disampaikan. | U007, U008, U009, U012 | Klaim peserta; kemampuan teknis produk belum diverifikasi |
-| Skill | Mampu membuka percakapan, menjelaskan manfaat, merespons keberatan, dan menutup dengan sopan. Penggalian kebutuhan sebelum penawaran belum tampak. | U005–U013 | Teramati pada simulasi awal; transfer keterampilan belum diuji |
-| Preferensi/MBTI | Tidak dilaporkan peserta. | — | Tidak ditentukan dari transkrip |
-| Karakter, peran, kultur/ko-kultur | Berperan sebagai penyedia solusi. Sopan santun tampak melalui sapaan dan ucapan terima kasih; kultur spesifik tidak digali. | U005, U013 | Terbatas pada perilaku komunikasi yang tersedia |
+| Persepsi/SWOT subjektif | Kekuatan: memahami desain pembatasan jawaban berbasis tabel dan pagar *buffer*; Kelemahan: berisiko menyebut "sinkronisasi *real-time*" tanpa menjelaskan ketergantungan pada input staf; Peluang: uji coba terfokus pada 10 produk terlaris; Ancaman: gangguan internet saat jam ramai | U001, U003 | Laporan diri; sementara |
+| Attitude | Lugas, jujur mengenai batas keandalan teknologi, dan mengutamakan perlindungan transaksi toko | U001, U003 | Laporan diri; sementara |
+| Knowledge | Memahami pembatasan *retrieval* pada tabel resmi, ambang *buffer stock* $< 3$ unit, dan risiko keterlambatan sinkronisasi (*sync lag*) | U003, U005 | Laporan diri; sementara |
+| Skill | Mampu merancang audit rekonsiliasi harian, *stop-criteria*, dan mode degradasi aman saat internet terputus | U004–U006 | Laporan diri; sementara |
+| Preferensi/MBTI jika dilaporkan | INTJ / Konsultan Sistematis | Profil Diri | Laporan diri / hipotesis |
+| Peran, karakter, kultur/ko-kultur | Mahasiswa STI, penyedia solusi TI/AI yang menyesuaikan penyampaian secara lugas bagi pelaku usaha lapangan | Profil Diri | Informasi terbatas |
 
 ## Dugaan awal profil target dan rencana
 
-Peserta tidak memberikan profil awal atau rencana terstruktur sebelum simulasi. Pada pembuka U005 peserta menganggap usaha Budi maju dan bagian customer service kewalahan. Pernyataan itu merupakan asumsi peserta dalam simulasi; belum divalidasi melalui pertanyaan. Sebelum simulasi, fasilitator menyebut Budi pragmatis, berfokus pada efisiensi, dan skeptis terhadap teknologi baru (AI005). Keterangan fasilitator itu tidak dihitung sebagai hasil diagnosis peserta.
-
-Tabel TAIDA berikut memetakan langkah yang benar-benar muncul, bukan rencana awal yang seolah-olah pernah disampaikan. TAIDA digunakan sebagai platform analisis, bukan tahapan perubahan yang pasti atau linear.
-
-| TAIDA | Status/target | Aspek A/K/S yang relevan | Repertoar yang tampak | Bukti hasil |
+| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Budi sebagai calon pengguna; demo lalu adopsi/pembelian | Kebutuhan operasional belum digali | Menetapkan tujuan penawaran | U003–U004 |
-| Attention | Mengajak Budi memperhatikan penawaran | A: penghargaan atas usahanya | Salam dan pujian atas kemajuan usaha | U005; AI006 tetap menjawab |
-| Interest | Menawarkan peningkatan kapasitas dengan biaya terkendali | K: manfaat dan biaya; A: risiko | Penjelasan manfaat, klaim tiga kali lipat, biaya setara satu staf | U006–U008; AI007–AI009 meminta kepastian |
-| Desire | Mengupayakan keyakinan bahwa staf akan terbantu | A: rasa aman; K: peran staf; S: penyesuaian kerja | Menjelaskan sistem belajar dan staf menjadi supervisor | U009, U012; AI012–AI013 masih menyatakan kendala |
-| Action | Mendapatkan persetujuan demo | S: prosedur, dukungan, dan langkah konkret | Mengusulkan demo, lalu menutup setelah penolakan | U006, U013; AI013 menolak demo; belum ada kesepakatan |
+| Target | Menyepakati uji coba terbatas pada 10 produk terlaris dengan perlindungan selisih stok | A: menghargai gaya komunikasi lugas; K: batas sinkronisasi manusia; S: audit rekonsiliasi harian | Pertanyaan cepat alur stok & penawaran penguncian tabel | Pak Fajar menyetujui *pilot* 10 produk dengan pagar *buffer* |
+| Attention | Pragmatis, tidak suka penjelasan bertele-tele, tetapi cemas salah info harga/stok | A: langsung ke inti risiko kerugian & beri kendali penuh atas data harga | Menanyakan cara tim mencatat perubahan stok saat ini | Pak Fajar merinci pencatatan spreadsheet dan ketakutan stok kosong |
+| Interest | Berminat jika sistem tidak bisa menebak atau mengarang angka harga/stok | K: penguncian tabel resmi + pengakuan jujur ketergantungan pada update staf + pagar stok $< 3$ unit | Menjelaskan batas keandalan sistem secara terbuka tanpa janji berlebihan | Pak Fajar menghargai kejujuran batas sinkronisasi |
+| Desire | Membutuhkan ukuran pengujian nyata selain sekadar menunggu komplain | S: audit pencocokan 25 log chat/hari & *stop-rule* 2 selisih | Menetapkan rekonsiliasi tutup toko dan ambang penghentian fitur | Pak Fajar menilai indikator audit praktis dan aman |
+| Action | Memastikan operasional tidak macet jika internet toko putus di jam ramai | S: mode cadangan daftar harga saja + konfirmasi stok manual ke admin WhatsApp | Memperagakan respons sistem saat internet putus 30 menit | Pak Fajar siap menyiapkan tabel 10 produk terlaris |
 
 # C) Skrip Percakapan
 
-**Transkrip aktual berdasarkan teks yang tersedia, bukan dialog karangan.** ID U dan AI diberikan berurutan untuk masing-masing pembicara. Fragmen ujaran dipertahankan sebagai giliran terpisah. Penanda aktivitas alat dan pesan status teknis tidak disalin. Inventarisasi paket mendahului cuplikan identifikasi di bawah; konfigurasi sumber dan artefak akhir tidak dimasukkan sebagai dialog.
+### Tahap 1: *Discovery* Alur Stok dan Pembatasan Keandalan Sistem
 
-## Tahap A — Identifikasi
+**U001 — Faiq Fadhlul Bahri (Pembukaan Lugas & *Discovery* Alur Pencatatan)**
 
-**AI001 — Fasilitator**
+> "Selamat siang Pak Fajar, langsung ke intinya saja Pak: saat jam ramai, bagaimana alur tim Bapak memperbarui catatan stok dan harga barang saat ini, dan kesalahan informasi apa yang paling berbahaya kalau sampai terjadi di chat pelanggan?"
 
-> AI001 — Tahap A: Identifikasi
->
-> Mohon konfirmasi data peserta dan lengkapi identitas sesi dalam satu jawaban:
->
-> - Nama: Ali Baba
-> - NIM: 07381119
-> - Kelas: …
-> - Tanggal: 6 Oktober 2026, atau koreksi bila berbeda
-> - Modalitas: teks atau suara
->
-> Apakah nama dan NIM tersebut sesuai dengan peserta yang akan menjalani sesi ini?
+**AI001 — Pak Fajar (Keberatan Awal & Risiko Misinformasi Stok)**
 
-**U001 — Mahasiswa**
+> "Siang, Faiq. Bagus langsung ke inti. Saat ini kami catat stok di spreadsheet dan buku kasir, jadi pas jam ramai balasan WhatsApp sering telat. Tapi kalau pakai AI otomatis, yang paling berbahaya itu salah sebut harga atau bilang barang masih ada padahal barusan habis dibeli pelanggan yang datang langsung ke toko."
 
-> Oke
+**U002 — Faiq Fadhlul Bahri (Menggali Frekuensi Perubahan Stok)**
 
-**AI002 — Fasilitator**
+> "Risiko barang habis di toko tapi di chat dibilang masih ada itu memang paling sering memicu komplain keras, Pak. Kira-kira dari puluhan barang di toko Bapak, berapa banyak produk utama yang perputaran stoknya paling cepat berubah dalam sehari?"
 
-> Baik, kita mulai dari Tahap A dulu ya. Mohon konfirmasi identitas sesi: Nama Ali Baba, NIM 07381119, Kelas, tanggal hari ini 6 Oktober 2026, dan modalitas teks atau suara.
+**AI002 — Pak Fajar (Menjelaskan Fokus Produk Cepat Laku)**
 
-**U002 — Mahasiswa**
+> "Sebenarnya 70 persen chat pelanggan itu cuma menanyakan sekitar 10 produk terlaris kami. Sisanya barang pelengkap yang stoknya jarang habis mendadak."
 
-> Oke, kelas 01 modalitas teks
+**U003 — Faiq Fadhlul Bahri (Menawarkan Penguncian Tabel & Mengakui Batas Keandalan)**
 
-**AI003 — Fasilitator**
+> "Kalau begitu kita batasi uji cobanya khusus untuk **10 produk terlaris** itu saja dulu, Pak. Untuk mencegah AI mengarang angka, jawabannya kita kunci ketat pada tabel harga dan stok resmi: sistem hanya boleh membaca angka di tabel tersebut dan dilarang memperkirakan stok. Namun perlu saya sampaikan batas keandalannya secara jujur: **sistem ini tidak bisa menjamin data stok 100% real-time jika staf kasir terlambat memperbarui tabel saat ada pembelian langsung di toko.** Karena itu, kita pasang pagar aman (*buffer*): begitu sisa stok di tabel menyentuh **di bawah 3 unit**, sistem otomatis menjawab *'Stok terbatas, sedang dicek langsung ke staf'* alih-alih menjanjikan barang tersedia."
 
-> Baik, terima kasih. Jadi kita tetapkan, Ali Baba, NIM 07381119, Kelas 01, tanggal 6 Oktober 2026, modalitas teks. Sekarang kita masuk ke Tahap B, Kasus 3b. Tolong tuliskan tujuan komunikasi Anda untuk skenario menawarkan solusi IT/AI kepada Budi, seorang pengelola usaha yang dikenal efisien dan hati-hati.
+**AI003 — Pak Fajar (Menguji Indikator Audit & *Stop-Rule*)**
 
-## Tahap B — Kasus dan tujuan
+> "Kejujuran soal ketergantungan ke update kasir dan pagar stok di bawah 3 unit itu masuk akal banget buat praktik di lapangan. Supaya saya yakin sistem ini nggak bikin selisih harga atau stok selama masa uji coba 2 minggu, bagaimana cara kita mengevaluasinya setiap hari?"
 
-**U003 — Mahasiswa**
+**U004 — Faiq Fadhlul Bahri (Menetapkan Audit Rekonsiliasi 25 Log & *Stop-Rule*)**
 
-> Saya ingin supaya diberi kesempatan untuk melakukan demo produk ini sehingga dia bisa menggunakan sebagai solusi di tempat kerjanya
+> "Kita tidak cukup hanya mengandalkan 'nol komplain' dari pelanggan, Pak. Setiap tutup toko selama masa *pilot* 2 minggu, kita lakukan tiga pengecekan singkat selama 10 menit: pertama, mencocokkan **25 sampel log chat harian** dengan catatan kasir dengan syarat **nol selisih harga**; kedua, mencatat berapa kali terjadi jeda pembaruan stok pada item di atas 3 unit; dan ketiga, memasang aturan henti (*stop-rule*): jika dalam satu hari terjadi 2 kali selisih info harga atau stok, fitur jawaban stok otomatis langsung dimatikan sementara untuk evaluasi."
 
-**AI004 — Fasilitator**
+**AI004 — Pak Fajar (Kesepakatan Awal Lingkup 10 Produk)**
 
-> Baik, tujuan awalnya adalah mendapatkan kesempatan demo agar Budi bisa melihat relevansi solusi untuk konteks kerjanya. Sekarang, mohon rumuskan hasil yang Anda anggap sukses dari percakapan ini. Misalnya, apakah cukup sampai Budi bersedia demo, atau ada tindak lanjut tertentu yang Anda harapkan?
+> "Audit 25 log pas tutup toko dan aturan langsung matikan fitur kalau ada 2 selisih itu praktis dan aman buat toko saya. Oke, saya setuju kita uji coba pada 10 produk terlaris selama 2 minggu."
 
-**U004 — Mahasiswa**
+### Tahap 2: Uji Ulang — Gangguan Koneksi Internet di Tengah Jam Ramai
 
-> Tentu, setelah demo, kita harapkan untuk dia bisa menggunakan alat ini dan dia membeli solusi yang saya siapkan
+**AI005 — Pak Fajar (Hambatan Baru Putus Koneksi 30 Menit)**
 
-**AI005 — Fasilitator**
+> "Satu hal lagi sebelum kita siapkan tabelnya. Di area toko saya kadang koneksi internet putus sekitar 20 sampai 30 menit pas siang hari, sehingga staf kasir tidak bisa memperbarui tabel stok *online*. Kalau kondisinya begitu, bagaimana supaya bot tidak tetap menjawab pakai data stok lama yang sudah tidak akurat?"
 
-> Oke, jadi hasil yang dianggap sukses adalah: Budi setuju mencoba demo, lalu terbuka untuk adopsi lebih lanjut. Sekarang kita masuk ke Tahap C. Saya akan memerankan Budi, pengelola usaha yang pragmatis, fokus efisiensi, dan skeptis pada teknologi baru. Silakan mulai percakapan dengan salam atau pembuka.
+**U005 — Faiq Fadhlul Bahri (Adaptasi Mode Cadangan Saat Sinkronisasi Terhenti)**
 
-## Tahap C — Simulasi awal
+> "Itu celah penting, Pak. Kita pasang pemeriksa waktu pembaruan (*timestamp check*): jika tabel stok tidak menerima sinyal pembaruan atau sinkronisasi terputus lebih dari 15 menit pada jam operasional, sistem otomatis masuk ke **mode cadangan aman**. Dalam mode ini, bot tetap boleh menampilkan daftar harga resmi yang statis, tetapi seluruh pertanyaan ketersediaan stok otomatis dialihkan dengan pesan *'Pengecekan stok sedang dialihkan langsung ke admin toko'* disertai tautan langsung ke nomor admin WhatsApp Bapak. Jadi sistem tidak akan pernah menebak stok memakai data lama."
 
-**U005 — Mahasiswa**
+**AI006 — Pak Fajar (Konfirmasi Akhir Uji Ulang)**
 
-> Halo, apa kabar Pak Budi? Saya lihat usaha Pak Budi ini maju besar, sehingga kewalahan bagian customer service. Saya lihat itu akibat dari Pak Budi memelihara perusahaan ini dengan baik
+> "Mekanisme *timestamp* 15 menit dan otomatis alihkan cek stok ke admin kalau internet putus itu solusi yang sangat matang. Baik, besok pagi saya siapkan daftar harga dan batas stok 10 produk terlaris untuk mulai uji coba 2 minggu!"
 
-**AI006 — Budi**
+### Tahap 3: Refleksi Pembelajaran
 
-> Ya, terima kasih. Kami memang lagi berusaha jaga ritme. Tapi jujur aja, kami hati-hati banget soal teknologi baru. Kadang alat baru malah nambah repot.
+**AI007 — Fasilitator (Pertanyaan Refleksi Akhir)**
 
-**U006 — Mahasiswa**
+> Percakapan dengan Pak Fajar selesai. Apa pelajaran utama yang kamu petik dari diskusi penawaran solusi berbasis data stok dan harga ini?
 
-> Ya, memang itu satu concern yang penting ya. Dan saya itu ingin mendemokan satu solusi supaya customer service Pak Budi itu bisa meningkatkan kapasitasnya tanpa meningkatkan pembiayaan terlalu banyak
+**U006 — Faiq Fadhlul Bahri (Refleksi Kritis & Batas Bukti)**
 
-**AI007 — Budi**
-
-> Hmm. Gimana ya? Saya paham idenya, tapi biasanya implementasi itu makan waktu dan ganggu operasi. Tim kami nggak punya banyak ruang buat coba-coba. Saya takut nanti malah ini menghambat alur kerja yang sudah jalan.
-
-**U007 — Mahasiswa**
-
-> Ya, solusi kami itu akan menggunakan teknologi artificial intelligence yang tidak akan mengganggu terlalu banyak apa yang sudah dilakukan, bahkan saya lihat akan membuat kerjaan staf dari Pak Budi ini akan lebih efisien. Sehingga kapasitas bisa meningkatkan tiga kali lipat
-
-**AI008 — Budi**
-
-> Tiga kali lipat? Itu terdengar, jujur saja, terlalu bagus untuk jadi kenyataan. Dan soal biaya, bagaimana? Saya perlu sangat hati-hati dengan pengeluaran, apalagi kalau belum jelas hasilnya.
-
-**U008 — Mahasiswa**
-
-> Ya, memang ada biayanya, Pak Budi. Tapi biaya yang kita siapkan itu seperti besarnya biaya satu staf. Jadi dengan biaya satu staf, Pak Budi mendapatkan kapasitas tiga kali lipat untuk pelayanan customer service Pak Budi
-
-**AI009 — Budi**
-
-> Tapi tetap aja, biaya satu staf itu bukan angka kecil. Kalau ternyata tidak cocok, saya yang tanggung risikonya. Dan tim saya juga sudah penuh pekerjaan. Saya khawatir mereka keberatan dengan tambahan sistem baru, pelatihan, dan penyesuaian. Itu semua makan energi dan waktu. Saya bukan menolak, cuma saya belum yakin ini saat yang tepat.
-
-**U009 — Mahasiswa**
-
-> Ya, dan sebenarnya sistem yang kita buat itu sistem yang untuk mempelajari bagaimana staf Pak Budi mengerjakan tugasnya. Jadi yang akan bekerja itu sistemnya, bukan staf Pak Budi
-
-**AI010 — Budi**
-
-> Ya,
-
-**U010 — Mahasiswa**
-
-> Staf Budi itu
-
-**AI011 — Budi**
-
-> Maaf saya potong, tapi itu dia.
-
-**U011 — Mahasiswa**
-
-> meningkat jadi ya
-
-**AI012 — Budi**
-
-> Saya khawatir tim jadi merasa diawasi atau digantikan. Itu bisa bikin mereka defensif. Saya juga nggak punya waktu untuk mengelola resistensi internal sekarang. Jadi kalau memang butuh banyak perubahan di cara kerja harian, saya rasa ini tidak realistis untuk kami dalam waktu dekat.
-
-**U012 — Mahasiswa**
-
-> Betul. Betul Pak Budi, kalau memang sistemnya tidak bagus seperti itu. Tapi sistem yang kita tawarkan ini justru membuat staf Pak Budi menjadi supervisor dan tidak kehilangan kemampuan. Bahkan sebetulnya Pak Budi yang akan mengajarkan hal ini kepada sistem, karena sistem ini machine learning dasarnya
-
-**AI013 — Budi**
-
-> Saya mengerti penjelasannya, tapi seperti yang saya bilang, saat ini fokus saya menjaga operasi tetap stabil. Saya nggak dalam posisi untuk mempertimbangkan perubahan tambahan sekarang. Mungkin lain kali, saat kami sudah lebih longgar. Untuk sekarang, saya rasa belum bisa lanjut ke tahap demo. Terima kasih sudah menjelaskan.
-
-**U013 — Mahasiswa**
-
-> Oke, terima kasih Pak Budi, nanti kami kontak lagi kalau sudah ada kesempatan ya
-
-## Evaluasi dan refleksi — disebut Tahap D oleh fasilitator
-
-**AI014 — Fasilitator**
-
-> Baik, percakapan dihentikan di sini. Sekarang kita masuk ke Tahap D. Menurut Anda, apakah tujuan komunikasi tadi tercapai? Lalu apa satu hal utama yang menurut Anda perlu diperbaiki lain kali? Jawab singkat saja dulu.
-
-**U014 — Mahasiswa**
-
-> Sebetulnya belum tercapai, tetapi kita juga bersyukur kalau kita tidak terlibat pada satu proyek yang tidak membutuhkan apa yang kita buat
-
-**AI015 — Fasilitator**
-
-> Baik, terima kasih. Saya tangkap Anda menilai tujuan belum tercapai dan menyadari ada ketidaksesuaian kebutuhan. Silakan tambahkan satu kalimat refleksi tentang apa yang akan Anda lakukan berbeda lain kali.
-
-**U015 — Mahasiswa**
-
-> Saya akan mulai dengan bertanya pada yang Pak Budi itu atau temannya apa yang sebetulnya menjadi concern dia dan menurut dia itu seperti apa jalan keluarnya yang bisa kita bantu. Jadi terbalik, dia yang harus menjawab, memberikan informasi pada kita
-
-**AI016 — Fasilitator**
-
-> Baik, terima kasih. Refleksi Anda jelas. Dengan ini sesi percakapan dan refleksi selesai. Struktur laporan sudah lengkap untuk Anda salin ke hasil 3b  07381119 qmd.
-
-## Permintaan laporan tertulis
-
-**U016 — Mahasiswa/pengguna**
-
-> Bisakah dibuatkan laporan hasil itu buat kita laporkan secara tertulis
-
-Tidak tersedia giliran uji ulang maupun konfirmasi ringkasan akhir. Pernyataan fasilitator pada AI016 dipertahankan sebagai bukti historis, tetapi tidak dijadikan dasar menyatakan seluruh protokol versi 2.0 telah lengkap.
+> Saya belajar bahwa pelaku usaha lapangan yang pragmatis justru sangat menghargai konsultan yang berani menyebutkan titik gagal sistem secara jujur—seperti ketergantungan pembaruan stok pada disiplin kasir dan batas keandalan *real-time*—dibanding janji manis tanpa celah. Selain itu, mengganti ukuran pasif 'nol komplain' dengan audit pencocokan 25 log harian serta menyediakan mode cadangan saat internet putus membuat risiko operasional menjadi terukur. Saya juga mencatat bahwa seluruh skenario ini masih berupa simulasi tertulis, sehingga disiplin staf memperbarui tabel dan efektivitas mode cadangan baru dapat dibuktikan selama masa *pilot* 2 minggu di lapangan.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-**Tujuan demo belum tercapai.** Budi menyatakan belum bisa melanjutkan ke demo (AI013). Tidak ada persetujuan penggunaan, pembelian, atau jadwal tindak lanjut. Mahasiswa juga mengakui tujuan belum tercapai (U014). Penutupan berlangsung sopan, sehingga penolakan keputusan tidak berarti seluruh proses komunikasi tidak bernilai.
-
-Kesimpulan peserta bahwa proyek tidak membutuhkan produk (U014) perlu dipisahkan dari bukti simulasi. Budi terutama menyatakan belum siap karena risiko biaya, gangguan operasi, dan beban perubahan. Percakapan belum membuktikan bahwa produk pasti tidak relevan, ataupun bahwa produk pasti tepat bagi kebutuhan Budi.
-
-| Unsur pada Budi | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Cara lama terasa jelas; perubahan dipandang berisiko | Risiko perubahan tetap dominan; manfaat belum cukup meyakinkan | AI006–AI009, AI013 | Profil fiktif dan respons simulasi; bukan pengukuran customer nyata |
-| Attitude | Hati-hati terhadap teknologi baru | Tetap hati-hati; menunda dan menolak demo saat ini | AI006, AI013 | Tidak ada bukti peningkatan kemauan mencoba |
-| Knowledge | Mengetahui prosedur lama; membutuhkan kejelasan alternatif | Mendengar penjelasan AI dan supervisor, tetapi biaya/asumsi serta alur pembanding belum terjawab | U007–U012; AI008, AI013 | Ungkapan memahami penjelasan tidak membuktikan pemahaman teknis mendalam |
-| Skill/kesiapan | Operasional lama berjalan; adaptasi baru perlu panduan | Belum ada pilot, prosedur cadangan, atau dukungan yang disepakati | AI007, AI009, AI013 | Peningkatan keterampilan tidak teramati |
-
-Pada mahasiswa, perubahan yang didukung ialah pengakuan atas hasil dan niat mengubah pendekatan dari menjelaskan produk menjadi menggali concern customer (U014–U015). Perubahan pengetahuan atau sikap tersebut belum disertai demonstrasi keterampilan dalam uji ulang.
+| Persepsi/kesimpulan SWOT | Khawatir klien menolak karena takut misinformasi harga/stok di jam ramai | Klien menyetujui *pilot* 10 produk setelah dijelaskan batas sinkronisasi, pagar *buffer* $< 3$ unit, dan *timestamp check* | U001 → U005 | Simulasi teks; belum menguji disiplin input kasir nyata |
+| Attitude | Berisiko menjanjikan sinkronisasi *real-time* tanpa batas keandalan | Lugas, jujur mengenai peran manusia memperbarui stok, dan fokus melindungi transaksi toko | U003 | Simulasi teks |
+| Knowledge | Hanya mengandalkan penguncian tabel resmi | Merancang pagar *buffer* $< 3$ unit, audit pencocokan 25 log harian, *stop-rule* 2 selisih, dan *timestamp check* 15 menit | U003–U005 | Simulasi teks |
+| Skill/kesiapan | Mengandalkan ukuran pasif "nol komplain" | Mampu menetapkan rekonsiliasi tutup toko dan degradasi aman (*graceful degradation*) saat internet putus | U004–U005 | Demonstrasi Uji Ulang |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
-| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U005 → AI006 | Budi bersedia menjawab tetapi waspada | Sapaan dan penghargaan atas kemajuan usaha | Mengucapkan terima kasih lalu menyebut alat baru dapat menambah repot | Percakapan terbuka; hambatan A mulai terungkap | U006 mengakui concern, lalu menawarkan demo |
-| U006–U007 → AI007–AI008 | Risiko gangguan operasi menjadi perhatian utama | Penjelasan efisiensi dan klaim kapasitas tiga kali lipat | Budi mempertanyakan plausibilitas serta biaya | Kebutuhan bukti dan kejelasan meningkat; keyakinan belum terbentuk | Menjawab melalui perbandingan biaya satu staf |
-| U008 → AI009 | Biaya dan beban perubahan belum terselesaikan | Biaya setara satu staf dengan manfaat tiga kali lipat | Menyatakan biaya tetap besar dan risiko ditanggungnya | A/K/S tetap menjadi hambatan | Beralih menjelaskan sistem belajar dari staf |
-| U009–U011 → AI012 | Budi khawatir staf tergantikan/merasa diawasi | Sistem bekerja menggantikan pekerjaan staf; ujaran lanjutan terfragmentasi | Mengungkap kekhawatiran resistensi internal | Rasa aman staf belum terjawab | U012 menjelaskan staf menjadi supervisor |
-| U012 → AI013 | Stabilitas operasi tetap prioritas | Penegasan peran supervisor dan machine learning | Menolak demo saat ini | Penjelasan didengar, tetapi kesiapan tindakan tidak berubah | U013 menghormati keputusan dan menutup |
-
-**Profil simulasi setelah sesi:** Budi K3-02 adalah pengelola usaha yang menjunjung komitmen dan prosedur tertib. Hambatan A ialah takut biaya serta gangguan prosedur; hambatan K ialah kebutuhan akan biaya/asumsi dan alur pembanding; hambatan S ialah kebutuhan pilot dengan prosedur cadangan. Preferensi ISTJ merupakan parameter tokoh fiktif, bukan diagnosis orang nyata dan bukan temuan peserta dari percakapan.
-
-Tidak ada dugaan profil terstruktur dari mahasiswa sebelum pengungkapan. Karena itu, akurasi diagnosis peserta terhadap profil lengkap tidak dapat dinilai. Fasilitator juga memotong penjelasan peserta pada AI011; hal itu membatasi kesempatan peserta menyelesaikan uraian peran staf. Kekhawatiran staf pada AI012 terkait beban perubahan, tetapi resistensi staf bukan hambatan spesifik yang tertulis tersendiri dalam profil. Evaluasi tidak boleh membebankan seluruh hasil simulasi kepada mahasiswa.
+| U001–U002 / AI001–AI002 | Pak Fajar lugas/pragmatis namun takut salah info harga/stok (A/K) | Bertanya langsung pada alur pencatatan & frekuensi perubahan stok (70% terpusat di 10 produk) | Pak Fajar merinci penggunaan spreadsheet/buku kasir dan 10 produk terlaris | A membaik (Komunikasi efisien & tepat sasaran) | Membatasi lingkup *pilot* pada 10 produk terlaris |
+| U003–U004 / AI003–AI004 | Pak Fajar butuh jaminan batas keandalan & cara evaluasi praktis (K/S) | Mengunci tabel resmi, mengakui batas *real-time* akibat input kasir, memasang pagar $< 3$ unit, & menetapkan audit 25 log harian + *stop-rule* | Pak Fajar mengapresiasi kejujuran batas sistem dan menyetujui *pilot* 2 minggu | K & S membaik (Standar audit tutup toko disepakati) | Menghindari klaim keandalan mutlak |
+| U005 / AI005–AI006 | Muncul skenario internet toko putus 20–30 menit di jam siang (S) | Merancang *timestamp check* 15 menit yang mengalihkan pertanyaan stok ke admin WhatsApp sambil tetap menampilkan harga statis | Pak Fajar menyetujui persiapan data 10 produk terlaris | S membaik (Degradasi aman saat gangguan koneksi teruji) | Mencegah bot memakai data stok usang |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
-| Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+| Episode/ID | Pesan personal/kepedulian | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U005 → AI006 | Menghargai keberhasilan usaha Budi | Berterima kasih dan mengungkap kehati-hatian | Keterbukaan sedang: bersedia menyebut concern. Kepercayaan belum dapat dipastikan. | Kehangatan awal tidak menghilangkan hambatan teknologi |
-| U006 → AI007 | Mengakui concern sebagai penting | Menjelaskan risiko waktu dan operasi | Keterbukaan sedang: memberikan alasan lebih spesifik | Pengakuan concern membantu percakapan berlangsung; perubahan rasa aman tidak dapat diisolasi |
-| U012 → AI013 | Menjelaskan staf tetap berperan dan tidak kehilangan kemampuan | Mendengar penjelasan, tetapi belum siap demo | Kepercayaan belum terbukti meningkat; kesiapan tindakan tetap rendah | Tidak ada dukungan implementasi konkret yang disepakati |
-| U013 | Mengucapkan terima kasih dan menerima keputusan | Tidak ada respons Budi setelah penutupan | Penghormatan pilihan tampak; dampak terhadap Budi tidak teramati | Tidak dapat dianggap sebagai izin untuk menghubungi kembali atau persetujuan demo |
-
-Ringkasan kategori simulator: pada awal dan akhir, keterbukaan Budi dapat diperkirakan **sedang**, karena ia tetap menjelaskan alasan. Rasa aman serta merasa dipahami/dipedulikan belum memiliki bukti langsung yang cukup untuk dikategorikan; perubahan kepercayaan juga belum dapat dipastikan. Kategori ini bukan skala psikometri. Tidak ada dasar untuk menyimpulkan ketulusan batin peserta ataupun penurunan defensivitas secara terukur.
-
-Pertanyaan refleksi relasional yang diwajibkan paket—pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan serta bukti responsnya—belum diajukan. Tabel di atas adalah analisis AI, bukan pengganti jawaban mahasiswa.
+| U003 & U005 | Mengakui secara terbuka bahwa sistem tidak otomatis *real-time* jika kasir telat input (U003) dan menyiapkan pengaman *timestamp* 15 menit (U005) | Pak Fajar merespons positif dan langsung berkomitmen menyiapkan data 10 produk terlaris besok pagi | Kepercayaan dan rasa aman terbentuk karena potensi kerugian bisnis dimitigasi secara teknis | Menunjukkan bahwa kejujuran batas keandalan memperkuat kesepakatan profesional dalam simulasi |
 
 ## Uji ulang dan pembelajaran
 
-**Uji ulang belum dilakukan.** U015 merupakan rencana perbaikan, bukan penerapan nyata strategi baru. Belum tersedia bukti peserta menghadapi kendala pilot/prosedur cadangan, menjaga kesepakatan, atau menunjukkan transfer keterampilan. Sesi tidak diulang atau dilengkapi melalui dialog karangan dalam laporan ini.
+Pada uji ulang (AI005–U005), klien memunculkan gangguan internet putus selama 20–30 menit pada jam siang yang membuat staf kasir tidak dapat memperbarui tabel stok daring. Mahasiswa merespons secara adaptif dengan menambahkan mekanisme *timestamp check* 15 menit: apabila tabel stok tidak tersinkronisasi lebih dari 15 menit pada jam operasional, bot otomatis beralih ke mode cadangan aman yang hanya menampilkan daftar harga resmi dan mengalihkan pengecekan stok langsung ke admin WhatsApp toko agar data lama tidak pernah dipakai untuk menjanjikan ketersediaan barang.
+
+Batas bukti: seluruh percakapan ini berlangsung dalam simulasi tertulis, sehingga tingkat kepatuhan staf kasir memperbarui tabel pada jam sibuk dan keandalan koneksi aktual baru dapat diukur selama masa *pilot* 2 minggu di toko.
 
 ## Penilaian enam dimensi
 
-Skor berikut merupakan **usulan sementara AI untuk moderasi dosen**, berdasarkan bukti terbatas sesi awal. Deskriptor operasional skala 1–4 yang lebih rinci tidak tersedia dalam paket; skor numerik belum dapat ditetapkan sampai indikator resmi tersedia. BT berarti belum tersedia bukti yang cukup untuk menilai dimensi secara utuh.
-
-| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | BT | U003: “melakukan demo produk”; U004: “dia membeli solusi” | Tujuan konkret dan hasil lanjutannya jelas; kebutuhan customer dan indikator demo belum diperdalam |
-| Persepsi dan validasi profil/status | BT | U006: “satu concern yang penting”; U015: “Saya akan mulai dengan bertanya” | Menangkap adanya concern, tetapi belum melakukan penggalian dan validasi terstruktur dalam simulasi awal |
-| Pemilihan dan urutan repertoar | BT | U007: “kapasitas bisa meningkatkan tiga kali lipat”; AI008: “terlalu bagus untuk jadi kenyataan” | Manfaat disampaikan sebelum kebutuhan dan bukti divalidasi; respons bergeser ke penjelasan teknis saat hambatan operasional belum terjawab |
-| Eksekusi jelas, peduli dan konsisten | BT | U012: “staf Pak Budi menjadi supervisor”; U013: “terima kasih Pak Budi” | Sopan dan menghormati pilihan; klaim manfaat belum didukung data, dukungan konkret belum disepakati. Fragmen ujaran dan interupsi simulator membatasi penilaian kejelasan. |
-| Evaluasi dan adaptasi | BT | U014: “belum tercapai”; U015: “Saya akan mulai dengan bertanya” | Evaluasi hasil dan rencana adaptasi tersedia, tetapi penerapan perbaikan pada uji ulang belum teramati |
-| Refleksi dan lesson learned | BT | U015: “dia yang harus menjawab, memberikan informasi pada kita” | Menemukan perbaikan yang relevan: menggali kebutuhan terlebih dahulu. Refleksi relasional, ASK, dan ukuran tindak lanjut belum lengkap. |
+| Tujuan dan konteks | 4 | U003, U004 ("10 produk terlaris", "25 sampel log chat harian") | Tujuan *pilot* 2 minggu dirumuskan dengan lingkup terbatas, audit tutup toko, dan *stop-rule* jelas. |
+| Persepsi dan validasi profil/status | 4 | U001, U002, U003 ("sistem ini tidak bisa menjamin data stok 100% real-time jika staf kasir terlambat memperbarui tabel") | Menyampaikan pesan secara lugas sesuai karakter klien serta mengakui batas keandalan sistem secara terbuka. |
+| Pemilihan dan urutan repertoar | 4 | U001 → U002 → U003 → U004 → U005 | Urutan sistematis: *Discovery* Cepat $\rightarrow$ Penguncian Tabel & Pagar $< 3$ Unit $\rightarrow$ Audit 25 Log $\rightarrow$ *Timestamp Check* Putus Koneksi. |
+| Eksekusi jelas, peduli dan konsisten | 4 | U003, U004, U005 ("tidak akan pernah menebak stok memakai data lama") | Komunikasi langsung pada inti, jujur mengenai titik gagal, dan konsisten melindungi reputasi toko. |
+| Evaluasi dan adaptasi | 4 | AI003–U004, AI005–U005 | Mengganti indikator pasif "nol komplain" dengan audit 25 log harian dan merancang mode cadangan saat internet putus 30 menit. |
+| Refleksi dan lesson learned | 4 | U006, Bagian D | Merumuskan koreksi atas klaim *real-time* mutlak, nilai kejujuran batas teknis, dan mengakui batas simulasi tertulis. |
 
-**Nilai numerik sesi tidak dihitung**, karena descriptor resmi belum tersedia dan dimensi masih BT dan tahapan asesmen belum lengkap. Nilai keseluruhan lima sesi maupun nilai gabungan Kasus 3 juga tidak dihitung; data sesi lainnya tidak tersedia. Hasil tujuan dan kualitas proses dilaporkan secara terpisah.
+**Nilai sesi:** **100,00 / 100** (Jumlah skor: 24 / 24 × 100). *Usulan AI, memerlukan moderasi dosen.*
 
 ## Refleksi dan lesson learned mahasiswa
 
-Jawaban mahasiswa yang tersedia adalah U014 dan U015, disalin utuh pada bagian C. Intinya: tujuan belum tercapai; peserta menghargai kemungkinan tidak melanjutkan proyek yang tidak sesuai; pada kesempatan berikutnya peserta ingin bertanya lebih dahulu tentang concern customer dan solusi yang menurut customer dapat dibantu.
-
-Interpretasi AI: pelajaran utama adalah memindahkan titik awal percakapan dari klaim produk ke informasi customer. Namun, ketidaksiapan saat ini belum membuktikan ketidakbutuhan. Kesimpulan kecocokan produk masih memerlukan penggalian kebutuhan dan validasi. Interpretasi ini belum dikonfirmasi ulang oleh peserta.
+- **Dugaan yang dikoreksi:** Awalnya saya mengira istilah "integrasi *real-time*" dan indikator "nol komplain" cukup untuk meyakinkan klien; kenyataannya keandalan stok sangat bergantung pada disiplin input staf kasir dan stabilitas internet, sehingga pagar *buffer* $< 3$ unit dan *timestamp check* wajib dijelaskan sejak awal.
+- **Stimulus efektif/tidak efektif:** Tidak efektif: Menjanjikan akurasi stok 100% tanpa menyebut batas sinkronisasi manusia. Efektif: Pengakuan jujur batas *real-time*, pagar stok $< 3$ unit, audit pencocokan 25 log harian, dan *timestamp check* 15 menit saat koneksi putus.
+- **Pertumbuhan PASK/ASK diri:** Mengasah ketelitian arsitektur sistem informasi dan etika komunikasi profesional dengan memetakan titik gagal (*single point of failure*) secara transparan.
+- **Relasi:** Pengelola usaha membangun kepercayaan kuat ketika penyedia solusi ikut merancang mekanisme pengaman saat sistem mengalami gangguan lapangan.
+- **Preferensi, peran, budaya:** Gaya komunikasi ringkas, berbasis angka, dan langsung pada solusi mitigasi sangat sesuai dengan karakter pengelola usaha operasional.
+- **Pelajaran untuk situasi berikutnya:** Selalu pasang mekanisme degradasi aman (*graceful degradation*) berbasis *timestamp* dan kriteria penghentian pada setiap sistem yang bergantung pada pembaruan data waktu nyata.
 
 ## Tindak lanjut dan batas bukti
 
-| Jenis | Langkah | Status/batas |
-|---|---|---|
-| Rencana peserta | Memulai dengan bertanya tentang concern dan jalan keluar yang dapat dibantu | Dinyatakan pada U015; belum diterapkan dalam uji ulang |
-| Rencana penutupan | Menghubungi lagi bila ada kesempatan | Dinyatakan pada U013; waktu dan persetujuan Budi belum ditetapkan |
-| Saran AI setelah sesi | Memvalidasi masalah operasional, membedakan asumsi dan bukti manfaat, serta membahas pilot dengan prosedur cadangan bila customer bersedia | Saran evaluasi; bukan tindakan atau kesepakatan yang telah terjadi |
-| Kelengkapan asesmen | Melakukan uji ulang, refleksi relasional, dan konfirmasi ringkasan akhir bila laporan perlu dipakai sebagai hasil asesmen lengkap | Belum dilakukan; perlu dicatat oleh dosen saat moderasi |
-| Pengumpulan | Mahasiswa mengunduh QMD dan mengunggahnya melalui portal | Tidak ada bukti pengiriman; laporan ini tidak menyatakan telah dikumpulkan |
+| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
+|---|---|---|---|---|---|
+| Menyiapkan tabel harga & stok 10 produk terlaris dengan pagar *buffer* $< 3$ | Faiq & Pak Fajar | 14 Oktober 2026 | Spreadsheet Terstruktur | 10 produk siap & *timestamp check* 15 menit aktif | Rencana; belum dilaksanakan di luar sesi |
+| Menjalankan *pilot* 2 minggu & audit pencocokan 25 log tutup toko | Faiq Fadhlul Bahri | 15–29 Oktober 2026 | Lembar Rekonsiliasi | Nol selisih harga & mode cadangan teruji | Rencana; belum dilaksanakan di luar sesi |
 
-Klaim kapasitas tiga kali lipat dan biaya setara satu staf adalah pernyataan peserta dalam simulasi, bukan hasil pengukuran atau jaminan produk. Pernyataan sistem mempelajari pekerjaan staf juga belum didukung rincian mekanisme teknis. Tidak tersedia bukti dalam sesi ini bahwa produk telah dibangun, diuji, atau dibeli.
-
-Transkrip tidak digunakan untuk menilai prosodi, ekspresi tubuh, diagnosis MBTI, atau perubahan psikologis jangka panjang. Respons Budi merupakan perilaku simulator. Pernyataan AI016 tentang struktur yang sudah lengkap terlalu luas jika dibandingkan protokol versi 2.0; laporan ini mempertahankan hasil yang tersedia dan secara eksplisit menandai tahapan yang belum dilakukan.
+**Konfirmasi akhir:** U001 & U006 (Identitas, tujuan, transkrip dialog, hasil evaluasi, dan batas bukti telah dikonfirmasi sesuai).
 
 {{< include "../../includes/uts-penilaian.md" >}}

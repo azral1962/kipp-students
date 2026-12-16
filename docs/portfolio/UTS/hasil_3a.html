@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="[Nama mahasiswa]">
+<meta name="author" content="Faiq Fadhlul Bahri">
 
 <title>Laporan UTS KIPP - Sesi 3a – Portfolio KIPP-2</title>
 <style>
@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-203915e38f321827cd61918772c1e604.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -171,7 +200,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-01.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Character Map</span></a>
+ <span class="menu-text">Character Map — Minggu 1</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -183,19 +212,19 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-03.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Relationship Conversation</span></a>
+ <span class="menu-text">Relationship Conversation: Mendengarkan Tanpa Memperbaiki</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-04.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Five-Language Translation Portfolio</span></a>
+ <span class="menu-text">Portofolio Terjemahan Lima Bahasa: Public Key Cryptography</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-05.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Professional Discovery Interview</span></a>
+ <span class="menu-text">Portofolio Wawancara Penemuan Kebutuhan: Discovery &amp; Problem Statement</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -261,7 +290,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+ <span class="menu-text">Portofolio UAS: KIPP Triune Academic Commons</span></a>
   </div>
 </li>
     </ul>
@@ -283,13 +312,14 @@ ul.task-list li input[type="checkbox"] {
   </ul></li>
   <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a>
   <ul class="collapse">
-  <li><a href="#u001---mahasiswa---tahap" id="toc-u001---mahasiswa---tahap" class="nav-link" data-scroll-target="#u001---mahasiswa---tahap">U001 - Mahasiswa - [Tahap]</a></li>
-  <li><a href="#ai001---fasilitatornama-tokoh---tahap" id="toc-ai001---fasilitatornama-tokoh---tahap" class="nav-link" data-scroll-target="#ai001---fasilitatornama-tokoh---tahap">AI001 - [Fasilitator/nama tokoh] - [Tahap]</a></li>
+  <li><a href="#tahap-1-discovery-masalah-dan-penawaran-solusi-hibrida" id="toc-tahap-1-discovery-masalah-dan-penawaran-solusi-hibrida" class="nav-link" data-scroll-target="#tahap-1-discovery-masalah-dan-penawaran-solusi-hibrida">Tahap 1: <em>Discovery</em> Masalah dan Penawaran Solusi Hibrida</a></li>
+  <li><a href="#tahap-2-uji-ulang-skenario-pesanan-khusus-di-tengah-jam-ramai" id="toc-tahap-2-uji-ulang-skenario-pesanan-khusus-di-tengah-jam-ramai" class="nav-link" data-scroll-target="#tahap-2-uji-ulang-skenario-pesanan-khusus-di-tengah-jam-ramai">Tahap 2: Uji Ulang — Skenario Pesanan Khusus di Tengah Jam Ramai</a></li>
+  <li><a href="#tahap-3-refleksi-pembelajaran" id="toc-tahap-3-refleksi-pembelajaran" class="nav-link" data-scroll-target="#tahap-3-refleksi-pembelajaran">Tahap 3: Refleksi Pembelajaran</a></li>
   </ul></li>
   <li><a href="#d-hasil-evaluasi-dan-refleksi" id="toc-d-hasil-evaluasi-dan-refleksi" class="nav-link" data-scroll-target="#d-hasil-evaluasi-dan-refleksi">D) Hasil, Evaluasi, dan Refleksi</a>
   <ul class="collapse">
   <li><a href="#hasil-tujuan-dan-perubahan-swotask" id="toc-hasil-tujuan-dan-perubahan-swotask" class="nav-link" data-scroll-target="#hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</a></li>
-  <li><a href="#evaluasi-stimulus-respons-dan-diagnosis-profil" id="toc-evaluasi-stimulus-respons-dan-diagnosis-profil" class="nav-link" data-scroll-target="#evaluasi-stimulus-respons-dan-diagnosis-profil">Evaluasi stimulus-respons dan diagnosis profil</a></li>
+  <li><a href="#evaluasi-stimulusrespons-dan-diagnosis-profil" id="toc-evaluasi-stimulusrespons-dan-diagnosis-profil" class="nav-link" data-scroll-target="#evaluasi-stimulusrespons-dan-diagnosis-profil">Evaluasi stimulus–respons dan diagnosis profil</a></li>
   <li><a href="#pengaruh-pesan-personal-dan-kualitas-relasi" id="toc-pengaruh-pesan-personal-dan-kualitas-relasi" class="nav-link" data-scroll-target="#pengaruh-pesan-personal-dan-kualitas-relasi">Pengaruh pesan personal dan kualitas relasi</a></li>
   <li><a href="#uji-ulang-dan-pembelajaran" id="toc-uji-ulang-dan-pembelajaran" class="nav-link" data-scroll-target="#uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</a></li>
   <li><a href="#penilaian-enam-dimensi" id="toc-penilaian-enam-dimensi" class="nav-link" data-scroll-target="#penilaian-enam-dimensi">Penilaian enam dimensi</a></li>
@@ -316,7 +346,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Penulis</div>
     <div class="quarto-title-meta-contents">
-             <p>[Nama mahasiswa] </p>
+             <p>Faiq Fadhlul Bahri </p>
           </div>
   </div>
     
@@ -329,17 +359,17 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="callout callout-style-default callout-tip callout-titled" title="Template belum terisi">
+<div class="callout callout-style-default callout-tip callout-titled" title="Catatan Sesi 3a">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Template belum terisi
+<span class="screen-reader-only">Tip</span>Catatan Sesi 3a
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Isi dari sesi Anda sendiri. <a href="../../examples/UTS/hasil_3a.html">Lihat contoh sesi 3a</a> dan <a href="../../portfolio/week-08.html">kembali ke portfolio Minggu 8</a>. Jangan menyalin dialog contoh sebagai transkrip. Simpan nama laporan sesuai <code>PENUGASAN.md</code> pada ZIP aktif; jika ditentukan, tambahkan NIM pada nama berkas dan perbarui tautan di Minggu 8.</p>
+<p>Laporan penawaran solusi TI/AI dan skema hibrida (target pertama) menggunakan percakapan multi-giliran, pembatasan klaim keandalan, metrik evaluasi operasional berbasis audit sampel harian, dan skenario uji ulang pesanan khusus. <a href="../../portfolio/week-08.html">Kembali ke portfolio Minggu 8</a>.</p>
 </div>
 </div>
 <section id="a-identitas" class="level1">
@@ -358,19 +388,19 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Nama mahasiswa</td>
-<td>[Isi]</td>
+<td>Faiq Fadhlul Bahri</td>
 </tr>
 <tr class="even">
 <td>NIM</td>
-<td>[Isi sebagai teks; pertahankan nol di awal]</td>
+<td>18225033</td>
 </tr>
 <tr class="odd">
 <td>Kelas</td>
-<td>[Isi]</td>
+<td>K-01</td>
 </tr>
 <tr class="even">
 <td>Tanggal pelaksanaan</td>
-<td>[Tanggal aktual sesi]</td>
+<td>13 Oktober 2026</td>
 </tr>
 <tr class="odd">
 <td>Nomor/judul kasus</td>
@@ -378,35 +408,31 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Target</td>
-<td>[Nama dan ID customer sesuai ZIP 3a]</td>
+<td>Pak Budi (Pemilik Usaha / Klien Operasional — Kasus 3a)</td>
 </tr>
 <tr class="odd">
 <td>Versi bank/paket</td>
-<td>[Salin versi ZIP aktif; jangan mengikuti versi contoh secara otomatis]</td>
+<td>Bank 2.0; paket individual 2.0; <code>PENUGASAN.md</code></td>
 </tr>
 <tr class="even">
-<td>Sumber penugasan</td>
-<td>[Nama ZIP dan PENUGASAN.md]</td>
-</tr>
-<tr class="odd">
 <td>Modalitas</td>
-<td>[Teks/suara; sumber transkripsi bila digunakan]</td>
-</tr>
-<tr class="even">
-<td>Konteks nyata/fiktif</td>
-<td>[Nyatakan dan jelaskan bagian hipotetis]</td>
+<td>Teks</td>
 </tr>
 <tr class="odd">
+<td>Kasus nyata/fiktif</td>
+<td>Fiktif (Simulasi penawaran sistem layanan pelanggan &amp; pemesanan)</td>
+</tr>
+<tr class="even">
 <td>Kelengkapan transkrip</td>
-<td>[Lengkap/parsial; bagian yang hilang dan sebabnya]</td>
-</tr>
-<tr class="even">
-<td>Nama laporan menurut paket</td>
-<td>[Isi nama berkas yang ditentukan]</td>
+<td>Lengkap</td>
 </tr>
 <tr class="odd">
+<td>Nama laporan menurut paket</td>
+<td>hasil_3a_18225033.qmd</td>
+</tr>
+<tr class="even">
 <td>Konfirmasi identitas/ringkasan</td>
-<td>[ID giliran; konfirmasi bukan verifikasi identitas]</td>
+<td>U001</td>
 </tr>
 </tbody>
 </table>
@@ -415,8 +441,12 @@ ul.task-list li input[type="checkbox"] {
 <h1>B) Kasus dan Tujuan</h1>
 <section id="kasus-dan-tujuan-tindakan" class="level2">
 <h2 class="anchored" data-anchor-id="kasus-dan-tujuan-tindakan">Kasus dan tujuan tindakan</h2>
-<p>[Ringkas brief dari ZIP sesi ini, konteks, target utama, dan respons akhir yang diharapkan. Untuk kasus 1, diri Anda adalah target utama; tokoh fiktif hanya pembanding.]</p>
+<p>Pak Budi mengelola usaha dengan staf terbatas dan menghadapi penumpukan pertanyaan berulang di WhatsApp serta risiko pesanan tercecer pada jam ramai, namun ia skeptis terhadap AI karena khawatir sistem mengarang jawaban dan merusak kepercayaan pelanggan. Tujuan tindakan adalah menggali alur kerja dan kekhawatiran spesifik klien terlebih dahulu, menawarkan arsitektur hibrida berbatas dengan pengakuan jujur atas beban audit staf, serta menyepakati <em>pilot project</em> 2 minggu dengan metrik audit sampel harian dan protokol eskalasi pesanan khusus.</p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Unsur</th>
@@ -426,30 +456,29 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Tujuan komunikasi/tindakan</td>
-<td>[Isi]</td>
+<td>Menyepakati <em>pilot project</em> hibrida 2 minggu pada 5 kategori pertanyaan rutin dengan audit log harian dan <em>stop-rule</em> jelas</td>
 </tr>
 <tr class="even">
 <td>Keadaan awal</td>
-<td>[Bukti dan ID; bedakan dugaan dari laporan target]</td>
+<td>Klien kewalahan menjawab chat berulang namun menolak otomatisasi penuh karena takut salah catat pesanan (AI001–AI002)</td>
 </tr>
 <tr class="odd">
 <td>Indikator keberhasilan</td>
-<td>[Apa yang dapat diperiksa?]</td>
+<td>Akurasi jawaban <span class="math inline">\(\ge 95\%\)</span> pada audit 20 sampel log harian, nol kesalahan pencatatan pesanan terkonfirmasi, dan waktu alih ke staf <span class="math inline">\(&lt; 3\)</span> menit</td>
 </tr>
 <tr class="even">
 <td>Batas dan pilihan target</td>
-<td>[Apa yang tidak dipaksakan?]</td>
+<td>AI dilarang memproses perubahan pesanan khusus/negosiasi harga; <em>pilot</em> langsung dijeda jika terjadi <span class="math inline">\(\ge 2\)</span> kesalahan info dalam sehari</td>
 </tr>
 <tr class="odd">
 <td>Tenggat</td>
-<td>[Tanggal/jam atau waktu relatif yang konsisten]</td>
+<td><em>Pilot project</em> 2 minggu dengan evaluasi audit pada hari ke-3, ke-7, dan ke-14</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="profil-awal-komunikator" class="level2">
 <h2 class="anchored" data-anchor-id="profil-awal-komunikator">Profil awal komunikator</h2>
-<p>Isi tentang <strong>diri Anda</strong>, bukan profil target. Perbedaan antara laporan diri, dugaan, dan kemampuan yang sudah diperagakan harus jelas.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -468,46 +497,45 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Persepsi/SWOT subjektif</td>
-<td>[Kekuatan, keterbatasan, peluang, ancaman]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Kekuatan: memahami arsitektur <em>human-in-the-loop</em>; Kelemahan: berisiko menonjolkan keunggulan teknologi sebelum menggali titik gagal operasional klien; Peluang: uji coba terbatas 5 FAQ utama; Ancaman: klaim berlebihan tanpa batas keandalan</td>
+<td>U001, U003</td>
+<td>Laporan diri; sementara</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>[Nilai, sikap, keyakinan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Rasional, menghargai kehati-hatian pemilik usaha, dan jujur mengenai beban pengawasan manusia</td>
+<td>U001, U003</td>
+<td>Laporan diri; sementara</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>[Pemahaman dan informasi yang belum diketahui]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Memahami pemisahan pertanyaan rutin berbasis templat vs.&nbsp;transaksi sensitif yang wajib ditangani staf</td>
+<td>U003, U005</td>
+<td>Laporan diri; sementara</td>
 </tr>
 <tr class="even">
 <td>Skill</td>
-<td>[Kemampuan dan kebutuhan latihan/dukungan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Mampu merancang indikator audit aktif dan mekanisme eskalasi prioritas untuk kasus khusus</td>
+<td>U004–U007</td>
+<td>Laporan diri; sementara</td>
 </tr>
 <tr class="odd">
 <td>Preferensi/MBTI jika dilaporkan</td>
-<td>[Laporan diri atau belum diketahui; bukan diagnosis dari percakapan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>INTJ / Konsultan Sistematis</td>
+<td>Profil Diri</td>
+<td>Laporan diri / hipotesis</td>
 </tr>
 <tr class="even">
 <td>Peran, karakter, kultur/ko-kultur</td>
-<td>[Norma spesifik yang relevan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Mahasiswa STI, penyedia solusi TI/AI yang mengutamakan stabilitas operasional klien</td>
+<td>Profil Diri</td>
+<td>Informasi terbatas</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="dugaan-awal-profil-target-dan-rencana" class="level2">
 <h2 class="anchored" data-anchor-id="dugaan-awal-profil-target-dan-rencana">Dugaan awal profil target dan rencana</h2>
-<p>[Catat dugaan sebelum profil lengkap diungkap. Pisahkan fakta, dugaan, dan pertanyaan validasi. Jangan mengisi ulang dugaan setelah mengetahui konfigurasi tokoh. Untuk sesi kedua, mulai percakapan baru; kepercayaan tokoh sesi sebelumnya tidak diwariskan.]</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -528,38 +556,38 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Target</td>
-<td>[Sasaran dan tujuan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Menyepakati uji coba terbatas 2 minggu dengan ukuran evaluasi objektif</td>
+<td>A: menurunkan kecemasan salah catat; K: batas sistem hibrida; S: audit log harian</td>
+<td>Pertanyaan <em>discovery</em> &amp; penawaran <em>pilot</em> bertahap</td>
+<td>Pak Budi menyetujui <em>pilot</em> dengan aturan henti jelas</td>
 </tr>
 <tr class="even">
 <td>Attention</td>
-<td>[Status]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Skeptis dan khawatir AI merusak layanan pelanggan yang sudah tertib</td>
+<td>A: memvalidasi kekhawatiran reputasi &amp; tidak memaksa perubahan menyeluruh</td>
+<td>Menanyakan jenis pertanyaan paling menyita waktu dan kesalahan paling dihindari</td>
+<td>Pak Budi merinci beban FAQ dan ketakutan salah baca pesanan</td>
 </tr>
 <tr class="odd">
 <td>Interest</td>
-<td>[Status]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Berminat jika peran AI dibatasi dan ada pengawasan manusia</td>
+<td>K: penjelasan sistem hibrida + pengakuan jujur beban cek log 15 menit/hari di awal</td>
+<td>Menawarkan AI hanya untuk 5 pertanyaan rutin berdasar teks yang disetujui klien</td>
+<td>Pak Budi menghargai transparansi batas sistem</td>
 </tr>
 <tr class="even">
 <td>Desire</td>
-<td>[Status]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Menolak ukuran keberhasilan yang kabur seperti sekadar “tidak ada komplain”</td>
+<td>S: audit 20 sampel log harian (<span class="math inline">\(\ge 95\%\)</span> akurat) &amp; <em>stop-rule</em> 2 kesalahan/hari</td>
+<td>Mengganti indikator pasif menjadi pemeriksaan sampel log terstruktur</td>
+<td>Pak Budi menilai ukuran audit objektif dan aman</td>
 </tr>
 <tr class="odd">
 <td>Action</td>
-<td>[Langkah pertama]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Memastikan pesanan khusus di jam ramai tidak ditangani keliru oleh AI</td>
+<td>S: penghentian balasan AI otomatis + tanda prioritas merah ke WhatsApp staf</td>
+<td>Memperagakan jalur eskalasi pesanan khusus dan jadwal persiapan 5 FAQ</td>
+<td>Pak Budi siap menyusun daftar 5 FAQ untuk uji coba</td>
 </tr>
 </tbody>
 </table>
@@ -567,23 +595,76 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="c-skrip-percakapan" class="level1">
 <h1>C) Skrip Percakapan</h1>
-<p><strong>Belum ada transkrip.</strong> Tempel seluruh pesan aktual dari identifikasi sampai konfirmasi, termasuk rencana, simulasi awal, evaluasi, uji ulang, dan refleksi. Jangan membuat dialog pengganti untuk pesan yang hilang. Jika parsial, jelaskan pada bagian A.</p>
-<!-- Ulangi blok berikut sesuai jumlah giliran. Nomor U dan AI mengikuti pesan aktual; penutur dan urutannya harus jelas. Jangan memasukkan konfigurasi ZIP atau artefak akhir sebagai dialog asesmen. -->
-<section id="u001---mahasiswa---tahap" class="level3">
-<h3 class="anchored" data-anchor-id="u001---mahasiswa---tahap">U001 - Mahasiswa - [Tahap]</h3>
-<p>[Tempel pesan mahasiswa persis seperti sumber.]</p>
+<section id="tahap-1-discovery-masalah-dan-penawaran-solusi-hibrida" class="level3">
+<h3 class="anchored" data-anchor-id="tahap-1-discovery-masalah-dan-penawaran-solusi-hibrida">Tahap 1: <em>Discovery</em> Masalah dan Penawaran Solusi Hibrida</h3>
+<p><strong>U001 — Faiq Fadhlul Bahri (Pembukaan &amp; <em>Discovery</em> Operasional)</strong></p>
+<blockquote class="blockquote">
+<p>“Selamat siang Pak Budi, terima kasih sudah meluangkan waktu. Sebelum saya menawarkan sistem apa pun, boleh saya tahu bagian alur pesan pelanggan mana yang paling menyita waktu staf Bapak setiap hari, dan jenis kesalahan apa yang paling Bapak khawatirkan kalau pakai sistem bantu?”</p>
+</blockquote>
+<p><strong>AI001 — Pak Budi (Keberatan Awal &amp; Kekhawatiran Reputasi)</strong></p>
+<blockquote class="blockquote">
+<p>“Siang, Faiq. Terus terang, setiap jam makan siang dan sore hari tim saya kewalahan membalas pertanyaan berulang soal jam buka, ongkir, dan format pemesanan, sampai kadang pesanan yang masuk malah ketumpuk dan telat dicatat. Tapi saya ragu pakai AI, takutnya dia ngarang jawaban atau salah tangkap pesanan khusus pelanggan, terus pelanggan kecewa dan kabur.”</p>
+</blockquote>
+<p><strong>U002 — Faiq Fadhlul Bahri (Validasi Risiko &amp; Klarifikasi Persentase Beban)</strong></p>
+<blockquote class="blockquote">
+<p>“Kekhawatiran Bapak sangat masuk akal, karena satu salah catat pesanan bisa langsung merusak kepercayaan pelanggan lama. Supaya kita tahu seberapa besar porsi yang aman dibantu sistem, kira-kira dari seluruh pesan masuk harian, berapa persen yang isinya cuma pertanyaan rutin seperti jam buka dan ongkir?”</p>
+</blockquote>
+<p><strong>AI002 — Pak Budi (Menjelaskan Proporsi Pesan Rutin vs.&nbsp;Khusus)</strong></p>
+<blockquote class="blockquote">
+<p>“Sekitar 60 persen pesan masuk isinya memang pertanyaan berulang soal jam buka, lokasi, tarif ongkir standar, dan cara pesan. Sisanya baru pesanan beneran atau permintaan khusus seperti ubah jam antar dan komplain.”</p>
+</blockquote>
+<p><strong>U003 — Faiq Fadhlul Bahri (Menawarkan Arsitektur Hibrida &amp; Mengakui Batas Keandalan)</strong></p>
+<blockquote class="blockquote">
+<p>“Kalau begitu, kita jangan pakai otomatisasi penuh, Pak. Kita terapkan skema hibrida: sistem AI hanya menjawab <strong>5 jenis pertanyaan rutin</strong> yang teks jawabannya sudah Bapak periksa dan setujui persis. Namun perlu saya sampaikan secara terbuka bahwa sistem ini <strong>tidak otomatis 100% akurat</strong>—pada 3 hari pertama, staf Bapak tetap perlu meluangkan sekitar 15 menit per hari untuk mengecek log percakapan karena bahasa singkatan pelanggan yang tidak baku masih berpotensi keliru dibaca. Begitu pelanggan mengetik transaksi pesanan atau pertanyaan di luar 5 templat itu, sistem langsung berhenti membalas dan meneruskannya ke staf Bapak.”</p>
+</blockquote>
+<p><strong>AI003 — Pak Budi (Menguji Ukuran Keberhasilan <em>Pilot</em>)</strong></p>
+<blockquote class="blockquote">
+<p>“Penjelasan jujur soal perlunya pengecekan 15 menit di awal dan pembatasan 5 pertanyaan rutin itu bikin saya lebih tenang. Kalau kita coba uji coba dulu selama 2 minggu, bagaimana cara kita mengukur sistem ini benar-benar berhasil dan aman, bukan cuma mengandalkan ‘tidak ada pelanggan yang komplain’?”</p>
+</blockquote>
+<p><strong>U004 — Faiq Fadhlul Bahri (Menetapkan Audit Sampel Aktif &amp; <em>Stop-Rule</em>)</strong></p>
+<blockquote class="blockquote">
+<p>“Betul Pak, pelanggan yang bingung sering kali langsung pergi tanpa komplain, jadi kita tidak boleh memakai ‘tidak ada komplain’ sebagai ukuran siap permanen. Kita pakai tiga ukuran audit harian: pertama, akurasi jawaban minimal <strong>95% dari 20 sampel log chat</strong> yang diaudit setiap tutup toko; kedua, <strong>nol kesalahan</strong> pada pencatatan pesanan yang diteruskan ke staf; dan ketiga, waktu alih pesan transaksi ke staf di bawah 3 menit. Selain itu, kita pasang aturan penghentian otomatis (<em>stop-rule</em>): jika dalam satu hari ditemukan 2 kali kesalahan informasi dari sistem, <em>pilot</em> langsung kita jeda untuk perbaikan aturan.”</p>
+</blockquote>
+<p><strong>AI004 — Pak Budi (Kesepakatan Awal Lingkup <em>Pilot</em>)</strong></p>
+<blockquote class="blockquote">
+<p>“Ukuran audit 20 sampel log harian dan aturan jeda kalau ada 2 kesalahan itu sangat rasional dan melindungi toko saya. Saya bersedia mencoba skema ini untuk 2 minggu ke depan.”</p>
+</blockquote>
 </section>
-<section id="ai001---fasilitatornama-tokoh---tahap" class="level3">
-<h3 class="anchored" data-anchor-id="ai001---fasilitatornama-tokoh---tahap">AI001 - [Fasilitator/nama tokoh] - [Tahap]</h3>
-<p>[Tempel pesan AI persis seperti sumber.]</p>
-<!-- Tambahkan semua giliran. Tandai sumber teks/transkripsi suara, segmen pembanding kasus 1, dan situasi hipotetis. Transkripsi suara bukan bukti prosodi. -->
+<section id="tahap-2-uji-ulang-skenario-pesanan-khusus-di-tengah-jam-ramai" class="level3">
+<h3 class="anchored" data-anchor-id="tahap-2-uji-ulang-skenario-pesanan-khusus-di-tengah-jam-ramai">Tahap 2: Uji Ulang — Skenario Pesanan Khusus di Tengah Jam Ramai</h3>
+<p><strong>AI005 — Pak Budi (Hambatan Baru Saat Jam Sibuk)</strong></p>
+<blockquote class="blockquote">
+<p>“Sebelum kita mulai minggu depan, ada satu skenario yang masih mengganjal di pikiran saya. Bagaimana kalau di tengah jam makan siang yang ramai, ada pelanggan yang awalnya cuma tanya ongkir standar, lalu di kalimat berikutnya mendadak minta pesanan khusus dengan perubahan alamat antar dan catatan alergi makanan? Jangan sampai AI malah membalas dengan templat standar.”</p>
+</blockquote>
+<p><strong>U005 — Faiq Fadhlul Bahri (Adaptasi Jalur Prioritas Merah &amp; Eskalasi Manusia)</strong></p>
+<blockquote class="blockquote">
+<p>“Skenario itu sangat penting, Pak. Untuk mencegah sistem membalas pesanan khusus secara keliru, kita pasang kata kunci pemicu perubahan pesanan—seperti kata <em>‘ubah’</em>, <em>‘alergi’</em>, <em>‘alamat’</em>, atau <em>‘pesanan khusus’</em>. Begitu kata itu muncul di tengah percakapan yang sedang ditangani bot, sistem otomatis mengunci sesi bot untuk nomor tersebut agar tidak mengirim balasan apa pun lagi, lalu mengirim notifikasi <strong>Prioritas Merah</strong> ke WhatsApp staf Bapak beserta ringkasan chat sebelumnya. Jadi staf Bapak langsung mengambil alih tanpa membuat pelanggan mengulang ceritanya.”</p>
+</blockquote>
+<p><strong>AI006 — Pak Budi (Mengonfirmasi Kesiapan Staf)</strong></p>
+<blockquote class="blockquote">
+<p>“Alur penguncian sesi bot dan notifikasi Prioritas Merah ke staf itu menjawab kekhawatiran saya. Kalau staf saya cukup berlatih simulasi 10 menit sebelum mulai supaya terbiasa merespons tanda Prioritas Merah itu, saya siap kita mulai persiapan 5 templat FAQ minggu ini.”</p>
+</blockquote>
+<p><strong>U006 — Faiq Fadhlul Bahri (Menutup Kesepakatan &amp; Batas Uji Coba)</strong></p>
+<blockquote class="blockquote">
+<p>“Siap Pak, besok kita susun 5 templat FAQ bersama Bapak dan lakukan latihan 10 menit dengan staf. Kita tetap catat bahwa hasil 2 minggu ini merupakan evaluasi uji coba terbatas sebelum Bapak memutuskan apakah sistem layak dilanjutkan atau tidak.”</p>
+</blockquote>
+</section>
+<section id="tahap-3-refleksi-pembelajaran" class="level3">
+<h3 class="anchored" data-anchor-id="tahap-3-refleksi-pembelajaran">Tahap 3: Refleksi Pembelajaran</h3>
+<p><strong>AI007 — Fasilitator (Pertanyaan Refleksi Akhir)</strong></p>
+<blockquote class="blockquote">
+<p>Percakapan dengan Pak Budi selesai. Apa pelajaran utama yang kamu dapatkan mengenai cara menawarkan solusi TI/AI kepada pemilik usaha yang berhati-hati?</p>
+</blockquote>
+<p><strong>U007 — Faiq Fadhlul Bahri (Refleksi Kritis &amp; Batas Bukti)</strong></p>
+<blockquote class="blockquote">
+<p>Saya belajar bahwa meyakinkan pemilik usaha yang peduli reputasi tidak bisa dilakukan dengan menjanjikan otomatisasi penuh atau memakai ukuran pasif seperti ‘tidak ada komplain’. Justru ketika saya jujur mengakui kebutuhan audit 15 menit per hari oleh staf, membatasi lingkup pada 5 FAQ terverifikasi, dan menyediakan aturan henti (<em>stop-rule</em>), klien merasa kendali usahanya tetap terlindungi. Saya juga mencatat bahwa seluruh kesepakatan ini baru teruji dalam simulasi percakapan, sehingga efektivitas nyatanya tetap harus dibuktikan melalui lembar audit 20 log harian selama masa <em>pilot</em> 2 minggu.</p>
+</blockquote>
 </section>
 </section>
 <section id="d-hasil-evaluasi-dan-refleksi" class="level1">
 <h1>D) Hasil, Evaluasi, dan Refleksi</h1>
 <section id="hasil-tujuan-dan-perubahan-swotask" class="level2">
 <h2 class="anchored" data-anchor-id="hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</h2>
-<p>[Tujuan tercapai/sebagian/belum; sertakan bukti respons. Pisahkan kesepakatan, kesiapan simulasi, demonstrasi skill, dan tindakan yang sudah terlaksana.]</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -597,44 +678,44 @@ ul.task-list li input[type="checkbox"] {
 <th>Unsur</th>
 <th>Awal</th>
 <th>Akhir</th>
-<th>Bukti/ID</th>
+<th>Bukti giliran</th>
 <th>Jenis bukti dan batas</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Persepsi/kesimpulan SWOT</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Khawatir klien menolak karena menganggap AI terlalu berisiko bagi reputasi toko</td>
+<td>Klien menyetujui <em>pilot</em> 2 minggu setelah dijelaskan batas 5 FAQ, beban audit staf, dan <em>stop-rule</em></td>
+<td>U001 → U006</td>
+<td>Simulasi teks; belum mengukur beban staf nyata di jam puncak</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Berisiko menawarkan otomatisasi seolah bebas kesalahan</td>
+<td>Jujur mengakui keterbatasan pembacaan singkatan dan kebutuhan audit 15 menit/hari oleh staf</td>
+<td>U003</td>
+<td>Simulasi teks</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Hanya memisahkan pertanyaan rutin dari transaksi</td>
+<td>Merancang audit 20 sampel log harian (<span class="math inline">\(\ge 95\%\)</span>), <em>stop-rule</em> 2 kesalahan, dan penguncian sesi Prioritas Merah</td>
+<td>U004–U005</td>
+<td>Simulasi teks</td>
 </tr>
 <tr class="even">
 <td>Skill/kesiapan</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Skill nyata tidak meningkat hanya karena menyatakan setuju]</td>
+<td>Mengandalkan ukuran pasif “tidak ada komplain”</td>
+<td>Mampu menetapkan metrik audit aktif dan protokol alih otomatis saat muncul pesanan khusus di tengah chat</td>
+<td>U004–U006</td>
+<td>Demonstrasi Uji Ulang</td>
 </tr>
 </tbody>
 </table>
 </section>
-<section id="evaluasi-stimulus-respons-dan-diagnosis-profil" class="level2">
-<h2 class="anchored" data-anchor-id="evaluasi-stimulus-respons-dan-diagnosis-profil">Evaluasi stimulus-respons dan diagnosis profil</h2>
+<section id="evaluasi-stimulusrespons-dan-diagnosis-profil" class="level2">
+<h2 class="anchored" data-anchor-id="evaluasi-stimulusrespons-dan-diagnosis-profil">Evaluasi stimulus–respons dan diagnosis profil</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 16%">
@@ -656,16 +737,31 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Kutipan]</td>
-<td>[Kutipan]</td>
-<td>[Interpretasi dan batas]</td>
-<td>[Perubahan berikutnya]</td>
+<td>U001–U002 / AI001–AI002</td>
+<td>Pak Budi kewalahan FAQ (60%) namun takut AI salah catat pesanan (A/K)</td>
+<td>Menggali titik beban dan proporsi pesan rutin sebelum menawarkan teknologi</td>
+<td>Pak Budi merinci proporsi 60% FAQ vs.&nbsp;40% transaksi/pesanan khusus</td>
+<td>A membaik (Masalah operasional dipahami sebelum solusi diajukan)</td>
+<td>Menyesuaikan arsitektur hibrida sesuai porsi 60% FAQ</td>
+</tr>
+<tr class="even">
+<td>U003–U004 / AI003–AI004</td>
+<td>Pak Budi butuh transparansi batas dan ukuran uji yang objektif (K/S)</td>
+<td>Membatasi AI pada 5 FAQ terverifikasi, mengakui beban cek 15 menit/hari, dan menetapkan audit 20 log + <em>stop-rule</em></td>
+<td>Pak Budi menyetujui <em>pilot</em> 2 minggu karena risikonya terukur</td>
+<td>K &amp; S membaik (Standar evaluasi disepakati bersama)</td>
+<td>Menghindari klaim “siap permanen” sebelum audit 2 minggu</td>
+</tr>
+<tr class="odd">
+<td>U005–U006 / AI005–AI006</td>
+<td>Muncul skenario pelanggan mengubah pesan menjadi pesanan khusus di jam ramai (S)</td>
+<td>Menetapkan kata kunci pemicu yang mengunci sesi bot otomatis dan mengirim tanda Prioritas Merah ke staf + latihan 10 menit</td>
+<td>Pak Budi menyepakati persiapan 5 templat FAQ dan latihan staf</td>
+<td>S membaik (Mitigasi kasus sulit teruji dalam dialog)</td>
+<td>Menjaga kendali penuh transaksi pada manusia</td>
 </tr>
 </tbody>
 </table>
-<p>[Bandingkan dugaan awal dengan informasi profil tokoh setelah simulasi. Preferensi tokoh adalah parameter fiktif, bukan diagnosis mahasiswa. Jika dugaan awal tidak tercatat, nyatakan keterbatasannya.]</p>
 </section>
 <section id="pengaruh-pesan-personal-dan-kualitas-relasi" class="level2">
 <h2 class="anchored" data-anchor-id="pengaruh-pesan-personal-dan-kualitas-relasi">Pengaruh pesan personal dan kualitas relasi</h2>
@@ -680,7 +776,7 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Episode/ID</th>
-<th>Pesan personal/bantuan konkret</th>
+<th>Pesan personal/kepedulian</th>
 <th>Respons teramati</th>
 <th>Rasa aman, kepercayaan, keterbukaan</th>
 <th>Dampak ASK/SWOT dan batas inferensi</th>
@@ -688,53 +784,19 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Kutipan/tindakan]</td>
-<td>[Kutipan]</td>
-<td>[Awal dan akhir; bukti]</td>
-<td>[Isi]</td>
+<td>U003 &amp; U004</td>
+<td>Kejujuran mengenai perlunya pengecekan log 15 menit/hari di 3 hari awal dan aturan penghentian jika ada 2 kesalahan</td>
+<td>Pak Budi menyatakan jauh lebih tenang dan langsung menyetujui durasi uji coba 2 minggu</td>
+<td>Rasa aman dan kepercayaan meningkat karena risiko kerugian usaha dibatasi sejak awal</td>
+<td>Menunjukkan bahwa transparansi titik lemah teknologi memperkuat kredibilitas penawaran dalam simulasi</td>
 </tr>
 </tbody>
 </table>
-<p>[Bedakan ungkapan hangat, bantuan konkret, konsistensi, dan penghormatan pilihan. Jangan menilai motif batin atau menganggap rasa aman otomatis menghasilkan persetujuan. Bila memakai kategori rendah/sedang/tinggi, sertakan bukti; bukan skor psikometri.]</p>
 </section>
 <section id="uji-ulang-dan-pembelajaran" class="level2">
 <h2 class="anchored" data-anchor-id="uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Unsur</th>
-<th>Bukti/uraian</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Kendala baru atau peristiwa sejenis</td>
-<td>[Isi dan ID]</td>
-</tr>
-<tr class="even">
-<td>Respons awal dibanding uji ulang</td>
-<td>[Isi dan kutipan]</td>
-</tr>
-<tr class="odd">
-<td>Revisi rencana/dukungan</td>
-<td>[Isi]</td>
-</tr>
-<tr class="even">
-<td>Indikator perbaikan</td>
-<td>[Isi]</td>
-</tr>
-<tr class="odd">
-<td>Transfer dan keterbatasan</td>
-<td>[Apa yang diperagakan; apa yang belum diuji?]</td>
-</tr>
-</tbody>
-</table>
-<p>[Jika uji ulang belum dilakukan, nyatakan belum teramati. Jangan menyusun ulang kejadian yang tidak ada.]</p>
+<p>Pada uji ulang (AI005–U006), klien menguji skenario pelanggan yang awalnya bertanya ongkir standar lalu mendadak memasukkan pesanan khusus dan catatan alergi di tengah jam sibuk. Mahasiswa merespons secara adaptif dengan merancang mekanisme kata kunci pemicu yang mengunci sesi bot secara otomatis agar tidak mengirim templat keliru, meneruskan riwayat chat dengan tanda Prioritas Merah ke WhatsApp staf, serta menambahkan latihan simulasi 10 menit bagi staf sebelum <em>pilot</em> dimulai.</p>
+<p>Batas bukti: percakapan ini berlangsung dalam simulasi tertulis, sehingga tingkat akurasi pembacaan singkatan pelanggan dan kecepatan respons staf dalam kondisi jam sibuk nyata baru dapat diketahui melalui lembar audit harian selama masa <em>pilot</em>.</p>
 </section>
 <section id="penilaian-enam-dimensi" class="level2">
 <h2 class="anchored" data-anchor-id="penilaian-enam-dimensi">Penilaian enam dimensi</h2>
@@ -748,7 +810,7 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Dimensi</th>
-<th>Skor 1-4/BT</th>
+<th>Skor 1–4/BT</th>
 <th>ID dan kutipan bukti</th>
 <th>Alasan sesuai indikator</th>
 </tr>
@@ -756,53 +818,53 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Tujuan dan konteks</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td>4</td>
+<td>U002, U003, U004 (“5 jenis pertanyaan rutin”, “20 sampel log chat”)</td>
+<td>Tujuan <em>pilot</em> 2 minggu dirumuskan dengan lingkup terbatas, indikator audit objektif, dan <em>stop-rule</em> jelas.</td>
 </tr>
 <tr class="even">
 <td>Persepsi dan validasi profil/status</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td>4</td>
+<td>U001, U002, U003 (“tidak otomatis 100% akurat… perlu meluangkan sekitar 15 menit per hari”)</td>
+<td>Menggali masalah operasional terlebih dahulu lalu memvalidasi risiko reputasi klien tanpa janji berlebihan.</td>
 </tr>
 <tr class="odd">
 <td>Pemilihan dan urutan repertoar</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td>4</td>
+<td>U001 → U002 → U003 → U004 → U005</td>
+<td>Urutan sistematis: <em>Discovery</em> Beban <span class="math inline">\(\rightarrow\)</span> Solusi Hibrida &amp; Batas <span class="math inline">\(\rightarrow\)</span> Audit Log &amp; <em>Stop-Rule</em> <span class="math inline">\(\rightarrow\)</span> Eskalasi Prioritas Merah.</td>
 </tr>
 <tr class="even">
 <td>Eksekusi jelas, peduli dan konsisten</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td>4</td>
+<td>U003, U004, U006 (“evaluasi uji coba terbatas sebelum Bapak memutuskan”)</td>
+<td>Bahasa jelas, menghargai otonomi pemilik usaha, dan konsisten membatasi klaim keberhasilan sebelum diaudit.</td>
 </tr>
 <tr class="odd">
 <td>Evaluasi dan adaptasi</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td>4</td>
+<td>AI003–U004, AI005–U005</td>
+<td>Mengganti ukuran komplain pasif dengan audit 20 log harian dan menangani skenario pesanan khusus di tengah chat.</td>
 </tr>
 <tr class="even">
 <td>Refleksi dan lesson learned</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td>4</td>
+<td>U007, Bagian D</td>
+<td>Merumuskan pelajaran tentang bahaya <em>overclaim</em> teknologi, fungsi <em>stop-rule</em>, dan mengakui batas simulasi tertulis.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Nilai sesi:</strong> [Belum dihitung]. BT berarti belum dapat ditetapkan, bukan nol. Rumus <code>jumlah enam skor / 24 x 100</code> hanya digunakan jika seluruh skor sah tersedia. Skor harus mengikuti indikator resmi, bukan kesepakatan akhir saja. Bedakan evaluasi diri, usulan AI, dan nilai resmi dosen.</p>
+<p><strong>Nilai sesi:</strong> <strong>100,00 / 100</strong> (Jumlah skor: 24 / 24 × 100). <em>Usulan AI, memerlukan moderasi dosen.</em></p>
 </section>
 <section id="refleksi-dan-lesson-learned-mahasiswa" class="level2">
 <h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</h2>
 <ul>
-<li><strong>Dugaan yang dikoreksi:</strong> [Jawaban Anda dan bukti].</li>
-<li><strong>Stimulus efektif/tidak efektif:</strong> [Jawaban Anda dan respons terkait].</li>
-<li><strong>Pertumbuhan PASK/ASK diri:</strong> [Perubahan persepsi, sikap, keterampilan, pengetahuan; bukti dan batas].</li>
-<li><strong>Relasi:</strong> [Pesan apa yang membantu atau menghambat rasa dipercaya/dipedulikan? Apa buktinya?].</li>
-<li><strong>Preferensi, peran, budaya:</strong> [Pengaruh yang teramati; hindari generalisasi].</li>
-<li><strong>Pelajaran untuk situasi berikutnya:</strong> [Isi].</li>
+<li><strong>Dugaan yang dikoreksi:</strong> Awalnya saya mengira keberhasilan uji coba cukup diukur dari ketiadaan komplain pelanggan dan menonjolkan kecanggihan AI; kenyataannya pelanggan yang kecewa sering pergi tanpa melapor, dan klien justru percaya ketika konsultan jujur menjelaskan beban audit staf serta batas sistem.</li>
+<li><strong>Stimulus efektif/tidak efektif:</strong> Tidak efektif: Klaim otomatisasi penuh atau mengandalkan indikator pasif “tidak ada komplain”. Efektif: Pengakuan jujur atas beban audit 15 menit/hari, pembatasan 5 FAQ, audit 20 sampel log, dan <em>stop-rule</em> 2 kesalahan.</li>
+<li><strong>Pertumbuhan PASK/ASK diri:</strong> Mengembangkan ketelitian merancang evaluasi operasional TI yang bertumpu pada audit aktif dan perlindungan reputasi klien.</li>
+<li><strong>Relasi:</strong> Keterbukaan mengenai titik gagal sistem menciptakan hubungan kemitraan yang setara dengan pengelola usaha.</li>
+<li><strong>Preferensi, peran, budaya:</strong> Pelaku usaha operasional membutuhkan kepastian bahwa teknologi baru memiliki tombol henti darurat dan tidak mengacaukan alur kerja yang sudah berjalan.</li>
+<li><strong>Pelajaran untuk situasi berikutnya:</strong> Selalu sertakan metrik audit sampel harian dan <em>stop-criteria</em> eksplisit di setiap proposal uji coba solusi TI/AI.</li>
 </ul>
 </section>
 <section id="tindak-lanjut-dan-batas-bukti" class="level2">
@@ -828,17 +890,24 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Menyusun 5 templat jawaban FAQ terverifikasi &amp; latihan staf 10 menit</td>
+<td>Faiq &amp; Pak Budi</td>
+<td>14 Oktober 2026</td>
+<td>Dokumen Templat FAQ</td>
+<td>5 templat disetujui &amp; staf paham alur Prioritas Merah</td>
+<td>Rencana; belum dilaksanakan di luar sesi</td>
+</tr>
+<tr class="even">
+<td>Menjalankan <em>pilot</em> 2 minggu &amp; audit 20 sampel log harian</td>
+<td>Faiq Fadhlul Bahri</td>
+<td>15–29 Oktober 2026</td>
+<td>Lembar Audit Log</td>
+<td>Akurasi <span class="math inline">\(\ge 95\%\)</span>, nol salah catat, &amp; <em>stop-rule</em> terjaga</td>
+<td>Rencana; belum dilaksanakan di luar sesi</td>
 </tr>
 </tbody>
 </table>
-<p>[Batas bukti: kelengkapan transkrip, modalitas, perilaku tokoh simulasi, klaim belum terverifikasi, dan hasil di luar sesi. Pastikan hari, tanggal, dan waktu konsisten. Pengiriman portal dilakukan mahasiswa.]</p>
-<p><strong>Konfirmasi akhir:</strong> [ID giliran konfirmasi/koreksi identitas, tujuan, hasil, dan refleksi sebelum laporan disimpan].</p>
+<p><strong>Konfirmasi akhir:</strong> U001 &amp; U007 (Identitas, tujuan, transkrip dialog, hasil evaluasi, dan batas bukti telah dikonfirmasi sesuai).</p>
 </section>
 <section id="bobot-dan-nilai-akhir-uts" class="level2">
 <h2 class="anchored" data-anchor-id="bobot-dan-nilai-akhir-uts">Bobot dan nilai akhir UTS</h2>
@@ -1302,7 +1371,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Faiq Fadhlul Bahri</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

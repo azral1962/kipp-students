@@ -1,8 +1,8 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "16/20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -18,8 +18,89 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 - Problem/opportunity pitch serta evidence.
 - Response, state sesudah pitch, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 28 Oktober 2026, koordinasi daring melalui pesan langsung (WhatsApp/Discord) dalam rangka persiapan rangkaian seminar UI/UX.
+
+**Persons dan relationship:** Saya (koordinator outreach & logistik acara) berinteraksi dengan Koordinator Divisi Acara (rekan satu kepanitiaan pada level koordinasi sejajar yang bertanggung jawab menyusun *Terms of Reference* / ToR pembicara). Identitas personal rekan disamarkan menjadi peran fungsional untuk menjaga privasi.
+
+**Objective dan initial state:** Mengubah alur serah-terima draf ToR ke tim publikasi agar poster promosi tidak terlambat rilis. Pada *initial state*, target berada pada posisi **problem aware** (menyadari jadwal publikasi sering mepet), tetapi menganggap kondisi tersebut sebagai konsekuensi wajar dari menunggu konfirmasi pembicara.
+
+## Evidence
+
+::: {.evidence-block}
+### 1. Target Map
+
+| Person | Relevance | Authority | Current state |
+|---|---|---|---|
+| Project Officer (Ketua Pelaksana) | Mengawasi keseluruhan timeline acara | Dapat mengubah jadwal rilis resmi | Unaware / Netral terhadap hambatan teknis ToR |
+| **Koordinator Divisi Acara (Target terpilih)** | Menyusun ToR dan berkomunikasi langsung dengan pembicara | Dapat menentukan format dan waktu serah-terima draf inti ToR | Problem aware |
+| Koordinator Divisi Publikasi & Desain | Memproduksi materi promosi berdasarkan isi ToR | Dapat mengatur antrean desain setelah data masuk | Problem aware (terdampak langsung) |
+| Pembicara Sesi | Menyediakan silabus/topik materi | Menentukan kesediaan waktu dan materi | Belum dilibatkan untuk alur internal |
+
+**Alasan pemilihan target:** Saya memilih **Koordinator Divisi Acara** karena ia memegang kendali langsung atas proses penyusunan ToR dan memiliki pengalaman langsung (*direct experience*) terhadap kendala di lapangan. Melibatkan Project Officer secara langsung berisiko memicu resistensi karena masalahnya masih dapat diselesaikan di level operasional antar-koordinator.
+
+### 2. Transkrip Percakapan (Attention Pitch, Response, & Adaptation)
+
+> **Faiq (Attention Pitch):**  
+> "Halo, izin bahas alur ToR ke publikasi sebentar. Dari catatan tiga sesi sebelumnya, rata-rata draf ToR baru turun ke tim desain H-4 acara, sehingga waktu promosi efektif di media sosial cuma tersisa sekitar 3 hari dan pendaftar baru naik di hari terakhir. Saya belum menyimpulkan bahwa penyusunan ToR-nya yang lambat, karena memang butuh konfirmasi pembicara. Menurutmu, apakah memungkinkan kalau kita cek bagian mana dari ToR yang sebenarnya sudah bisa dikunci lebih awal untuk kebutuhan poster?"
+>
+> **Koordinator Acara (Response — Attention dengan reservasi):**  
+> "Iya sih, kemarin memang mepet. Tapi masalahnya poin detail di ToR baru bisa difinalisasi setelah pembicara fix dengan sub-materinya, jadi susah kalau dipaksa beres semua dari H-10."
+>
+> **Faiq (Adaptation):**  
+> "Masuk akal, kalau menunggu ToR utuh memang bergantung pada pembicara. Bagaimana kalau untuk kebutuhan poster, tim publikasi tidak menunggu seluruh dokumen ToR selesai, melainkan cukup menerima 3 poin kunci saja (judul sesi, jadwal, dan 3 poin ringkas topik) maksimal pada H-7, sementara detail rundown dan mekanisme moderasi menyusul di dokumen ToR lengkap?"
+>
+> **Koordinator Acara (Agreement):**  
+> "Kalau cuma 3 poin inti itu di H-7 bisa banget, soalnya garis besar topik biasanya sudah disepakati saat *initial outreach*. Oke, mulai sesi berikutnya saya kirim ringkasan 3 poin itu di H-7 ke grup koordinasi."
+
+**Kontribusi saya:** Menyusun pemetaan pemangku kepentingan (*target map*), merangkum data jeda waktu rilis dari tiga sesi sebelumnya sebagai *evidence* pembuka, menyampaikan *pitch* tanpa menyalahkan pihak tertentu, serta mengadaptasi usulan solusi setelah menerima keberatan dari target.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Target adalah rekan sejajar yang berfokus pada ketuntasan substansi acara dan sensitif terhadap tekanan tenggat waktu. Pendekatan kolaboratif berbasis fakta dipilih agar tidak terkesan menggurui atau melempar tanggung jawab. |
+| Objective & state | *Initial state* target adalah **problem aware** tanpa urgensi perubahan. Setelah *pitch*, target berpindah ke **attention dengan reservasi** (mengakui masalah durasi promosi, tetapi meragukan kelayakan solusi karena ketergantungan pada pembicara). |
+| Repertoire & language | Bahasa ringkas, netral, dan berbasis observasi ("Dari catatan tiga sesi sebelumnya..."), disertai pemisahan tegas antara data keterlambatan (*evidence*) dan penyebabnya (*inference*). |
+| Response & adaptation | Ketika target menolak percepatan ToR utuh, saya tidak memaksakan target awal, melainkan mengadaptasi *objective* menjadi pemisahan *deliverable* (ringkasan 3 poin di H-7 vs. ToR lengkap menyusul). |
+| Agreement/action | Disepakati aturan baru: Koordinator Acara mengirimkan 3 poin inti materi pada H-7 di kanal koordinasi sebelum dokumen ToR final rampung. |
+| Relationship outcome | Hubungan kerja tetap kondusif dan setara; target merasa terbantu karena beban finalisasi ToR tidak dipercepat secara paksa, sementara tim publikasi tetap mendapat kepastian bahan promosi. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Menggunakan Gemini sebagai mitra diskusi (*thought partner*) untuk menguji struktur *attention pitch* agar tetap ringkas dan tidak bernada menyalahkan sebelum pesan dikirimkan ke rekan tim.
+- **Prompt atau instruksi penting:** Meminta evaluasi apakah kalimat pembuka sudah memisahkan antara fakta keterlambatan rilis dan asumsi penyebabnya.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Struktur pemisahan antara penyampaian data historis dan pertanyaan terbuka digunakan; kalimat yang terlalu formal diubah ke gaya percakapan mahasiswa sehari-hari agar natural di chat.
+- **Pemeriksaan accuracy, privacy, dan authority:** Angka jeda H-4 dan durasi promosi 3 hari diverifikasi ulang berdasarkan riwayat tanggal unggahan poster dan arsip draf ToR tim. Nama asli rekan tim dan detail kontak pembicara dihapus untuk menjaga privasi.
+- **Apa yang tetap Anda pelajari sebagai manusia:** Membaca nuansa keberatan rekan tim secara langsung dan mengambil keputusan kompromi secara *real-time* saat solusi awal mendapat resistensi.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Rekan koordinator menyampaikan bahwa pemisahan antara "3 poin poster" dan "ToR lengkap" jauh lebih realistis dijalankan karena garis besar topik memang sudah tersedia sejak tahap kontak awal pembicara.
+
+**Adaptation/replay:** Mengubah ekspektasi awal dari meminta dokumen ToR lengkap pada H-7 menjadi cukup meminta *summary brief* 3 poin untuk tim desain, dan terbukti langsung disetujui pada putaran percakapan yang sama.
+
+**Next practice:** Melatih penyampaian *attention pitch* secara lisan dalam waktu di bawah 30 detik pada rapat sinkronisasi mingguan sambil tetap menyebutkan batasan data secara eksplisit.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Target dipilih berdasarkan *direct experience* dan otoritas operasional melalui *target map*. |
+| Objective & State | 3 | *State* awal (*problem aware*) dan pergeserannya (*attention dengan reservasi*) teridentifikasi jelas. |
+| Repertoire, Language & AI | 3 | *Pitch* menggunakan data 3 sesi sebelumnya tanpa asumsi menyalahkan; AI hanya dipakai menguji kejernihan bahasa. |
+| Response & Adaptation | 4 | Keberatan target langsung direspons dengan memecah *deliverable* menjadi 3 poin inti di H-7. |
+| Agreement, Action & Relationship | 3 | Kesepakatan spesifik dan tenggat H-7 tercatat jelas dengan hubungan rekan tim tetap terjaga. |
+
+**Total:** 18 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

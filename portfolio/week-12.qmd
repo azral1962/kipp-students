@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -18,8 +18,123 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 - Sedikitnya tiga frames dan lima options.
 - Deliberation evidence, safeguard, action, dan review plan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 29 November 2026, forum diskusi komunitas tatap muka dan daring (*hybrid*) selama 45 menit bersama 16 perwakilan penghuni/pengguna ruang kerja bersama himpunan (*student lounge*) menjelang pekan evaluasi akhir semester.
+
+**Persons dan relationship:** Saya berperan sebagai fasilitator netral yang memandu musyawarah antara empat kelompok pengguna dengan kepentingan dan otoritas berbeda: mahasiswa yang belajar mandiri untuk ujian, tim pengembang proyek kelompok (*coding sprint*), pengurus harian bidang kesekretariatan/rumah tangga, serta mahasiswa tingkat awal yang baru menggunakan fasilitas ruang bersama. Seluruh identitas personal disamarkan ke dalam peran kelompok untuk menjaga privasi.
+
+**Objective dan initial state:** Menghasilkan *sufficient agreement* dan rencana *collective action* terkait pengaturan jam tenang dan aktivitas diskusi di ruang bersama selama dua minggu masa ujian tanpa mengesampingkan kelompok minoritas. Pada *initial state*, terjadi ketegangan antara kelompok belajar mandiri yang menuntut ruang ditutup untuk diskusi kelompok dan tim proyek yang membutuhkan tempat koordinasi malam hari.
+
+## Evidence
+
+::: {.evidence-block}
+### 1. Community Person Map (Fact, Story/Value, & Position Awal)
+
+| Kelompok / Person | Fact yang dibawa | Story / Value | Position awal |
+|---|---|---|---|
+| Mahasiswa belajar mandiri | Empat laporan kesulitan fokus akibat diskusi keras pada pukul 19.00–22.00 | Ketertiban, konsentrasi akademik, dan istirahat | Terapkan jam sunyi total mulai pukul 19.00 |
+| Tim proyek tugas besar | Laboratorium kampus tutup pukul 18.00; tidak ada ruang diskusi gratis lain di malam hari | Kolaborasi, aksesibilitas ruang, dan ketuntasan tugas | Ruang tetap bebas untuk diskusi kelompok |
+| Pengurus kesekretariatan | Dua keluhan masuk ke kanal aspirasi; pengurus tidak bisa berjaga setiap malam | Ketertiban, keadilan aturan, dan kemudahan pengawasan (*enforceability*) | Butuh aturan sederhana yang berjalan mandiri |
+| Mahasiswa tingkat awal | Sering merasa sungkan menegur kakak tingkat yang berdiskusi terlalu keras | Inklusivitas dan rasa aman menyampaikan keberatan | Mengikuti keputusan mayoritas tanpa bersuara |
+
+### 2. Tiga Frames dan Lima Options
+
+**Tiga *frames* yang diuji:**
+1. **Frame Ketertiban dan Kepatuhan:** Memandang kebisingan sebagai pelanggaran aturan yang perlu dibatasi jam operasionalnya.
+2. **Frame Akses Ruang yang Adil:** Memandang ruang bersama sebagai fasilitas publik mahasiswa yang tidak boleh dimonopoli oleh satu jenis aktivitas saja.
+3. **Frame *Shared Care* (Kepedulian Bersama):** Memandang ruang bersama sebagai ekosistem belajar kolektif di mana setiap pengguna bertanggung jawab menjaga kenyamanan rekan satu angkatan maupun lintas angkatan. *(Frame ini paling efektif mencairkan ketegangan karena menghilangkan label "kelompok pengganggu".)*
+
+**Lima *options* yang dirumuskan:**
+1. **Penutupan diskusi kelompok total** setelah pukul 19.00 (hanya belajar individu).
+2. **Pembagian zona waktu (*time-boxing*):** pukul 19.00–21.00 untuk diskusi tenang, pukul 21.00–23.00 untuk jam sunyi penuh.
+3. **Pembagian zona fisik (*spatial zoning*) + batas desibel:** sisi dalam dekat papan tulis untuk diskusi suara pelan (*low-voice*), sisi luar untuk belajar sunyi menggunakan *earphone*.
+4. **Sistem reservasi slot harian** berbasis lembar daftar hadir di pintu masuk.
+5. **Uji coba (*pilot*) dua minggu dengan mekanisme *self-regulation* dan review terbuka.**
+
+*(Catatan: Saya tidak memulai sesi dengan voting cepat karena mahasiswa tingkat awal dan perwakilan tim proyek malam belum menyampaikan konteks kebutuhannya.)*
+
+### 3. Transkrip Deliberation, Sufficient Agreement, & Safeguards
+
+> **Faiq (Membuka Round-Robin & Reframing Shared Care):**  
+> "Sebelum kita memilih opsi, kita putar pendapat singkat dari tiap kelompok agar semua konteks terdengar, termasuk teman-teman tingkat awal yang belum sempat bersuara. Fokus kita bukan mencari siapa yang salah, melainkan bagaimana ruang ini tetap bisa dipakai bersama di minggu-minggu krusial ini."
+>
+> **Perwakilan Mahasiswa Tingkat Awal:**  
+> "Sebenarnya kami tidak keberatan ada yang diskusi proyek, tapi kalau ada yang menyetel musik tanpa *earphone* atau tertawa keras, kami sungkan menegur langsung karena beda angkatan."
+>
+> **Perwakilan Tim Proyek:**  
+> "Kami juga butuh ruang setelah lab tutup jam 6 sore, tapi kalau jam sunyi penuh baru dimulai jam 21.00, kami masih punya waktu dua jam untuk sinkronisasi kode sebelum pulang."
+>
+> **Pengurus Kesekretariatan:**  
+> "Kalau pakai sistem reservasi online, pengurus kewalahan memantau setiap malam. Lebih realistis kalau pembagian zona dan jam sunyi yang jelas."
+>
+> **Faiq (Merangkum Titik Temu & Safeguard):**  
+> "Dari putaran tadi, ada dua temuan penting: tim proyek butuh waktu koordinasi sampai pukul 21.00, dan teman-teman tingkat awal butuh mekanisme pengingat tanpa rasa sungkan. Bagaimana jika kita gabungkan **Opsi 2, Opsi 3, dan Opsi 5**: pukul 19.00–21.00 diberlakukan zona diskusi suara pelan (*low-voice*) di area papan tulis dan wajib *earphone* untuk audio, lalu pukul 21.00–23.00 berlaku jam sunyi penuh, diuji coba selama 14 hari?"
+
+**Hasil Keputusan (*Sufficient Agreement* & *Dissent*):**
+- **Sufficient agreement:** 13 dari 16 peserta menyetujui skema gabungan (zona diskusi *low-voice* 19.00–21.00 + jam sunyi penuh 21.00–23.00 selama uji coba 14 hari); 2 peserta abstain; 1 peserta menolak karena khawatir batas "suara pelan" tetap subjektif dan sulit ditegakkan tanpa penjaga.
+- **Catatan *dissent*:** Keberatan 1 peserta terkait subjektivitas batas kebisingan dicatat secara eksplisit dalam notulensi komunitas dan dijadikan indikator utama saat evaluasi hari ke-14.
+
+**Safeguards yang disepakati:**
+- Larangan memotret atau menyebarkan identitas rekan yang lupa menjaga volume suara ke grup angkatan (*no public shaming*).
+- Penyediaan kartu/tanda pengingat meja (*table tent card*) bertuliskan *"Mode Fokus / Jam Sunyi"* yang bisa diletakkan secara anonim dan sopan tanpa konfrontasi langsung lintas angkatan.
+- Eskalasi ke pengurus kesekretariatan hanya dilakukan jika terjadi pelanggaran berulang setelah dua kali pengingat personal.
+- Evaluasi terbuka wajib dilaksanakan setelah 14 hari uji coba.
+
+### 4. Collective Action & Review Plan
+
+- **Pengurus kesekretariatan** mencetak dan memasang poster aturan serta *table tent card* pengingat sebelum Senin pagi.
+- **Dua relawan lintas angkatan** mencatat log keluhan anonim melalui formulir singkat selama 14 hari.
+- **Saya (Faiq)** bertugas memfasilitasi forum review pada hari ke-14, bukan bertindak sebagai polisi penegak aturan harian.
+- **Tindak lanjut awal (7 hari pertama):** Laporan keluhan kebisingan turun dari 4 kasus per minggu menjadi 1 kasus ringan pada jam transisi pukul 21.00 (dilaporkan sebagai tren awal tanpa klaim kausalitas mutlak karena masa uji coba masih berjalan).
+
+**Kontribusi saya:** Memetakan fakta, nilai, dan posisi empat kelompok pengguna; menyusun tiga *frame* dan lima *option*; memfasilitasi putaran *round-robin* untuk membuka suara kelompok minoritas; merumuskan kompromi aturan dan *safeguard* non-konfrontatif; serta mendokumentasikan *sufficient agreement* dan *dissent*.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Memperhatikan ketimpangan relasi kuasa (*power dynamic*) lintas angkatan sehingga mahasiswa tingkat awal diberi giliran bicara setara melalui *round-robin*. |
+| Objective & state | Memisahkan *fact* (4 laporan gangguan, jam tutup lab pukul 18.00) dari *position* awal ("tutup total" vs. "bebas total") sehingga ditemukan irisan kebutuhan waktu. |
+| Repertoire & language | Menggunakan *frame* *shared care*, menahan diri dari *voting* prematur, merumuskan lima opsi eksplisit, dan merancang *table tent card* sebagai sarana komunikasi non-konfrontatif. |
+| Response & adaptation | Masukan mahasiswa tingkat awal mengenai rasa sungkan menegur langsung mengubah desain solusi dari sekadar jadwal jam sunyi menjadi penyediaan sarana pengingat anonim dan larangan *public shaming*. |
+| Agreement/action | Menghasilkan *sufficient agreement* (13/16 setuju), pencatatan *dissent* yang transparan, pembagian peran *collective action* tanpa membebani satu orang, dan jadwal review 14 hari. |
+| Relationship outcome | Ketegangan antar-kelompok mereda; pengguna ruang bersama merasa dilibatkan dalam merancang aturan yang mereka jalankan sendiri (*collective ownership*). |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Menggunakan Gemini setelah diskusi untuk memeriksa kelengkapan struktur ringkasan musyawarah agar tidak menghilangkan sudut pandang minoritas maupun catatan keberatan (*dissent*).
+- **Prompt atau instruksi penting:** Meminta pengecekan apakah rumusan *safeguard* sudah menjawab ketimpangan relasi kuasa lintas angkatan yang muncul dalam musyawarah.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Struktur pemisahan *fact–story/value–position* digunakan; saran AI untuk memakai aplikasi pengukur desibel (*decibel meter*) berbasis ponsel ditolak karena tidak praktis dan berpotensi memicu perdebatan teknis antar-pengguna.
+- **Pemeriksaan accuracy, privacy, dan authority:** Jumlah peserta forum (16 orang) dan komposisi suara (13 setuju, 2 abstain, 1 menolak) diverifikasi berdasarkan daftar hadir dan notulensi rapat. Nama dan angkatan peserta disamarkan untuk menjaga privasi.
+- **Apa yang tetap Anda pelajari sebagai manusia:** Membaca dinamika sungkan lintas angkatan di ruangan, menahan dorongan melakukan *voting* cepat sebelum kelompok minoritas berbicara, serta merawat suara berbeda (*dissent*) sebagai bagian sah dari keputusan komunitas.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Perwakilan mahasiswa tingkat awal menyampaikan bahwa penyediaan *table tent card* dan aturan larangan memotret pelanggar membuat mereka merasa lebih aman menggunakan ruang bersama tanpa takut konflik personal.
+
+**Adaptation/replay:** Mengganti pendekatan "penegakan aturan oleh pengurus" menjadi "pengingat visual mandiri (*table tent card*) dan batas eskalasi dua tahap" setelah mendengar hambatan psikologis lintas angkatan.
+
+**Next practice:** Memastikan kelompok dengan *power* atau partisipasi paling rendah selalu diundang berbicara di putaran pertama pada setiap forum komunitas sebelum opsi keputusan dikerucutkan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Kelompok dengan kebutuhan dan relasi kuasa lintas angkatan dilibatkan setara melalui *round-robin*. |
+| Objective & State | 4 | *Fact*, *story/value*, dan *position* awal dipisahkan dengan jelas sehingga membuka jalan kompromi. |
+| Repertoire, Language & AI | 4 | Tiga *frame* (*ketertiban*, *akses adil*, *shared care*) dan lima *option* dirumuskan sebelum pengambilan keputusan. |
+| Response & Adaptation | 4 | Hambatan rasa sungkan lintas angkatan langsung direspons dengan *table tent card* dan *safeguard* anti-*public shaming*. |
+| Agreement, Action & Relationship | 3 | *Sufficient agreement* (13/16), catatan *dissent*, pembagian peran *collective action*, dan jadwal review 14 hari lengkap. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

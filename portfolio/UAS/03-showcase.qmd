@@ -4,7 +4,49 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+**Artefak Tema 03 dan Bahan Diseminasi Showcase:**  
+- **Katalog & Artefak Tema 03 (*AI for Academic Writing* — Tim 05):**  
+  - `03.01.01` (`K-W01` — Struktur Karya Ilmiah dan Argumentasi): `topics/03-academic-writing/01-knowledge/03-01-01-k-w01.qmd` (`PR #38`)  
+  - `03.02.01` (`S-W01` — Membuat *Outline* dari Pertanyaan Penelitian): `topics/03-academic-writing/02-skills/03-02-01-s-w01.qmd` (`PR #44`)  
+  - `03.03.01` (`P-W01` — *Academic Outline Coach*): `topics/03-academic-writing/03-prompts/03-03-01-p-w01.qmd` (`PR #15`)  
+  - `03.04.01` (`C-W01` — Revisi Draf dengan Jejak Perbaikan): `topics/03-academic-writing/04-case-studies/03-04-01-c-w01.qmd` (`PR #39`)  
+  - `LP-03` (*Learning Path: AI for Academic Writing*): `learning-paths/03-academic-writing.qmd` (`PR #40`, `PR #60`)  
+- **Bahan & Bukti Diseminasi TAIDA (`K-W01`):**  
+  - [Paper TAIDA — Membangun Struktur Karya Ilmiah dan Argumentasi Terverifikasi](paper-taida.qmd)  
+  - [Slide 5 Menit — Fondasi IMRaD dan Model Toulmin sebelum Memakai AI](slide-taida.qmd)  
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+---
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+## 1. Kebutuhan Pengguna, Peragaan Artefak, dan Hasil
+
+- **Kebutuhan Pengguna (*User Need*):** Mahasiswa sarjana sering menyusun karya ilmiah secara terpisah-pisah antarbagian tanpa benang merah argumen yang jelas, serta kerap menyamakan keluaran AI yang fasih secara tata bahasa sebagai argumen yang sudah sah tanpa bukti maupun penghubung logis (*warrant*).
+- **Peragaan Penggunaan Artefak (*Walkthrough*):**  
+  Dalam materi *showcase* 5 menit, alur kerja tema **AI for Academic Writing (`T03`)** diperagakan secara berurutan:
+  1. **Fondasi Konsep (`03.01.01` / `K-W01`):** Membedah fungsi tiap bagian IMRaD dan memisahkan komponen argumen Toulmin (*Claim, Grounds, Warrant, Backing, Qualifier, Rebuttal*) disertai peta miskonsepsi sebelum memakai AI.
+  2. **Penyusunan Kerangka (`03.02.01` / `S-W01`):** Menurunkan pertanyaan penelitian menjadi *outline* bab dan subbab yang terstruktur.
+  3. **Bantuan AI Terkendali (`03.03.01` / `P-W01`):** Menggunakan templat *prompt* *Academic Outline Coach* dengan batasan anti-halusinasi.
+  4. **Studi Kasus Terpadu (`03.04.01` / `C-W01`):** Memperagakan jejak revisi draf nyata dari kerangka mentah menjadi tulisan terverifikasi.
+- **Hasil Uji, Perubahan, Dampak, dan Keterbatasan:**  
+  - **Hasil uji & perubahan:** Berdasarkan *peer review* lintas tim pada `PR #38` (koreksi rentang halaman Sollaci & Pereira, 2004 menjadi `364–367` serta sinkronisasi `ARTIFACT_REGISTER.csv`) dan temuan uji pengguna `U03`, modul `K-W01` diperbarui dengan contoh kontras *warrant* vs. *backing*, indikator jawaban latihan, serta lulus pemeriksaan otomatis CI.  
+  - **Dampak:** Pengguna uji dapat mengidentifikasi struktur IMRaD dan komponen argumen paragraf secara sistematis dalam waktu 25 menit sebelum menggunakan alat bantu AI.  
+  - **Keterbatasan:** Pengujian masih terbatas pada sampel kecil di lingkungan mahasiswa dengan teks pendek, sehingga belum mengukur peningkatan mutu publikasi jangka panjang.
+
+---
+
+## 2. Pemetaan Komunikasi TAIDA pada Showcase
+
+| Tahap TAIDA | Penerapan dalam Paper dan Slide 5 Menit (`K-W01`) |
+|---|---|
+| **Target** | Mahasiswa S1 semester 2–6 dengan satu topik penelitian awal; mampu memetakan IMRaD, membedah 1 paragraf Toulmin, dan mendeteksi 2 miskonsepsi dalam 25–30 menit. |
+| **Attention** | Kontras langsung paragraf keluaran AI tanpa kerangka vs. paragraf berstruktur Toulmin, diperkuat temuan Alsena et al. (2026) bahwa adopsi AI mahasiswa mencapai 89,7%–100% sementara dukungan pelatihan kampus hanya 36%. |
+| **Interest** | Menjelaskan akar masalah urutan menulis terbalik, tiga risiko AI tanpa verifikasi (*missing warrant*, kutipan kosmetik, disorientasi IMRaD), serta membandingkan tiga alternatif pendekatan penulisan. |
+| **Desire** | Menunjukkan mekanisme *Triune Intelligence*, bukti perbaikan dari kegagalan awal pada uji `U03` dan audit `PR #38`, serta pengungkapan *trade-off* waktu persiapan secara jujur. |
+| **Action** | Protokol 25 menit tepat sebelum membuka AI (buka `03-01-01-k-w01.qmd`, bedah 1 paragraf, kerjakan 2 latihan + cek 1 sitasi fisik, lalu lapor via GitHub Issues/Discussions dan lanjut ke `S-W01`). |
+
+---
+
+## 3. Sinergi *Triune Intelligence* (II – CI – AI)
+
+- **Individual Intelligence (II):** Penulis merumuskan struktur IMRaD dan kerangka Toulmin, memverifikasi nomor halaman sumber primer secara langsung, serta mengaudit logika setiap contoh argumen.
+- **Collective Intelligence (CI):** Mutu artefak divalidasi melalui pemeriksaan silang lintas tim (`PR #38` dan `PR #41`), kolaborasi pasangan tema pada `LP-03`, serta masukan uji baca dari pengguna di luar tim (`U03`).
+- **Artificial Intelligence (AI):** AI berperan sebagai mitra penguji keterbacaan alur penjelasan dan penyusun variasi soal latihan di bawah kendali dan atribusi transparan manusia.

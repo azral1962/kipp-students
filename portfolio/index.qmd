@@ -16,17 +16,24 @@ listing:
   page-size: 20
 ---
 
-Perbarui metadata di bagian atas setiap file `week-XX.qmd`. Nilai `status` yang disarankan: `Belum dimulai`, `Draft`, `Siap dinilai`, `Perlu revisi`, atau `Tercapai`.
+**Mahasiswa:** Faiq Fadhlul Bahri (`18225033` — Kelas K-01)  
+**Tema Proyek UAS:** Tema 03 (`T03`) — *AI for Academic Writing* (Tim 05)
 
-::: {.callout-tip title="Butuh contoh?"}
-Lihat [contoh portfolio lengkap untuk Minggu 1–15](../examples/index.qmd). Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.
-:::
+## Portofolio UTS (Minggu 8)
 
-## Template UTS
+Seluruh laporan simulasi dan makalah pra-UTS telah dilengkapi pada direktori `portfolio/UTS/` dan dirangkum pada [Portfolio Minggu 8](week-08.qmd):
 
-[Buka portfolio Minggu 8](week-08.qmd) untuk mengisi makalah pra-UTS dan lima laporan sesi 1, 2a, 2b, 3a, 3b. Template di `portfolio/UTS` belum berisi jawaban; nama laporan akhir mengikuti PENUGASAN.md dalam ZIP masing-masing.
+- **Makalah Pra-UTS:** [Makalah Pra-UTS](UTS/paper.qmd)
+- **Laporan Sesi 1 (Memimpin Diri & Terus Belajar):** [Hasil Sesi 1 (`hasil_1.qmd`)](UTS/hasil_1.qmd)
+- **Laporan Sesi 2a & 2b:** [Hasil Sesi 2a (`hasil_2a.qmd`)](UTS/hasil_2a.qmd) · [Hasil Sesi 2b (`hasil_2b.qmd`)](UTS/hasil_2b.qmd)
+- **Laporan Sesi 3a & 3b (Menawarkan Solusi TI/AI):** [Hasil Sesi 3a (`hasil_3a.qmd`)](UTS/hasil_3a.qmd) · [Hasil Sesi 3b (`hasil_3b.qmd`)](UTS/hasil_3b.qmd)
 
-## Template UAS
+## Portofolio UAS — *KIPP Triune Academic Commons*
 
-[Buka portfolio UAS Triune](UAS/index.qmd) untuk menautkan kontribusi, review, uji pengguna, showcase, dan refleksi individual. [Lihat contoh UAS](../examples/UAS/index.qmd). UAS dicatat terpisah dari capstone Minggu 15.
+Dokumentasi kontribusi proyek, *peer review*, uji pengguna, refleksi individual, serta diseminasi karya **`K-W01` (`03.01.01`)** tersedia pada tautan berikut:
 
+- **Indeks & Dokumentasi Proyek UAS:** [Portofolio UAS Triune (`UAS/index.qmd`)](UAS/index.qmd)
+- **Diseminasi Paper TAIDA:** [Paper TAIDA — Struktur Karya Ilmiah dan Argumentasi](UAS/paper-taida.qmd)
+- **Diseminasi Slide 5 Menit:** [Slide Presentasi TAIDA 5 Menit](UAS/slide-taida.qmd)
+
+## Rekap Portofolio Mingguan (Minggu 1–15)

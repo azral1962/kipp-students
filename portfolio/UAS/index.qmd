@@ -1,24 +1,57 @@
 ---
-title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+title: "Portofolio UAS: KIPP Triune Academic Commons"
+subtitle: "Tema 03 — AI for Academic Writing (Tim 05)"
+author:
+  - name: "Faiq Fadhlul Bahri"
+    affiliations: "NIM 18225033 — Sistem dan Teknologi Informasi, STEI ITB"
+date: "2026-12-12"
+status: "Siap dinilai"
 ---
 
-Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
+[← Kembali ke Daftar Portofolio](../index.qmd)
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+## 1. Identitas Proyek dan Tim
 
+- **Mahasiswa:** Faiq Fadhlul Bahri (`18225033`)
+- **Kelompok:** Tim 05 (Kolaborasi Tema 03 bersama Tim 06)
+- **Tema Proyek:** `T03` — *AI for Academic Writing*
+- **Alur Belajar (*Learning Path*):** `LP-03` (`learning-paths/03-academic-writing.qmd`)
+- **Fokus Kontribusi Utama:** Artefak Pengetahuan **`K-W01` (`03.01.01` — Struktur Karya Ilmiah dan Argumentasi)** dan *peer review* **`K-W02` (`03.01.02`)**
 
-- [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
-- [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
-- [Showcase dan Hasil](03-showcase.qmd)
-- [Refleksi Individual](04-refleksi-individual.qmd)
+---
 
-## Pemeriksaan submisi
+## 2. Daftar Dokumen Portofolio UAS
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+Seluruh dokumentasi proses kolaborasi, pengujian, *showcase*, dan refleksi individual tersusun dalam berkas berikut:
 
-[Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
+1. **[01 — Penugasan dan Kontribusi Tim](01-penugasan-kontribusi.qmd)**  
+   Rincian pembagian peran 5 anggota aktif Tim 05, tautan *Issue*/*Pull Request*, serta batas tanggung jawab antar-artefak.
+2. **[02 — Peer Review dan Uji Pengguna](02-review-dan-uji.qmd)**  
+   Log pemeriksaan silang lintas tim (`PR #38` dan `PR #41`), hasil uji keterbacaan pengguna (`U03`), serta tindak lanjut revisi.
+3. **[03 — Showcase dan Hasil](03-showcase.qmd)**  
+   Ringkasan kebutuhan pengguna, alur peragaan modul, pemetaan TAIDA saat penyajian, peran II–CI–AI, serta catatan tanya jawab.
+4. **[04 — Refleksi Individual](04-refleksi-individual.qmd)**  
+   Evaluasi mandiri atas proses komunikasi, akuntabilitas sitasi primer, dan pembelajaran selama pengerjaan proyek.
+
+---
+
+## 3. Diseminasi Karya (Paper & Slide TAIDA — `K-W01`)
+
+Sebagai bagian dari diseminasi karya individual untuk artefak **`K-W01` (`03.01.01`)**, berikut adalah dokumen akademik dan materi presentasi 5 menit yang disusun dengan kerangka **Target, Attention, Interest, Desire, Action (TAIDA)**:
+
+- **[Paper TAIDA: Membangun Struktur Karya Ilmiah dan Argumentasi Terverifikasi](paper-taida.qmd)**  
+  Paper akademik berbasis kerangka IMRaD dan model argumentasi Toulmin lengkap dengan bukti pengujian `U03`, audit `PR #38`, dan rujukan terverifikasi.
+- **[Slide 5 Menit: Fondasi IMRaD dan Model Toulmin sebelum Memakai AI](slide-taida.qmd)**  
+  Dek presentasi Quarto RevealJS (5 slide) yang dilengkapi diagram Mermaid dan *speaker notes* pada setiap halaman.
+
+---
+
+## 4. Peta Artefak dan Kontributor Aktif Tim 05
+
+| NIM | Nama Anggota | Artefak / Peran Utama | Kode Indeks | Jejak PR Terverifikasi |
+|---|---|---|---|---|
+| `18225033` | **Faiq Fadhlul Bahri** | `K-W01` (Struktur Karya Ilmiah dan Argumentasi) & Review `K-W02` | `03.01.01` | `PR #38`, `PR #41` |
+| `18225015` | **Nathanael Louis Cahyono** | `S-W01` (Membuat *Outline* dari Pertanyaan Penelitian) & Review `S-W02` | `03.02.01` | `PR #44`, `PR #42` |
+| `18225071` | **Michelle Nataneilla** | `P-W01` (*Academic Outline Coach*) & Review `P-W02` | `03.03.01` | `PR #15`, `PR #37` |
+| `18225079` | **Grasella** | `C-W01` (Revisi Draf dengan Jejak Perbaikan), Draf Awal `K-W01/02`, & `LP-03` | `03.04.01` | `PR #2`, `PR #39`, `PR #40` |
+| `18225055` | **Dimas Nurizki Falah** | `C-W01` (Pengujian Bersama) & Uji Alur `LP-03` | `03.04.01` | `PR #39`, `PR #60` |

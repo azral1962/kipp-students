@@ -1,0 +1,123 @@
+---
+title: "Struktur Karya Ilmiah dan Argumentasi Terverifikasi (K-W01)"
+subtitle: "Fondasi IMRaD dan Model Toulmin sebelum Memakai AI — Tema 03: AI for Academic Writing"
+author: "Faiq Fadhlul Bahri (18225033)"
+date: "2026-12-12"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    mermaid:
+      theme: default
+---
+
+## 1. Kefasihan Tanpa Argumen vs. Target K-W01 {data-state="attention-target"}
+
+```{mermaid}
+flowchart LR
+    A["Kondisi Saat Ini: Adopsi AI 89,7%-100%"] --> B["Kesenjangan: Pelatihan Kampus Hanya 36%"]
+    B --> C["Risiko: Teks Fasih Tanpa Warrant & Sitasi"]
+    C --> D["Target K-W01 (25 Menit): Peta IMRaD & Toulmin"]
+```
+
+- **Kontras nyata:** paragraf AI terdengar fasih tetapi sering melompat tanpa dasar bukti.
+- **Paradoks adopsi:** adopsi AI mahasiswa 89,7%–100%, dukungan pelatihan kampus hanya 36% (Alsena et al., 2026).
+- **Sasaran pengguna:** mahasiswa S1 semester 2–6 dengan satu topik penelitian awal.
+- **Keluaran 25 menit:** peta IMRaD, bedah argumen Toulmin, dan deteksi dua miskonsepsi.
+
+::: {.notes}
+Selamat pagi Bapak/Ibu dosen dan rekan-rekan. Perhatikan paradoks penulisan akademik saat ini: menurut tinjauan sistematis Alsena dan rekan-rekan tahun 2026, tingkat adopsi AI di kalangan mahasiswa Indonesia sudah mencapai 89,7 hingga 100 persen, tetapi hanya 36 persen yang mendapat pelatihan institusional. Akibatnya, banyak draf mahasiswa terlihat fasih secara bahasa, namun memuat klaim absolut tanpa bukti dan lompatan logika. Melalui artefak pengetahuan K-W01 berkode 03.01.01 pada tema AI for Academic Writing, kami menetapkan target operasional bagi mahasiswa sarjana semester dua hingga enam yang sudah memiliki topik awal. Dalam waktu 25 hingga 30 menit, pengguna ditargetkan mampu memetakan fungsi struktur IMRaD, membedah satu paragraf argumen menggunakan kerangka Toulmin, serta mendeteksi minimal dua miskonsepsi penulisan sebelum memakai AI untuk penyuntingan bahasa.
+:::
+
+---
+
+## 2. Akar Masalah dan Perbandingan Tiga Pendekatan {data-state="interest"}
+
+```{mermaid}
+flowchart TD
+    A["Mulai Menulis Karya Ilmiah"] --> B["Jalur 1: Prompt AI Langsung"]
+    A --> C["Jalur 2: Pelarangan Total AI"]
+    A --> D["Jalur 3: Artefak K-W01 (Triune)"]
+    B --> E["Missing Warrant & Halusinasi Sitasi"]
+    C --> F["Tanpa Panduan & Sulit Ditegakkan"]
+    D --> G["Argumen Teruji & Sitasi Terverifikasi"]
+```
+
+- **Urutan terbalik:** meminta draf AI sebelum mengunci klaim dan bukti primer.
+- **Tiga risiko utama:** *missing warrant*, kutipan kosmetik, dan batas IMRaD kabur.
+- **Kelemahan larangan total:** sulit ditegakkan dan tanpa standar struktur (Alsena et al., 2026).
+- **Keunggulan K-W01:** mengunci logika IMRaD dan Toulmin sebelum menyunting bahasa.
+
+::: {.notes}
+Mengapa masalah ini terus berulang? Akar masalahnya adalah urutan kerja yang terbalik. Mahasiswa sering langsung meminta AI menyusun paragraf pendahuluan sebelum menetapkan klaim utama dan bukti pendukungnya. Pendelegasian konsep awal kepada AI berpotensi menggerus kemampuan merumuskan argumen orisinal, memicu lompatan logika atau missing warrant, kutipan kosmetik, serta mencampuradukkan hasil objektif dan pembahasan pada struktur IMRaD. Di sisi lain, alternatif kebijakan pelarangan total AI juga terbukti tidak efektif karena sulit ditegakkan dan tidak memberi panduan struktur menulis. Artefak K-W01 menawarkan jalur tengah berbasis Triune Intelligence: penulis mengunci komponen Claim, Grounds, Warrant, dan Qualifier secara mandiri, memverifikasi halaman sumber primer terlebih dahulu, baru memanfaatkan AI sebagai penguji keterbacaan tulisan.
+:::
+
+---
+
+## 3. Mekanisme K-W01 dalam Triune Intelligence {data-state="desire-mechanism"}
+
+```{mermaid}
+sequenceDiagram
+    participant M as Mahasiswa (Individu)
+    participant K as Artefak K-W01
+    participant A as AI Copilot (Terkendali)
+    participant R as Reviewer & Uji (Kolektif)
+    M->>K: Pelajari IMRaD, Toulmin & Miskonsepsi
+    M->>M: Rumuskan Claim, Grounds, Warrant & Cek Sitasi
+    M->>A: Uji keterbacaan & variasi latihan argumen
+    A-->>M: Umpan balik struktur (diaudit manusia)
+    M->>R: Peer review PR & uji baca luar tim
+```
+
+- **Kecerdasan Individu:** menguasai anatomi IMRaD, enam elemen Toulmin, dan peta miskonsepsi.
+- **Kecerdasan Kolektif:** divalidasi lewat *peer review* lintas tim dan uji pengguna luar.
+- **Kecerdasan Artifisial:** hanya menguji keterbacaan dan latihan di bawah audit manusia.
+- **Fondasi alur belajar:** tahap *Knowledge* (`P0`) sebelum menyusun *outline* pada `S-W01`.
+
+::: {.notes}
+Bagaimana mekanisme kerja artefak K-W01 dalam ekosistem Triune Intelligence? Pertama, pada aspek kecerdasan individu, mahasiswa mempelajari fungsi setiap bagian IMRaD berdasarkan kajian Sollaci dan Pereira, lima unsur argumen penelitian dari Booth dan rekan-rekan, serta enam komponen argumen Toulmin lengkap dengan contoh miskonsepsi antara warrant dan backing. Kedua, pada kecerdasan artifisial, AI diposisikan secara ketat sebagai kopilot untuk menguji kejelasan alur penjelasan dan menyusun variasi soal latihan, sementara seluruh klaim dan rujukan tetap diaudit manusia. Ketiga, pada kecerdasan kolektif, mutu modul dijaga melalui mekanisme peer review terbuka lintas tim dan uji baca pengguna di luar tim. K-W01 menjadi fondasi konseptual sebelum mahasiswa melangkah ke tutorial penyusunan outline pada artefak S-W01.
+:::
+
+---
+
+## 4. Bukti Uji, Kegagalan Awal, dan Batasan {data-state="desire-evidence"}
+
+```{mermaid}
+flowchart TD
+    A["Draf Awal K-W01"] --> B["Uji Pengguna U03: Bingung Warrant vs Backing"]
+    A --> C["Audit PR #38: Gagal CI & Halaman Sitasi"]
+    B --> D["Revisi: Contoh Kontras & Indikator Jawaban"]
+    C --> E["Revisi: Halaman 364-367 & Metadata Sinkron"]
+    D --> F["Lolos Quality Gate & Batas Sampel Dicatat"]
+    E --> F
+```
+
+- **Temuan uji `U03`:** peserta semula bingung membedakan *warrant* dan *backing*, lalu diperjelas.
+- **Audit `PR #38`:** memperbaiki halaman Sollaci & Pereira menjadi `364–367` dan lolos CI.
+- **Keterbatasan jujur:** fokus konseptual (*Knowledge*) dengan sampel uji mahasiswa skala kecil.
+- ***Trade-off* waktu:** tambah 15–20 menit di awal untuk mencegah revisi argumen besar.
+
+::: {.notes}
+Keandalan K-W01 didukung oleh bukti perbaikan nyata, termasuk pengungkapan jujur atas kegagalan pada versi awal. Pada uji keterbacaan pengguna U03 di luar tim, peserta mampu memetakan struktur IMRaD tetapi gagal membedakan warrant dan backing pada paragraf pendek; temuan ini langsung diperbaiki dengan menambahkan contoh kontras satu kalimat dan indikator jawaban. Selanjutnya, pada audit lintas tim PR nomor 38 oleh Muhammad Rizqi Azhar, draf awal sempat gagal melewati validasi otomatis CI dan memiliki ketidaktepatan rentang halaman jurnal. Kami memverifikasi ulang sumber primer Sollaci dan Pereira menjadi halaman 364 sampai 367 serta menyinkronkan metadata hingga lolos CI. Secara proporsional, kami mencatat bahwa pengujian masih berskala kecil dan memerlukan waktu persiapan 15 hingga 20 menit lebih lama di awal sebagai trade-off untuk mencegah perombakan argumen di akhir.
+:::
+
+---
+
+## 5. Mulai dalam 25 Menit dan Ajakan Kolaborasi {data-state="action"}
+
+```{mermaid}
+flowchart LR
+    A["Menit 0-5: Buka 03-01-01-k-w01.qmd"] --> B["Menit 5-15: Bedah 1 Paragraf Toulmin"]
+    B --> C["Menit 15-25: Kerjakan 2 Latihan & Cek Sitasi"]
+    C --> D["Pasca-Uji: Lapor GitHub Issues & Lanjut S-W01"]
+```
+
+- **Pemicu waktu:** jalankan protokol 25 menit tepat sebelum membuka AI generatif.
+- **Keluaran terukur:** satu paragraf terpetakan Toulmin dan satu sitasi terverifikasi fisik.
+- **Pemeriksaan mandiri:** pastikan *claim*, *grounds*, dan *warrant* tertulis terpisah dan valid.
+- **Jalur respons:** kirim masukan ke GitHub Issues/Discussions (`K-W01`), lalu lanjut ke `S-W01`.
+
+::: {.notes}
+Sebagai langkah tindakan konkret, kami mengajak rekan-rekan menerapkan protokol 25 menit ini tepat sebelum membuka AI generatif untuk menyusun bagian tulisan berikutnya. Pada lima menit pertama, buka berkas 03-01-01-k-w01.qmd di portal Triune Academic Commons. Pada menit kelima hingga kelima belas, pilih satu paragraf inti dari makalah Anda dan pisahkan komponen Claim, Grounds, Warrant, serta Qualifier-nya. Pada sepuluh menit terakhir, selesaikan dua soal latihan di modul dan cocokkan langsung satu nomor halaman sitasi pada PDF sumber aslinya. Paragraf Anda lolos pemeriksaan mandiri apabila klaim, bukti, dan penghubung logisnya berdiri jelas. Setelah selesai, silakan kirimkan hasil uji atau masukan melalui GitHub Issues atau Discussions dengan label K-W01, lalu lanjutkan penyusunan kerangka tulisan ke artefak S-W01. Terima kasih.
+:::

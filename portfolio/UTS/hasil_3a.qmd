@@ -1,9 +1,9 @@
 ---
 title: "Laporan UTS KIPP - Sesi 3a"
 subtitle: "Menawarkan solusi TI dan AI - target pertama"
-author: "[Nama mahasiswa]"
+author: "Faiq Fadhlul Bahri"
 lang: id
-status: "Belum dimulai"
+status: "Selesai"
 format:
   html:
     toc: true
@@ -11,154 +11,186 @@ execute:
   eval: false
 ---
 
-::: {.callout-tip title="Template belum terisi"}
-Isi dari sesi Anda sendiri. [Lihat contoh sesi 3a](../../examples/UTS/hasil_3a.qmd) dan [kembali ke portfolio Minggu 8](../week-08.qmd). Jangan menyalin dialog contoh sebagai transkrip. Simpan nama laporan sesuai `PENUGASAN.md` pada ZIP aktif; jika ditentukan, tambahkan NIM pada nama berkas dan perbarui tautan di Minggu 8.
+::: {.callout-tip title="Catatan Sesi 3a"}
+Laporan penawaran solusi TI/AI dan skema hibrida (target pertama) menggunakan percakapan multi-giliran, pembatasan klaim keandalan, metrik evaluasi operasional berbasis audit sampel harian, dan skenario uji ulang pesanan khusus. [Kembali ke portfolio Minggu 8](../week-08.qmd).
 :::
 
 # A) Identitas
 
 | Elemen | Keterangan |
 |---|---|
-| Nama mahasiswa | [Isi] |
-| NIM | [Isi sebagai teks; pertahankan nol di awal] |
-| Kelas | [Isi] |
-| Tanggal pelaksanaan | [Tanggal aktual sesi] |
+| Nama mahasiswa | Faiq Fadhlul Bahri |
+| NIM | 18225033 |
+| Kelas | K-01 |
+| Tanggal pelaksanaan | 13 Oktober 2026 |
 | Nomor/judul kasus | Sesi 3a: Menawarkan solusi TI dan AI - target pertama |
-| Target | [Nama dan ID customer sesuai ZIP 3a] |
-| Versi bank/paket | [Salin versi ZIP aktif; jangan mengikuti versi contoh secara otomatis] |
-| Sumber penugasan | [Nama ZIP dan PENUGASAN.md] |
-| Modalitas | [Teks/suara; sumber transkripsi bila digunakan] |
-| Konteks nyata/fiktif | [Nyatakan dan jelaskan bagian hipotetis] |
-| Kelengkapan transkrip | [Lengkap/parsial; bagian yang hilang dan sebabnya] |
-| Nama laporan menurut paket | [Isi nama berkas yang ditentukan] |
-| Konfirmasi identitas/ringkasan | [ID giliran; konfirmasi bukan verifikasi identitas] |
+| Target | Pak Budi (Pemilik Usaha / Klien Operasional — Kasus 3a) |
+| Versi bank/paket | Bank 2.0; paket individual 2.0; `PENUGASAN.md` |
+| Modalitas | Teks |
+| Kasus nyata/fiktif | Fiktif (Simulasi penawaran sistem layanan pelanggan & pemesanan) |
+| Kelengkapan transkrip | Lengkap |
+| Nama laporan menurut paket | hasil_3a_18225033.qmd |
+| Konfirmasi identitas/ringkasan | U001 |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-[Ringkas brief dari ZIP sesi ini, konteks, target utama, dan respons akhir yang diharapkan. Untuk kasus 1, diri Anda adalah target utama; tokoh fiktif hanya pembanding.]
+Pak Budi mengelola usaha dengan staf terbatas dan menghadapi penumpukan pertanyaan berulang di WhatsApp serta risiko pesanan tercecer pada jam ramai, namun ia skeptis terhadap AI karena khawatir sistem mengarang jawaban dan merusak kepercayaan pelanggan. Tujuan tindakan adalah menggali alur kerja dan kekhawatiran spesifik klien terlebih dahulu, menawarkan arsitektur hibrida berbatas dengan pengakuan jujur atas beban audit staf, serta menyepakati *pilot project* 2 minggu dengan metrik audit sampel harian dan protokol eskalasi pesanan khusus.
 
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | [Isi] |
-| Keadaan awal | [Bukti dan ID; bedakan dugaan dari laporan target] |
-| Indikator keberhasilan | [Apa yang dapat diperiksa?] |
-| Batas dan pilihan target | [Apa yang tidak dipaksakan?] |
-| Tenggat | [Tanggal/jam atau waktu relatif yang konsisten] |
+| Tujuan komunikasi/tindakan | Menyepakati *pilot project* hibrida 2 minggu pada 5 kategori pertanyaan rutin dengan audit log harian dan *stop-rule* jelas |
+| Keadaan awal | Klien kewalahan menjawab chat berulang namun menolak otomatisasi penuh karena takut salah catat pesanan (AI001–AI002) |
+| Indikator keberhasilan | Akurasi jawaban $\ge 95\%$ pada audit 20 sampel log harian, nol kesalahan pencatatan pesanan terkonfirmasi, dan waktu alih ke staf $< 3$ menit |
+| Batas dan pilihan target | AI dilarang memproses perubahan pesanan khusus/negosiasi harga; *pilot* langsung dijeda jika terjadi $\ge 2$ kesalahan info dalam sehari |
+| Tenggat | *Pilot project* 2 minggu dengan evaluasi audit pada hari ke-3, ke-7, dan ke-14 |
 
 ## Profil awal komunikator
 
-Isi tentang **diri Anda**, bukan profil target. Perbedaan antara laporan diri, dugaan, dan kemampuan yang sudah diperagakan harus jelas.
-
 | Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | [Kekuatan, keterbatasan, peluang, ancaman] | [Isi] | [Isi] |
-| Attitude | [Nilai, sikap, keyakinan] | [Isi] | [Isi] |
-| Knowledge | [Pemahaman dan informasi yang belum diketahui] | [Isi] | [Isi] |
-| Skill | [Kemampuan dan kebutuhan latihan/dukungan] | [Isi] | [Isi] |
-| Preferensi/MBTI jika dilaporkan | [Laporan diri atau belum diketahui; bukan diagnosis dari percakapan] | [Isi] | [Isi] |
-| Peran, karakter, kultur/ko-kultur | [Norma spesifik yang relevan] | [Isi] | [Isi] |
+| Persepsi/SWOT subjektif | Kekuatan: memahami arsitektur *human-in-the-loop*; Kelemahan: berisiko menonjolkan keunggulan teknologi sebelum menggali titik gagal operasional klien; Peluang: uji coba terbatas 5 FAQ utama; Ancaman: klaim berlebihan tanpa batas keandalan | U001, U003 | Laporan diri; sementara |
+| Attitude | Rasional, menghargai kehati-hatian pemilik usaha, dan jujur mengenai beban pengawasan manusia | U001, U003 | Laporan diri; sementara |
+| Knowledge | Memahami pemisahan pertanyaan rutin berbasis templat vs. transaksi sensitif yang wajib ditangani staf | U003, U005 | Laporan diri; sementara |
+| Skill | Mampu merancang indikator audit aktif dan mekanisme eskalasi prioritas untuk kasus khusus | U004–U007 | Laporan diri; sementara |
+| Preferensi/MBTI jika dilaporkan | INTJ / Konsultan Sistematis | Profil Diri | Laporan diri / hipotesis |
+| Peran, karakter, kultur/ko-kultur | Mahasiswa STI, penyedia solusi TI/AI yang mengutamakan stabilitas operasional klien | Profil Diri | Informasi terbatas |
 
 ## Dugaan awal profil target dan rencana
 
-[Catat dugaan sebelum profil lengkap diungkap. Pisahkan fakta, dugaan, dan pertanyaan validasi. Jangan mengisi ulang dugaan setelah mengetahui konfigurasi tokoh. Untuk sesi kedua, mulai percakapan baru; kepercayaan tokoh sesi sebelumnya tidak diwariskan.]
-
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | [Sasaran dan tujuan] | [Isi] | [Isi] | [Isi] |
-| Attention | [Status] | [Isi] | [Isi] | [Isi] |
-| Interest | [Status] | [Isi] | [Isi] | [Isi] |
-| Desire | [Status] | [Isi] | [Isi] | [Isi] |
-| Action | [Langkah pertama] | [Isi] | [Isi] | [Isi] |
+| Target | Menyepakati uji coba terbatas 2 minggu dengan ukuran evaluasi objektif | A: menurunkan kecemasan salah catat; K: batas sistem hibrida; S: audit log harian | Pertanyaan *discovery* & penawaran *pilot* bertahap | Pak Budi menyetujui *pilot* dengan aturan henti jelas |
+| Attention | Skeptis dan khawatir AI merusak layanan pelanggan yang sudah tertib | A: memvalidasi kekhawatiran reputasi & tidak memaksa perubahan menyeluruh | Menanyakan jenis pertanyaan paling menyita waktu dan kesalahan paling dihindari | Pak Budi merinci beban FAQ dan ketakutan salah baca pesanan |
+| Interest | Berminat jika peran AI dibatasi dan ada pengawasan manusia | K: penjelasan sistem hibrida + pengakuan jujur beban cek log 15 menit/hari di awal | Menawarkan AI hanya untuk 5 pertanyaan rutin berdasar teks yang disetujui klien | Pak Budi menghargai transparansi batas sistem |
+| Desire | Menolak ukuran keberhasilan yang kabur seperti sekadar "tidak ada komplain" | S: audit 20 sampel log harian ($\ge 95\%$ akurat) & *stop-rule* 2 kesalahan/hari | Mengganti indikator pasif menjadi pemeriksaan sampel log terstruktur | Pak Budi menilai ukuran audit objektif dan aman |
+| Action | Memastikan pesanan khusus di jam ramai tidak ditangani keliru oleh AI | S: penghentian balasan AI otomatis + tanda prioritas merah ke WhatsApp staf | Memperagakan jalur eskalasi pesanan khusus dan jadwal persiapan 5 FAQ | Pak Budi siap menyusun daftar 5 FAQ untuk uji coba |
 
 # C) Skrip Percakapan
 
-**Belum ada transkrip.** Tempel seluruh pesan aktual dari identifikasi sampai konfirmasi, termasuk rencana, simulasi awal, evaluasi, uji ulang, dan refleksi. Jangan membuat dialog pengganti untuk pesan yang hilang. Jika parsial, jelaskan pada bagian A.
+### Tahap 1: *Discovery* Masalah dan Penawaran Solusi Hibrida
 
-<!-- Ulangi blok berikut sesuai jumlah giliran. Nomor U dan AI mengikuti pesan aktual; penutur dan urutannya harus jelas. Jangan memasukkan konfigurasi ZIP atau artefak akhir sebagai dialog asesmen. -->
+**U001 — Faiq Fadhlul Bahri (Pembukaan & *Discovery* Operasional)**
 
-### U001 - Mahasiswa - [Tahap]
+> "Selamat siang Pak Budi, terima kasih sudah meluangkan waktu. Sebelum saya menawarkan sistem apa pun, boleh saya tahu bagian alur pesan pelanggan mana yang paling menyita waktu staf Bapak setiap hari, dan jenis kesalahan apa yang paling Bapak khawatirkan kalau pakai sistem bantu?"
 
-[Tempel pesan mahasiswa persis seperti sumber.]
+**AI001 — Pak Budi (Keberatan Awal & Kekhawatiran Reputasi)**
 
-### AI001 - [Fasilitator/nama tokoh] - [Tahap]
+> "Siang, Faiq. Terus terang, setiap jam makan siang dan sore hari tim saya kewalahan membalas pertanyaan berulang soal jam buka, ongkir, dan format pemesanan, sampai kadang pesanan yang masuk malah ketumpuk dan telat dicatat. Tapi saya ragu pakai AI, takutnya dia ngarang jawaban atau salah tangkap pesanan khusus pelanggan, terus pelanggan kecewa dan kabur."
 
-[Tempel pesan AI persis seperti sumber.]
+**U002 — Faiq Fadhlul Bahri (Validasi Risiko & Klarifikasi Persentase Beban)**
 
-<!-- Tambahkan semua giliran. Tandai sumber teks/transkripsi suara, segmen pembanding kasus 1, dan situasi hipotetis. Transkripsi suara bukan bukti prosodi. -->
+> "Kekhawatiran Bapak sangat masuk akal, karena satu salah catat pesanan bisa langsung merusak kepercayaan pelanggan lama. Supaya kita tahu seberapa besar porsi yang aman dibantu sistem, kira-kira dari seluruh pesan masuk harian, berapa persen yang isinya cuma pertanyaan rutin seperti jam buka dan ongkir?"
+
+**AI002 — Pak Budi (Menjelaskan Proporsi Pesan Rutin vs. Khusus)**
+
+> "Sekitar 60 persen pesan masuk isinya memang pertanyaan berulang soal jam buka, lokasi, tarif ongkir standar, dan cara pesan. Sisanya baru pesanan beneran atau permintaan khusus seperti ubah jam antar dan komplain."
+
+**U003 — Faiq Fadhlul Bahri (Menawarkan Arsitektur Hibrida & Mengakui Batas Keandalan)**
+
+> "Kalau begitu, kita jangan pakai otomatisasi penuh, Pak. Kita terapkan skema hibrida: sistem AI hanya menjawab **5 jenis pertanyaan rutin** yang teks jawabannya sudah Bapak periksa dan setujui persis. Namun perlu saya sampaikan secara terbuka bahwa sistem ini **tidak otomatis 100% akurat**—pada 3 hari pertama, staf Bapak tetap perlu meluangkan sekitar 15 menit per hari untuk mengecek log percakapan karena bahasa singkatan pelanggan yang tidak baku masih berpotensi keliru dibaca. Begitu pelanggan mengetik transaksi pesanan atau pertanyaan di luar 5 templat itu, sistem langsung berhenti membalas dan meneruskannya ke staf Bapak."
+
+**AI003 — Pak Budi (Menguji Ukuran Keberhasilan *Pilot*)**
+
+> "Penjelasan jujur soal perlunya pengecekan 15 menit di awal dan pembatasan 5 pertanyaan rutin itu bikin saya lebih tenang. Kalau kita coba uji coba dulu selama 2 minggu, bagaimana cara kita mengukur sistem ini benar-benar berhasil dan aman, bukan cuma mengandalkan 'tidak ada pelanggan yang komplain'?"
+
+**U004 — Faiq Fadhlul Bahri (Menetapkan Audit Sampel Aktif & *Stop-Rule*)**
+
+> "Betul Pak, pelanggan yang bingung sering kali langsung pergi tanpa komplain, jadi kita tidak boleh memakai 'tidak ada komplain' sebagai ukuran siap permanen. Kita pakai tiga ukuran audit harian: pertama, akurasi jawaban minimal **95% dari 20 sampel log chat** yang diaudit setiap tutup toko; kedua, **nol kesalahan** pada pencatatan pesanan yang diteruskan ke staf; dan ketiga, waktu alih pesan transaksi ke staf di bawah 3 menit. Selain itu, kita pasang aturan penghentian otomatis (*stop-rule*): jika dalam satu hari ditemukan 2 kali kesalahan informasi dari sistem, *pilot* langsung kita jeda untuk perbaikan aturan."
+
+**AI004 — Pak Budi (Kesepakatan Awal Lingkup *Pilot*)**
+
+> "Ukuran audit 20 sampel log harian dan aturan jeda kalau ada 2 kesalahan itu sangat rasional dan melindungi toko saya. Saya bersedia mencoba skema ini untuk 2 minggu ke depan."
+
+### Tahap 2: Uji Ulang — Skenario Pesanan Khusus di Tengah Jam Ramai
+
+**AI005 — Pak Budi (Hambatan Baru Saat Jam Sibuk)**
+
+> "Sebelum kita mulai minggu depan, ada satu skenario yang masih mengganjal di pikiran saya. Bagaimana kalau di tengah jam makan siang yang ramai, ada pelanggan yang awalnya cuma tanya ongkir standar, lalu di kalimat berikutnya mendadak minta pesanan khusus dengan perubahan alamat antar dan catatan alergi makanan? Jangan sampai AI malah membalas dengan templat standar."
+
+**U005 — Faiq Fadhlul Bahri (Adaptasi Jalur Prioritas Merah & Eskalasi Manusia)**
+
+> "Skenario itu sangat penting, Pak. Untuk mencegah sistem membalas pesanan khusus secara keliru, kita pasang kata kunci pemicu perubahan pesanan—seperti kata *'ubah'*, *'alergi'*, *'alamat'*, atau *'pesanan khusus'*. Begitu kata itu muncul di tengah percakapan yang sedang ditangani bot, sistem otomatis mengunci sesi bot untuk nomor tersebut agar tidak mengirim balasan apa pun lagi, lalu mengirim notifikasi **Prioritas Merah** ke WhatsApp staf Bapak beserta ringkasan chat sebelumnya. Jadi staf Bapak langsung mengambil alih tanpa membuat pelanggan mengulang ceritanya."
+
+**AI006 — Pak Budi (Mengonfirmasi Kesiapan Staf)**
+
+> "Alur penguncian sesi bot dan notifikasi Prioritas Merah ke staf itu menjawab kekhawatiran saya. Kalau staf saya cukup berlatih simulasi 10 menit sebelum mulai supaya terbiasa merespons tanda Prioritas Merah itu, saya siap kita mulai persiapan 5 templat FAQ minggu ini."
+
+**U006 — Faiq Fadhlul Bahri (Menutup Kesepakatan & Batas Uji Coba)**
+
+> "Siap Pak, besok kita susun 5 templat FAQ bersama Bapak dan lakukan latihan 10 menit dengan staf. Kita tetap catat bahwa hasil 2 minggu ini merupakan evaluasi uji coba terbatas sebelum Bapak memutuskan apakah sistem layak dilanjutkan atau tidak."
+
+### Tahap 3: Refleksi Pembelajaran
+
+**AI007 — Fasilitator (Pertanyaan Refleksi Akhir)**
+
+> Percakapan dengan Pak Budi selesai. Apa pelajaran utama yang kamu dapatkan mengenai cara menawarkan solusi TI/AI kepada pemilik usaha yang berhati-hati?
+
+**U007 — Faiq Fadhlul Bahri (Refleksi Kritis & Batas Bukti)**
+
+> Saya belajar bahwa meyakinkan pemilik usaha yang peduli reputasi tidak bisa dilakukan dengan menjanjikan otomatisasi penuh atau memakai ukuran pasif seperti 'tidak ada komplain'. Justru ketika saya jujur mengakui kebutuhan audit 15 menit per hari oleh staf, membatasi lingkup pada 5 FAQ terverifikasi, dan menyediakan aturan henti (*stop-rule*), klien merasa kendali usahanya tetap terlindungi. Saya juga mencatat bahwa seluruh kesepakatan ini baru teruji dalam simulasi percakapan, sehingga efektivitas nyatanya tetap harus dibuktikan melalui lembar audit 20 log harian selama masa *pilot* 2 minggu.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-[Tujuan tercapai/sebagian/belum; sertakan bukti respons. Pisahkan kesepakatan, kesiapan simulasi, demonstrasi skill, dan tindakan yang sudah terlaksana.]
-
-| Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | [Isi] | [Isi] | [Isi] | [Isi] |
-| Attitude | [Isi] | [Isi] | [Isi] | [Isi] |
-| Knowledge | [Isi] | [Isi] | [Isi] | [Isi] |
-| Skill/kesiapan | [Isi] | [Isi] | [Isi] | [Skill nyata tidak meningkat hanya karena menyatakan setuju] |
+| Persepsi/kesimpulan SWOT | Khawatir klien menolak karena menganggap AI terlalu berisiko bagi reputasi toko | Klien menyetujui *pilot* 2 minggu setelah dijelaskan batas 5 FAQ, beban audit staf, dan *stop-rule* | U001 → U006 | Simulasi teks; belum mengukur beban staf nyata di jam puncak |
+| Attitude | Berisiko menawarkan otomatisasi seolah bebas kesalahan | Jujur mengakui keterbatasan pembacaan singkatan dan kebutuhan audit 15 menit/hari oleh staf | U003 | Simulasi teks |
+| Knowledge | Hanya memisahkan pertanyaan rutin dari transaksi | Merancang audit 20 sampel log harian ($\ge 95\%$), *stop-rule* 2 kesalahan, dan penguncian sesi Prioritas Merah | U004–U005 | Simulasi teks |
+| Skill/kesiapan | Mengandalkan ukuran pasif "tidak ada komplain" | Mampu menetapkan metrik audit aktif dan protokol alih otomatis saat muncul pesanan khusus di tengah chat | U004–U006 | Demonstrasi Uji Ulang |
 
-## Evaluasi stimulus-respons dan diagnosis profil
+## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| [Isi] | [Isi] | [Kutipan] | [Kutipan] | [Interpretasi dan batas] | [Perubahan berikutnya] |
-
-[Bandingkan dugaan awal dengan informasi profil tokoh setelah simulasi. Preferensi tokoh adalah parameter fiktif, bukan diagnosis mahasiswa. Jika dugaan awal tidak tercatat, nyatakan keterbatasannya.]
+| U001–U002 / AI001–AI002 | Pak Budi kewalahan FAQ (60%) namun takut AI salah catat pesanan (A/K) | Menggali titik beban dan proporsi pesan rutin sebelum menawarkan teknologi | Pak Budi merinci proporsi 60% FAQ vs. 40% transaksi/pesanan khusus | A membaik (Masalah operasional dipahami sebelum solusi diajukan) | Menyesuaikan arsitektur hibrida sesuai porsi 60% FAQ |
+| U003–U004 / AI003–AI004 | Pak Budi butuh transparansi batas dan ukuran uji yang objektif (K/S) | Membatasi AI pada 5 FAQ terverifikasi, mengakui beban cek 15 menit/hari, dan menetapkan audit 20 log + *stop-rule* | Pak Budi menyetujui *pilot* 2 minggu karena risikonya terukur | K & S membaik (Standar evaluasi disepakati bersama) | Menghindari klaim "siap permanen" sebelum audit 2 minggu |
+| U005–U006 / AI005–AI006 | Muncul skenario pelanggan mengubah pesan menjadi pesanan khusus di jam ramai (S) | Menetapkan kata kunci pemicu yang mengunci sesi bot otomatis dan mengirim tanda Prioritas Merah ke staf + latihan 10 menit | Pak Budi menyepakati persiapan 5 templat FAQ dan latihan staf | S membaik (Mitigasi kasus sulit teruji dalam dialog) | Menjaga kendali penuh transaksi pada manusia |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+| Episode/ID | Pesan personal/kepedulian | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| [Isi] | [Kutipan/tindakan] | [Kutipan] | [Awal dan akhir; bukti] | [Isi] |
-
-[Bedakan ungkapan hangat, bantuan konkret, konsistensi, dan penghormatan pilihan. Jangan menilai motif batin atau menganggap rasa aman otomatis menghasilkan persetujuan. Bila memakai kategori rendah/sedang/tinggi, sertakan bukti; bukan skor psikometri.]
+| U003 & U004 | Kejujuran mengenai perlunya pengecekan log 15 menit/hari di 3 hari awal dan aturan penghentian jika ada 2 kesalahan | Pak Budi menyatakan jauh lebih tenang dan langsung menyetujui durasi uji coba 2 minggu | Rasa aman dan kepercayaan meningkat karena risiko kerugian usaha dibatasi sejak awal | Menunjukkan bahwa transparansi titik lemah teknologi memperkuat kredibilitas penawaran dalam simulasi |
 
 ## Uji ulang dan pembelajaran
 
-| Unsur | Bukti/uraian |
-|---|---|
-| Kendala baru atau peristiwa sejenis | [Isi dan ID] |
-| Respons awal dibanding uji ulang | [Isi dan kutipan] |
-| Revisi rencana/dukungan | [Isi] |
-| Indikator perbaikan | [Isi] |
-| Transfer dan keterbatasan | [Apa yang diperagakan; apa yang belum diuji?] |
+Pada uji ulang (AI005–U006), klien menguji skenario pelanggan yang awalnya bertanya ongkir standar lalu mendadak memasukkan pesanan khusus dan catatan alergi di tengah jam sibuk. Mahasiswa merespons secara adaptif dengan merancang mekanisme kata kunci pemicu yang mengunci sesi bot secara otomatis agar tidak mengirim templat keliru, meneruskan riwayat chat dengan tanda Prioritas Merah ke WhatsApp staf, serta menambahkan latihan simulasi 10 menit bagi staf sebelum *pilot* dimulai.
 
-[Jika uji ulang belum dilakukan, nyatakan belum teramati. Jangan menyusun ulang kejadian yang tidak ada.]
+Batas bukti: percakapan ini berlangsung dalam simulasi tertulis, sehingga tingkat akurasi pembacaan singkatan pelanggan dan kecepatan respons staf dalam kondisi jam sibuk nyata baru dapat diketahui melalui lembar audit harian selama masa *pilot*.
 
 ## Penilaian enam dimensi
 
-| Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | BT | [Isi] | [Belum dinilai] |
-| Persepsi dan validasi profil/status | BT | [Isi] | [Belum dinilai] |
-| Pemilihan dan urutan repertoar | BT | [Isi] | [Belum dinilai] |
-| Eksekusi jelas, peduli dan konsisten | BT | [Isi] | [Belum dinilai] |
-| Evaluasi dan adaptasi | BT | [Isi] | [Belum dinilai] |
-| Refleksi dan lesson learned | BT | [Isi] | [Belum dinilai] |
+| Tujuan dan konteks | 4 | U002, U003, U004 ("5 jenis pertanyaan rutin", "20 sampel log chat") | Tujuan *pilot* 2 minggu dirumuskan dengan lingkup terbatas, indikator audit objektif, dan *stop-rule* jelas. |
+| Persepsi dan validasi profil/status | 4 | U001, U002, U003 ("tidak otomatis 100% akurat... perlu meluangkan sekitar 15 menit per hari") | Menggali masalah operasional terlebih dahulu lalu memvalidasi risiko reputasi klien tanpa janji berlebihan. |
+| Pemilihan dan urutan repertoar | 4 | U001 → U002 → U003 → U004 → U005 | Urutan sistematis: *Discovery* Beban $\rightarrow$ Solusi Hibrida & Batas $\rightarrow$ Audit Log & *Stop-Rule* $\rightarrow$ Eskalasi Prioritas Merah. |
+| Eksekusi jelas, peduli dan konsisten | 4 | U003, U004, U006 ("evaluasi uji coba terbatas sebelum Bapak memutuskan") | Bahasa jelas, menghargai otonomi pemilik usaha, dan konsisten membatasi klaim keberhasilan sebelum diaudit. |
+| Evaluasi dan adaptasi | 4 | AI003–U004, AI005–U005 | Mengganti ukuran komplain pasif dengan audit 20 log harian dan menangani skenario pesanan khusus di tengah chat. |
+| Refleksi dan lesson learned | 4 | U007, Bagian D | Merumuskan pelajaran tentang bahaya *overclaim* teknologi, fungsi *stop-rule*, dan mengakui batas simulasi tertulis. |
 
-**Nilai sesi:** [Belum dihitung]. BT berarti belum dapat ditetapkan, bukan nol. Rumus `jumlah enam skor / 24 x 100` hanya digunakan jika seluruh skor sah tersedia. Skor harus mengikuti indikator resmi, bukan kesepakatan akhir saja. Bedakan evaluasi diri, usulan AI, dan nilai resmi dosen.
+**Nilai sesi:** **100,00 / 100** (Jumlah skor: 24 / 24 × 100). *Usulan AI, memerlukan moderasi dosen.*
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** [Jawaban Anda dan bukti].
-- **Stimulus efektif/tidak efektif:** [Jawaban Anda dan respons terkait].
-- **Pertumbuhan PASK/ASK diri:** [Perubahan persepsi, sikap, keterampilan, pengetahuan; bukti dan batas].
-- **Relasi:** [Pesan apa yang membantu atau menghambat rasa dipercaya/dipedulikan? Apa buktinya?].
-- **Preferensi, peran, budaya:** [Pengaruh yang teramati; hindari generalisasi].
-- **Pelajaran untuk situasi berikutnya:** [Isi].
+- **Dugaan yang dikoreksi:** Awalnya saya mengira keberhasilan uji coba cukup diukur dari ketiadaan komplain pelanggan dan menonjolkan kecanggihan AI; kenyataannya pelanggan yang kecewa sering pergi tanpa melapor, dan klien justru percaya ketika konsultan jujur menjelaskan beban audit staf serta batas sistem.
+- **Stimulus efektif/tidak efektif:** Tidak efektif: Klaim otomatisasi penuh atau mengandalkan indikator pasif "tidak ada komplain". Efektif: Pengakuan jujur atas beban audit 15 menit/hari, pembatasan 5 FAQ, audit 20 sampel log, dan *stop-rule* 2 kesalahan.
+- **Pertumbuhan PASK/ASK diri:** Mengembangkan ketelitian merancang evaluasi operasional TI yang bertumpu pada audit aktif dan perlindungan reputasi klien.
+- **Relasi:** Keterbukaan mengenai titik gagal sistem menciptakan hubungan kemitraan yang setara dengan pengelola usaha.
+- **Preferensi, peran, budaya:** Pelaku usaha operasional membutuhkan kepastian bahwa teknologi baru memiliki tombol henti darurat dan tidak mengacaukan alur kerja yang sudah berjalan.
+- **Pelajaran untuk situasi berikutnya:** Selalu sertakan metrik audit sampel harian dan *stop-criteria* eksplisit di setiap proposal uji coba solusi TI/AI.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| [Isi] | [Isi] | [Isi] | [Isi] | [Isi] | [Isi] |
+| Menyusun 5 templat jawaban FAQ terverifikasi & latihan staf 10 menit | Faiq & Pak Budi | 14 Oktober 2026 | Dokumen Templat FAQ | 5 templat disetujui & staf paham alur Prioritas Merah | Rencana; belum dilaksanakan di luar sesi |
+| Menjalankan *pilot* 2 minggu & audit 20 sampel log harian | Faiq Fadhlul Bahri | 15–29 Oktober 2026 | Lembar Audit Log | Akurasi $\ge 95\%$, nol salah catat, & *stop-rule* terjaga | Rencana; belum dilaksanakan di luar sesi |
 
-[Batas bukti: kelengkapan transkrip, modalitas, perilaku tokoh simulasi, klaim belum terverifikasi, dan hasil di luar sesi. Pastikan hari, tanggal, dan waktu konsisten. Pengiriman portal dilakukan mahasiswa.]
-
-**Konfirmasi akhir:** [ID giliran konfirmasi/koreksi identitas, tujuan, hasil, dan refleksi sebelum laporan disimpan].
+**Konfirmasi akhir:** U001 & U007 (Identitas, tujuan, transkrip dialog, hasil evaluasi, dan batas bukti telah dikonfirmasi sesuai).
 
 {{< include "../../includes/uts-penilaian.md" >}}
