@@ -169,7 +169,14 @@ AI membantu membuat contoh fiktif, matriks fitur, dan ilustrasi percakapan di ba
 
 Dua catatan lanjutan itu membantu saya memperbaiki lembar kerja. Keduanya belum mengukur kecepatan koreksi versi dua centang.
 
-**Uji berikutnya.** Saya siapkan [dua kartu koreksi dan lembar catatan](../assets/portfolio/week-07-uji-koreksi.txt). Pemeriksa mendapat kasus berbeda untuk tiap format. Saya akan membandingkan ketepatan koreksi lebih dulu, kemudian durasi dan jumlah pertanyaan ulang. Bila cara singkat melewatkan kesalahan, saya pertahankan kolom alasan untuk kasus itu.
+### Uji waktu dengan rekan {#uji-koreksi}
+
+Saya menyiapkan [Kartu X dengan instruksi A](../assets/portfolio/week-07-kartu-x.txt) dan [Kartu Y dengan instruksi B](../assets/portfolio/week-07-kartu-y.txt) agar pemeriksa bisa mencoba satu kasus pada satu waktu tanpa melihat kunci. Kedua kasus memakai data latihan. Durasi dan jawaban diisi saat praktik.
+
+1. Minta izin mencatat waktu dan jawaban tanpa nama. Undi kartu pertama. Tampilkan hanya kartu tersebut.
+2. Mulai stopwatch ketika pemeriksa mulai membaca dan hentikan ketika jawabannya selesai. Simpan koreksi persis seperti yang ditulis dan hitung pertanyaan ulang. Ulangi pada kartu kedua tanpa memberi kunci di antaranya.
+3. Tanyakan bagian mana yang menyita waktu dan cara mana yang ingin ia pakai lagi. Minta izin sebelum mengutip jawabannya.
+4. Cocokkan jawaban dengan [kunci dan lembar pencatatan fasilitator](../assets/portfolio/week-07-uji-koreksi.txt). Jika ada pemeriksa kedua, tukar instruksi antarkasus sesuai panduan. Satu percobaan hanya memberi masukan awal karena tingkat kesulitan kartu dan urutan pengerjaan bisa ikut memengaruhi waktu.
 
 ## Self-assessment
 

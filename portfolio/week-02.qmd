@@ -58,14 +58,20 @@ Batas 30 menit penting bagi saya. Tanpa batas itu saya mungkin mengiyakan karena
 
 ### Pesan yang bisa dicocokkan dengan gambar {#revisi-w02}
 
-[Transkripsi anonim](../assets/portfolio/week-02-chat.txt) · [Tangkapan layar sumber](../assets/portfolio/week-02-evidence.png)
+::: {.evidence-block}
+**WhatsApp, 31 Juli 2026.** Saya menampilkan bagian pesan yang berkaitan dengan akses kos. Nama kontak dan peta berada di luar cuplikan.
 
-| Tanggal dan jam | Pengirim | Isi yang terlihat |
-|---|---|---|
-| 31 Juli 2026, 23.25 | Teman | Berbagi lokasi. Detail peta saya lewatkan. |
-| 31 Juli 2026, 23.28 | Teman | “dah ditutup kosannya co” |
+<div style="max-width: 460px; overflow: hidden; aspect-ratio: 440 / 68;">
+<img src="../assets/portfolio/week-02-evidence.png" alt="Pesan teman pukul 23.28, dah ditutup kosannya co" style="width:277.273%;max-width:none;display:block;transform:translateY(-90.595%);" />
+</div>
 
-Pesan ini menunjukkan kendala masuk kos. Pesan “ini nyampe” di bagian atas bertanggal 25 Juli, enam hari lebih awal. Saya tidak menggunakannya untuk membuktikan kedatangan setelah kejadian 31 Juli.
+| Waktu | Isi pesan pada tangkapan layar |
+|---|---|
+| 23.25 | Teman berbagi lokasi. |
+| 23.28 | Teman menulis “dah ditutup kosannya co”. |
+
+[Salinan teks anonim](../assets/portfolio/week-02-chat.txt) memisahkan pesan malam itu dari pesan “ini nyampe” yang bertanggal 25 Juli. Pesan pukul 23.28 menjelaskan mengapa teman saya membutuhkan tempat bermalam. Respons teman yang senang dan mengapresiasi bantuan saya serta keberhasilan kami mencari kunci bersama keesokan paginya saya catat dari pengalaman langsung.
+:::
 
 ## Analisis komunikasi
 
