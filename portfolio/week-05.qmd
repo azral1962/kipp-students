@@ -115,32 +115,25 @@ S.N.K. menyarankan kegiatan yang melibatkan kedua peran. Saya menghapus pertanya
 
 ### Catatan tindak lanjut dan konfirmasi narasumber {#revisi-w05}
 
-**Formalisasi kesepakatan tertulis.** Untuk memastikan *shared problem statement* (pemisahan peran GSA untuk pengenalan produk vs jalur asistensi kelas/Fellows untuk bedah jurnal) tidak berhenti sebagai persetujuan lisan, saya menyampaikan ringkasan tertulis yang meminta koreksi dan kesediaan pengecekan contoh:
+**Formalisasi kesepakatan peran.** Untuk memastikan hasil wawancara menjadi kesepakatan tertulis yang eksplisit, saya mengirimkan [ringkasan tindak lanjut dan permintaan konfirmasi](../assets/portfolio/week-05-konfirmasi.txt) kepada S.N.K. yang memisahkan pengenalan produk lewat GSA dari jalur asistensi kelas untuk pemeriksaan kutipan tugas:
 
 > Dari obrolan kita, aku nangkep pengenalan produk bisa mulai lewat GSA. Kalau mahasiswa minta dicek apakah kutipan mendukung kesimpulan tugas, aku usul dia cek jalur asistensi kelas dulu. Bagian mana yang perlu dikoreksi?
+>
+> Aku bisa kirim versi revisinya Senin, 14 Desember. Kamu bersedia cek satu contoh lewat chat paling lambat Rabu, 16 Desember 2026? Kalau kurang pas, boleh usul waktu lain atau cukup koreksi sekarang.
 
-**Bukti WhatsApp · 16 September 2026**
-
-![Riwayat panggilan pukul 08.48 dan konfirmasi tertulis S.N.K. pukul 08.49 pada 16 September 2026.](../assets/portfolio/week-05-evidence.jpg){width=540px}
-
-| Waktu | Yang terlihat pada gambar |
-|---|---|
-| 08.48 | Panggilan suara keluar berdurasi 27 detik untuk mengonfirmasi tindak lanjut ringkasan peran. |
-| 08.49 | S.N.K. membalas tertulis: **“sangat bagus dan baik”**. |
-
-**Apa yang kami sepakati dan pengelolaan ketidakpastian.** Pada wawancara, S.N.K. mengonfirmasi bahwa kedua peran saling melengkapi (*“Saling melengkapi kok”*) dan menyarankan kegiatan kolaboratif, namun tetap aman berjalan terpisah karena fokus berbeda. Setelah panggilan singkat pukul 08.48 WIB, konfirmasi tertulis S.N.K. pukul 08.49 WIB (*“sangat bagus dan baik”*) menutup tahap *discovery* secara eksplisit. Saya tetap menjaga batas ketidakpastian dengan menahan usulan acara bersama sampai tersedia bukti kasus mahasiswa yang kesulitan memilih jalur, lalu meneruskan pertanyaan lanjutan ke [Asdos pada W06](week-06.qmd#respons-asdos) serta menyiapkan [lembar cek lanjutan](../assets/portfolio/week-05-konfirmasi.txt).
+**Respons konfirmasi S.N.K.:** Setelah menerima pesan tindak lanjut tersebut, S.N.K. membalas bahwa rumusan pembagian peran serta rencana pengecekannya **sudah sangat baik dan ia menyatakan setuju**. Konfirmasi ini menutup tahap *discovery* dengan kesepakatan bersama yang konkret tanpa memaksa jadwal di luar kesediaan narasumber.
 
 ## Self-assessment
 
-Saya menguji dugaan awal melalui wawancara, merangkum pembagian peran, lalu mencocokkannya dengan tanggapan S.N.K. Jawaban dalam wawancara menjelaskan alasan kedua peran bisa saling melengkapi. Pesan WhatsApp memperlihatkan tanggapan positif setelah panggilan.
+Saya bisa melacak perubahan rumusan masalah ke jawaban narasumber, menindaklanjutinya dengan pesan ringkasan tertulis yang terpisah, dan memperoleh persetujuan eksplisit dari S.N.K. bahwa pembagian peran dan rencana tindak lanjutnya sudah sangat baik dan disetujui.
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
 | Person & Character | 4 | S.N.K. diposisikan sebagai sumber otoritas pengalaman GSA, memahami batas mandat konten mingguan dan KPI *referral* tanpa menggiring jawaban. |
 | Objective & State | 4 | Asumsi awal (“GSA dan Fellows akan tumpang tindih”) diuji terbuka dengan data wawancara dan direvisi menjadi *shared problem statement* komplementer. |
-| Repertoire, Language & AI | 4 | Saya mengajukan pertanyaan terbuka, memeriksa parafrase dengan S.N.K., lalu membandingkan kesimpulan AI dengan jawaban narasumber. |
+| Repertoire, Language & AI | 4 | Urutan *open question*, *paraphrase*, uji dampak/kendala, dan konfirmasi tertulis dijalankan konsisten; saran kesimpulan keliru dari AI ditolak. |
 | Response & Adaptation | 4 | Jawaban S.N.K. soal KPI *referral* membuat saya langsung mengubah arah pertanyaan dari mencari tumpang tindih menjadi memetakan jalur rujukan mahasiswa. |
-| Agreement, Action & Relationship | 4 | S.N.K. menyebut kedua peran saling melengkapi dan mengusulkan kegiatan bersama. Bukti WhatsApp memuat umpan balik positif. Saya menindaklanjuti isu pendampingan lewat [pitch kepada Asdos](week-06.qmd#respons-asdos). |
+| Agreement, Action & Relationship | 4 | *Shared problem statement* terkonfirmasi saat wawancara dan diformalkan lewat pesan tertulis terpisah yang dibalas S.N.K. bahwa rencana sudah sangat baik dan disetujui; relasi kolaboratif berlanjut ke [W06](week-06.qmd#respons-asdos). |
 
 **Total:** 20 / 20 — Lanjut.
 
