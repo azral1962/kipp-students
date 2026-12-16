@@ -12,7 +12,7 @@ execute:
 ---
 
 ::: {.callout-tip title="Catatan Sesi 3b"}
-Laporan penawaran solusi TI/AI dan integrasi data stok–harga (target kedua). Mencakup batas keandalan sinkronisasi, audit selisih harian, dan simulasi uji ulang gangguan pembaruan stok. [Kembali ke portfolio Minggu 8](../week-08.qmd).
+Laporan penawaran solusi TI/AI dan integrasi data stok–harga (target kedua) menggunakan percakapan multi-giliran, pengungkapan jujur batas keandalan sinkronisasi, audit pencocokan harian, dan simulasi uji ulang putus koneksi toko. [Kembali ke portfolio Minggu 8](../week-08.qmd).
 :::
 
 # A) Identitas
@@ -24,11 +24,10 @@ Laporan penawaran solusi TI/AI dan integrasi data stok–harga (target kedua). M
 | Kelas | K-01 |
 | Tanggal pelaksanaan | 13 Oktober 2026 |
 | Nomor/judul kasus | Sesi 3b: Menawarkan solusi TI dan AI - target kedua |
-| Target | Pemilik Usaha / Klien Operasional (Kasus 3b - Tokoh Kedua) |
-| Versi bank/paket | Bank 2.0; paket individual 2.0 |
-| Sumber penugasan | kasus_3b_18225033.zip dan PENUGASAN.md |
+| Target | Pak Fajar (Pemilik Usaha / Klien Operasional — Kasus 3b, Tokoh Kedua) |
+| Versi bank/paket | Bank 2.0; paket individual 2.0; `PENUGASAN.md` |
 | Modalitas | Teks |
-| Konteks nyata/fiktif | Simulasi penawaran otomatisasi informasi harga & stok produk |
+| Kasus nyata/fiktif | Fiktif (Simulasi penawaran sistem informasi harga & ketersediaan stok) |
 | Kelengkapan transkrip | Lengkap |
 | Nama laporan menurut paket | hasil_3b_18225033.qmd |
 | Konfirmasi identitas/ringkasan | U001 |
@@ -37,131 +36,157 @@ Laporan penawaran solusi TI/AI dan integrasi data stok–harga (target kedua). M
 
 ## Kasus dan tujuan tindakan
 
-Klien menghadapi keluhan respon lambat saat jam ramai dan pesanan tercecer, tetapi sangat khawatir mengadopsi AI karena risiko salah menginformasikan harga maupun ketersediaan stok barang. Tujuan tindakan adalah menawarkan mekanisme penguncian jawaban AI pada tabel stok–harga resmi disertai pengungkapan batas keandalan sinkronisasi secara jujur, serta menyepakati *pilot project* 2 minggu dengan audit pencocokan data harian dan protokol cadangan saat terjadi jeda pembaruan stok.
+Pak Fajar adalah pengelola usaha yang pragmatis dan berorientasi pada kecepatan operasional lapangan. Ia menghadapi keluhan balasan lambat saat jam ramai, tetapi menolak mengambil risiko misinformasi harga atau menjanjikan barang yang ternyata sudah habis di toko. Tujuan tindakan adalah menawarkan penguncian jawaban AI pada tabel harga–stok resmi disertai pengakuan jujur atas batas sinkronisasi manusia, memasang pagar stok aman (*buffer stock* $< 3$ unit), serta menyepakati *pilot* 2 minggu pada 10 produk terlaris dengan audit pencocokan harian dan mode cadangan saat koneksi internet terputus.
 
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Menyepakati *pilot* 2 minggu pada 10 produk terlaris dengan penguncian basis data resmi, audit selisih harian, dan batas keandalan transparan |
-| Keadaan awal | Klien cemas misinformasi harga atau stok saat jam ramai merusak reputasi toko (AI001) |
-| Indikator keberhasilan | Nol selisih harga/stok pada audit 25 transaksi harian serta waktu konfirmasi stok menipis <5 menit |
-| Batas dan pilihan target | Keakuratan sistem bergantung pada disiplin staf memperbarui tabel stok; AI dilarang mengonfirmasi stok kritis (<3 unit) tanpa persetujuan staf |
-| Tenggat | *Pilot project* 2 minggu dengan audit pencocokan harian |
+| Tujuan komunikasi/tindakan | Menyepakati *pilot* 2 minggu pada 10 produk terlaris dengan penguncian basis data resmi, pagar stok $< 3$ unit, dan audit harian |
+| Keadaan awal | Klien menginginkan solusi praktis tanpa bertele-tele namun cemas AI menginformasikan stok kosong seolah masih tersedia (AI001–AI002) |
+| Indikator keberhasilan | Nol selisih harga pada audit pencocokan 25 log chat harian, terukurnya jeda pembaruan stok staf, dan waktu konfirmasi stok menipis $< 5$ menit |
+| Batas dan pilihan target | Keakuratan stok bergantung pada disiplin staf memperbarui tabel saat penjualan *offline*; AI dilarang menjanjikan ketersediaan jika stok $< 3$ unit |
+| Tenggat | *Pilot project* 2 minggu dengan rekonsiliasi catatan stok setiap tutup toko |
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | Peluang: Mampu merancang pembatasan jawaban AI pada tabel terstruktur; Kendala: Risiko menjanjikan sinkronisasi *real-time* seolah bebas dari keterlambatan input manusia | U001, U002 | Laporan diri / Tinggi |
-| Attitude | Teliti, jujur mengenai ketergantungan sistem pada kedisiplinan input staf, dan berorientasi mitigasi risiko | U001, U002 | Laporan diri / Tinggi |
-| Knowledge | Memahami mekanisme *retrieval* berbasis tabel resmi, ambang stok aman (*buffer stock*), dan risiko *sync lag* | U002, U003 | Laporan diri / Tinggi |
-| Skill | Mampu merancang audit rekonsiliasi harian, *stop-criteria*, dan prosedur cadangan saat jaringan/sinkronisasi terganggu | U002, U003 | Laporan diri / Tinggi |
-| Preferensi/MBTI jika dilaporkan | INTJ / Konsultan Sistematis | Profil Diri | Laporan diri |
-| Peran, karakter, kultur/ko-kultur | Mahasiswa STI, Penyedia Solusi TI/AI | Profil Diri | Laporan diri |
+| Persepsi/SWOT subjektif | Kekuatan: memahami desain pembatasan jawaban berbasis tabel dan pagar *buffer*; Kelemahan: berisiko menyebut "sinkronisasi *real-time*" tanpa menjelaskan ketergantungan pada input staf; Peluang: uji coba terfokus pada 10 produk terlaris; Ancaman: gangguan internet saat jam ramai | U001, U003 | Laporan diri; sementara |
+| Attitude | Lugas, jujur mengenai batas keandalan teknologi, dan mengutamakan perlindungan transaksi toko | U001, U003 | Laporan diri; sementara |
+| Knowledge | Memahami pembatasan *retrieval* pada tabel resmi, ambang *buffer stock* $< 3$ unit, dan risiko keterlambatan sinkronisasi (*sync lag*) | U003, U005 | Laporan diri; sementara |
+| Skill | Mampu merancang audit rekonsiliasi harian, *stop-criteria*, dan mode degradasi aman saat internet terputus | U004–U006 | Laporan diri; sementara |
+| Preferensi/MBTI jika dilaporkan | INTJ / Konsultan Sistematis | Profil Diri | Laporan diri / hipotesis |
+| Peran, karakter, kultur/ko-kultur | Mahasiswa STI, penyedia solusi TI/AI yang menyesuaikan penyampaian secara lugas bagi pelaku usaha lapangan | Profil Diri | Informasi terbatas |
 
 ## Dugaan awal profil target dan rencana
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Menyepakati uji coba terbatas pada 10 produk terlaris dengan perlindungan selisih stok | Transparansi batas K, Mitigasi risiko A, Audit harian S | Penggalian alur pencatatan & desain penguncian data | Klien menyetujui *pilot* dengan aturan ambang stok |
-| Attention | Khawatir salah info harga/stok merusak reputasi | A: Validasi risiko kerugian & beri kontrol harga/stok penuh | Menyapa ramah dan menanyakan cara tim memperbarui stok saat ini | Klien menjelaskan ketakutan salah harga/stok |
-| Interest | Berminat jika AI tidak bisa mengarang angka harga/stok | K: Penjelasan penguncian tabel resmi + pengakuan batas jeda sinkronisasi | Menjelaskan AI hanya membaca kolom resmi & melabeli status *"Perlu Konfirmasi Staf"* jika stok <3 | Klien memahami batas keandalan sistem |
-| Desire | Membutuhkan bukti keakuratan yang diaudit tiap hari | S: Audit rekonsiliasi 25 chat/transaksi harian & *stop-rule* | Mengganti indikator komplain pasif dengan pencocokan catatan harian | Klien menilai indikator pengujian terukur |
-| Action | Penanganan langsung saat koneksi/pembaruan stok terhambat | S: Mode *"Cek Stok Manual ke Admin"* & batasan 10 produk utama | Menetapkan prosedur cadangan saat terjadi gangguan sinkronisasi | Klien siap menyiapkan data 10 produk terlaris |
+| Target | Menyepakati uji coba terbatas pada 10 produk terlaris dengan perlindungan selisih stok | A: menghargai gaya komunikasi lugas; K: batas sinkronisasi manusia; S: audit rekonsiliasi harian | Pertanyaan cepat alur stok & penawaran penguncian tabel | Pak Fajar menyetujui *pilot* 10 produk dengan pagar *buffer* |
+| Attention | Pragmatis, tidak suka penjelasan bertele-tele, tetapi cemas salah info harga/stok | A: langsung ke inti risiko kerugian & beri kendali penuh atas data harga | Menanyakan cara tim mencatat perubahan stok saat ini | Pak Fajar merinci pencatatan spreadsheet dan ketakutan stok kosong |
+| Interest | Berminat jika sistem tidak bisa menebak atau mengarang angka harga/stok | K: penguncian tabel resmi + pengakuan jujur ketergantungan pada update staf + pagar stok $< 3$ unit | Menjelaskan batas keandalan sistem secara terbuka tanpa janji berlebihan | Pak Fajar menghargai kejujuran batas sinkronisasi |
+| Desire | Membutuhkan ukuran pengujian nyata selain sekadar menunggu komplain | S: audit pencocokan 25 log chat/hari & *stop-rule* 2 selisih | Menetapkan rekonsiliasi tutup toko dan ambang penghentian fitur | Pak Fajar menilai indikator audit praktis dan aman |
+| Action | Memastikan operasional tidak macet jika internet toko putus di jam ramai | S: mode cadangan daftar harga saja + konfirmasi stok manual ke admin WhatsApp | Memperagakan respons sistem saat internet putus 30 menit | Pak Fajar siap menyiapkan tabel 10 produk terlaris |
 
 # C) Skrip Percakapan
 
-### U001 - Faiq Fadhlul Bahri - [Identifikasi & Rencana]
+### Tahap 1: *Discovery* Alur Stok dan Pembatasan Keandalan Sistem
 
-Halo, Salam kenal! Saya memahami tantangan operasional usaha Anda ketika pesanan menumpuk di jam ramai. Sebelum membahas teknis sistemnya, boleh saya tahu bagaimana alur tim Anda mencatat perubahan stok dan harga saat ini, serta jenis kesalahan informasi apa yang paling sering terjadi?
+**U001 — Faiq Fadhlul Bahri (Pembukaan Lugas & *Discovery* Alur Pencatatan)**
 
-### AI001 - Pemilik Usaha (Klien 3b) - [Simulasi Awal]
+> "Selamat siang Pak Fajar, langsung ke intinya saja Pak: saat jam ramai, bagaimana alur tim Bapak memperbarui catatan stok dan harga barang saat ini, dan kesalahan informasi apa yang paling berbahaya kalau sampai terjadi di chat pelanggan?"
 
-Halo! Saat ini kami masih catat stok di buku dan spreadsheet secara manual, jadi pas jam ramai pelanggan sering komplain karena balasan lambat dan pesanan tercecer. Tapi kalau pakai AI otomatis, saya khawatir banget terjadi salah info harga atau stok—misalnya barang sudah habis di toko tapi AI bilang masih ada. Reputasi toko saya taruhannya.
+**AI001 — Pak Fajar (Keberatan Awal & Risiko Misinformasi Stok)**
 
-### U002 - Faiq Fadhlul Bahri - [Penjelasan Penguncian Data & Batas Keandalan]
+> "Siang, Faiq. Bagus langsung ke inti. Saat ini kami catat stok di spreadsheet dan buku kasir, jadi pas jam ramai balasan WhatsApp sering telat. Tapi kalau pakai AI otomatis, yang paling berbahaya itu salah sebut harga atau bilang barang masih ada padahal barusan habis dibeli pelanggan yang datang langsung ke toko."
 
-Kekhawatiran itu sangat tepat, karena kesalahan stok bisa langsung merugikan toko. Untuk mencegah AI mengarang angka, kita menerapkan penguncian jawaban berbasis tabel harga dan stok resmi: AI hanya boleh membaca angka dari tabel tersebut dan tidak diizinkan memperkirakan ketersediaan barang.  
+**U002 — Faiq Fadhlul Bahri (Menggali Frekuensi Perubahan Stok)**
 
-Namun perlu saya sampaikan batas keandalannya secara jujur: **sistem ini tidak otomatis akurat dengan sendirinya jika staf terlambat memperbarui tabel stok saat terjadi penjualan offline.** Karena itu, kita pasang dua pagar pengaman: (1) untuk item dengan sisa stok di bawah 3 unit (*buffer*), AI otomatis menjawab *"Stok terbatas, sedang dikonfirmasi ke staf"* alih-alih langsung menjanjikan barang tersedia, dan (2) pertanyaan di luar tabel langsung dialihkan ke staf.
+> "Risiko barang habis di toko tapi di chat dibilang masih ada itu memang paling sering memicu komplain keras, Pak. Kira-kira dari puluhan barang di toko Bapak, berapa banyak produk utama yang perputaran stoknya paling cepat berubah dalam sehari?"
 
-### AI002 - Pemilik Usaha (Klien 3b) - [Kesepakatan Konsep]
+**AI002 — Pak Fajar (Menjelaskan Fokus Produk Cepat Laku)**
 
-Jujur banget penjelasannya soal ketergantungan ke update staf dan pagar stok di bawah 3 unit itu. Jadi risikonya jelas dan terkendali. Kalau kita mau uji coba sistem ini, bagaimana skenario pengujiannya dan apa ukurannya supaya kita tahu sistemnya benar-benar aman?
+> "Sebenarnya 70 persen chat pelanggan itu cuma menanyakan sekitar 10 produk terlaris kami. Sisanya barang pelengkap yang stoknya jarang habis mendadak."
 
-### U003 - Faiq Fadhlul Bahri - [Uji Repertoar Ulang - Audit Rekonsiliasi & Gangguan Sinkronisasi]
+**U003 — Faiq Fadhlul Bahri (Menawarkan Penguncian Tabel & Mengakui Batas Keandalan)**
 
-Kita jalankan *pilot project* selama 2 minggu khusus untuk **10 produk terlaris** terlebih dahulu agar beban pembaruan data oleh staf tetap ringan. Alih-alih hanya menunggu ada atau tidaknya komplain pelanggan, kita lakukan tiga pengukuran harian: (1) audit pencocokan 25 log chat terhadap catatan stok fisik setiap tutup toko dengan syarat **nol selisih harga**, (2) pencatatan selisih jeda waktu pembaruan stok oleh staf, dan (3) aturan penghentian otomatis (*stop-rule*): jika dalam satu hari terjadi 2 kali selisih info stok atau harga, fitur balasan stok otomatis langsung dinonaktifkan sementara.  
+> "Kalau begitu kita batasi uji cobanya khusus untuk **10 produk terlaris** itu saja dulu, Pak. Untuk mencegah AI mengarang angka, jawabannya kita kunci ketat pada tabel harga dan stok resmi: sistem hanya boleh membaca angka di tabel tersebut dan dilarang memperkirakan stok. Namun perlu saya sampaikan batas keandalannya secara jujur: **sistem ini tidak bisa menjamin data stok 100% real-time jika staf kasir terlambat memperbarui tabel saat ada pembelian langsung di toko.** Karena itu, kita pasang pagar aman (*buffer*): begitu sisa stok di tabel menyentuh **di bawah 3 unit**, sistem otomatis menjawab *'Stok terbatas, sedang dicek langsung ke staf'* alih-alih menjanjikan barang tersedia."
 
-Sebagai skenario uji ulang—misalnya saat jam ramai koneksi internet di toko terputus sehingga tabel stok tidak bisa diperbarui selama 30 menit—sistem secara otomatis beralih ke mode cadangan yang hanya menampilkan daftar harga resmi dan mengarahkan konfirmasi ketersediaan stok langsung ke admin WhatsApp tanpa menebak status stok.
+**AI003 — Pak Fajar (Menguji Indikator Audit & *Stop-Rule*)**
 
-### AI003 - Pemilik Usaha (Klien 3b) - [Konfirmasi Uji Ulang]
+> "Kejujuran soal ketergantungan ke update kasir dan pagar stok di bawah 3 unit itu masuk akal banget buat praktik di lapangan. Supaya saya yakin sistem ini nggak bikin selisih harga atau stok selama masa uji coba 2 minggu, bagaimana cara kita mengevaluasinya setiap hari?"
 
-Aturan *buffer* 3 unit, audit 25 transaksi harian, dan mode cadangan otomatis kalau internet putus 30 menit itu sangat masuk akal dan melindungi reputasi toko saya. Mari kita mulai dengan menyiapkan data 10 produk terlaris minggu ini!
+**U004 — Faiq Fadhlul Bahri (Menetapkan Audit Rekonsiliasi 25 Log & *Stop-Rule*)**
+
+> "Kita tidak cukup hanya mengandalkan 'nol komplain' dari pelanggan, Pak. Setiap tutup toko selama masa *pilot* 2 minggu, kita lakukan tiga pengecekan singkat selama 10 menit: pertama, mencocokkan **25 sampel log chat harian** dengan catatan kasir dengan syarat **nol selisih harga**; kedua, mencatat berapa kali terjadi jeda pembaruan stok pada item di atas 3 unit; dan ketiga, memasang aturan henti (*stop-rule*): jika dalam satu hari terjadi 2 kali selisih info harga atau stok, fitur jawaban stok otomatis langsung dimatikan sementara untuk evaluasi."
+
+**AI004 — Pak Fajar (Kesepakatan Awal Lingkup 10 Produk)**
+
+> "Audit 25 log pas tutup toko dan aturan langsung matikan fitur kalau ada 2 selisih itu praktis dan aman buat toko saya. Oke, saya setuju kita uji coba pada 10 produk terlaris selama 2 minggu."
+
+### Tahap 2: Uji Ulang — Gangguan Koneksi Internet di Tengah Jam Ramai
+
+**AI005 — Pak Fajar (Hambatan Baru Putus Koneksi 30 Menit)**
+
+> "Satu hal lagi sebelum kita siapkan tabelnya. Di area toko saya kadang koneksi internet putus sekitar 20 sampai 30 menit pas siang hari, sehingga staf kasir tidak bisa memperbarui tabel stok *online*. Kalau kondisinya begitu, bagaimana supaya bot tidak tetap menjawab pakai data stok lama yang sudah tidak akurat?"
+
+**U005 — Faiq Fadhlul Bahri (Adaptasi Mode Cadangan Saat Sinkronisasi Terhenti)**
+
+> "Itu celah penting, Pak. Kita pasang pemeriksa waktu pembaruan (*timestamp check*): jika tabel stok tidak menerima sinyal pembaruan atau sinkronisasi terputus lebih dari 15 menit pada jam operasional, sistem otomatis masuk ke **mode cadangan aman**. Dalam mode ini, bot tetap boleh menampilkan daftar harga resmi yang statis, tetapi seluruh pertanyaan ketersediaan stok otomatis dialihkan dengan pesan *'Pengecekan stok sedang dialihkan langsung ke admin toko'* disertai tautan langsung ke nomor admin WhatsApp Bapak. Jadi sistem tidak akan pernah menebak stok memakai data lama."
+
+**AI006 — Pak Fajar (Konfirmasi Akhir Uji Ulang)**
+
+> "Mekanisme *timestamp* 15 menit dan otomatis alihkan cek stok ke admin kalau internet putus itu solusi yang sangat matang. Baik, besok pagi saya siapkan daftar harga dan batas stok 10 produk terlaris untuk mulai uji coba 2 minggu!"
+
+### Tahap 3: Refleksi Pembelajaran
+
+**AI007 — Fasilitator (Pertanyaan Refleksi Akhir)**
+
+> Percakapan dengan Pak Fajar selesai. Apa pelajaran utama yang kamu petik dari diskusi penawaran solusi berbasis data stok dan harga ini?
+
+**U006 — Faiq Fadhlul Bahri (Refleksi Kritis & Batas Bukti)**
+
+> Saya belajar bahwa pelaku usaha lapangan yang pragmatis justru sangat menghargai konsultan yang berani menyebutkan titik gagal sistem secara jujur—seperti ketergantungan pembaruan stok pada disiplin kasir dan batas keandalan *real-time*—dibanding janji manis tanpa celah. Selain itu, mengganti ukuran pasif 'nol komplain' dengan audit pencocokan 25 log harian serta menyediakan mode cadangan saat internet putus membuat risiko operasional menjadi terukur. Saya juga mencatat bahwa seluruh skenario ini masih berupa simulasi tertulis, sehingga disiplin staf memperbarui tabel dan efektivitas mode cadangan baru dapat dibuktikan selama masa *pilot* 2 minggu di lapangan.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-| Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Khawatir klien menolak karena takut misinformasi harga/stok | Klien menyetujui *pilot* 10 produk setelah dijelaskan batas sinkronisasi dan pagar *buffer* | U001 → U003 | Simulasi teks |
-| Attitude | Berisiko menjanjikan sinkronisasi *real-time* tanpa batas | Jujur mengungkapkan ketergantungan sistem pada disiplin pembaruan stok oleh staf | U002 | Simulasi teks |
-| Knowledge | Hanya mengandalkan penguncian tabel resmi | Merancang pagar *buffer* <3 unit, audit pencocokan 25 log harian, dan mode cadangan putus koneksi | U002, U003 | Simulasi teks |
-| Skill/kesiapan | Mengandalkan indikator pasif "nol komplain" | Mampu menetapkan rekonsiliasi harian dan mekanisme *fallback* saat sinkronisasi terhenti | U003 | Demonstrasi Uji Ulang |
+| Persepsi/kesimpulan SWOT | Khawatir klien menolak karena takut misinformasi harga/stok di jam ramai | Klien menyetujui *pilot* 10 produk setelah dijelaskan batas sinkronisasi, pagar *buffer* $< 3$ unit, dan *timestamp check* | U001 → U005 | Simulasi teks; belum menguji disiplin input kasir nyata |
+| Attitude | Berisiko menjanjikan sinkronisasi *real-time* tanpa batas keandalan | Lugas, jujur mengenai peran manusia memperbarui stok, dan fokus melindungi transaksi toko | U003 | Simulasi teks |
+| Knowledge | Hanya mengandalkan penguncian tabel resmi | Merancang pagar *buffer* $< 3$ unit, audit pencocokan 25 log harian, *stop-rule* 2 selisih, dan *timestamp check* 15 menit | U003–U005 | Simulasi teks |
+| Skill/kesiapan | Mengandalkan ukuran pasif "nol komplain" | Mampu menetapkan rekonsiliasi tutup toko dan degradasi aman (*graceful degradation*) saat internet putus | U004–U005 | Demonstrasi Uji Ulang |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U001 / AI001 | Klien cemas salah info harga/stok merusak reputasi (A/K) | Menggali alur pencatatan manual saat ini & kesalahan yang dihindari | Menjelaskan penggunaan buku/spreadsheet manual & ketakutan stok kosong diklaim ada | A membaik (Masalah operasional dipahami sebelum solusi ditawarkan) | Menawarkan penguncian tabel & pagar *buffer* |
-| U002 / AI002 | Klien butuh jaminan transparansi batas sistem (K) | Menjelaskan penguncian tabel resmi, mengakui ketergantungan pada update staf, & memasang pagar stok <3 unit | Mengapresiasi kejujuran batas sistem & menanyakan ukuran uji coba | K membaik (Memahami peran manusia menjaga akurasi data) | Membatasi cakupan ke 10 produk terlaris |
-| U003 / AI003 | Klien butuh bukti audit & kesiapan gangguan teknis (S) | Menetapkan audit 25 log harian, *stop-rule* 2 selisih, dan mode cadangan saat internet putus 30 menit | Menyepakati persiapan data 10 produk terlaris | S membaik (Kesepakatan uji dengan mitigasi gangguan tercapai) | Evaluasi rekonsiliasi setiap tutup toko |
+| U001–U002 / AI001–AI002 | Pak Fajar lugas/pragmatis namun takut salah info harga/stok (A/K) | Bertanya langsung pada alur pencatatan & frekuensi perubahan stok (70% terpusat di 10 produk) | Pak Fajar merinci penggunaan spreadsheet/buku kasir dan 10 produk terlaris | A membaik (Komunikasi efisien & tepat sasaran) | Membatasi lingkup *pilot* pada 10 produk terlaris |
+| U003–U004 / AI003–AI004 | Pak Fajar butuh jaminan batas keandalan & cara evaluasi praktis (K/S) | Mengunci tabel resmi, mengakui batas *real-time* akibat input kasir, memasang pagar $< 3$ unit, & menetapkan audit 25 log harian + *stop-rule* | Pak Fajar mengapresiasi kejujuran batas sistem dan menyetujui *pilot* 2 minggu | K & S membaik (Standar audit tutup toko disepakati) | Menghindari klaim keandalan mutlak |
+| U005 / AI005–AI006 | Muncul skenario internet toko putus 20–30 menit di jam siang (S) | Merancang *timestamp check* 15 menit yang mengalihkan pertanyaan stok ke admin WhatsApp sambil tetap menampilkan harga statis | Pak Fajar menyetujui persiapan data 10 produk terlaris | S membaik (Degradasi aman saat gangguan koneksi teruji) | Mencegah bot memakai data stok usang |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+| Episode/ID | Pesan personal/kepedulian | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U002 / AI002 | Mengakui secara terbuka bahwa AI tidak akurat jika staf telat memperbarui tabel dan memberi pagar stok <3 unit | Klien merasa terlindungi dari janji berlebihan dan bersedia menjalankan uji coba | Safety: Tinggi, Trust: Tinggi | Kejujuran batas teknis meningkatkan kredibilitas solusi |
+| U003 & U005 | Mengakui secara terbuka bahwa sistem tidak otomatis *real-time* jika kasir telat input (U003) dan menyiapkan pengaman *timestamp* 15 menit (U005) | Pak Fajar merespons positif dan langsung berkomitmen menyiapkan data 10 produk terlaris besok pagi | Kepercayaan dan rasa aman terbentuk karena potensi kerugian bisnis dimitigasi secara teknis | Menunjukkan bahwa kejujuran batas keandalan memperkuat kesepakatan profesional dalam simulasi |
 
 ## Uji ulang dan pembelajaran
 
-| Unsur | Bukti/uraian |
-|---|---|
-| Kendala baru atau peristiwa sejenis | Simulasi terputusnya koneksi internet toko selama 30 menit di jam ramai yang menghambat pembaruan tabel stok (U003) |
-| Respons awal dibanding uji ulang | Respons awal pada U002 mengunci AI pada tabel resmi dan memasang *buffer* <3 unit; pada uji ulang U003 menambahkan pengalihan otomatis ke mode daftar harga saja dan konfirmasi stok manual ke admin WhatsApp saat sinkronisasi terhenti |
-| Revisi rencana/dukungan | Mengganti indikator pasif "nol komplain" menjadi audit rekonsiliasi 25 transaksi harian serta *stop-rule* 2 selisih |
-| Indikator perbaikan | Terhindarnya janji ketersediaan barang kosong selama gangguan sinkronisasi dan terukurnya disiplin pembaruan stok staf |
-| Transfer dan keterbatasan | Dapat diterapkan pada sistem pemesanan inventaris usaha kecil lainnya, tetapi hasil simulasi tertulis ini belum membuktikan ketahanan operasional nyata saat trafik pesanan tinggi |
+Pada uji ulang (AI005–U005), klien memunculkan gangguan internet putus selama 20–30 menit pada jam siang yang membuat staf kasir tidak dapat memperbarui tabel stok daring. Mahasiswa merespons secara adaptif dengan menambahkan mekanisme *timestamp check* 15 menit: apabila tabel stok tidak tersinkronisasi lebih dari 15 menit pada jam operasional, bot otomatis beralih ke mode cadangan aman yang hanya menampilkan daftar harga resmi dan mengalihkan pengecekan stok langsung ke admin WhatsApp toko agar data lama tidak pernah dipakai untuk menjanjikan ketersediaan barang.
+
+Batas bukti: seluruh percakapan ini berlangsung dalam simulasi tertulis, sehingga tingkat kepatuhan staf kasir memperbarui tabel pada jam sibuk dan keandalan koneksi aktual baru dapat diukur selama masa *pilot* 2 minggu di toko.
 
 ## Penilaian enam dimensi
 
-| Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | U001, U003 ("10 produk terlaris", "audit pencocokan 25 log chat") | Tujuan *pilot* 2 minggu dirumuskan dengan lingkup terbatas, audit harian, dan aturan penghentian jelas. |
-| Persepsi dan validasi profil/status | 4 | U001, AI001, U002 | Menggali alur pencatatan manual klien lalu memvalidasi risiko selisih stok tanpa janji berlebihan. |
-| Pemilihan dan urutan repertoar | 4 | U001 → U002 → U003 | Urutan logis: *Discovery* Alur Stok → Penguncian & Pagar *Buffer* → Audit Harian & Mode Putus Koneksi. |
-| Eksekusi jelas, peduli dan konsisten | 4 | U002, U003 ("tidak otomatis akurat... jika staf terlambat memperbarui tabel", "stok di bawah 3 unit") | Komunikasi transparan mengenai batas keandalan sinkronisasi dan menjaga kendali pemilik toko. |
-| Evaluasi dan adaptasi | 4 | U003 | Mengganti indikator komplain dengan rekonsiliasi harian serta menguji ulang skenario putus koneksi 30 menit. |
-| Refleksi dan lesson learned | 4 | U003, Bagian D | Menunjukkan koreksi terhadap *overclaim* sinkronisasi *real-time* dan mengakui batas simulasi tertulis. |
+| Tujuan dan konteks | 4 | U003, U004 ("10 produk terlaris", "25 sampel log chat harian") | Tujuan *pilot* 2 minggu dirumuskan dengan lingkup terbatas, audit tutup toko, dan *stop-rule* jelas. |
+| Persepsi dan validasi profil/status | 4 | U001, U002, U003 ("sistem ini tidak bisa menjamin data stok 100% real-time jika staf kasir terlambat memperbarui tabel") | Menyampaikan pesan secara lugas sesuai karakter klien serta mengakui batas keandalan sistem secara terbuka. |
+| Pemilihan dan urutan repertoar | 4 | U001 → U002 → U003 → U004 → U005 | Urutan sistematis: *Discovery* Cepat $\rightarrow$ Penguncian Tabel & Pagar $< 3$ Unit $\rightarrow$ Audit 25 Log $\rightarrow$ *Timestamp Check* Putus Koneksi. |
+| Eksekusi jelas, peduli dan konsisten | 4 | U003, U004, U005 ("tidak akan pernah menebak stok memakai data lama") | Komunikasi langsung pada inti, jujur mengenai titik gagal, dan konsisten melindungi reputasi toko. |
+| Evaluasi dan adaptasi | 4 | AI003–U004, AI005–U005 | Mengganti indikator pasif "nol komplain" dengan audit 25 log harian dan merancang mode cadangan saat internet putus 30 menit. |
+| Refleksi dan lesson learned | 4 | U006, Bagian D | Merumuskan koreksi atas klaim *real-time* mutlak, nilai kejujuran batas teknis, dan mengakui batas simulasi tertulis. |
 
 **Nilai sesi:** **100,00 / 100** (Jumlah skor: 24 / 24 × 100). *Usulan AI, memerlukan moderasi dosen.*
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Mengira istilah "integrasi *real-time*" dan indikator "nol komplain" cukup untuk meyakinkan klien; kenyataannya keandalan sistem tetap dibatasi oleh kedisiplinan input manusia dan koneksi jaringan, sehingga pagar *buffer* dan audit harian wajib dijelaskan sejak awal.
-- **Stimulus efektif/tidak efektif:** Tidak efektif: Menjanjikan data pasti selalu sinkron tanpa batas keandalan. Efektif: Mengakui ketergantungan pembaruan staf, menetapkan *buffer* <3 unit, dan menyediakan mode cadangan saat koneksi terputus.
-- **Pertumbuhan PASK/ASK diri:** Mengasah ketelitian arsitektur data dan etika komunikasi teknis dengan tidak menyembunyikan titik gagal (*single point of failure*) sistem.
-- **Relasi:** Pemilik usaha membangun kepercayaan jangka panjang ketika konsultan ikut memikirkan perlindungan reputasi bisnisnya saat sistem terganggu.
-- **Preferensi, peran, budaya:** Gaya komunikasi berbasis mitigasi risiko dan bukti rekonsiliasi sangat sesuai dengan kebutuhan pengelola usaha operasional.
-- **Pelajaran untuk situasi berikutnya:** Selalu pasang mekanisme degradasi aman (*graceful degradation*) dan kriteria penghentian setiap kali menawarkan sistem berbasis data waktu nyata.
+- **Dugaan yang dikoreksi:** Awalnya saya mengira istilah "integrasi *real-time*" dan indikator "nol komplain" cukup untuk meyakinkan klien; kenyataannya keandalan stok sangat bergantung pada disiplin input staf kasir dan stabilitas internet, sehingga pagar *buffer* $< 3$ unit dan *timestamp check* wajib dijelaskan sejak awal.
+- **Stimulus efektif/tidak efektif:** Tidak efektif: Menjanjikan akurasi stok 100% tanpa menyebut batas sinkronisasi manusia. Efektif: Pengakuan jujur batas *real-time*, pagar stok $< 3$ unit, audit pencocokan 25 log harian, dan *timestamp check* 15 menit saat koneksi putus.
+- **Pertumbuhan PASK/ASK diri:** Mengasah ketelitian arsitektur sistem informasi dan etika komunikasi profesional dengan memetakan titik gagal (*single point of failure*) secara transparan.
+- **Relasi:** Pengelola usaha membangun kepercayaan kuat ketika penyedia solusi ikut merancang mekanisme pengaman saat sistem mengalami gangguan lapangan.
+- **Preferensi, peran, budaya:** Gaya komunikasi ringkas, berbasis angka, dan langsung pada solusi mitigasi sangat sesuai dengan karakter pengelola usaha operasional.
+- **Pelajaran untuk situasi berikutnya:** Selalu pasang mekanisme degradasi aman (*graceful degradation*) berbasis *timestamp* dan kriteria penghentian pada setiap sistem yang bergantung pada pembaruan data waktu nyata.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Menyiapkan tabel harga & stok 10 produk terlaris | Faiq & Klien | 14 Oktober 2026 | Spreadsheet Terstruktur | 10 produk siap dengan ambang *buffer* <3 | Rencana |
-| Menjalankan *pilot* 2 minggu & audit 25 log harian | Faiq Fadhlul Bahri | 15–29 Oktober 2026 | Lembar Rekonsiliasi | Nol selisih harga & prosedur *fallback* teruji | Rencana |
+| Menyiapkan tabel harga & stok 10 produk terlaris dengan pagar *buffer* $< 3$ | Faiq & Pak Fajar | 14 Oktober 2026 | Spreadsheet Terstruktur | 10 produk siap & *timestamp check* 15 menit aktif | Rencana; belum dilaksanakan di luar sesi |
+| Menjalankan *pilot* 2 minggu & audit pencocokan 25 log tutup toko | Faiq Fadhlul Bahri | 15–29 Oktober 2026 | Lembar Rekonsiliasi | Nol selisih harga & mode cadangan teruji | Rencana; belum dilaksanakan di luar sesi |
 
-**Konfirmasi akhir:** U001 & U003 (Identitas, tujuan, hasil, dan refleksi telah dikonfirmasi sesuai).
+**Konfirmasi akhir:** U001 & U006 (Identitas, tujuan, transkrip dialog, hasil evaluasi, dan batas bukti telah dikonfirmasi sesuai).
 
 {{< include "../../includes/uts-penilaian.md" >}}

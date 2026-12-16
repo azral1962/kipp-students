@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -283,12 +312,9 @@ ul.task-list li input[type="checkbox"] {
   </ul></li>
   <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a>
   <ul class="collapse">
-  <li><a href="#u001---faiq-fadhlul-bahri---identifikasi-rencana" id="toc-u001---faiq-fadhlul-bahri---identifikasi-rencana" class="nav-link" data-scroll-target="#u001---faiq-fadhlul-bahri---identifikasi-rencana">U001 - Faiq Fadhlul Bahri - [Identifikasi &amp; Rencana]</a></li>
-  <li><a href="#ai001---pemilik-usaha-klien-3b---simulasi-awal" id="toc-ai001---pemilik-usaha-klien-3b---simulasi-awal" class="nav-link" data-scroll-target="#ai001---pemilik-usaha-klien-3b---simulasi-awal">AI001 - Pemilik Usaha (Klien 3b) - [Simulasi Awal]</a></li>
-  <li><a href="#u002---faiq-fadhlul-bahri---penjelasan-penguncian-data-batas-keandalan" id="toc-u002---faiq-fadhlul-bahri---penjelasan-penguncian-data-batas-keandalan" class="nav-link" data-scroll-target="#u002---faiq-fadhlul-bahri---penjelasan-penguncian-data-batas-keandalan">U002 - Faiq Fadhlul Bahri - [Penjelasan Penguncian Data &amp; Batas Keandalan]</a></li>
-  <li><a href="#ai002---pemilik-usaha-klien-3b---kesepakatan-konsep" id="toc-ai002---pemilik-usaha-klien-3b---kesepakatan-konsep" class="nav-link" data-scroll-target="#ai002---pemilik-usaha-klien-3b---kesepakatan-konsep">AI002 - Pemilik Usaha (Klien 3b) - [Kesepakatan Konsep]</a></li>
-  <li><a href="#u003---faiq-fadhlul-bahri---uji-repertoar-ulang---audit-rekonsiliasi-gangguan-sinkronisasi" id="toc-u003---faiq-fadhlul-bahri---uji-repertoar-ulang---audit-rekonsiliasi-gangguan-sinkronisasi" class="nav-link" data-scroll-target="#u003---faiq-fadhlul-bahri---uji-repertoar-ulang---audit-rekonsiliasi-gangguan-sinkronisasi">U003 - Faiq Fadhlul Bahri - [Uji Repertoar Ulang - Audit Rekonsiliasi &amp; Gangguan Sinkronisasi]</a></li>
-  <li><a href="#ai003---pemilik-usaha-klien-3b---konfirmasi-uji-ulang" id="toc-ai003---pemilik-usaha-klien-3b---konfirmasi-uji-ulang" class="nav-link" data-scroll-target="#ai003---pemilik-usaha-klien-3b---konfirmasi-uji-ulang">AI003 - Pemilik Usaha (Klien 3b) - [Konfirmasi Uji Ulang]</a></li>
+  <li><a href="#tahap-1-discovery-alur-stok-dan-pembatasan-keandalan-sistem" id="toc-tahap-1-discovery-alur-stok-dan-pembatasan-keandalan-sistem" class="nav-link" data-scroll-target="#tahap-1-discovery-alur-stok-dan-pembatasan-keandalan-sistem">Tahap 1: <em>Discovery</em> Alur Stok dan Pembatasan Keandalan Sistem</a></li>
+  <li><a href="#tahap-2-uji-ulang-gangguan-koneksi-internet-di-tengah-jam-ramai" id="toc-tahap-2-uji-ulang-gangguan-koneksi-internet-di-tengah-jam-ramai" class="nav-link" data-scroll-target="#tahap-2-uji-ulang-gangguan-koneksi-internet-di-tengah-jam-ramai">Tahap 2: Uji Ulang — Gangguan Koneksi Internet di Tengah Jam Ramai</a></li>
+  <li><a href="#tahap-3-refleksi-pembelajaran" id="toc-tahap-3-refleksi-pembelajaran" class="nav-link" data-scroll-target="#tahap-3-refleksi-pembelajaran">Tahap 3: Refleksi Pembelajaran</a></li>
   </ul></li>
   <li><a href="#d-hasil-evaluasi-dan-refleksi" id="toc-d-hasil-evaluasi-dan-refleksi" class="nav-link" data-scroll-target="#d-hasil-evaluasi-dan-refleksi">D) Hasil, Evaluasi, dan Refleksi</a>
   <ul class="collapse">
@@ -343,7 +369,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Laporan penawaran solusi TI/AI dan integrasi data stok–harga (target kedua). Mencakup batas keandalan sinkronisasi, audit selisih harian, dan simulasi uji ulang gangguan pembaruan stok. <a href="../../portfolio/week-08.html">Kembali ke portfolio Minggu 8</a>.</p>
+<p>Laporan penawaran solusi TI/AI dan integrasi data stok–harga (target kedua) menggunakan percakapan multi-giliran, pengungkapan jujur batas keandalan sinkronisasi, audit pencocokan harian, dan simulasi uji ulang putus koneksi toko. <a href="../../portfolio/week-08.html">Kembali ke portfolio Minggu 8</a>.</p>
 </div>
 </div>
 <section id="a-identitas" class="level1">
@@ -382,33 +408,29 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Target</td>
-<td>Pemilik Usaha / Klien Operasional (Kasus 3b - Tokoh Kedua)</td>
+<td>Pak Fajar (Pemilik Usaha / Klien Operasional — Kasus 3b, Tokoh Kedua)</td>
 </tr>
 <tr class="odd">
 <td>Versi bank/paket</td>
-<td>Bank 2.0; paket individual 2.0</td>
+<td>Bank 2.0; paket individual 2.0; <code>PENUGASAN.md</code></td>
 </tr>
 <tr class="even">
-<td>Sumber penugasan</td>
-<td>kasus_3b_18225033.zip dan PENUGASAN.md</td>
-</tr>
-<tr class="odd">
 <td>Modalitas</td>
 <td>Teks</td>
 </tr>
-<tr class="even">
-<td>Konteks nyata/fiktif</td>
-<td>Simulasi penawaran otomatisasi informasi harga &amp; stok produk</td>
-</tr>
 <tr class="odd">
+<td>Kasus nyata/fiktif</td>
+<td>Fiktif (Simulasi penawaran sistem informasi harga &amp; ketersediaan stok)</td>
+</tr>
+<tr class="even">
 <td>Kelengkapan transkrip</td>
 <td>Lengkap</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Nama laporan menurut paket</td>
 <td>hasil_3b_18225033.qmd</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Konfirmasi identitas/ringkasan</td>
 <td>U001</td>
 </tr>
@@ -419,7 +441,7 @@ ul.task-list li input[type="checkbox"] {
 <h1>B) Kasus dan Tujuan</h1>
 <section id="kasus-dan-tujuan-tindakan" class="level2">
 <h2 class="anchored" data-anchor-id="kasus-dan-tujuan-tindakan">Kasus dan tujuan tindakan</h2>
-<p>Klien menghadapi keluhan respon lambat saat jam ramai dan pesanan tercecer, tetapi sangat khawatir mengadopsi AI karena risiko salah menginformasikan harga maupun ketersediaan stok barang. Tujuan tindakan adalah menawarkan mekanisme penguncian jawaban AI pada tabel stok–harga resmi disertai pengungkapan batas keandalan sinkronisasi secara jujur, serta menyepakati <em>pilot project</em> 2 minggu dengan audit pencocokan data harian dan protokol cadangan saat terjadi jeda pembaruan stok.</p>
+<p>Pak Fajar adalah pengelola usaha yang pragmatis dan berorientasi pada kecepatan operasional lapangan. Ia menghadapi keluhan balasan lambat saat jam ramai, tetapi menolak mengambil risiko misinformasi harga atau menjanjikan barang yang ternyata sudah habis di toko. Tujuan tindakan adalah menawarkan penguncian jawaban AI pada tabel harga–stok resmi disertai pengakuan jujur atas batas sinkronisasi manusia, memasang pagar stok aman (<em>buffer stock</em> <span class="math inline">\(&lt; 3\)</span> unit), serta menyepakati <em>pilot</em> 2 minggu pada 10 produk terlaris dengan audit pencocokan harian dan mode cadangan saat koneksi internet terputus.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -434,23 +456,23 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Tujuan komunikasi/tindakan</td>
-<td>Menyepakati <em>pilot</em> 2 minggu pada 10 produk terlaris dengan penguncian basis data resmi, audit selisih harian, dan batas keandalan transparan</td>
+<td>Menyepakati <em>pilot</em> 2 minggu pada 10 produk terlaris dengan penguncian basis data resmi, pagar stok <span class="math inline">\(&lt; 3\)</span> unit, dan audit harian</td>
 </tr>
 <tr class="even">
 <td>Keadaan awal</td>
-<td>Klien cemas misinformasi harga atau stok saat jam ramai merusak reputasi toko (AI001)</td>
+<td>Klien menginginkan solusi praktis tanpa bertele-tele namun cemas AI menginformasikan stok kosong seolah masih tersedia (AI001–AI002)</td>
 </tr>
 <tr class="odd">
 <td>Indikator keberhasilan</td>
-<td>Nol selisih harga/stok pada audit 25 transaksi harian serta waktu konfirmasi stok menipis &lt;5 menit</td>
+<td>Nol selisih harga pada audit pencocokan 25 log chat harian, terukurnya jeda pembaruan stok staf, dan waktu konfirmasi stok menipis <span class="math inline">\(&lt; 5\)</span> menit</td>
 </tr>
 <tr class="even">
 <td>Batas dan pilihan target</td>
-<td>Keakuratan sistem bergantung pada disiplin staf memperbarui tabel stok; AI dilarang mengonfirmasi stok kritis (&lt;3 unit) tanpa persetujuan staf</td>
+<td>Keakuratan stok bergantung pada disiplin staf memperbarui tabel saat penjualan <em>offline</em>; AI dilarang menjanjikan ketersediaan jika stok <span class="math inline">\(&lt; 3\)</span> unit</td>
 </tr>
 <tr class="odd">
 <td>Tenggat</td>
-<td><em>Pilot project</em> 2 minggu dengan audit pencocokan harian</td>
+<td><em>Pilot project</em> 2 minggu dengan rekonsiliasi catatan stok setiap tutup toko</td>
 </tr>
 </tbody>
 </table>
@@ -475,39 +497,39 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Persepsi/SWOT subjektif</td>
-<td>Peluang: Mampu merancang pembatasan jawaban AI pada tabel terstruktur; Kendala: Risiko menjanjikan sinkronisasi <em>real-time</em> seolah bebas dari keterlambatan input manusia</td>
-<td>U001, U002</td>
-<td>Laporan diri / Tinggi</td>
+<td>Kekuatan: memahami desain pembatasan jawaban berbasis tabel dan pagar <em>buffer</em>; Kelemahan: berisiko menyebut “sinkronisasi <em>real-time</em>” tanpa menjelaskan ketergantungan pada input staf; Peluang: uji coba terfokus pada 10 produk terlaris; Ancaman: gangguan internet saat jam ramai</td>
+<td>U001, U003</td>
+<td>Laporan diri; sementara</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>Teliti, jujur mengenai ketergantungan sistem pada kedisiplinan input staf, dan berorientasi mitigasi risiko</td>
-<td>U001, U002</td>
-<td>Laporan diri / Tinggi</td>
+<td>Lugas, jujur mengenai batas keandalan teknologi, dan mengutamakan perlindungan transaksi toko</td>
+<td>U001, U003</td>
+<td>Laporan diri; sementara</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>Memahami mekanisme <em>retrieval</em> berbasis tabel resmi, ambang stok aman (<em>buffer stock</em>), dan risiko <em>sync lag</em></td>
-<td>U002, U003</td>
-<td>Laporan diri / Tinggi</td>
+<td>Memahami pembatasan <em>retrieval</em> pada tabel resmi, ambang <em>buffer stock</em> <span class="math inline">\(&lt; 3\)</span> unit, dan risiko keterlambatan sinkronisasi (<em>sync lag</em>)</td>
+<td>U003, U005</td>
+<td>Laporan diri; sementara</td>
 </tr>
 <tr class="even">
 <td>Skill</td>
-<td>Mampu merancang audit rekonsiliasi harian, <em>stop-criteria</em>, dan prosedur cadangan saat jaringan/sinkronisasi terganggu</td>
-<td>U002, U003</td>
-<td>Laporan diri / Tinggi</td>
+<td>Mampu merancang audit rekonsiliasi harian, <em>stop-criteria</em>, dan mode degradasi aman saat internet terputus</td>
+<td>U004–U006</td>
+<td>Laporan diri; sementara</td>
 </tr>
 <tr class="odd">
 <td>Preferensi/MBTI jika dilaporkan</td>
 <td>INTJ / Konsultan Sistematis</td>
 <td>Profil Diri</td>
-<td>Laporan diri</td>
+<td>Laporan diri / hipotesis</td>
 </tr>
 <tr class="even">
 <td>Peran, karakter, kultur/ko-kultur</td>
-<td>Mahasiswa STI, Penyedia Solusi TI/AI</td>
+<td>Mahasiswa STI, penyedia solusi TI/AI yang menyesuaikan penyampaian secara lugas bagi pelaku usaha lapangan</td>
 <td>Profil Diri</td>
-<td>Laporan diri</td>
+<td>Informasi terbatas</td>
 </tr>
 </tbody>
 </table>
@@ -535,37 +557,37 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Target</td>
 <td>Menyepakati uji coba terbatas pada 10 produk terlaris dengan perlindungan selisih stok</td>
-<td>Transparansi batas K, Mitigasi risiko A, Audit harian S</td>
-<td>Penggalian alur pencatatan &amp; desain penguncian data</td>
-<td>Klien menyetujui <em>pilot</em> dengan aturan ambang stok</td>
+<td>A: menghargai gaya komunikasi lugas; K: batas sinkronisasi manusia; S: audit rekonsiliasi harian</td>
+<td>Pertanyaan cepat alur stok &amp; penawaran penguncian tabel</td>
+<td>Pak Fajar menyetujui <em>pilot</em> 10 produk dengan pagar <em>buffer</em></td>
 </tr>
 <tr class="even">
 <td>Attention</td>
-<td>Khawatir salah info harga/stok merusak reputasi</td>
-<td>A: Validasi risiko kerugian &amp; beri kontrol harga/stok penuh</td>
-<td>Menyapa ramah dan menanyakan cara tim memperbarui stok saat ini</td>
-<td>Klien menjelaskan ketakutan salah harga/stok</td>
+<td>Pragmatis, tidak suka penjelasan bertele-tele, tetapi cemas salah info harga/stok</td>
+<td>A: langsung ke inti risiko kerugian &amp; beri kendali penuh atas data harga</td>
+<td>Menanyakan cara tim mencatat perubahan stok saat ini</td>
+<td>Pak Fajar merinci pencatatan spreadsheet dan ketakutan stok kosong</td>
 </tr>
 <tr class="odd">
 <td>Interest</td>
-<td>Berminat jika AI tidak bisa mengarang angka harga/stok</td>
-<td>K: Penjelasan penguncian tabel resmi + pengakuan batas jeda sinkronisasi</td>
-<td>Menjelaskan AI hanya membaca kolom resmi &amp; melabeli status <em>“Perlu Konfirmasi Staf”</em> jika stok &lt;3</td>
-<td>Klien memahami batas keandalan sistem</td>
+<td>Berminat jika sistem tidak bisa menebak atau mengarang angka harga/stok</td>
+<td>K: penguncian tabel resmi + pengakuan jujur ketergantungan pada update staf + pagar stok <span class="math inline">\(&lt; 3\)</span> unit</td>
+<td>Menjelaskan batas keandalan sistem secara terbuka tanpa janji berlebihan</td>
+<td>Pak Fajar menghargai kejujuran batas sinkronisasi</td>
 </tr>
 <tr class="even">
 <td>Desire</td>
-<td>Membutuhkan bukti keakuratan yang diaudit tiap hari</td>
-<td>S: Audit rekonsiliasi 25 chat/transaksi harian &amp; <em>stop-rule</em></td>
-<td>Mengganti indikator komplain pasif dengan pencocokan catatan harian</td>
-<td>Klien menilai indikator pengujian terukur</td>
+<td>Membutuhkan ukuran pengujian nyata selain sekadar menunggu komplain</td>
+<td>S: audit pencocokan 25 log chat/hari &amp; <em>stop-rule</em> 2 selisih</td>
+<td>Menetapkan rekonsiliasi tutup toko dan ambang penghentian fitur</td>
+<td>Pak Fajar menilai indikator audit praktis dan aman</td>
 </tr>
 <tr class="odd">
 <td>Action</td>
-<td>Penanganan langsung saat koneksi/pembaruan stok terhambat</td>
-<td>S: Mode <em>“Cek Stok Manual ke Admin”</em> &amp; batasan 10 produk utama</td>
-<td>Menetapkan prosedur cadangan saat terjadi gangguan sinkronisasi</td>
-<td>Klien siap menyiapkan data 10 produk terlaris</td>
+<td>Memastikan operasional tidak macet jika internet toko putus di jam ramai</td>
+<td>S: mode cadangan daftar harga saja + konfirmasi stok manual ke admin WhatsApp</td>
+<td>Memperagakan respons sistem saat internet putus 30 menit</td>
+<td>Pak Fajar siap menyiapkan tabel 10 produk terlaris</td>
 </tr>
 </tbody>
 </table>
@@ -573,31 +595,66 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="c-skrip-percakapan" class="level1">
 <h1>C) Skrip Percakapan</h1>
-<section id="u001---faiq-fadhlul-bahri---identifikasi-rencana" class="level3">
-<h3 class="anchored" data-anchor-id="u001---faiq-fadhlul-bahri---identifikasi-rencana">U001 - Faiq Fadhlul Bahri - [Identifikasi &amp; Rencana]</h3>
-<p>Halo, Salam kenal! Saya memahami tantangan operasional usaha Anda ketika pesanan menumpuk di jam ramai. Sebelum membahas teknis sistemnya, boleh saya tahu bagaimana alur tim Anda mencatat perubahan stok dan harga saat ini, serta jenis kesalahan informasi apa yang paling sering terjadi?</p>
+<section id="tahap-1-discovery-alur-stok-dan-pembatasan-keandalan-sistem" class="level3">
+<h3 class="anchored" data-anchor-id="tahap-1-discovery-alur-stok-dan-pembatasan-keandalan-sistem">Tahap 1: <em>Discovery</em> Alur Stok dan Pembatasan Keandalan Sistem</h3>
+<p><strong>U001 — Faiq Fadhlul Bahri (Pembukaan Lugas &amp; <em>Discovery</em> Alur Pencatatan)</strong></p>
+<blockquote class="blockquote">
+<p>“Selamat siang Pak Fajar, langsung ke intinya saja Pak: saat jam ramai, bagaimana alur tim Bapak memperbarui catatan stok dan harga barang saat ini, dan kesalahan informasi apa yang paling berbahaya kalau sampai terjadi di chat pelanggan?”</p>
+</blockquote>
+<p><strong>AI001 — Pak Fajar (Keberatan Awal &amp; Risiko Misinformasi Stok)</strong></p>
+<blockquote class="blockquote">
+<p>“Siang, Faiq. Bagus langsung ke inti. Saat ini kami catat stok di spreadsheet dan buku kasir, jadi pas jam ramai balasan WhatsApp sering telat. Tapi kalau pakai AI otomatis, yang paling berbahaya itu salah sebut harga atau bilang barang masih ada padahal barusan habis dibeli pelanggan yang datang langsung ke toko.”</p>
+</blockquote>
+<p><strong>U002 — Faiq Fadhlul Bahri (Menggali Frekuensi Perubahan Stok)</strong></p>
+<blockquote class="blockquote">
+<p>“Risiko barang habis di toko tapi di chat dibilang masih ada itu memang paling sering memicu komplain keras, Pak. Kira-kira dari puluhan barang di toko Bapak, berapa banyak produk utama yang perputaran stoknya paling cepat berubah dalam sehari?”</p>
+</blockquote>
+<p><strong>AI002 — Pak Fajar (Menjelaskan Fokus Produk Cepat Laku)</strong></p>
+<blockquote class="blockquote">
+<p>“Sebenarnya 70 persen chat pelanggan itu cuma menanyakan sekitar 10 produk terlaris kami. Sisanya barang pelengkap yang stoknya jarang habis mendadak.”</p>
+</blockquote>
+<p><strong>U003 — Faiq Fadhlul Bahri (Menawarkan Penguncian Tabel &amp; Mengakui Batas Keandalan)</strong></p>
+<blockquote class="blockquote">
+<p>“Kalau begitu kita batasi uji cobanya khusus untuk <strong>10 produk terlaris</strong> itu saja dulu, Pak. Untuk mencegah AI mengarang angka, jawabannya kita kunci ketat pada tabel harga dan stok resmi: sistem hanya boleh membaca angka di tabel tersebut dan dilarang memperkirakan stok. Namun perlu saya sampaikan batas keandalannya secara jujur: <strong>sistem ini tidak bisa menjamin data stok 100% real-time jika staf kasir terlambat memperbarui tabel saat ada pembelian langsung di toko.</strong> Karena itu, kita pasang pagar aman (<em>buffer</em>): begitu sisa stok di tabel menyentuh <strong>di bawah 3 unit</strong>, sistem otomatis menjawab <em>‘Stok terbatas, sedang dicek langsung ke staf’</em> alih-alih menjanjikan barang tersedia.”</p>
+</blockquote>
+<p><strong>AI003 — Pak Fajar (Menguji Indikator Audit &amp; <em>Stop-Rule</em>)</strong></p>
+<blockquote class="blockquote">
+<p>“Kejujuran soal ketergantungan ke update kasir dan pagar stok di bawah 3 unit itu masuk akal banget buat praktik di lapangan. Supaya saya yakin sistem ini nggak bikin selisih harga atau stok selama masa uji coba 2 minggu, bagaimana cara kita mengevaluasinya setiap hari?”</p>
+</blockquote>
+<p><strong>U004 — Faiq Fadhlul Bahri (Menetapkan Audit Rekonsiliasi 25 Log &amp; <em>Stop-Rule</em>)</strong></p>
+<blockquote class="blockquote">
+<p>“Kita tidak cukup hanya mengandalkan ‘nol komplain’ dari pelanggan, Pak. Setiap tutup toko selama masa <em>pilot</em> 2 minggu, kita lakukan tiga pengecekan singkat selama 10 menit: pertama, mencocokkan <strong>25 sampel log chat harian</strong> dengan catatan kasir dengan syarat <strong>nol selisih harga</strong>; kedua, mencatat berapa kali terjadi jeda pembaruan stok pada item di atas 3 unit; dan ketiga, memasang aturan henti (<em>stop-rule</em>): jika dalam satu hari terjadi 2 kali selisih info harga atau stok, fitur jawaban stok otomatis langsung dimatikan sementara untuk evaluasi.”</p>
+</blockquote>
+<p><strong>AI004 — Pak Fajar (Kesepakatan Awal Lingkup 10 Produk)</strong></p>
+<blockquote class="blockquote">
+<p>“Audit 25 log pas tutup toko dan aturan langsung matikan fitur kalau ada 2 selisih itu praktis dan aman buat toko saya. Oke, saya setuju kita uji coba pada 10 produk terlaris selama 2 minggu.”</p>
+</blockquote>
 </section>
-<section id="ai001---pemilik-usaha-klien-3b---simulasi-awal" class="level3">
-<h3 class="anchored" data-anchor-id="ai001---pemilik-usaha-klien-3b---simulasi-awal">AI001 - Pemilik Usaha (Klien 3b) - [Simulasi Awal]</h3>
-<p>Halo! Saat ini kami masih catat stok di buku dan spreadsheet secara manual, jadi pas jam ramai pelanggan sering komplain karena balasan lambat dan pesanan tercecer. Tapi kalau pakai AI otomatis, saya khawatir banget terjadi salah info harga atau stok—misalnya barang sudah habis di toko tapi AI bilang masih ada. Reputasi toko saya taruhannya.</p>
+<section id="tahap-2-uji-ulang-gangguan-koneksi-internet-di-tengah-jam-ramai" class="level3">
+<h3 class="anchored" data-anchor-id="tahap-2-uji-ulang-gangguan-koneksi-internet-di-tengah-jam-ramai">Tahap 2: Uji Ulang — Gangguan Koneksi Internet di Tengah Jam Ramai</h3>
+<p><strong>AI005 — Pak Fajar (Hambatan Baru Putus Koneksi 30 Menit)</strong></p>
+<blockquote class="blockquote">
+<p>“Satu hal lagi sebelum kita siapkan tabelnya. Di area toko saya kadang koneksi internet putus sekitar 20 sampai 30 menit pas siang hari, sehingga staf kasir tidak bisa memperbarui tabel stok <em>online</em>. Kalau kondisinya begitu, bagaimana supaya bot tidak tetap menjawab pakai data stok lama yang sudah tidak akurat?”</p>
+</blockquote>
+<p><strong>U005 — Faiq Fadhlul Bahri (Adaptasi Mode Cadangan Saat Sinkronisasi Terhenti)</strong></p>
+<blockquote class="blockquote">
+<p>“Itu celah penting, Pak. Kita pasang pemeriksa waktu pembaruan (<em>timestamp check</em>): jika tabel stok tidak menerima sinyal pembaruan atau sinkronisasi terputus lebih dari 15 menit pada jam operasional, sistem otomatis masuk ke <strong>mode cadangan aman</strong>. Dalam mode ini, bot tetap boleh menampilkan daftar harga resmi yang statis, tetapi seluruh pertanyaan ketersediaan stok otomatis dialihkan dengan pesan <em>‘Pengecekan stok sedang dialihkan langsung ke admin toko’</em> disertai tautan langsung ke nomor admin WhatsApp Bapak. Jadi sistem tidak akan pernah menebak stok memakai data lama.”</p>
+</blockquote>
+<p><strong>AI006 — Pak Fajar (Konfirmasi Akhir Uji Ulang)</strong></p>
+<blockquote class="blockquote">
+<p>“Mekanisme <em>timestamp</em> 15 menit dan otomatis alihkan cek stok ke admin kalau internet putus itu solusi yang sangat matang. Baik, besok pagi saya siapkan daftar harga dan batas stok 10 produk terlaris untuk mulai uji coba 2 minggu!”</p>
+</blockquote>
 </section>
-<section id="u002---faiq-fadhlul-bahri---penjelasan-penguncian-data-batas-keandalan" class="level3">
-<h3 class="anchored" data-anchor-id="u002---faiq-fadhlul-bahri---penjelasan-penguncian-data-batas-keandalan">U002 - Faiq Fadhlul Bahri - [Penjelasan Penguncian Data &amp; Batas Keandalan]</h3>
-<p>Kekhawatiran itu sangat tepat, karena kesalahan stok bisa langsung merugikan toko. Untuk mencegah AI mengarang angka, kita menerapkan penguncian jawaban berbasis tabel harga dan stok resmi: AI hanya boleh membaca angka dari tabel tersebut dan tidak diizinkan memperkirakan ketersediaan barang.</p>
-<p>Namun perlu saya sampaikan batas keandalannya secara jujur: <strong>sistem ini tidak otomatis akurat dengan sendirinya jika staf terlambat memperbarui tabel stok saat terjadi penjualan offline.</strong> Karena itu, kita pasang dua pagar pengaman: (1) untuk item dengan sisa stok di bawah 3 unit (<em>buffer</em>), AI otomatis menjawab <em>“Stok terbatas, sedang dikonfirmasi ke staf”</em> alih-alih langsung menjanjikan barang tersedia, dan (2) pertanyaan di luar tabel langsung dialihkan ke staf.</p>
-</section>
-<section id="ai002---pemilik-usaha-klien-3b---kesepakatan-konsep" class="level3">
-<h3 class="anchored" data-anchor-id="ai002---pemilik-usaha-klien-3b---kesepakatan-konsep">AI002 - Pemilik Usaha (Klien 3b) - [Kesepakatan Konsep]</h3>
-<p>Jujur banget penjelasannya soal ketergantungan ke update staf dan pagar stok di bawah 3 unit itu. Jadi risikonya jelas dan terkendali. Kalau kita mau uji coba sistem ini, bagaimana skenario pengujiannya dan apa ukurannya supaya kita tahu sistemnya benar-benar aman?</p>
-</section>
-<section id="u003---faiq-fadhlul-bahri---uji-repertoar-ulang---audit-rekonsiliasi-gangguan-sinkronisasi" class="level3">
-<h3 class="anchored" data-anchor-id="u003---faiq-fadhlul-bahri---uji-repertoar-ulang---audit-rekonsiliasi-gangguan-sinkronisasi">U003 - Faiq Fadhlul Bahri - [Uji Repertoar Ulang - Audit Rekonsiliasi &amp; Gangguan Sinkronisasi]</h3>
-<p>Kita jalankan <em>pilot project</em> selama 2 minggu khusus untuk <strong>10 produk terlaris</strong> terlebih dahulu agar beban pembaruan data oleh staf tetap ringan. Alih-alih hanya menunggu ada atau tidaknya komplain pelanggan, kita lakukan tiga pengukuran harian: (1) audit pencocokan 25 log chat terhadap catatan stok fisik setiap tutup toko dengan syarat <strong>nol selisih harga</strong>, (2) pencatatan selisih jeda waktu pembaruan stok oleh staf, dan (3) aturan penghentian otomatis (<em>stop-rule</em>): jika dalam satu hari terjadi 2 kali selisih info stok atau harga, fitur balasan stok otomatis langsung dinonaktifkan sementara.</p>
-<p>Sebagai skenario uji ulang—misalnya saat jam ramai koneksi internet di toko terputus sehingga tabel stok tidak bisa diperbarui selama 30 menit—sistem secara otomatis beralih ke mode cadangan yang hanya menampilkan daftar harga resmi dan mengarahkan konfirmasi ketersediaan stok langsung ke admin WhatsApp tanpa menebak status stok.</p>
-</section>
-<section id="ai003---pemilik-usaha-klien-3b---konfirmasi-uji-ulang" class="level3">
-<h3 class="anchored" data-anchor-id="ai003---pemilik-usaha-klien-3b---konfirmasi-uji-ulang">AI003 - Pemilik Usaha (Klien 3b) - [Konfirmasi Uji Ulang]</h3>
-<p>Aturan <em>buffer</em> 3 unit, audit 25 transaksi harian, dan mode cadangan otomatis kalau internet putus 30 menit itu sangat masuk akal dan melindungi reputasi toko saya. Mari kita mulai dengan menyiapkan data 10 produk terlaris minggu ini!</p>
+<section id="tahap-3-refleksi-pembelajaran" class="level3">
+<h3 class="anchored" data-anchor-id="tahap-3-refleksi-pembelajaran">Tahap 3: Refleksi Pembelajaran</h3>
+<p><strong>AI007 — Fasilitator (Pertanyaan Refleksi Akhir)</strong></p>
+<blockquote class="blockquote">
+<p>Percakapan dengan Pak Fajar selesai. Apa pelajaran utama yang kamu petik dari diskusi penawaran solusi berbasis data stok dan harga ini?</p>
+</blockquote>
+<p><strong>U006 — Faiq Fadhlul Bahri (Refleksi Kritis &amp; Batas Bukti)</strong></p>
+<blockquote class="blockquote">
+<p>Saya belajar bahwa pelaku usaha lapangan yang pragmatis justru sangat menghargai konsultan yang berani menyebutkan titik gagal sistem secara jujur—seperti ketergantungan pembaruan stok pada disiplin kasir dan batas keandalan <em>real-time</em>—dibanding janji manis tanpa celah. Selain itu, mengganti ukuran pasif ‘nol komplain’ dengan audit pencocokan 25 log harian serta menyediakan mode cadangan saat internet putus membuat risiko operasional menjadi terukur. Saya juga mencatat bahwa seluruh skenario ini masih berupa simulasi tertulis, sehingga disiplin staf memperbarui tabel dan efektivitas mode cadangan baru dapat dibuktikan selama masa <em>pilot</em> 2 minggu di lapangan.</p>
+</blockquote>
 </section>
 </section>
 <section id="d-hasil-evaluasi-dan-refleksi" class="level1">
@@ -617,37 +674,37 @@ ul.task-list li input[type="checkbox"] {
 <th>Unsur</th>
 <th>Awal</th>
 <th>Akhir</th>
-<th>Bukti/ID</th>
+<th>Bukti giliran</th>
 <th>Jenis bukti dan batas</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Persepsi/kesimpulan SWOT</td>
-<td>Khawatir klien menolak karena takut misinformasi harga/stok</td>
-<td>Klien menyetujui <em>pilot</em> 10 produk setelah dijelaskan batas sinkronisasi dan pagar <em>buffer</em></td>
-<td>U001 → U003</td>
-<td>Simulasi teks</td>
+<td>Khawatir klien menolak karena takut misinformasi harga/stok di jam ramai</td>
+<td>Klien menyetujui <em>pilot</em> 10 produk setelah dijelaskan batas sinkronisasi, pagar <em>buffer</em> <span class="math inline">\(&lt; 3\)</span> unit, dan <em>timestamp check</em></td>
+<td>U001 → U005</td>
+<td>Simulasi teks; belum menguji disiplin input kasir nyata</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>Berisiko menjanjikan sinkronisasi <em>real-time</em> tanpa batas</td>
-<td>Jujur mengungkapkan ketergantungan sistem pada disiplin pembaruan stok oleh staf</td>
-<td>U002</td>
+<td>Berisiko menjanjikan sinkronisasi <em>real-time</em> tanpa batas keandalan</td>
+<td>Lugas, jujur mengenai peran manusia memperbarui stok, dan fokus melindungi transaksi toko</td>
+<td>U003</td>
 <td>Simulasi teks</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
 <td>Hanya mengandalkan penguncian tabel resmi</td>
-<td>Merancang pagar <em>buffer</em> &lt;3 unit, audit pencocokan 25 log harian, dan mode cadangan putus koneksi</td>
-<td>U002, U003</td>
+<td>Merancang pagar <em>buffer</em> <span class="math inline">\(&lt; 3\)</span> unit, audit pencocokan 25 log harian, <em>stop-rule</em> 2 selisih, dan <em>timestamp check</em> 15 menit</td>
+<td>U003–U005</td>
 <td>Simulasi teks</td>
 </tr>
 <tr class="even">
 <td>Skill/kesiapan</td>
-<td>Mengandalkan indikator pasif “nol komplain”</td>
-<td>Mampu menetapkan rekonsiliasi harian dan mekanisme <em>fallback</em> saat sinkronisasi terhenti</td>
-<td>U003</td>
+<td>Mengandalkan ukuran pasif “nol komplain”</td>
+<td>Mampu menetapkan rekonsiliasi tutup toko dan degradasi aman (<em>graceful degradation</em>) saat internet putus</td>
+<td>U004–U005</td>
 <td>Demonstrasi Uji Ulang</td>
 </tr>
 </tbody>
@@ -676,28 +733,28 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>U001 / AI001</td>
-<td>Klien cemas salah info harga/stok merusak reputasi (A/K)</td>
-<td>Menggali alur pencatatan manual saat ini &amp; kesalahan yang dihindari</td>
-<td>Menjelaskan penggunaan buku/spreadsheet manual &amp; ketakutan stok kosong diklaim ada</td>
-<td>A membaik (Masalah operasional dipahami sebelum solusi ditawarkan)</td>
-<td>Menawarkan penguncian tabel &amp; pagar <em>buffer</em></td>
+<td>U001–U002 / AI001–AI002</td>
+<td>Pak Fajar lugas/pragmatis namun takut salah info harga/stok (A/K)</td>
+<td>Bertanya langsung pada alur pencatatan &amp; frekuensi perubahan stok (70% terpusat di 10 produk)</td>
+<td>Pak Fajar merinci penggunaan spreadsheet/buku kasir dan 10 produk terlaris</td>
+<td>A membaik (Komunikasi efisien &amp; tepat sasaran)</td>
+<td>Membatasi lingkup <em>pilot</em> pada 10 produk terlaris</td>
 </tr>
 <tr class="even">
-<td>U002 / AI002</td>
-<td>Klien butuh jaminan transparansi batas sistem (K)</td>
-<td>Menjelaskan penguncian tabel resmi, mengakui ketergantungan pada update staf, &amp; memasang pagar stok &lt;3 unit</td>
-<td>Mengapresiasi kejujuran batas sistem &amp; menanyakan ukuran uji coba</td>
-<td>K membaik (Memahami peran manusia menjaga akurasi data)</td>
-<td>Membatasi cakupan ke 10 produk terlaris</td>
+<td>U003–U004 / AI003–AI004</td>
+<td>Pak Fajar butuh jaminan batas keandalan &amp; cara evaluasi praktis (K/S)</td>
+<td>Mengunci tabel resmi, mengakui batas <em>real-time</em> akibat input kasir, memasang pagar <span class="math inline">\(&lt; 3\)</span> unit, &amp; menetapkan audit 25 log harian + <em>stop-rule</em></td>
+<td>Pak Fajar mengapresiasi kejujuran batas sistem dan menyetujui <em>pilot</em> 2 minggu</td>
+<td>K &amp; S membaik (Standar audit tutup toko disepakati)</td>
+<td>Menghindari klaim keandalan mutlak</td>
 </tr>
 <tr class="odd">
-<td>U003 / AI003</td>
-<td>Klien butuh bukti audit &amp; kesiapan gangguan teknis (S)</td>
-<td>Menetapkan audit 25 log harian, <em>stop-rule</em> 2 selisih, dan mode cadangan saat internet putus 30 menit</td>
-<td>Menyepakati persiapan data 10 produk terlaris</td>
-<td>S membaik (Kesepakatan uji dengan mitigasi gangguan tercapai)</td>
-<td>Evaluasi rekonsiliasi setiap tutup toko</td>
+<td>U005 / AI005–AI006</td>
+<td>Muncul skenario internet toko putus 20–30 menit di jam siang (S)</td>
+<td>Merancang <em>timestamp check</em> 15 menit yang mengalihkan pertanyaan stok ke admin WhatsApp sambil tetap menampilkan harga statis</td>
+<td>Pak Fajar menyetujui persiapan data 10 produk terlaris</td>
+<td>S membaik (Degradasi aman saat gangguan koneksi teruji)</td>
+<td>Mencegah bot memakai data stok usang</td>
 </tr>
 </tbody>
 </table>
@@ -715,7 +772,7 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Episode/ID</th>
-<th>Pesan personal/bantuan konkret</th>
+<th>Pesan personal/kepedulian</th>
 <th>Respons teramati</th>
 <th>Rasa aman, kepercayaan, keterbukaan</th>
 <th>Dampak ASK/SWOT dan batas inferensi</th>
@@ -723,51 +780,19 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>U002 / AI002</td>
-<td>Mengakui secara terbuka bahwa AI tidak akurat jika staf telat memperbarui tabel dan memberi pagar stok &lt;3 unit</td>
-<td>Klien merasa terlindungi dari janji berlebihan dan bersedia menjalankan uji coba</td>
-<td>Safety: Tinggi, Trust: Tinggi</td>
-<td>Kejujuran batas teknis meningkatkan kredibilitas solusi</td>
+<td>U003 &amp; U005</td>
+<td>Mengakui secara terbuka bahwa sistem tidak otomatis <em>real-time</em> jika kasir telat input (U003) dan menyiapkan pengaman <em>timestamp</em> 15 menit (U005)</td>
+<td>Pak Fajar merespons positif dan langsung berkomitmen menyiapkan data 10 produk terlaris besok pagi</td>
+<td>Kepercayaan dan rasa aman terbentuk karena potensi kerugian bisnis dimitigasi secara teknis</td>
+<td>Menunjukkan bahwa kejujuran batas keandalan memperkuat kesepakatan profesional dalam simulasi</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="uji-ulang-dan-pembelajaran" class="level2">
 <h2 class="anchored" data-anchor-id="uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Unsur</th>
-<th>Bukti/uraian</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Kendala baru atau peristiwa sejenis</td>
-<td>Simulasi terputusnya koneksi internet toko selama 30 menit di jam ramai yang menghambat pembaruan tabel stok (U003)</td>
-</tr>
-<tr class="even">
-<td>Respons awal dibanding uji ulang</td>
-<td>Respons awal pada U002 mengunci AI pada tabel resmi dan memasang <em>buffer</em> &lt;3 unit; pada uji ulang U003 menambahkan pengalihan otomatis ke mode daftar harga saja dan konfirmasi stok manual ke admin WhatsApp saat sinkronisasi terhenti</td>
-</tr>
-<tr class="odd">
-<td>Revisi rencana/dukungan</td>
-<td>Mengganti indikator pasif “nol komplain” menjadi audit rekonsiliasi 25 transaksi harian serta <em>stop-rule</em> 2 selisih</td>
-</tr>
-<tr class="even">
-<td>Indikator perbaikan</td>
-<td>Terhindarnya janji ketersediaan barang kosong selama gangguan sinkronisasi dan terukurnya disiplin pembaruan stok staf</td>
-</tr>
-<tr class="odd">
-<td>Transfer dan keterbatasan</td>
-<td>Dapat diterapkan pada sistem pemesanan inventaris usaha kecil lainnya, tetapi hasil simulasi tertulis ini belum membuktikan ketahanan operasional nyata saat trafik pesanan tinggi</td>
-</tr>
-</tbody>
-</table>
+<p>Pada uji ulang (AI005–U005), klien memunculkan gangguan internet putus selama 20–30 menit pada jam siang yang membuat staf kasir tidak dapat memperbarui tabel stok daring. Mahasiswa merespons secara adaptif dengan menambahkan mekanisme <em>timestamp check</em> 15 menit: apabila tabel stok tidak tersinkronisasi lebih dari 15 menit pada jam operasional, bot otomatis beralih ke mode cadangan aman yang hanya menampilkan daftar harga resmi dan mengalihkan pengecekan stok langsung ke admin WhatsApp toko agar data lama tidak pernah dipakai untuk menjanjikan ketersediaan barang.</p>
+<p>Batas bukti: seluruh percakapan ini berlangsung dalam simulasi tertulis, sehingga tingkat kepatuhan staf kasir memperbarui tabel pada jam sibuk dan keandalan koneksi aktual baru dapat diukur selama masa <em>pilot</em> 2 minggu di toko.</p>
 </section>
 <section id="penilaian-enam-dimensi" class="level2">
 <h2 class="anchored" data-anchor-id="penilaian-enam-dimensi">Penilaian enam dimensi</h2>
@@ -781,7 +806,7 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Dimensi</th>
-<th>Skor 1-4/BT</th>
+<th>Skor 1–4/BT</th>
 <th>ID dan kutipan bukti</th>
 <th>Alasan sesuai indikator</th>
 </tr>
@@ -790,38 +815,38 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Tujuan dan konteks</td>
 <td>4</td>
-<td>U001, U003 (“10 produk terlaris”, “audit pencocokan 25 log chat”)</td>
-<td>Tujuan <em>pilot</em> 2 minggu dirumuskan dengan lingkup terbatas, audit harian, dan aturan penghentian jelas.</td>
+<td>U003, U004 (“10 produk terlaris”, “25 sampel log chat harian”)</td>
+<td>Tujuan <em>pilot</em> 2 minggu dirumuskan dengan lingkup terbatas, audit tutup toko, dan <em>stop-rule</em> jelas.</td>
 </tr>
 <tr class="even">
 <td>Persepsi dan validasi profil/status</td>
 <td>4</td>
-<td>U001, AI001, U002</td>
-<td>Menggali alur pencatatan manual klien lalu memvalidasi risiko selisih stok tanpa janji berlebihan.</td>
+<td>U001, U002, U003 (“sistem ini tidak bisa menjamin data stok 100% real-time jika staf kasir terlambat memperbarui tabel”)</td>
+<td>Menyampaikan pesan secara lugas sesuai karakter klien serta mengakui batas keandalan sistem secara terbuka.</td>
 </tr>
 <tr class="odd">
 <td>Pemilihan dan urutan repertoar</td>
 <td>4</td>
-<td>U001 → U002 → U003</td>
-<td>Urutan logis: <em>Discovery</em> Alur Stok → Penguncian &amp; Pagar <em>Buffer</em> → Audit Harian &amp; Mode Putus Koneksi.</td>
+<td>U001 → U002 → U003 → U004 → U005</td>
+<td>Urutan sistematis: <em>Discovery</em> Cepat <span class="math inline">\(\rightarrow\)</span> Penguncian Tabel &amp; Pagar <span class="math inline">\(&lt; 3\)</span> Unit <span class="math inline">\(\rightarrow\)</span> Audit 25 Log <span class="math inline">\(\rightarrow\)</span> <em>Timestamp Check</em> Putus Koneksi.</td>
 </tr>
 <tr class="even">
 <td>Eksekusi jelas, peduli dan konsisten</td>
 <td>4</td>
-<td>U002, U003 (“tidak otomatis akurat… jika staf terlambat memperbarui tabel”, “stok di bawah 3 unit”)</td>
-<td>Komunikasi transparan mengenai batas keandalan sinkronisasi dan menjaga kendali pemilik toko.</td>
+<td>U003, U004, U005 (“tidak akan pernah menebak stok memakai data lama”)</td>
+<td>Komunikasi langsung pada inti, jujur mengenai titik gagal, dan konsisten melindungi reputasi toko.</td>
 </tr>
 <tr class="odd">
 <td>Evaluasi dan adaptasi</td>
 <td>4</td>
-<td>U003</td>
-<td>Mengganti indikator komplain dengan rekonsiliasi harian serta menguji ulang skenario putus koneksi 30 menit.</td>
+<td>AI003–U004, AI005–U005</td>
+<td>Mengganti indikator pasif “nol komplain” dengan audit 25 log harian dan merancang mode cadangan saat internet putus 30 menit.</td>
 </tr>
 <tr class="even">
 <td>Refleksi dan lesson learned</td>
 <td>4</td>
-<td>U003, Bagian D</td>
-<td>Menunjukkan koreksi terhadap <em>overclaim</em> sinkronisasi <em>real-time</em> dan mengakui batas simulasi tertulis.</td>
+<td>U006, Bagian D</td>
+<td>Merumuskan koreksi atas klaim <em>real-time</em> mutlak, nilai kejujuran batas teknis, dan mengakui batas simulasi tertulis.</td>
 </tr>
 </tbody>
 </table>
@@ -830,12 +855,12 @@ ul.task-list li input[type="checkbox"] {
 <section id="refleksi-dan-lesson-learned-mahasiswa" class="level2">
 <h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</h2>
 <ul>
-<li><strong>Dugaan yang dikoreksi:</strong> Mengira istilah “integrasi <em>real-time</em>” dan indikator “nol komplain” cukup untuk meyakinkan klien; kenyataannya keandalan sistem tetap dibatasi oleh kedisiplinan input manusia dan koneksi jaringan, sehingga pagar <em>buffer</em> dan audit harian wajib dijelaskan sejak awal.</li>
-<li><strong>Stimulus efektif/tidak efektif:</strong> Tidak efektif: Menjanjikan data pasti selalu sinkron tanpa batas keandalan. Efektif: Mengakui ketergantungan pembaruan staf, menetapkan <em>buffer</em> &lt;3 unit, dan menyediakan mode cadangan saat koneksi terputus.</li>
-<li><strong>Pertumbuhan PASK/ASK diri:</strong> Mengasah ketelitian arsitektur data dan etika komunikasi teknis dengan tidak menyembunyikan titik gagal (<em>single point of failure</em>) sistem.</li>
-<li><strong>Relasi:</strong> Pemilik usaha membangun kepercayaan jangka panjang ketika konsultan ikut memikirkan perlindungan reputasi bisnisnya saat sistem terganggu.</li>
-<li><strong>Preferensi, peran, budaya:</strong> Gaya komunikasi berbasis mitigasi risiko dan bukti rekonsiliasi sangat sesuai dengan kebutuhan pengelola usaha operasional.</li>
-<li><strong>Pelajaran untuk situasi berikutnya:</strong> Selalu pasang mekanisme degradasi aman (<em>graceful degradation</em>) dan kriteria penghentian setiap kali menawarkan sistem berbasis data waktu nyata.</li>
+<li><strong>Dugaan yang dikoreksi:</strong> Awalnya saya mengira istilah “integrasi <em>real-time</em>” dan indikator “nol komplain” cukup untuk meyakinkan klien; kenyataannya keandalan stok sangat bergantung pada disiplin input staf kasir dan stabilitas internet, sehingga pagar <em>buffer</em> <span class="math inline">\(&lt; 3\)</span> unit dan <em>timestamp check</em> wajib dijelaskan sejak awal.</li>
+<li><strong>Stimulus efektif/tidak efektif:</strong> Tidak efektif: Menjanjikan akurasi stok 100% tanpa menyebut batas sinkronisasi manusia. Efektif: Pengakuan jujur batas <em>real-time</em>, pagar stok <span class="math inline">\(&lt; 3\)</span> unit, audit pencocokan 25 log harian, dan <em>timestamp check</em> 15 menit saat koneksi putus.</li>
+<li><strong>Pertumbuhan PASK/ASK diri:</strong> Mengasah ketelitian arsitektur sistem informasi dan etika komunikasi profesional dengan memetakan titik gagal (<em>single point of failure</em>) secara transparan.</li>
+<li><strong>Relasi:</strong> Pengelola usaha membangun kepercayaan kuat ketika penyedia solusi ikut merancang mekanisme pengaman saat sistem mengalami gangguan lapangan.</li>
+<li><strong>Preferensi, peran, budaya:</strong> Gaya komunikasi ringkas, berbasis angka, dan langsung pada solusi mitigasi sangat sesuai dengan karakter pengelola usaha operasional.</li>
+<li><strong>Pelajaran untuk situasi berikutnya:</strong> Selalu pasang mekanisme degradasi aman (<em>graceful degradation</em>) berbasis <em>timestamp</em> dan kriteria penghentian pada setiap sistem yang bergantung pada pembaruan data waktu nyata.</li>
 </ul>
 </section>
 <section id="tindak-lanjut-dan-batas-bukti" class="level2">
@@ -861,24 +886,24 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Menyiapkan tabel harga &amp; stok 10 produk terlaris</td>
-<td>Faiq &amp; Klien</td>
+<td>Menyiapkan tabel harga &amp; stok 10 produk terlaris dengan pagar <em>buffer</em> <span class="math inline">\(&lt; 3\)</span></td>
+<td>Faiq &amp; Pak Fajar</td>
 <td>14 Oktober 2026</td>
 <td>Spreadsheet Terstruktur</td>
-<td>10 produk siap dengan ambang <em>buffer</em> &lt;3</td>
-<td>Rencana</td>
+<td>10 produk siap &amp; <em>timestamp check</em> 15 menit aktif</td>
+<td>Rencana; belum dilaksanakan di luar sesi</td>
 </tr>
 <tr class="even">
-<td>Menjalankan <em>pilot</em> 2 minggu &amp; audit 25 log harian</td>
+<td>Menjalankan <em>pilot</em> 2 minggu &amp; audit pencocokan 25 log tutup toko</td>
 <td>Faiq Fadhlul Bahri</td>
 <td>15–29 Oktober 2026</td>
 <td>Lembar Rekonsiliasi</td>
-<td>Nol selisih harga &amp; prosedur <em>fallback</em> teruji</td>
-<td>Rencana</td>
+<td>Nol selisih harga &amp; mode cadangan teruji</td>
+<td>Rencana; belum dilaksanakan di luar sesi</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Konfirmasi akhir:</strong> U001 &amp; U003 (Identitas, tujuan, hasil, dan refleksi telah dikonfirmasi sesuai).</p>
+<p><strong>Konfirmasi akhir:</strong> U001 &amp; U006 (Identitas, tujuan, transkrip dialog, hasil evaluasi, dan batas bukti telah dikonfirmasi sesuai).</p>
 </section>
 <section id="bobot-dan-nilai-akhir-uts" class="level2">
 <h2 class="anchored" data-anchor-id="bobot-dan-nilai-akhir-uts">Bobot dan nilai akhir UTS</h2>
