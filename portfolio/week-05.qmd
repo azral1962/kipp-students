@@ -82,6 +82,22 @@ Saya mewawancarai S.N.K. untuk menguji dugaan bahwa Gemini Academic Fellows akan
 
 S.N.K. mengonfirmasi pernyataan ini dengan jawaban "saling melengkapi kok" dan saran perlunya event yang melibatkan kedua peran jika memungkinkan, namun tetap aman jika berjalan terpisah karena fokus berbeda. Jawaban ini mendukung kemungkinan kerja sama. Jadwal, izin, dan kesediaan pelaksana masih terbuka.
 
+### Wawancara lanjutan dengan pertanyaan terbuka {#discovery-snk}
+
+Pada wawancara awal, saya menyebut Fellows, workbook, dan klinik bedah jurnal sebelum bertanya apakah perannya tumpang tindih. Kali ini saya meminta S.N.K. menjelaskan kebutuhan mahasiswa berdasarkan pengalamannya sebagai GSA. Saya membiarkan narasumber memilih sendiri contoh masalahnya.
+
+**Transkrip WhatsApp · 19.34**
+
+> **Saya** — Selama lu jadi GSA, menurut lu apa aja kebutuhan mahasiswa terkait pendampingan akademik yang masih belum terakomodasi? Terus, sejauh yang lu amati, kendala apa yang paling sering mereka hadapi?
+>
+> **S.N.K.** — Dari pengalaman gw selama jadi GSA, sebenernya mahasiswa udah cukup familiar sama penggunaan Gemini. Cuma, mereka masih sering kesulitan dalam memvalidasi informasi yang dihasilkan AI. Contohnya, ketika mencari referensi jurnal, mereka masih bingung cara menelusuri sumber asli dan memastikan kredibilitasnya. Sementara itu, kegiatan GSA selama ini lebih banyak berfokus pada pengenalan fitur dan penyelenggaraan event, sehingga kebutuhan akan pendampingan akademik yang lebih personal dan praktis belum sepenuhnya terpenuhi.
+
+![Pertanyaan terbuka dan jawaban S.N.K. tentang pengalaman mendampingi mahasiswa sebagai GSA.](../assets/portfolio/week-05-discovery-snk.png)
+
+**Bagaimana jawaban itu mengubah rumusan masalah saya.** Semula saya ingin mengetahui siapa yang sebaiknya mendampingi mahasiswa. S.N.K. menunjukkan satu perbedaan yang luput dari pertanyaan awal saya. Mahasiswa bisa terbiasa memakai Gemini sekaligus kesulitan memeriksa referensi yang dihasilkannya. Dalam contoh jurnal, ada dua pekerjaan yang perlu saya bedakan, yaitu menemukan sumber asli dan menilai kredibilitasnya.
+
+**Rumusan saya setelah mendengar S.N.K.** Mahasiswa yang mencari referensi jurnal dengan bantuan AI membutuhkan latihan menelusuri sumber asli dan menilai apakah sumber itu layak digunakan. Menurut pengalaman S.N.K., kegiatan GSA lebih sering berfokus pada pengenalan fitur dan acara. Pertanyaan yang ingin saya uji berikutnya adalah di langkah mana mahasiswa paling membutuhkan pendampingan saat memeriksa satu referensi.
+
 ## Analisis komunikasi
 
 **Titik balik.** Saat saya menyebut kembali indikator yang dipakai untuk menilai GSA, narasumber bisa mengoreksi pemahaman saya. Saya lalu memakai satu kasus untuk menguji batas peran. Jika mahasiswa sudah mengenal alat tetapi belum bisa menunjukkan kalimat yang mendukung tugasnya, siapa yang tepat untuk membantu?

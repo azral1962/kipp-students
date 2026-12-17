@@ -37,6 +37,23 @@ Saya meminta S.N.K. memeriksa dua klaim dengan [dua format instruksi](#uji-korek
 | [X · Instruksi A](../assets/portfolio/week-07-kartu-x.txt) | 48 detik | Lokasi benar di paragraf 1. Kata “semua” keliru karena hanya 5 dari 8 mahasiswa yang berhasil. | “5 dari 8 mahasiswa menunjukkan sel yang tepat.” |
 | [Y · Instruksi B](../assets/portfolio/week-07-kartu-y.txt) | 25 detik | S.N.K. mencentang “Lokasi cocok” dan membiarkan “Jumlah sesuai” kosong. | “6 dari 9 mahasiswa menunjukkan titik yang tepat.” |
 
+**Transkripsi jawaban S.N.K. di WhatsApp · 23.25**
+
+> KARTU X – Instruksi A
+>
+> - Lokasi benar karena informasi tersebut terdapat pada paragraf 1.
+> - Angka salah karena hanya 5 dari 8 mahasiswa yang menunjukkan sel yang tepat.
+> - Koreksi: 5 dari 8 mahasiswa menunjukkan sel yang tepat.
+>
+> KARTU Y – Instruksi B
+>
+> - `[x]` Lokasi cocok.
+> - `[ ]` Jumlah sesuai.
+>
+> Koreksi: 6 dari 9 mahasiswa menunjukkan titik yang tepat.
+>
+> Komentar sebagai peserta simulasi
+
 **Komentar S.N.K. setelah mencoba kedua kartu**
 
 > Menurut gue, Kartu Y lebih cepat dan jelas karena tinggal centang sesuai kondisi dan tulis bagian yang salah. Kalau Kartu X, gue harus mikir dulu seberapa detail alasan yang perlu ditulis.
@@ -124,6 +141,44 @@ Saya menguji satu perubahan pada tabel yang sama di [lima laporan UTS](week-08.q
 
 Untuk mengulang pemeriksaan dari direktori utama repositori, jalankan `python assets/portfolio/week-07-cek.py.txt`.
 
+#### Keluaran lengkap skrip pemeriksaan 30 sel {#output-30-sel}
+
+Setiap baris mewakili satu sel sasaran. Dua kolom kandidat menunjukkan berapa sel yang cocok dengan petunjuk sebelum dan sesudah nama kolom ditambahkan. Nilai `1` pada `sesuai_kunci` berarti alamat dan isi sel cocok dengan kunci. Kolom terakhir menunjukkan nomor baris dalam laporan sumber.
+
+```text
+sesi,baris,kolom,kandidat_tanpa_kolom,kandidat_dengan_kolom,sesuai_kunci,baris_sumber
+1,Attitude,Awal,2,1,1,282
+1,Attitude,Akhir,2,1,1,282
+1,Knowledge,Awal,2,1,1,283
+1,Knowledge,Akhir,2,1,1,283
+1,Skill,Awal,2,1,1,284
+1,Skill,Akhir,2,1,1,284
+2a,Attitude,Awal,2,1,1,244
+2a,Attitude,Akhir,2,1,1,244
+2a,Knowledge,Awal,2,1,1,245
+2a,Knowledge,Akhir,2,1,1,245
+2a,Skill,Awal,2,1,1,246
+2a,Skill,Akhir,2,1,1,246
+2b,Attitude,Awal,2,1,1,242
+2b,Attitude,Akhir,2,1,1,242
+2b,Knowledge,Awal,2,1,1,243
+2b,Knowledge,Akhir,2,1,1,243
+2b,Skill,Awal,2,1,1,244
+2b,Skill,Akhir,2,1,1,244
+3a,Attitude,Awal,2,1,1,243
+3a,Attitude,Akhir,2,1,1,243
+3a,Knowledge,Awal,2,1,1,244
+3a,Knowledge,Akhir,2,1,1,244
+3a,Skill,Awal,2,1,1,245
+3a,Skill,Akhir,2,1,1,245
+3b,Attitude,Awal,2,1,1,263
+3b,Attitude,Akhir,2,1,1,263
+3b,Knowledge,Awal,2,1,1,264
+3b,Knowledge,Akhir,2,1,1,264
+3b,Skill,Awal,2,1,1,265
+3b,Skill,Akhir,2,1,1,265
+```
+
 ### Menguji instruksi baru dengan sumber berbentuk tabel
 
 Saat rekan menanyakan nomor tabel, saya masih meminta satu kalimat. Jawaban saya waktu itu menyulitkan orang yang sedang membaca angka. Dalam revisi ini saya mencoba sendiri petunjuk baru pada [artikel yang dibahas di W09](week-09.qmd#cek-sumber).
@@ -187,6 +242,28 @@ AI membantu membuat contoh fiktif, matriks fitur, dan ilustrasi percakapan di ba
 | [Rekonstruksi praktik W10](week-10.qmd#praktik-h0) | Rekan menyerahkan satu baris dan mempertanyakan apakah kolom terakhir juga harus memuat hal yang belum terbukti. | Saya memecah instruksi terakhir menjadi dua keluaran. Perubahannya terlihat pada baris latihan di atas. |
 
 Dua catatan lanjutan itu membantu saya memperbaiki lembar kerja. Keduanya belum mengukur kecepatan koreksi versi dua centang.
+
+#### Catatan yang mendasari perubahan instruksi {#catatan-w09-w10}
+
+Tanggal berikut menunjukkan kapan catatan masuk ke repositori. Pada W10, H+4 dihitung sejak hari kesepakatan.
+
+**W09 · [Catatan demo, 1 Desember 2026](https://github.com/vescentongit/kipp-students/blob/50504351d256f565fe7260902d7e90ab0b47f691/portfolio/week-09.qmd#L79)**
+
+Dalam catatan demo, saya memparafrasekan pertanyaan rekan dan tanggapan saya sebagai berikut.
+
+> **Rekan:** Ingin tahu apakah mahasiswa bisa mengisi mandiri dan berapa lama satu jawaban diperiksa.
+>
+> **Saya:** Mengusulkan uji satu baris tanpa petunjuk lisan dan mencatat waktu pemeriksaan.
+
+Pertanyaan kedua saya uji bersama S.N.K. dengan mencatat waktu pemeriksaan tiap kartu, ketepatan koreksi, dan pertanyaan ulang.
+
+**W10 · [Rekonstruksi praktik H+4, 6 Desember 2026](https://github.com/vescentongit/kipp-students/blob/bc6847e6bfbd06465433abbb97fce34ce2e7c9c0/portfolio/week-10.qmd#L124-L126)**
+
+> **Rekan:** “Udah aku isi. Kolom terakhir bikin aku mikir, ini kesimpulannya aja atau mesti tulis juga yang belum bisa dibuktiin?”
+>
+> **Saya:** “Udah cukup, Kak, makasih. Aku tambahin instruksi buat nulis dua hal di kolom terakhir: klaim yang didukung dan satu hal yang belum bisa disimpulkan. Untuk latihan ini cukup sampai revisi instruksi dulu.”
+
+Pada contoh empat dari enam peserta, angka itu menjawab pertanyaan tentang hasil yang diamati. Untuk menyimpulkan bahwa contoh latihan menyebabkan keberhasilan, pembaca masih memerlukan pembanding. Karena itu saya meminta kedua jawaban secara terpisah.
 
 ### Uji waktu dengan rekan {#uji-koreksi}
 
