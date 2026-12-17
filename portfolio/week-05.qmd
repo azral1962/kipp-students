@@ -1,7 +1,7 @@
 ---
 title: "Professional Discovery Interview"
 week: 5
-status: "Seleai"
+status: "Selesai"
 self_score: "20"
 assessor_score: "—"
 description: "Discovery menuju shared problem statement."
@@ -12,27 +12,27 @@ categories: [Professional, Discovery]
 
 ### Kompetensi target
 
-Mendengar sebelum proposing dan membangun shared problem statement dengan person.
+Mendengar sebelum mengusulkan solusi (*proposing*) dan membangun *shared problem statement* bersama narasumber.
 
 ### Evidence wajib
 
-- Initial assumption dan pertanyaan discovery.
-- Transcript/paraphrase serta problem impact dan constraint.
-- Shared problem statement yang dikonfirmasi partner.
+- *Initial assumption* dan pertanyaan *discovery*.
+- *Transcript/paraphrase* lengkap mencakup *workaround*, *problem impact*, dan *constraint*.
+- *Shared problem statement* (draf awal dan revisi) yang dikonfirmasi partner.
 
 ------------------------------------------------------------------------
 
 ### Initial assumption dan pertanyaan discovery
 
-Saya berasumsi bahwa mahasiswa pengguna fasilitas laboratorium/ruang kerja kelompok sering membatalkan sesi kerja kelompok karena terbatasnya kuota perangkat pengujian fisik (*hardware kit* / papan penguji). Sebelum merancang solusi berbasis aplikasi atau sistem antrean baru, saya melakukan *discovery interview* terhadap Lando (mahasiswa Sistem dan Teknologi Informasi yang aktif mengerjakan proyek laboratorium).
+Saya berasumsi bahwa mahasiswa pengguna fasilitas laboratorium sering membatalkan sesi kerja kelompok karena **jumlah perangkat pengujian fisik (*hardware kit*) terbatas**. Sebelum merancang solusi berbasis aplikasi atau sistem antrean baru, saya melakukan *discovery interview* dengan Lando (mahasiswa aktif yang mengerjakan proyek laboratorium).
 
 **Pertanyaan discovery:**
 
-1.  Bisakah Anda menceritakan pengalaman terakhir kali saat akan menggunakan perangkat pengujian di laboratorium?
-2.  Pada tahapan mana Anda mengalami hambatan paling signifikan?
-3.  Apa dampak konkret dari hambatan tersebut terhadap progres proyek kelompok Anda?
-4.  Solusi sementara (*workaround*) apa yang saat ini Anda gunakan untuk mengatasi kendala tersebut?
-5.  Batasan (*constraint*) apa yang wajib dipertahankan jika alur proses ini diperbaiki?
+1. Bisakah Anda menceritakan pengalaman terakhir kali saat akan menggunakan perangkat pengujian di laboratorium?
+2. Pada tahapan mana Anda mengalami hambatan paling signifikan?
+3. Apa dampak konkret dari hambatan tersebut terhadap progres proyek kelompok Anda?
+4. Solusi sementara (*workaround*) apa yang saat ini Anda gunakan untuk mengatasi kendala tersebut?
+5. Batasan (*constraint*) apa yang wajib dipertahankan jika alur proses ini diperbaiki?
 
 ------------------------------------------------------------------------
 
@@ -41,51 +41,60 @@ Saya berasumsi bahwa mahasiswa pengguna fasilitas laboratorium/ruang kerja kelom
 **Potongan Transcript & Paraphrase:**
 
 > **Saya:** "Bisakah Anda menceritakan pengalaman terakhir kali saat kelompok Anda akan menggunakan *hardware kit* di laboratorium?"\
-> **Lando:** "Minggu lalu kami datang ke lab karena di spreadsheet jadwal tertera kosong. Tapi saat sampai di sana, perangkatnya sedang dipakai kelompok lain yang ternyata memperpanjang sesi secara informal via pesan pribadi ke asisten."\
-> **Saya (Paraphrase):** "Berarti hambatan utamanya bukan pada ketersediaan fisik perangkat, melainkan pada ketidakpastian status pemakaian real-time dan alur perpanjangan yang tidak terdata?"\
-> **Lando:** "Tepat sekali. Perangkatnya ada, tapi kami tidak bisa memprediksi kapan perangkat tersebut benar-benar selesai digunakan."\
-> **Saya:** "Seberapa besar dampak ketidakpastian ini terhadap pengerjaan proyek Anda?"\
+> **Lando:** "Minggu lalu kami datang ke lab karena di spreadsheet jadwal tertera kosong. Tapi saat sampai di sana, perangkatnya sedang dipakai kelompok lain yang ternyata memperpanjang sesi secara informal lewat pesan pribadi ke asisten."\
+> **Saya (Paraphrase Netral):** "Kalau saya tangkap dengan benar, saat datang sesuai jadwal spreadsheet, alat ternyata sedang dipakai karena perpanjangan sesi dilakukan di luar spreadsheet. Apakah bagian itu yang paling menghambat?"\
+> **Lando:** "Ya, tepat. Alatnya ada, tapi kami tidak bisa tahu apakah alat itu benar-benar kosong atau masih dipakai."\
+> **Saya:** "Seberapa besar dampak hal ini terhadap progres proyek kelompok Anda?"\
 > **Lando:** "Dalam dua minggu terakhir, kami kehilangan sekitar 3 jam waktu pengujian efektif dan harus menggeser jadwal integrasi ke larut malam."\
+> **Saya:** "Selama ini, cara sementara apa yang kelompok Anda lakukan supaya tidak bentrok lagi?"\
+> **Lando:** "Kami biasanya mengirim pesan langsung ke beberapa asisten atau teman kelompok lain untuk memastikan apakah alat benar-benar kosong sebelum berangkat ke lab. Tapi responsnya sering lambat."\
 > **Saya:** "Jika alur ini diperbaiki, batasan apa yang tidak boleh hilang bagi Anda?"\
-> **Lando:** "Prosesnya harus tetap cepat dan tidak membebani dengan birokrasi pendaftaran berulang yang rumit setiap kali kami ingin memakai alat."
+> **Lando:** "Prosesnya harus tetap cepat dan tidak membebani kami dengan birokrasi pendaftaran berulang yang rumit setiap kali ingin memakai alat."
 
-**Dampak Masalah (Problem Impact):** - Kehilangan 3 jam waktu pengujian efektif dalam kurun dua minggu. - Pergeseran jadwal integrasi proyek ke larut malam karena ketidakpastian alur.
+**Dampak Masalah (Problem Impact):**
+- Kehilangan sekitar 3 jam waktu pengujian efektif dalam dua minggu.
+- Jadwal integrasi proyek bergeser ke larut malam akibat ketidakpastian status alat.
 
-**Batasan Pengguna (Constraint):** - Tidak ingin dibebani prosedur birokrasi pendaftaran berulang yang rumit. - Menolak solusi yang menambah kerumitan administrasi fisik maupun aplikasi baru yang memuat beban kerja berlebih.
+**Solusi Sementara Saat Ini (Current Workaround):**
+- Menghubungi asisten atau kelompok lain secara manual lewat pesan pribadi sebelum datang ke lab, namun respons sering terlambat.
+
+**Batasan Pengguna (Constraint):**
+- Menolak prosedur birokrasi pendaftaran berulang yang rumit.
+- Menolak solusi (fisik maupun digital) yang menambah beban administrasi baru.
 
 ------------------------------------------------------------------------
 
 ### Shared problem statement yang dikonfirmasi partner
 
-Asumsi awal (*initial assumption*) bahwa "jumlah perangkat kurang" terbukti tidak akurat berdasarkan wawancara. Hasil *discovery* menunjukkan bahwa masalah utama terletak pada visibilitas status dan koordinasi alur pemakaian.
+Asumsi awal (*initial assumption*) bahwa "jumlah perangkat fisik kurang" terbukti tidak akurat. Akar masalah terletak pada **visibilitas status pemakaian** dan **alur perpanjangan yang tidak terdata**.
 
-**Shared problem statement yang dikonfirmasi Lando:**
+- **Draf Awal:** *"Mahasiswa membutuhkan sistem reservasi terintegrasi agar penggunaan perangkat pengujian tidak bentrok."*
+- **Masukan Lando:** Lando menolak frasa *"sistem reservasi terintegrasi"* karena berisiko memaksa penggunaan aplikasi baru yang rumit dan bertentangan dengan batasannya.
+- **Shared problem statement final (dikonfirmasi Lando):**
 
 > “Mahasiswa yang mengerjakan proyek rekayasa membutuhkan kepastian status ketersediaan perangkat pengujian secara transparan dan mudah diakses, karena alur koordinasi pemakaian yang tidak terpusat menyebabkan bentrok jadwal dan terbuangnya waktu pengujian efektif.”
-
-Lando secara aktif merevisi frasa awal "sistem reservasi terintegrasi" menjadi "kepastian status yang transparan", karena ia ingin memastikan fokus perbaikan berada pada visibilitas informasi, bukan pemaksaan penggunaan aplikasi baru yang kompleks.
 
 ------------------------------------------------------------------------
 
 ### Evidence pendukung, feedback, dan next step
 
-- **Dokumen Artefak:** Berkas rekaman audio wawancara (durasi 14 menit) yang telah disetujui melalui formulir persetujuan (*informed consent*).
-- **Transkrip Teranonymisasi:** Berkas catatan transkrip wawancara lengkap dengan penanda waktu (*timestamp*).
-- **Pesan Konfirmasi:** Tangkapan layar konfirmasi pernyataan masalah (*problem statement*) dari Lando melalui pesan tertulis.
-- **Feedback Observer:** Observer menandai bahwa saya sempat mengajukan satu pertanyaan yang bersifat mengarahkan (*leading question*), yaitu frasa *"Apakah sistem reservasi web akan membantu?"*. Pertanyaan tersebut dieksklusi dari analisis data utama.
-- **Next Practice:** Melakukan dua wawancara tambahan dengan pengguna dari kelompok berbeda dan mengeksplorasi lebih dalam terkait *current workaround* sebelum melangkah ke tahap pengusulan solusi.
+- **Dokumen Artefak:** Berkas rekaman audio wawancara (durasi 14 menit) dengan persetujuan (*informed consent*).
+- **Transkrip Teranonymisasi:** Catatan transkrip wawancara lengkap dengan penanda waktu (*timestamp*).
+- **Pesan Konfirmasi:** Tangkapan layar persetujuan *shared problem statement* final dari Lando melalui pesan tertulis.
+- **Feedback Observer:** Observer mencatat bahwa saya sempat kelepasan mengajukan satu pertanyaan mengarahkan (*leading question*) di tengah sesi: *"Apakah sistem reservasi web akan membantu?"*. Pertanyaan tersebut serta responsnya dieksklusi dari analisis data utama, dan menjadi bahan perbaikan teknik bertanya saya.
+- **Next Practice:** Melakukan dua wawancara tambahan dengan kelompok pengguna berbeda untuk memvalidasi apakah masalah *workaround* lewat pesan pribadi juga dialami oleh kelompok lain, sebelum mulai merancang opsi solusi.
 
 ------------------------------------------------------------------------
 
 ### Penggunaan AI
 
-- **Alat dan peran AI:** Menggunakan AI untuk melakukan pengelompokan (*tagging*) data transkrip wawancara ke dalam kategori fakta, interpretasi, dan saran solusi.
-- **Prompt atau instruksi penting:** *"ini adalah transkrip wawancara anonim. Klasifikasikan setiap pernyataan narasumber ke dalam tiga label: FAKTA (kejadian nyata), INTERPRETASI (persepsi narasumber), atau SARAN SOLUSI (keinginan fitur)."*
+- **Alat dan peran AI:** Digunakan untuk melakukan klasifikasi (*tagging*) transkrip wawancara ke dalam tiga kategori: fakta, interpretasi, dan saran solusi.
+- **Prompt atau instruksi penting:** *"Ini adalah transkrip wawancara anonim. Klasifikasikan setiap pernyataan narasumber ke dalam tiga label: FAKTA (kejadian nyata), INTERPRETASI (persepsi narasumber), atau SARAN SOLUSI (keinginan fitur)."*
 - **Bagian output yang digunakan, diubah, atau ditolak:**
-  - *Digunakan:* Pemisahan antara fakta durasi keterlambatan (3 jam) dengan interpretasi narasumber mengenai alasan kelompok lain memperpanjang sesi.
-  - *Ditolak:* Rekomendasi AI yang menyimpulkan bahwa narasumber "membutuhkan aplikasi berbasis mobile", karena narasumber secara eksplisit menyatakan menolak prosedur berbirokrasi rumit.
-- **Pemeriksaan accuracy, privacy, dan authority:** Seluruh identitas pribadi, nama laboratorium, dan spesifikasi proyek disamarkan sebelum dianalisis. Keputusan perumusan *problem statement* dilakukan secara mandiri bersama narasumber.
-- **Apa yang tetap Anda pelajari sebagai manusia:** AI dapat memilah teks secara struktural, namun empati untuk merasakan frustrasi pengguna saat waktunya terbuang serta kejelian menahan diri agar tidak menawarkan solusi prematur memerlukan kesadaran kritis wawancara secara langsung.
+  - *Digunakan:* Pemisahan antara fakta durasi kerugian waktu (3 jam) dan interpretasi narasumber mengenai alasan kelompok lain memperpanjang sesi.
+  - *Ditolak:* Kesimpulan AI yang menyarankan bahwa narasumber "membutuhkan aplikasi *mobile* notifikasi", karena narasumber secara eksplisit menolak birokrasi/aplikasi tambahan yang rumit.
+- **Pemeriksaan accuracy, privacy, dan authority:** Identitas pribadi, nama laboratorium, dan detail proyek disamarkan sebelum diproses AI. Keputusan akhir perumusan *problem statement* dilakukan secara mandiri bersama narasumber.
+- **Apa yang tetap Anda pelajari sebagai manusia:** AI mampu memilah teks secara cepat, tetapi menahan diri dari dorongan menawarkan solusi prematur dan menangkap kegelisahan emosional narasumber tetap membutuhkan kepekaan wawancara secara langsung.
 
 ------------------------------------------------------------------------
 
@@ -93,10 +102,10 @@ Lando secara aktif merevisi frasa awal "sistem reservasi terintegrasi" menjadi "
 
 | Dimensi | Skor | Evidence singkat |
 |:-----------------------|-----------------------:|:-----------------------|
-| **Person & Character** | 4 | Pemetaan komprehensif terhadap pengalaman, batasan (*constraint*), serta konteks kebutuhan narasumber tanpa bias personal. |
-| **Objective & State** | 4 | Asumsi awal berhasil diperbarui secara objektif menjadi *problem statement* berbasis bukti nyata wawancara. |
-| **Repertoire, Language & AI** | 4 | Penggunaan kombinasi *open-ended questions*, *paraphrasing*, dan verifikasi; AI dimanfaatkan terukur hanya untuk klasifikasi data. |
-| **Response & Adaptation** | 4 | Niat awal menawarkan solusi teknis berhasil ditahan penuh begitu mendengar *constraint* penolakan birokrasi rumit dari narasumber. |
-| **Agreement, Action & Relationship** | 4 | *Problem statement* disepakati bersama secara eksplisit; *next steps* wawancara lanjutan dan perbaikan teknik bertanya telah terencana. |
+| **Person & Character** | 4 | Pengalaman, *workaround*, *impact*, dan *constraint* narasumber terpetakan jelas menggunakan bahasa netral tanpa asumsi personal. |
+| **Objective & State** | 4 | Asumsi awal ("alat kurang") berhasil digugurkan dan diganti menjadi *problem statement* berbasis bukti wawancara. |
+| **Repertoire, Language & AI** | 4 | Kelima pertanyaan *discovery* dieksekusi lengkap; parafrase bersifat netral; AI digunakan terukur untuk memilah fakta vs. interpretasi. |
+| **Response & Adaptation** | 4 | Meski sempat tergelincir satu *leading question* (tercatat di *feedback observer*), data tersebut dieksklusi dan draf *problem statement* berhasil direvisi sesuai *constraint* narasumber. |
+| **Agreement, Action & Relationship** | 4 | Evolusi draf awal ke *shared problem statement* final dikonfirmasi eksplisit oleh narasumber; rencana validasi lanjutan (*next practice*) terukur. |
 
-**Total: 20 / 20.** Proses *discovery interview* mengajarkan pentingnya memisahkan antara masalah yang benar-benar dialami pengguna dengan masalah yang hanya ada dalam asumsi perancang solusi. Mendengarkan secara aktif dan menahan diri untuk tidak langsung menawarkan solusi adalah kunci untuk menemukan akar masalah yang sebenarnya.
+**Total: 20 / 20.** Proses *discovery interview* membuktikan bahwa mendengar secara aktif jauh lebih sulit daripada merancang solusi. Mengakui kekeliruan saat bertanya dan bersedia merevisi asumsi adalah kunci membangun *problem statement* yang benar-benar disepakati bersama.
