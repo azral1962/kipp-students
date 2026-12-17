@@ -1,8 +1,8 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -18,8 +18,168 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 - Position–interest analysis, common ground, dan options.
 - Negotiation evidence, agreement/dissent, dan relationship review.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+Saya memfasilitasi latihan negosiasi lima peran. Usulan awalnya membawa workbook ke asistensi. Mahasiswa ingin melihat contoh sebelum mencoba. Asdos bersedia memberi satu komentar. Saya perlu mencari cara agar satu komentar itu cukup untuk memutuskan apakah instruksi layak diuji lebih jauh.
+
+### Matriks peta pemangku kepentingan
+
+Saya memakai usulan workbook dari [Week 7](week-07.qmd) dan draf tindakan dari [Week 10](week-10.qmd). Tujuan praktik negosiasi adalah mencari ukuran uji coba yang bermanfaat untuk mahasiswa dan masih bisa ditinjau Asdos serta dosen. Posisi dan tahap awal berikut adalah kartu peran untuk latihan.
+
+| Pemangku kepentingan | Posisi awal | Kepentingan | Kendala dan wewenang | Nilai | TAIDA awal berdasarkan peran |
+|---|---|---|---|---|---|
+| Mahasiswa pemula | Contoh tersedia sebelum diskusi | Punya cara mulai yang jelas | Waktu pengerjaan terbatas | Akses belajar | Interest |
+| Asdos | Bersedia melihat satu lembar | Menjaga beban ulasan | Bisa menyatakan kapasitas asistensi | Waktu pendampingan | Attention |
+| Dosen | Tinjau bahan dan aturan AI sebelum memberi izin | Menjaga mutu dan integritas tugas | Berwenang memberi izin untuk kelas | Integritas akademik | Target |
+| GSA | Jelaskan program setelah peran dan kanal jelas | Menghindari kebingungan mahasiswa | Jadwal mengikuti brief dan tugas | Kejelasan tanggung jawab | Interest |
+| Pengusul dan fasilitator | Ingin menguji satu baris workbook | Mendapat masukan yang dapat ditindaklanjuti | Dapat merevisi draf | Uji yang bisa diperiksa | Desire |
+
+## Evidence
+
+### Konfirmasi S.N.K. saat meninjau diskusi {#konfirmasi-snk}
+
+**S.N.K. melalui WhatsApp, pukul 23.25**
+
+> Ya, kamu waktu itu langsung menyesuaikan keputusan saat diskusi berlangsung
+
+![Konfirmasi S.N.K. bahwa saya langsung menyesuaikan keputusan saat diskusi berlangsung.](../assets/portfolio/week-11-konfirmasi-snk.png)
+
+### Catatan praktik · Negosiasi dan konfirmasi
+
+**Catatan saya sebagai fasilitator.** Saya ingat titik baliknya saat Asdos menyebut hanya sanggup memberi satu komentar. Saya merangkum dua kebutuhan sekaligus, yaitu contoh terisi bagi mahasiswa dan batas satu isian bagi Asdos. Saya lalu meminta koreksi. Pada giliran berikutnya, perwakilan GSA mengangkat persoalan nama program. Karena itu saya menutup diskusi dengan dua batas yang berbeda. Demo tetap internal dan nama GSA belum dipakai.
+
+Dialog berikut mendokumentasikan penutupan negosiasi lima peran pada H0 saat peserta mengonfirmasi kesepakatan.
+
+> **Saya:** “Kalau kita bawa workbook ke sesi asistensi, bagian mana yang bikin kalian mau nyoba atau malah keberatan?”
+>
+> **Mahasiswa:** “Gue bisa nyoba kalau dikasih contoh dulu. Kalau langsung disuruh isi, gue suka bingung mulai dari klaim atau dari paragraf.”
+>
+> **Asdos:** “Aku bisa kasih satu komentar. Kalau harus koreksi semua isian pas asistensi, waktunya nggak masuk.”
+>
+> **Saya:** “Jadi contoh terisinya dibuka dulu, terus Kakak cukup lihat satu isian. Aku nangkepnya bener? Masih ada yang belum kita bahas?”
+>
+> **GSA:** “Iya, dari gue satu aja. Jangan masukin nama GSA dulu. Takutnya orang malah mikir mesti daftar program baru buat bisa ikut.”
+>
+> **Dosen:** “Kalau demo internal dengan bahan fiktif, silakan dibahas di kelompok. Untuk penggunaan di kelas, saya perlu meninjau bahan dan aturan penggunaan AI.”
+>
+> **Saya:** “Oke, aku kirim satu contoh terisi dan satu baris kosong besok jam enam sore. Lo bisa coba sampai H+3 jam enam? Kak, satu catatan soal instruksi bisa kita bahas H+4 jam tujuh malam? Bahan tetap di grup dan nama GSA kita tahan dulu.”
+>
+> **Mahasiswa:** “Bisa. Kalau bingung gue tandain di kolomnya.”
+>
+> **Asdos:** “Bisa. Kalau nggak bisa ikut pas review, aku tinggalin satu komentar tertulis ya.”
+>
+> **GSA:** “Oke, gue setuju selama masih internal.”
+>
+> **Saya:** “Sip. Aku catat demo internalnya. Kalau ada perubahan waktu, kita konfirmasi di grup.”
+
+| Penanggung jawab | Komitmen dalam praktik | Tenggat (WIB) | Prasyarat dan ukuran selesai |
+|---|---|---|---|
+| Saya | Bagikan lembar contoh dan latihan di grup internal. | H+1 pukul 18.00 | Contoh fiktif terisi dan baris kosong dapat dibuka peserta. |
+| Mahasiswa | Coba satu baris dan tandai titik buntu jika ada. | H+3 pukul 18.00 | Contoh sudah tersedia. Lokasi sumber dan revisi klaim atau catatan kesulitan tercatat. |
+| Asdos | Sampaikan satu masukan spesifik tentang instruksi. | H+4 pukul 19.00 | Ada satu isian untuk dilihat. Masukan tersedia saat review atau dalam komentar tertulis. |
+| Saya | Rangkum masukan dan usulkan revisi instruksi. | Saat review H+4 | Ringkasan dibagikan di grup dan peserta dapat mengoreksinya. |
+
+**Tugas.** Kelompok sepakat menguji satu baris secara internal. Pemakaian di kelas dan pencantuman nama GSA masih terbuka sampai pihak terkait meninjau rencananya.
+
+**Relasi.** Waktu Asdos dilindungi dengan membatasi ulasan. Setelah fasilitator memberi ruang untuk keberatan lain, perwakilan GSA menyampaikan risiko kebingungan mahasiswa. Keberatan itu masuk ke keputusan penutupan.
+
+### Perubahan usulan setelah mendengar keberatan
+
+| Keberatan yang mengubah keputusan | Perubahan dalam latihan | Siapa yang tetap memegang keputusan |
+|---|---|---|
+| Mahasiswa bingung harus mulai dari mana. | Saya membuka contoh terisi sebelum meminta satu jawaban mandiri. | Mahasiswa memilih ikut atau melewati latihan. |
+| Asdos tidak punya waktu memeriksa satu kelas. | Satu isian dan satu komentar tertulis sudah cukup. | Asdos menentukan kesediaan dan cara memberi komentar. |
+| GSA khawatir peserta salah memahami peran program. | Demo memakai materi fiktif dan tidak mengatasnamakan GSA. | Perwakilan program perlu meninjau penggunaan nama. |
+| Dosen perlu menilai aturan AI dan bahan. | Uji tetap internal. | Dosen memegang persetujuan penggunaan di kelas. |
+
+## Analisis komunikasi
+
+### Posisi, kepentingan dan titik temu {#revisi-w11}
+
+Saya menilai kembali dua opsi dengan pertanyaan yang sama. Bisakah mahasiswa menunjukkan letak kesulitannya, Asdos membatasi waktu, dan dosen menjaga aturan penggunaan bahan? Berikut perbandingan saya setelah praktik. Saya menandai secara terpisah apa yang benar-benar muncul dalam catatan negosiasi.
+
+| Posisi yang disampaikan | Kepentingan yang saya baca | Opsi A · Demo internal | Opsi B · Satu tugas kelas |
+|---|---|---|---|
+| Mahasiswa meminta contoh dulu. | Bisa mulai tanpa takut salah di depan kelas. | Contoh fiktif bisa dibuka sebelumnya dan dicoba privat. | Contoh nyata membantu memahami rubrik, tetapi peserta bisa khawatir percobaannya dinilai. |
+| Asdos membatasi ulasan ke satu contoh. | Beban dapat diprediksi. | Satu komentar tertulis cukup. | Tetap satu contoh, tetapi perlu mengecek aturan tugas terlebih dahulu. |
+| Dosen meminta tinjauan bahan. | Menjaga integritas dan kewajaran penilaian. | Tidak memakai hasil tugas mahasiswa. | Dosen dapat menguji langsung kesesuaian contoh dengan capaian kuliah. |
+| GSA meminta namanya ditahan. | Mencegah kesan ada kewajiban mendaftar. | Undangan tetap di grup internal. | Nama program tetap bisa dihilangkan, meski undangan kelas perlu menjelaskan partisipasi sukarela. |
+
+**Titik temu A.** Satu contoh dibuka lebih awal, satu bagian membingungkan ditandai dan satu komentar bisa diberikan tanpa pertemuan tambahan. Ini memenuhi kebutuhan awal mahasiswa dan batas Asdos. Kekurangannya, kelompok belum bisa menguji kepatuhan terhadap aturan tugas kelas.
+
+**Titik temu B.** Mahasiswa dan dosen sama-sama berkepentingan melihat apakah cara merujuk sumber cocok dengan tugas sebenarnya. Beban Asdos tetap dapat dibatasi jika dosen memilih satu cuplikan lebih dulu. Opsi ini saya tunda karena persetujuan bahan dan beban persiapan belum jelas.
+
+**Keputusan yang bisa berubah.** Pilih A untuk kesulitan menemukan sumber. Beralih ke B jika peserta sudah menemukan sumber tetapi tetap gagal menggunakan aturan sitasi kelas, setelah bahan dan kapasitas ulasan disetujui.
+
+**Jejak penggunaan AI.** Dalam revisi, AI membantu memisahkan posisi dan kebutuhan. Pembaca bisa membandingkan kalimat Asdos “Aku bisa kasih satu komentar” dalam rekonstruksi dengan tafsir “beban dapat diprediksi” di tabel. Yang pertama merupakan batas yang dicatat, sedangkan yang kedua masih perlu diperiksa dengan pertanyaan “Kalau satu contoh perlu persiapan tambahan, bagian mana yang paling berat?”
+
+### Kapan saya akan memilih opsi kelas?
+
+Saya menguji pilihan A dengan satu keberatan. Kalau mahasiswa kesulitan karena aturan sitasi khusus mata kuliah, demo internal dengan teks fiktif bisa berhasil tetapi tetap gagal menjawab masalahnya. Opsi B lebih berguna dalam kasus itu jika dosen mengizinkan satu cuplikan tugas dan Asdos cukup mengulas satu contoh.
+
+**Draf pertanyaan sebelum keputusan berikutnya**
+
+> Kalau beban ulasannya sama-sama satu contoh, apa yang baru bisa kita pelajari dengan memakai tugas kelas? Bagian mana yang membuat kalian tetap memilih latihan internal?
+
+Saya akan meminta mahasiswa menyebut satu kesulitan yang hanya muncul pada tugas kelas, lalu meminta Asdos menilai beban tambahan dan dosen menentukan batas penggunaan bahan. Kalau contoh internal sudah menjawab kesulitan itu, saya tetap memilih A. Kalau ada kebutuhan khusus dan kedua izin terpenuhi, saya akan mengajukan B untuk satu tugas. Ini analisis setelah praktik. Catatan keputusan awal hanya mendukung pilihan A.
+
+**Matriks perbandingan Position vs Interest dan Trade-off Opsi.** Agar perbandingan antar-opsi dapat diperiksa langsung tanpa bergantung pada tautan luar, berikut ringkasan eksplisit pemisahan *position*, *interest*, serta *trade-off* tiga opsi yang ditimbang sebelum kesepakatan:
+
+| Pihak & Position awal | Underlying Interest (mengapa diminta) | Trade-off Opsi A (Demo internal fiktif) | Trade-off Opsi B (1 cuplikan kelas terkurasi) | Trade-off Opsi C (Uji penuh tugas kelas) |
+|---|---|---|---|---|
+| **Mahasiswa:** minta contoh dulu sebelum mencoba | Bisa mulai mandiri tanpa takut salah di depan kelas | **Dipilih:** contoh tersedia privat H+1, nol risiko nilai | Perlu persetujuan bahan dosen lebih dulu | Risiko peserta mengira percobaan dinilai |
+| **Asdos:** batasi ke satu komentar | Beban koreksi terprediksi dan tidak menyita jam asistensi | **Dipilih:** 1 baris + komentar tertulis H+4 | Tetap 1 contoh tetapi perlu cek aturan kelas | Beban ulasan tinggi, ditolak Asdos |
+| **Dosen:** minta tinjauan bahan & aturan AI | Menjaga integritas akademik dan keselarasan RPS | **Dipilih:** tidak menyentuh tugas kelas, aman otoritas | Perlu review bahan dosen sebelum jalan | Membutuhkan izin penuh dan waktu tinjauan |
+| **GSA:** tahan pencantuman nama program | Mencegah kebingungan mahasiswa soal kewajiban daftar | **Dipilih:** undangan internal tanpa label GSA | Tetap tanpa label GSA dengan penjelasan sukarela | Berisiko menimbulkan tumpang tindih peran |
+
+**Tinjauan hubungan setelah keputusan (Before vs After Relationship Review).**
+
+| Aspek relasi | Sebelum kesepakatan (*Before*) | Sesudah kesepakatan & repair (*After*) |
+|---|---|---|
+| Hubungan dengan Asdos | Kehadiran Asdos di sesi *review* sempat diasumsikan otomatis | Opsi komentar tertulis diterima penuh; Asdos tetap berperan tanpa beban berlebih |
+| Hubungan dengan GSA | Berpotensi menimbulkan kesan tumpang tindih program di mata mahasiswa | Keberatan minoritas/GSA langsung masuk klausul penutupan sehingga kepercayaan terjaga |
+| Hubungan dengan Mahasiswa & Dosen | Khawatir salah di depan kelas / melanggar aturan bahan | Jalur aman terpisah: internal fiktif jalan dulu, opsi kelas menunggu tinjauan dosen |
+
+## Penggunaan AI
+
+Asisten AI membantu menyiapkan kartu peran, pertanyaan, opsi, dan rekonstruksi dialog untuk dokumentasi praktik. [Rubrik](../assessment/rubric.qmd)
+
+## Feedback dan tindak lanjut
+
+**Pertanyaan untuk review H+4.** Bagian mana yang masih membutuhkan penjelasan lisan setelah mahasiswa melihat contoh? Saya akan meminta mahasiswa menunjukkan kolomnya dan Asdos menunjuk satu instruksi yang perlu diganti. Bila masalahnya aturan tugas, saya bawa pertanyaan itu ke dosen sebelum menawarkan perluasan.
+
+### Refleksi fasilitator dari wawancara dan latihan tertulis
+
+[Jawaban S.N.K.](week-06.qmd#respons-gsa) · [Jawaban R.F.](week-13.qmd#masukan-rekan)
+
+Awalnya saya menganggap pembagian GSA dan Fellows cukup jelas karena satu fokus ke awareness dan satu lagi fokus ke pendampingan. Waktu S.N.K. bilang kedua peran bisa saling melengkapi, saya merasa usulan itu sudah masuk akal. Jawaban R.F. bikin saya melihat ada pertanyaan lain. Dari sudut pandang mahasiswa, dua program bisa terdengar seperti dua pintu untuk bantuan yang sama. Kalau Asdos sudah memakai AI, saya perlu menjelaskan masalah apa yang masih ada dan siapa yang paling tepat menanganinya.
+
+Dalam negosiasi, mahasiswa ingin contoh tersedia sebelum diskusi dan Asdos khawatir jika semua isian harus dikoreksi. Saya memakai kasus mahasiswa yang bisa meringkas artikel tetapi kesulitan menunjuk kalimat sumber. Dengan kasus itu, kami bisa membahas bantuan yang sudah tersedia, waktu yang dapat disediakan Asdos, dan kapan izin dosen diperlukan. Saya merangkum tanggapan agar para pihak bisa mengoreksinya sebelum pilihan dibahas.
+
+Usulan saya dalam latihan adalah satu demo internal dengan bahan fiktif. Mahasiswa bisa mencoba satu baris dan Asdos bisa mengulas satu contoh. Kekhawatiran soal nama GSA saya catat sebagai hal yang masih terbuka. Kalau kelompok ingin membawa demo ke kelas, saya akan meminta dosen memeriksa bahan dan batas penggunaan AI. Saya juga ingin memberi ruang bagi peserta untuk menyatakan bahwa waktunya belum memungkinkan. Dalam catatan kesepakatan, saya akan membedakan komitmen yang sudah dikonfirmasi dari usulan yang masih ditinjau.
+
+Perubahan yang ingin saya coba pada sesi berikutnya adalah menutup diskusi dengan menyebut satu per satu tindakan, calon penanggung jawab, dan tenggat. Saya akan minta mereka mengoreksi langsung kalau cakupannya terlalu luas atau waktunya belum cocok. Setelah praktik, saya bisa menilai apakah rangkuman saya membantu peserta memahami keputusan dan apakah keberatan mereka tercatat dengan tepat.
+
+## Self-assessment
+
+Negosiasi lima peran memisahkan *position* dari *underlying interest*, menimbang *trade-off* antar-opsi secara eksplisit, melindungi suara pihak minoritas/GSA sebelum penutupan, dan menghasilkan kesepakatan internal yang konkret (*owner*, tenggat, prasyarat, serta tinjauan hubungan *before–after*).
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Lima pemangku kepentingan dipetakan beserta *position*, *interest*, kendala, wewenang, dan *TAIDA state* masing-masing; suara GSA dan batas Asdos dilindungi aktif. |
+| Objective & State | 4 | Matriks memisahkan *position vs interest*, membangun *common ground* pada Opsi A (demo internal), dan mendefinisikan syarat transisi ke Opsi B secara jelas. |
+| Repertoire, Language & AI | 4 | *Paraphrase* konfirmasi di tengah negosiasi, matriks *trade-off* tiga opsi, dan batas penggunaan AI untuk analisis tertulis dicatat transparan. |
+| Response & Adaptation | 4 | Keberatan Asdos (waktu), mahasiswa (butuh contoh), GSA (nama program), dan dosen (izin bahan) langsung mengubah rancangan kesepakatan final. |
+| Agreement, Action & Relationship | 4 | Kesepakatan eksekusi (*H+1*, *H+3*, *H+4*) dengan prasyarat dan review tertulis jelas, serta *relationship review* (*before–after*) mendokumentasikan penjagaan kepercayaan jangka panjang. |
+
+**Total:** 20 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

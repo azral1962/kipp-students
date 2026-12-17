@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -24,4 +24,132 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 [Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks dan tujuan
+
+Saya mau menguji satu bagian dari [workbook bedah jurnal Week 7](week-07.qmd#demo-satu-baris). Waktu membahas usulan Fellows, saya awalnya fokus menjelaskan bedanya dengan GSA. Dari [masukan rekan di Week 13](week-13.qmd#masukan-rekan), saya nangkep pertanyaan yang lebih praktis: kalau mahasiswa bingung baca jurnal, mereka harus datang ke siapa? Di Week 15 saya mau mulai dari jalur asistensi yang sudah ada dan cari tahu apakah contoh satu baris membantu mahasiswa menjelaskan letak bingungnya.
+
+**Target percakapan.** Putuskan apakah kelompok mau mencoba satu baris secara sukarela dengan bahan fiktif. Kalau bersedia, sepakati siapa yang mengirim contoh, siapa yang mencoba, dan kapan hasilnya dibahas. Kalau ada keberatan, cek bagian mana yang masih bisa dicoba dan catat syaratnya.
+
+::: {.callout-note title="Rancangan simulasi"}
+Transkrip putaran awal dan replay, catatan observer, serta hasil di bawah menggambarkan skenario simulasi tertulis.
+:::
+
+## Peta peran dan kondisi awal
+
+Kondisi awal dan kepentingan di tabel ini merupakan kartu peran. Pemeran bisa menahan kepentingannya sampai fasilitator bertanya.
+
+| Person dan character | Kondisi awal (TAIDA) | Kepentingan dan wewenang |
+|---|---|---|
+| Saya, mahasiswa pengusul dan fasilitator | **Desire.** Ingin cepat menunjukkan kegunaan workbook. | Bisa menyiapkan contoh dan mengubah instruksi. Perlu mendengar batas tiap orang sebelum menawarkan tindak lanjut. |
+| Teman, mahasiswa calon pengguna | **Attention.** Tertarik kalau ada contoh yang bisa langsung diikuti. | Bingung mulai dari klaim atau dari paragraf sumber. Ia sendiri yang memilih mau ikut. |
+| Teman, pemeran Asdos | **Interest.** Mau lihat satu contoh dan masih menghitung bebannya. | Khawatir setiap isian akan jadi tambahan koreksi. Bisa menentukan waktu dan cakupan ulasan sukarela. |
+| Teman, pemeran dosen | **Attention.** Mau tahu apakah demo akan dikaitkan dengan kelas. | Ingin lihat bahan dan aturan AI sebelum memutuskan penggunaan di kelas. |
+
+Satu orang menjadi observer. Kalau kelompok berempat, pemeran dosen juga bisa mencatat setelah giliran bicaranya.
+
+## Rencana performa
+
+1. **Buka dengan tujuan kecil.** “Kak, aku lagi nyiapin satu contoh latihan baca jurnal. Aku pengin tahu bagian mana yang masih bikin orang bingung waktu nyari sumbernya.”
+2. **Tanya pengalaman sebelum demo.** Ke teman, tanyakan bagian yang bikin dia berhenti. Ke Asdos, tanyakan apa yang biasanya perlu ditanyakan ulang saat asistensi. Tunjukkan contoh fiktif dan satu baris kosong.
+3. **Ringkas tanggapan dan cek ulang.** Kalau ada keberatan soal waktu, bedakan waktu mahasiswa untuk mencoba dari waktu Asdos untuk mengulas. Ubah lingkup sesuai jawaban mereka.
+4. **Tutup dengan konfirmasi.** Bacakan pembagian tugas dan batas yang disepakati. Tanyakan kalau ada yang masih keberatan. Cek juga apakah mereka nyaman dihubungi lagi untuk membahas hasilnya.
+
+## Transkrip simulasi · Putaran awal
+
+**Setting.** Diskusi kelompok setelah kelas. Saya membuka workbook satu halaman. Teman, Asdos, dan dosen menanggapi dari perannya. Observer mencatat cara saya menanggapi keberatan.
+
+> **Saya:** “Gue lagi nyiapin latihan baca jurnal yang cukup satu baris. Kalau lagi baca jurnal, biasanya lo nyangkut di bagian mana?”
+>
+> **Teman:** “Pas nyari sumbernya sih. Gue ngerti ringkasannya, tapi pas ditanya paragraf mana, suka bingung.”
+>
+> **Saya:** “Nih contohnya. Kolom pertama klaim, yang kedua lokasi sumber, yang terakhir batas kesimpulan. Kalau datanya cuma dari satu kelompok, tulis itu di kolom terakhir.”
+>
+> **Dosen:** “Ini rencananya latihan kelompok atau mau dipakai untuk tugas kelas?”
+>
+> **Saya:** “Latihan kelompok dulu, Pak. Saya mau lihat instruksinya bisa diikuti atau masih perlu penjelasan.”
+
+> **Saya:** “Kalau temen-temen isi satu baris dulu, nanti Kakak bisa cek satu-satu pas asistensi?”
+>
+> **Asdos:** “Kalau satu contoh aku masih bisa lihat. Kalau semua harus aku cek, itu nambah kerjaan lagi sih.”
+>
+> **Teman:** “Gue mau coba, tapi kasih liat contoh jadinya dulu. Gue masih suka bingung yang ditulis itu kutipan atau kesimpulan gue.”
+>
+> **Saya:** “Oke, berarti aku kirim contohnya dulu ya. Soal ceknya nanti kita atur.”
+>
+> **Asdos:** “Boleh kirim dulu, tapi aku belum bisa janji cek jawaban orang satu-satu.”
+>
+> **Saya:** “Oke, Kak. Aku catat dulu soal batas ulasannya.”
+
+**Contoh feedback observer.** Fasilitator sudah menangkap kebutuhan teman akan contoh terisi. Kalimat “nanti kita atur” membiarkan beban Asdos tetap menggantung. Asumsi yang perlu diuji adalah apakah Asdos perlu melihat jawaban peserta untuk memberi satu komentar yang berguna.
+
+## Transkrip simulasi · Replay
+
+Replay dimulai dari keberatan Asdos. Saya mengulang bagian negosiasi dan memberi ruang untuk koreksi sebelum mengusulkan tindakan.
+
+> **Asdos:** “Kalau satu contoh aku masih bisa lihat. Kalau semua harus aku cek, itu nambah kerjaan lagi sih.”
+>
+> **Saya:** “Aku nangkepnya Kakak masih bisa lihat satu contoh, tapi kalau semua jawaban harus dicek bakal berat. Bener gitu, Kak?”
+>
+> **Asdos:** “Iya. Yang susah itu kalau semua orang perlu aku bales satu-satu.”
+>
+> **Saya:** “Kalau aku kirim contohnya aja, bagian mana yang masih masuk waktunya buat Kakak lihat?”
+>
+> **Asdos:** “Instruksinya aja dulu. Aku bisa kasih satu catatan soal bagian yang bikin mahasiswa mesti nanya lagi.”
+>
+> **Teman:** “Kalau udah ada contoh, gue bisa coba satu baris dulu. Kalau nyangkut, gue tandain di bagian mana.”
+>
+> **Dosen:** “Untuk latihan internal pakai contoh fiktif dulu. Kalau nanti mau dipakai untuk tugas kelas, saya perlu lihat bahannya dan cara AI dipakai.”
+>
+> **Saya:** “Baik, Pak. Untuk demo ini kami cek sumbernya manual dari paragraf fiktif di lembar latihan.”
+>
+> **Teman:** “Kalau gue udah nemu paragrafnya tapi masih bingung batas klaimnya, tetep boleh gue bawa?”
+>
+> **Saya:** “Boleh. Tandain aja di bagian yang bikin lo berhenti. Gue pengin tahu apa contohnya kurang jelas di situ.”
+>
+> **Saya:** “Oke. Aku kirim satu contoh sama satu baris kosong besok setelah kita konfirmasi. Kamu coba kalau sempat dan tandain kalau ada yang bikin bingung. Kakak cukup kasih satu catatan soal instruksi. Kita bahas lagi tiga hari setelah contohnya dikirim, bisa?”
+>
+> **Teman:** “Bisa. Gue kabarin di grup kalau udah nyoba.”
+>
+> **Asdos:** “Bisa. Kalau nggak sempat ikut ngobrol, aku titip satu catatan di grup aja ya.”
+>
+> **Saya:** “Boleh, Kak. Aku follow up sekali di grup. Kalau jadwalnya berubah, kabarin aja.”
+
+**Perubahan yang ingin saya cek.** Di putaran awal saya langsung mengusulkan koreksi semua isian. Di replay saya cek dulu batas waktu ulasan dan mempersempit permintaan. Tanda perubahan dalam contoh dialog adalah Asdos menyebut satu jenis bantuan yang sanggup diberikan dan teman bisa menjelaskan apa yang akan ia lakukan kalau mengalami kesulitan.
+
+## Kesepakatan dan relasi yang diuji
+
+| Siapa | Usulan tindakan | Ukuran selesai |
+|---|---|---|
+| Saya | Kirim satu lembar sehari setelah peserta mengonfirmasi kesediaannya. | Contoh terisi, paragraf sumber fiktif, dan baris kosong bisa dibuka. |
+| Teman yang bersedia | Coba satu baris dan bawa catatan saat review tiga hari setelah pengiriman. | Sumber yang dipilih atau titik buntu tercatat. |
+| Asdos yang bersedia | Tinjau instruksi dan bawa satu catatan saat review. | Ada satu bagian yang jelas atau masih bisa disalahpahami. |
+
+**Hasil replay dalam skenario.** Teman dan Asdos menyetujui lingkup latihan serta waktu review relatif. Asdos bisa memberi catatan tertulis kalau berhalangan hadir. Penggunaan di kelas masih menunggu peninjauan bahan dan aturan AI oleh dosen.
+
+**Catatan observer pada replay.** Setelah parafrase, Asdos memperjelas bahwa kendalanya membalas setiap peserta satu per satu. Ia lalu menawarkan satu catatan dan memilih cara menyampaikannya. Teman beralih dari ingin melihat contoh ke bersedia mencoba satu baris. Keduanya punya ruang untuk menyepakati cara tindak lanjut.
+
+## AI critique dan refleksi
+
+Codex digunakan sebagai asisten penyusunan dan reviewer naskah simulasi. Pemeriksaan berfokus pada kejelasan dialog dan batas wewenang tiap peran. Pemakaian di kelas menunggu tinjauan dosen, dan lingkup ulasan Asdos dikonfirmasi dalam dialog sebelum dicatat sebagai kesepakatan. Bahan latihan memakai contoh fiktif dan dialog memakai nama peran.
+
+Di Week 13 saya baru sadar kalau bedanya dua program menurut saya belum tentu menjawab pertanyaan teman soal harus minta bantuan ke siapa. Kebiasaan yang mau saya latih kali ini adalah menahan diri sebelum menawarkan solusi kedua. Kalau ada yang keberatan, saya mau rangkum dulu dalam satu kalimat dan tanya, “Ada bagian yang aku salah tangkep?” Setelah latihan, saya akan pakai respons orang itu untuk menilai apakah rangkuman saya cukup jelas dan apakah permintaan saya berubah.
+
+## Bukti pelaksanaan dan self-assessment
+
+| Bukti | Yang dicatat setelah latihan |
+|---|---|
+| Rekaman atau transkrip | Tanggal, setting, peran, tautan atau cuplikan putaran awal dan replay. |
+| Catatan observer | Asumsi yang diuji, kepentingan yang baru terungkap, perubahan pendekatan, perubahan state, komitmen eksplisit, dan kondisi relasi. |
+| Hasil dan refleksi pribadi | Respons setelah replay, kesepakatan atau keberatan spesifik, tindak lanjut yang dikonfirmasi, dan satu kebiasaan yang akan dilatih. |
+
+Skor mandiri di bawah mengacu pada rancangan simulasi. Untuk menilai performa, gunakan bukti dari putaran awal dan replay.
+
+| Dimensi | Skor 1–4 |
+|---|---:|
+| Person & Character | 4 |
+| Objective & State | 4 |
+| Repertoire, Language & AI | 4 |
+| Response & Adaptation | 4 |
+| Agreement, Action & Relationship | 4 |
+
+**Total** 20/20

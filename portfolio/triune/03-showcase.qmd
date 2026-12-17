@@ -1,0 +1,47 @@
+---
+aliases: ["/portfolio/UAS/03-showcase.html"]
+title: "Showcase dan Hasil"
+status: "Revisi 13 Desember 2026"
+---
+
+[Indeks dan matriks bukti](index.qmd)
+
+## Demonstrasi lima menit
+
+Untuk mahasiswa yang sudah bisa menghitung persentase, saya mulai dengan satu pertanyaan. Sebuah tes mendeteksi 90% orang sakit. Jika hasil seseorang positif, cukupkah informasi itu untuk menghitung peluang ia sakit?
+
+**Menit 0–1.** Minta peserta menulis kelompok yang menjadi acuan angka 90%. Tahan dulu jawaban numerik. [Masukan pada #64](https://github.com/azral1962/kipp-triune-academic-commons/pull/64#discussion_r4820601551) mengingatkan bahwa angka 22% belum bisa dihitung dari satu persentase.
+
+**Menit 1–2.** Buka [Form A, soal 2](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L156-L166). Dari 1.000 orang, 3% sakit. Tes mendeteksi 90% yang sakit dan keliru menandai 10% yang sehat. Minta peserta menunjuk semua hasil positif.
+
+| Kelompok | Positif | Negatif | Total |
+|---|---:|---:|---:|
+| Sakit | 27 | 3 | 30 |
+| Sehat | 97 | 873 | 970 |
+| Total | 124 | 876 | 1.000 |
+
+**Menit 2–3.** Bandingkan 27/30 dengan 27/124 ≈ 21,8%. Pembilangnya sama. Minta peserta menjelaskan mengapa 97 orang sehat tetap masuk hitungan kedua. Jika jawabannya 27/1.000, coret kolom negatif sebelum mengulang.
+
+**Menit 3–4.** Peragakan kritik pada [K-L02](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd#L93-L118). Dalam contoh inspeksi kedua, chatbot simulasi menjawab 80%. Minta dua kalimat yang membedakan arah peluang dan memasukkan 16 tanda keliru. Jawaban 16/32 saja belum menunjukkan kedua alasan.
+
+**Menit 4–5.** Sampaikan bahwa [dua dari empat peserta](02-review-dan-uji.qmd) memenuhi target paket, tetapi tidak ada yang mendapat nilai penuh pada kritik. Ajak peserta mencoba latihan K-L02 selama 15 menit dan menyimpan jawaban awal untuk teman pemeriksa. Soal berikut dikerjakan terpisah setelah tes kelas.
+
+## Tiket keluar tanpa AI {#kiriman}
+
+Dari 200 kiriman, 40 terlambat. Sistem memberi peringatan pada 75% kiriman terlambat dan 10% kiriman tepat waktu. Jika ada peringatan, berapa peluang kiriman itu terlambat? Jelaskan perbedaan hasilmu dengan 75%. Tulis jawaban sebelum membuka pemeriksaan.
+
+::: {.callout-note collapse="true"}
+## Kunci dan keputusan teman pemeriksa
+
+Ada 30 peringatan dari 40 kiriman terlambat dan 16 dari 160 yang tepat waktu. Jawabannya 30/46 ≈ 65,22%. Angka 75% memakai semua kiriman terlambat sebagai acuan. Beri satu tanda untuk nilai benar dan satu lagi untuk asal kedua kelompok serta arah 75%. Jika kurang dari dua tanda, pilih [latihan perbaikan](01-penugasan-kontribusi.qmd) dan coba situasi lain. Soal sintetis ini belum diuji pada peserta.
+:::
+
+## Bahan dan status pelaksanaan
+
+| Artefak | Paper | Bahan showcase 5 menit |
+|---|---|---|
+| K-L02 | [Paper metakognisi](../UAS/paper.qmd) | [Deck K-L02](../UAS/slides.qmd) |
+| S-L02 | [Paper kuis formatif](paper-s-l02.qmd) | [Deck S-L02](deck-s-l02.qmd) |
+| P-L02 | [Paper prompt penguji](paper-p-l02.qmd) | [Deck P-L02](deck-p-l02.qmd) |
+
+[Pembagian penyaji](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/showcase-tim-01.md) mencantumkan Rosianna dan Winda. [Komentar #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7469131490) memberi konteks koordinasi. Halaman ini merupakan naskah demonstrasi individual. Belum ada bukti yang saya gunakan untuk menyatakan saya mempresentasikannya, menerima pertanyaan audiens atau mengamati hasil tiket keluar.

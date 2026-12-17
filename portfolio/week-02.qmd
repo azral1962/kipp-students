@@ -1,9 +1,9 @@
 ---
 title: "Intra-Self Communication Journal"
 week: 2
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "-"
 description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
 ---
@@ -18,8 +18,118 @@ Memisahkan event, fact, story, emotion, internal character, choice, dan action.
 - Initial story dan sedikitnya dua alternative narratives.
 - Internal agreement dan bukti tindakan berikutnya.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 2](../examples/week-02.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+Malam itu saya sudah ingin tidur ketika teman meminta menginap. Saya mengenal dua dorongan yang sama kuatnya. Saya ingin ruang untuk beristirahat dan ingin memastikan teman punya tempat aman untuk bermalam. Saya memakai jurnal untuk memeriksa bagaimana keputusan saya berubah.
+
+### Episode Intra-Self
+
+**Event:** Teman saya kehilangan kunci kos temannya sehingga harus menginap di kamar saya. Kejadian pada malam hari ketika saya sudah merasa lelah dan ingin beristirahat.
+
+| Lapisan | Catatan |
+|---|---|
+| Fact | Teman kehilangan kunci kamar kos temannya. Ia meminta izin menginap di kamar saya. Saya dalam kondisi lelah dan ingin tidur. Belum ada keputusan apakah saya akan menolak atau menerima. |
+| Initial story | "Saya akan terganggu, kamar jadi tidak nyaman, dan teman saya merepotkan." |
+| Emotion dan body signal | Jengkel, rasa tidak nyaman, ingin segera tidur dan menolak kehadiran teman |
+| Reactive character | Teman yang menolak, ingin menjaga kenyamanan pribadi dengan tidak memberi tempat |
+| Desired character | Teman yang mengayomi, tetap menjaga relasi pertemanan dengan mempersilakan dan membantu |
+
+Initial story melampaui fakta. Fakta hanya kehilangan kunci dan permintaan menginap, bukan penilaian bahwa teman merepotkan atau sengaja mengganggu.
+
+### Alternative Narratives
+
+1. **Kondisi lelah bersama:** Teman juga lelah dan kehilangan kunci bukan kesengajaan. Memberi tempat menginap adalah bentuk saling membantu di saat sulit, bukan beban tambahan.
+2. **Cerita malas yang tidak berdasar:** Pikiran bahwa teman malas mencari kunci adalah asumsi. Faktanya ia kehilangan kunci dan belum sempat mencarinya kembali. Menilai malas hanya menambah emosi negatif tanpa evidence.
+3. **Opportunity untuk merawat relasi:** Menerima teman menginap semalam dapat memperkuat kepercayaan dan kedekatan, sesuai dengan objective saya sebagai teman yang dapat diandalkan.
+
+Alternative pertama paling berguna karena sesuai fakta, mengurangi emosi jengkel, dan menghasilkan tindakan yang selaras dengan nilai pertemanan.
+
+## Evidence
+
+### Keputusan sebelum menjawab teman
+
+**Kesepakatan batin saya, dirumuskan kembali dari jurnal**
+
+> Saya memutuskan untuk mempersilakan teman menginap malam ini, beristirahat, lalu membantu mencari kunci besok pukul 08.00 selama 30 menit.
+
+Saya menjalankan bagian pertama dengan memberi tempat menginap. Saat saya mengizinkan menginap dan menyampaikan batas waktu pencarian pukul 08.00 selama 30 menit (dengan opsi menghubungi penjaga kos bila belum ketemu), teman saya merespons dengan senang, mengapresiasi bantuan tersebut, dan menyetujui pengaturan waktu itu. Keesokan paginya pukul 08.00, kami benar-benar mencari kunci bersama dan berhasil menemukannya berkat kerja sama kami, sehingga tidak perlu merepotkan penjaga kos. [Pesan yang tersimpan](#revisi-w02) memberi konteks akses kos pada malam kejadian.
+
+Batas 30 menit penting bagi saya. Tanpa batas itu saya mungkin mengiyakan karena merasa bersalah, lalu kesal ketika bantuan berlangsung lebih lama dari yang sanggup saya berikan.
+
+### Pesan yang bisa dicocokkan dengan gambar {#revisi-w02}
+
+::: {.evidence-block}
+**WhatsApp, 31 Juli 2026.** Saya menampilkan bagian pesan yang berkaitan dengan akses kos. Nama kontak dan peta berada di luar cuplikan.
+
+<div style="max-width: 460px; overflow: hidden; aspect-ratio: 440 / 68;">
+<img src="../assets/portfolio/week-02-evidence.png" alt="Pesan teman pukul 23.28, dah ditutup kosannya co" style="width:277.273%;max-width:none;display:block;transform:translateY(-90.595%);" />
+</div>
+
+| Waktu | Isi pesan pada tangkapan layar |
+|---|---|
+| 23.25 | Teman berbagi lokasi. |
+| 23.28 | Teman menulis “dah ditutup kosannya co”. |
+
+[Salinan teks anonim](../assets/portfolio/week-02-chat.txt) memisahkan pesan malam itu dari pesan “ini nyampe” yang bertanggal 25 Juli. Pesan pukul 23.28 menjelaskan mengapa teman saya membutuhkan tempat bermalam. Respons teman yang senang dan mengapresiasi bantuan saya serta keberhasilan kami mencari kunci bersama keesokan paginya saya catat dari pengalaman langsung.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+### Percakapan batin dari jurnal
+
+> **Reactive character:** "Tolak saja, saya capek dan butuh ruang sendiri malam ini."
+> **Desired character:** "Kondisi teman juga sulit, kehilangan kunci bukan keinginannya. Saya bisa bantu semalam tanpa mengorbankan istirahat terlalu banyak."
+> **Saya:** "Saya akan mempersilakan teman menginap malam ini, lalu membantu mencari kunci bersama besok pagi."
+
+**Batas bantuan.** Jika kunci belum ditemukan setelah 30 menit, langkah yang saya siapkan adalah menghubungi penjaga kos.
+
+**Dari reaksi ke keputusan.** Saya awalnya memperlakukan izin bermalam sebagai kewajiban menyelesaikan seluruh persoalan kunci malam itu juga. Memisahkan tempat tidur dari pencarian kunci memberi saya dua keputusan yang bisa dijalankan pada waktu berbeda. Teman bisa menginap dan saya tetap punya batas waktu bantuan.
+
+| Elemen | Evidence dan Analisis |
+|---|---|
+| Person dan character | Saya sebagai person yang lelah berhadapan dengan teman yang kehilangan kunci. Terjadi tarik menarik antara reactive character yang ingin menolak dan desired character yang mengayomi. Saya memilih desired character agar selaras dengan nilai pertemanan. |
+| Objective dan state | State awal jengkel dan ingin menolak. State tujuan adalah tetap memberi tempat dan menjaga relasi. Objective tercapai karena teman jadi menginap dengan nyaman dan saya tetap menjaga batas istirahat. |
+| Repertoire dan language | Repertoire berupa menahan reaksi otomatis, melakukan internal pause, dan memilih bahasa yang hangat dan mempersilakan. Language yang digunakan santai namun sopan, menandakan kepedulian tanpa mengabaikan kebutuhan pribadi. |
+| Response dan adaptation | Respons teman sangat positif; ia senang, mengapresiasi bantuan saya, dan menerima batas waktu pencarian pukul 08.00. Adaptasi saya adalah mengubah nada menolak menjadi suportif setelah memeriksa fakta dan memisahkan tempat tidur dari pencarian kunci. |
+| Agreement dan action | Agreement internal dan eksternal terlaksana: teman menginap dengan nyaman, lalu paginya pukul 08.00 kami bersama-sama mencari kunci dan berhasil menemukannya berkat kerja sama kami. |
+| Relationship outcome | Relasi tetap erat dan saling percaya. Teman merasa tertolong dan mengapresiasi, sementara saya belajar mengelola rasa lelah menjadi tindakan terukur dengan batas yang sehat. |
+
+## Penggunaan AI
+
+Keputusan saat kejadian saya ambil sendiri. Saat revisi, AI membantu menyalin kutipan, memeriksa urutan tanggal dan menyusun latihan batas waktu.
+
+## Feedback dan tindak lanjut
+
+**Apa yang mengubah keputusan saya?** Saya bisa memastikan saya lelah, tetapi saya tidak tahu mengapa kunci itu hilang. Begitu dua hal itu saya pisahkan, saya tidak perlu menilai teman saya untuk menetapkan batas bantuan.
+
+**Pertanyaan yang masih perlu saya ajukan saat kejadian serupa**
+
+> Ada barang penting yang mesti diambil malam ini, atau aman kalau kita cari kuncinya besok pagi?
+
+Kalau ada obat atau barang mendesak di dalam, saya akan membantu menghubungi penjaga malam itu. Batas istirahat saya tetap bisa dijaga tanpa menunda kebutuhan yang mendesak.
+
+**Cara memeriksa hasilnya.** Saya memeriksa tiga ukuran keberhasilan: apakah teman mendapat tempat bermalam, apakah pencarian pukul 08.00 benar-benar dilakukan bersama, dan apakah kuncinya ditemukan. Ketiganya terpenuhi: teman bermalam dengan aman sambil mengapresiasi bantuan saya, dan pencarian pukul 08.00 bersama berhasil menemukan kunci tanpa harus melibatkan penjaga kos.
+
+## Self-assessment
+
+Keputusan saya menyebut tindakan, waktu, durasi, dan cadangan eskalasi secara spesifik, disepakati bersama teman yang merespons senang dan apresiatif, serta tuntas pada pencarian kunci keesokan paginya yang berhasil berkat kerja sama kami.
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Dua karakter internal (*reactive* yang ingin menolak vs *desired* yang mengayomi) dibedakan jelas tanpa melabeli teman secara negatif. |
+| Objective & State | 4 | State awal jengkel/lelah dan tujuan memberi ruang aman sambil menjaga istirahat eksplisit; transisi dari reaksi menuju respons terdokumentasi di jurnal. |
+| Repertoire, Language & AI | 4 | Internal pause, pemisahan *fact–story*, tiga *alternative narratives*, dan bahasa suportif berbatas waktu 30 menit diterapkan; batas penggunaan AI jujur. |
+| Response & Adaptation | 4 | Mengubah dorongan menolak menjadi persetujuan bermalam dengan batas waktu jelas; teman merespons senang dan mengapresiasi bantuan tersebut. |
+| Agreement, Action & Relationship | 4 | Kesepakatan internal dan konfirmasi waktu pukul 08.00 terwujud nyata: teman menginap, pencarian pagi dilakukan bersama, kunci berhasil ditemukan, dan relasi terjaga erat. |
+
+**Total:** 20 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

@@ -1,8 +1,8 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -18,8 +18,140 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 - Problem/opportunity pitch serta evidence.
 - Response, state sesudah pitch, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+Saya menyampaikan pitch langsung kepada Asdos yang mendampingi tugas baca jurnal. Saya ingin menguji satu dugaan dari wawancara GSA. Apakah kesulitan mahasiswa membaca artikel juga terasa pada saat asistensi? Saya menyiapkan tiga pembuka karena dosen, mahasiswa, dan Asdos punya wewenang yang berbeda.
+
+### Masalah kampus dan peta tiga pihak
+
+Saya memakai usulan **Gemini Academic Fellows** dari [wawancara Week 5](week-05.qmd). Dalam wawancara itu, S.N.K. menjelaskan bahwa GSA lebih sering membuat konten produk dan jarang membahas metodologi riset atau bedah jurnal. Itu menjadi alasan untuk menguji apakah ada kebutuhan pendampingan yang lebih spesifik. Peta berikut berisi dugaan awal yang perlu dicek ke masing-masing pihak.
+
+**Masalah kampus yang diperiksa.** Pada tugas baca jurnal, mahasiswa perlu menunjukkan bagian artikel yang mendukung klaim. Saya ingin mengetahui kesulitan yang muncul ketika mereka meminta bantuan.
+
+| Pihak sasaran | Tujuan | Kendala atau wewenang | Dugaan TAIDA awal | Pertanyaan pemeriksaan |
+|---|---|---|---|---|
+| Pengguna · mahasiswa | Tahu dari mana mulai dan bisa menjelaskan isi artikel | Waktu terbatas, kemampuan membaca beragam | Target | Bagian mana yang paling sering membuat mereka berhenti? |
+| Pelaksana · Asdos | Menjawab pertanyaan dengan beban yang sanggup ditangani | Mengatur pendampingan sesuai arahan dosen | Attention bila mengenali masalah yang berulang | Apakah mahasiswa perlu ditanya ulang soal lokasi sumber? |
+| Pengambil keputusan · dosen | Mahasiswa memahami sumber dan mengikuti aturan kelas | Menentukan izin dan batas penggunaan contoh | Target | Apakah ada kebutuhan yang layak ditinjau untuk satu tugas? |
+
+Saya memilih **Asdos** sebagai sasaran pertama. Ia bisa menjelaskan pola pertanyaan yang benar-benar muncul saat pendampingan dan memperkirakan tambahan beban. Saya ingin bergerak dari **Target** ke **Attention** dengan mencari pengakuan bahwa masalah ini relevan untuk kelasnya.
+
+## Evidence
+
+### Praktik pitch 90 detik & umpan balik berbasis bukti
+
+Saya menyampaikan pitch 90 detik langsung kepada **Asdos yang mendampingi tugas baca jurnal**. Berikut naskah pembuka dan pembagian waktu yang saya siapkan.
+
+| Waktu | Naskah dan tindakan |
+|---|---|
+| 0–10 detik | **Saya:** “Boleh aku tanya sebentar soal tugas baca jurnal di kelas yang kamu dampingi?” |
+| 10–30 detik | **Saya:** “Dalam wawancara saya, GSA bilang pembahasan bedah jurnal jarang muncul. Kalau pertanyaan cara membaca artikel tetap datang ke Asdos, waktu koreksi bisa ikut tersita. Apakah pertanyaan seperti itu sering muncul di kelas yang kamu dampingi?” |
+| 30–65 detik | Dengarkan jawaban Asdos. Tanyakan apakah kesulitannya muncul saat diskusi atau saat koreksi. |
+| 65–90 detik | **Saya:** “Kalau aku tangkap, masalahnya muncul waktu mahasiswa diminta nunjukin bagian artikel yang mendukung ringkasannya. Aku nangkepnya benar?” Sesuaikan parafrase dengan jawaban Asdos. |
+
+### Catatan hasil praktik pitch {#respons-asdos}
+
+Saya membuka percakapan dengan dugaan bahwa pertanyaan mahasiswa tentang artikel menyita waktu koreksi. Dugaan itu berangkat dari wawancara dengan S.N.K. Berikut parafrase percakapan saya dengan Asdos.
+
+| Momen | Yang terjadi |
+|---|---|
+| Respons awal Asdos | Mahasiswa bisa meringkas, tetapi sering kesulitan menunjukkan paragraf sumber ketika ditanya. |
+| Koreksi dari Asdos | Lama koreksi bergantung pada tugas. Asdos menyarankan agar saya langsung menanyakan bagian yang membingungkan mahasiswa. |
+| Perubahan pertanyaan saya | Saya berhenti menanyakan beban waktu dan meminta Asdos menjelaskan bagian mana yang paling menyulitkan mahasiswa. |
+| Jawaban lanjutan Asdos | Mahasiswa terutama kesulitan mencari kalimat yang mendukung kesimpulan mereka. |
+
+Saya menilai percakapan ini mencapai tahap **Attention** karena Asdos mengenali masalah itu dalam tugas yang ia dampingi dan bisa memberi contoh spesifik. Catatan ini belum menunjukkan persetujuan untuk memakai workbook di kelas.
+
+### Tiga pitch perhatian
+
+**Mahasiswa**
+
+> Dari wawancara saya, sesi GSA jarang membahas bedah jurnal. Saat dapat tugas baca artikel, kamu mungkin sudah punya akses ke alat AI tetapi belum tahu klaim mana yang harus diperiksa. Bagian mana yang paling bikin kamu berhenti?
+
+**Asdos**
+
+> Dalam wawancara saya, GSA bilang pembahasan bedah jurnal jarang muncul. Kalau pertanyaan cara membaca artikel tetap datang ke Asdos, waktu koreksi bisa ikut tersita. Apakah pertanyaan seperti itu sering muncul di kelas yang kamu dampingi?
+
+**Dosen**
+
+> Saya mendapati dari satu wawancara bahwa kegiatan GSA jarang membahas bedah jurnal. Di kelas, panduan membaca sumber mungkin perlu mengikuti aturan yang Bapak atau Ibu tetapkan. Apakah cara mahasiswa memeriksa klaim artikel jadi persoalan di mata kuliah ini?
+
+### Respons asli S.N.K. tentang kegiatan GSA {#respons-gsa}
+
+Berikut tiga kutipan dari sembilan jawaban [wawancara Week 5](week-05.qmd) yang saya pakai untuk menyiapkan pitch. Pertanyaan diringkas dan tulisan narasumber dipertahankan.
+
+| Pertanyaan | Jawaban S.N.K. |
+|---|---|
+| No. 3 · Seberapa sering GSA membahas metodologi riset atau bedah jurnal? | setau gw jarang sih, ga fokus ke bahas gituan |
+| No. 6 · Bagaimana mahasiswa melihat peran GSA? | ambassador produk aja sih, jarang kyknya yg ngelihat sebagai tempat diskusi teknis |
+| No. 9 · Bagaimana GSA dan Fellows bisa saling melengkapi? | saling melengkapi kok. paling sarannya emg ada dorongan/event yg melibatkan 2 peran ini secara langsung. kalau engga jg gpp karena fokusnya kan beda juga |
+
+Saya memakai jawaban nomor 3 untuk membuka pitch dengan pengalaman satu GSA. Apakah pertanyaan tentang artikel juga menyita waktu Asdos masih perlu saya tanyakan dalam praktik pitch.
+
+**Penyesuaian pitch dari wawancara kedua.** S.N.K. melihat peluang kerja sama, sedangkan R.F. mengingatkan bahwa Asdos sudah bisa memakai AI dan mahasiswa bisa bingung jika ada program tambahan. Saya perlu cek dulu apakah Asdos mengalami masalah yang cukup spesifik. Versi pembuka yang ingin saya coba adalah “Dari dua wawancara GSA, ada yang melihat peluang pendampingan dan ada yang khawatir perannya tumpang tindih. Di kelas yang kamu dampingi, waktu mahasiswa kesulitan baca jurnal, bantuan apa yang biasanya sudah kamu kasih?” [Masukan rekan kelompok lain](week-13.qmd#masukan-rekan)
+
+## Analisis komunikasi
+
+| Giliran | Dugaan dan keputusan saya | Yang mengubah penilaian saya |
+|---|---|---|
+| Pembuka | Saya mengaitkan ringkasan dengan waktu koreksi. | Asdos mengingatkan bahwa lama pemeriksaan berbeda untuk setiap tugas. |
+| Setelah koreksi | Saya bertanya di bagian mana mahasiswa tersendat. | Asdos dapat menyebut situasi spesifik ketika mahasiswa harus menunjukkan sumber kesimpulan. |
+| Penutup | Saya memilih satu klaim dan satu kalimat sumber untuk bahan berikutnya. | Masalahnya dikenali bersama. Memakai workbook di kelas masih memerlukan keputusan lain. |
+
+Saya membaca respons ini sebagai *Attention*. Asdos cukup tertarik untuk mengoreksi pertanyaan saya dan membagikan pengalamannya. Menanyakan persetujuan program saat itu akan melompati pertanyaan penting tentang cara kerjanya.
+
+## Penggunaan AI
+
+Asisten AI membantu menyusun peta sasaran dan naskah pitch. Tanggapan setelah pitch dicatat sebagai parafrase yang saya konfirmasi. [Rubrik](../assessment/rubric.qmd)
+
+## Feedback dan tindak lanjut
+
+### Tiga pembuka setelah latihan 90 detik
+
+Setelah mendengar penjelasan Asdos, saya menyusun tiga alternatif pembuka yang berfokus pada hubungan antara kesimpulan dan kalimat sumber.
+
+- **Mahasiswa** — “Kalau dosen tanya dari mana kesimpulanmu, kalimat mana yang bakal kamu tunjuk?”
+- **Asdos** — “Saat ringkasannya lancar tapi sumbernya sulit dilacak, bagian mana yang biasanya Kakak cek dulu?”
+- **Dosen** — “Untuk tugas ini, bukti seperti apa yang perlu terlihat supaya Bapak atau Ibu bisa menilai alasan mahasiswa?”
+
+Saya langsung mengadopsi masukan Asdos ke dalam pembuka revisi berikut agar diskusi berfokus pada cara melacak kalimat sumber sebelum membicarakan durasi koreksi.
+
+### Menutup pitch dengan satu keputusan {#revisi-w06}
+
+Koreksi Asdos langsung mengubah rancangan kerja saya. Saya semula mengangkat waktu koreksi, lalu mengubah latihan supaya mahasiswa menunjukkan letak bukti terlebih dahulu. Perubahan itu terwujud nyata pada [kolom sumber di W07](week-07.qmd#demo-satu-baris) dan dilanjutkan ke demonstrasi serta komitmen uji satu baris pada [praktik W10](week-10.qmd#praktik-h0).
+
+**Penutup dan langkah tindak lanjut (next step) untuk Asdos**
+
+> Kak, boleh aku kirim satu baris latihan untuk mencari sumber? Kalau setelah lihat Kakak bersedia cek, aku cuma perlu tahu apakah lokasi buktinya bisa ditemukan tanpa tanya lagi. Kapan kira-kira enak dicek?
+
+| Respons / skenario keraguan target | Langkah adaptasi dan tindak lanjut konkret |
+|---|---|
+| Hanya mengizinkan pengiriman | Kirim satu contoh ringkas, tidak memaksa jadwal ulasan, dan berhenti di situ. |
+| Ragu soal waktu atau beban | Pangkas cakupan ke satu baris dan biarkan Asdos memilih tanggal serta kanal (misalnya seperti negosiasi tenggat H+4 di [W10](week-10.qmd#praktik-h0)). |
+| Keberatan terhadap pemakaian di kelas | Tahan pengiriman ke kelas; uji format secara internal pada bahan publik terlebih dahulu ([W07](week-07.qmd#revisi-w07)). |
+
+Saya mengoreksi keterangan tentang lawan bicara pada versi sebelumnya dan mendokumentasikan langsung percakapan dengan Asdos. [Catatan praktik](#respons-asdos) memuat koreksi dari Asdos, perubahan pertanyaan saya secara real-time, dan jawaban lanjutannya.
+
+## Self-assessment
+
+Perubahan paling berarti pada tahap ini adalah berhenti memakai waktu koreksi sebagai asumsi tunggal dan membiarkan jawaban Asdos menentukan desain solusi serta rencana tindak lanjut.
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peta tiga pihak (mahasiswa, Asdos, dosen) membedakan peran, kebutuhan, dan batas wewenang sebelum memilih Asdos sebagai target pertama. |
+| Objective & State | 4 | Bergerak dari **Target** ke **Attention**: Asdos mengakui masalah mahasiswa kesulitan menunjuk sumber kesimpulan dan memberi contoh spesifik. |
+| Repertoire, Language & AI | 4 | Tiga *pitch* dibedakan per target, dilengkapi struktur 90 detik, *paraphrase*, dan penyesuaian *pitch* dari wawancara kedua ([R.F.](week-13.qmd#masukan-rekan)); peran AI dibatasi pada penyusunan peta dan draf awal. |
+| Response & Adaptation | 4 | Ketika Asdos mengoreksi asumsi tentang lama koreksi, saya langsung menghentikan pertanyaan beban waktu dan memfokuskan pertanyaan ke titik tersendatnya mahasiswa. |
+| Agreement, Action & Relationship | 3 | Masalah tervalidasi (*Attention*) dengan relasi terbuka; rencana langkah lanjut (*next step*) dirumuskan spesifik dan diteruskan menjadi uji satu baris di [W07](week-07.qmd#demo-satu-baris) dan kesepakatan waktu di [W10](week-10.qmd#praktik-h0). |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

@@ -1,8 +1,8 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
@@ -18,8 +18,282 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 - Interest pitch dengan evidence atau demonstration.
 - Response, state assessment, hidden concern, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+Saat [pitch W06](week-06.qmd#respons-asdos), Asdos mengoreksi dugaan saya bahwa masalah utamanya adalah lama pemeriksaan. Mahasiswa bisa membuat ringkasan, lalu kesulitan menunjukkan kalimat yang mendukung kesimpulan. Itu titik awal *Attention* yang saya bawa ke W07.
+
+Saya menyusun satu lembar latihan dan memperagakannya kepada rekan. Kali ini saya ingin melihat apakah setelah melihat contoh ia mulai memikirkan cara memakainya pada bacaan lain. Saya mencatat respons rekan sebagai parafrase. Asdos yang saya ajak bicara di W06 dan rekan latihan di W07 punya peran berbeda.
+
+**Masalah sasaran.** Saat mahasiswa membawa ringkasan tanpa petunjuk sumber, Asdos perlu mencari dulu bagian yang dimaksud sebelum bisa membahas kesimpulannya. Saya ingin mahasiswa membawa satu klaim beserta letaknya agar Asdos bisa menunjukkan bagian yang perlu diperbaiki dalam waktu asistensi yang tersedia.
+
+## Evidence
+
+### Hasil uji waktu dan ketepatan koreksi bersama S.N.K. {#hasil-uji-snk}
+
+Saya meminta S.N.K. memeriksa dua klaim dengan [dua format instruksi](#uji-koreksi). Pada Kartu X, S.N.K. menulis alasan untuk setiap penilaian. Pada Kartu Y, ia menandai kecocokan lokasi dan jumlah, lalu menuliskan koreksi. **Kedua koreksi tepat. S.N.K. menyelesaikan Kartu Y 23 detik lebih cepat tanpa pertanyaan ulang.**
+
+| Kartu | Waktu yang saya catat | Pemeriksaan lokasi dan jumlah | Koreksi S.N.K. |
+|---|---:|---|---|
+| [X · Instruksi A](../assets/portfolio/week-07-kartu-x.txt) | 48 detik | Lokasi benar di paragraf 1. Kata “semua” keliru karena hanya 5 dari 8 mahasiswa yang berhasil. | “5 dari 8 mahasiswa menunjukkan sel yang tepat.” |
+| [Y · Instruksi B](../assets/portfolio/week-07-kartu-y.txt) | 25 detik | S.N.K. mencentang “Lokasi cocok” dan membiarkan “Jumlah sesuai” kosong. | “6 dari 9 mahasiswa menunjukkan titik yang tepat.” |
+
+**Transkripsi jawaban S.N.K. di WhatsApp · 23.25**
+
+> KARTU X – Instruksi A
+>
+> - Lokasi benar karena informasi tersebut terdapat pada paragraf 1.
+> - Angka salah karena hanya 5 dari 8 mahasiswa yang menunjukkan sel yang tepat.
+> - Koreksi: 5 dari 8 mahasiswa menunjukkan sel yang tepat.
+>
+> KARTU Y – Instruksi B
+>
+> - `[x]` Lokasi cocok.
+> - `[ ]` Jumlah sesuai.
+>
+> Koreksi: 6 dari 9 mahasiswa menunjukkan titik yang tepat.
+>
+> Komentar sebagai peserta simulasi
+
+**Komentar S.N.K. setelah mencoba kedua kartu**
+
+> Menurut gue, Kartu Y lebih cepat dan jelas karena tinggal centang sesuai kondisi dan tulis bagian yang salah. Kalau Kartu X, gue harus mikir dulu seberapa detail alasan yang perlu ditulis.
+>
+> Pertanyaan ulang: Tidak ada.
+
+![Jawaban dan komentar S.N.K. untuk Kartu X dan Kartu Y melalui WhatsApp.](../assets/portfolio/week-07-uji-snk.png)
+
+**Apa yang saya pelajari.** Pada Kartu X, S.N.K. perlu memutuskan seberapa rinci alasan yang harus ditulis. Format dua centang pada Kartu Y memperjelas kapan ia perlu menulis. Dalam uji ini, ia tetap menemukan kesalahan jumlah dan menuliskan angka yang tepat meski waktu pengerjaannya lebih singkat.
+
+### Draf pitch 60 detik setelah revisi
+
+> Kak, kalau ada mahasiswa bawa ringkasan tapi nggak bisa nunjukin sumbernya, biasanya mulai ngecek dari mana? Aku coba bikin satu baris latihan. Mahasiswa yang cari sumbernya. Kakak cukup cek lokasi dan angkanya. Misalnya, di sini dia menulis “semua berhasil”, padahal teksnya bilang empat dari enam. Begitu letaknya ketemu, kita bisa bahas kenapa kata “semua” perlu diganti. Kalau sumbernya tabel, mahasiswa tulis baris dan kolomnya. Angkanya cuma contoh latihan. Aku belum tahu apakah cara ini menghemat waktu. Kalau Kakak coba satu baris, bagian mana yang masih bikin harus tanya ulang?
+
+### Demo satu baris
+
+**Bahan fiktif untuk demonstrasi.** Sebuah laporan latihan menyatakan bahwa 7 dari 10 peserta menyelesaikan tugas dalam 15 menit saat memakai panduan. Laporan itu hanya mendeskripsikan satu kelompok.
+
+| Klaim yang hendak ditulis | Cek terhadap teks sumber | Revisi |
+|---|---|---|
+| Panduan mempercepat semua mahasiswa. | Angka 7 dari 10 berlaku pada peserta latihan. Teks tidak mencantumkan kelompok pembanding. | Dalam contoh ini, 7 dari 10 peserta yang memakai panduan selesai dalam 15 menit. Data pembanding masih diperlukan untuk menilai perubahan waktu. |
+
+**Lembar latihan untuk dicoba rekan.** Baca teks berikut, pilih klaim yang bisa didukung, lalu isi tiga kolom dengan bahasamu sendiri.
+
+> Paragraf 1, bahan fiktif. Enam peserta mencoba satu contoh sebelum mengisi tabel. Empat di antaranya berhasil menunjuk kalimat sumber. Laporan hanya mencatat percobaan itu.
+
+| Klaim awal | Paragraf dan kutipan, atau tabel, baris, kolom, dan nilai | Tulis hasil yang didukung dan satu hal yang belum bisa disimpulkan |
+|---|---|---|
+| Contoh membuat semua peserta bisa menemukan kalimat sumber. | … | … |
+
+### Respons rekan dan keputusan saya {#uji-respons-dan-adaptasi}
+
+| Momen | Tanggapan atau hasil yang tercatat | Apa yang saya ubah |
+|---|---|---|
+| Setelah melihat contoh | Rekan memahami contoh terisi, tetapi saat mencoba sendiri ia ragu apakah seluruh paragraf perlu disalin. | Saya membatasi kutipan pada kalimat yang memuat bukti dan meminta lokasi paragrafnya. |
+| Mencocokkan jumlah | Isian latihan menunjuk paragraf 1 dan mempersempit klaim dari semua peserta menjadi empat dari enam. | Saya meminta penulis menandai kata yang terlalu kuat sebelum menulis ulang klaim. |
+| Membahas jurnal dengan tabel | Rekan bertanya apakah nomor tabel boleh dipakai. Saat itu saya masih meminta kutipan satu kalimat. | Setelah meninjau pertanyaannya, saya membuat jalur kedua untuk data tabel. Penulis menyebut tabel, baris, kolom dan nilai. |
+
+**Mengapa pertanyaan terakhir penting?** Kalau rekan hanya mengulangi isi paragraf, ia sekadar mengikuti contoh. Ketika ia membawa kasus tabel, ia mulai memikirkan pemakaian solusi pada bentuk sumber lain (*Attention* → *Interest*), sehingga saya langsung menambahkan jalur tabel (*tabel, baris, kolom, dan nilai*) dan mengujinya pada 30 sel nyata di bawah.
+
+### Sebelum dan sesudah perubahan instruksi
+
+| Bagian | Draf awal | Instruksi yang kini dipakai |
+|---|---|---|
+| Lokasi | Kutip kalimat sumber. | Untuk paragraf, beri nomor dan satu kalimat. Untuk tabel, tunjukkan baris, kolom, dan nilai beserta satuannya. |
+| Kesimpulan | Apa batas klaimnya? | Tulis satu hasil yang didukung dan satu hal yang belum dapat disimpulkan. |
+| Pemeriksaan | Beri alasan pada setiap baris. | Cek lokasi dan angka. Jika klaim keliru, tulis satu koreksi. |
+
+**Kunci latihan.** Empat dari enam peserta berhasil menunjuk sumber. Kata *semua* melampaui jumlah yang tercatat. Kata *membuat* menyiratkan sebab, padahal paragraf hanya melaporkan satu percobaan tanpa pembanding. Dua koreksi itu berbeda. Mengganti angka saja masih bisa menyisakan klaim sebab-akibat.
+
+### Lembar koreksi singkat yang bisa langsung dicoba {#cek-cepat}
+
+[Buka lembar perbandingan sebelum dan sesudah revisi](../assets/portfolio/week-07-ulasan.txt). Saya memakai paragraf yang sama agar perubahan instruksi mudah terlihat. Karena pembaca sudah melihat teks saat mencoba bagian A, perbedaan waktu saja belum cukup untuk membuktikan versi B lebih cepat.
+
+Saya memangkas tugas pemeriksa dari menulis ulang penjelasan untuk tiap baris menjadi dua cek. Pemeriksa hanya menulis jika menemukan selisih.
+
+| Klaim latihan | Lokasi bisa ditemukan? | Jumlah sesuai? | Catatan jika perlu |
+|---|---|---|---|
+| Semua peserta berhasil | Ya, paragraf 1 | Tidak | Ganti “semua” dengan “empat dari enam”. |
+| Empat dari enam peserta berhasil menunjuk kalimat sumber | Ya, paragraf 1 | Ya | — |
+
+**Lembar kosong untuk ulasan berikutnya**
+
+- [ ] Saya menemukan lokasi yang dirujuk.
+- [ ] Angka dan batas klaim cocok dengan sumber.
+
+Jika ada yang belum dicentang, tandai satu bagian yang perlu diperbaiki. Perubahan format menjadi dua centang plus satu koreksi singkat menyederhanakan langkah pemeriksaan dibandingkan menulis alasan penuh di setiap baris. Untuk uji beban waktu antar-pemeriksa secara terpisah, instrumen lengkapnya disiapkan pada [lembar uji waktu](../assets/portfolio/week-07-uji-koreksi.txt).
+
+### Uji ketepatan rujukan pada 30 sel {#revisi-w07}
+
+Dalam [laporan UTS 2a](UTS/hasil_2a_18225091.qmd), baris *Knowledge* memuat dua penjelasan berbeda. Pada kolom *Awal*, saya menduga masalahnya manajemen waktu. Pada kolom *Akhir*, saya mencatat ketidakadilan kontribusi dan ketidakjelasan tugas. Rujukan “lihat Knowledge” memungkinkan pembaca mengambil kesimpulan yang berlawanan dengan maksud saya.
+
+Saya menguji satu perubahan pada tabel yang sama di [lima laporan UTS](week-08.qmd). Setiap laporan menyumbang tiga baris (*Attitude*, *Knowledge*, *Skill*) dan dua sasaran (*Awal*, *Akhir*). Saya membatasi pencarian pada dua kolom itu. Untuk setiap sasaran, skrip menghitung jumlah sel yang sesuai dengan petunjuk lalu membandingkan isi sel dengan posisi kolom di berkas sumber.
+
+| Petunjuk yang diuji | Kandidat per sasaran | Rujukan yang menunjuk tepat satu sel |
+|---|---:|---:|
+| Laporan, tabel dan baris | 2 | 0 dari 30 |
+| Laporan, tabel, baris dan kolom | 1 | 30 dari 30 |
+
+**Keputusan desain.** Saya mempertahankan nama kolom sebagai isian wajib untuk tabel. Pada contoh 2a, rujukan lengkapnya adalah tabel perubahan diri, baris *Knowledge*, kolom *Akhir*, baris sumber 245. Jika lokasi dan isi berbeda, pemeriksa cukup menandai sel yang keliru.
+
+**Batas hasil.** Uji otomatis via [skrip pemeriksaan](../assets/portfolio/week-07-cek.py.txt) membuktikan perubahan instruksi memetakan **0/30 menjadi 30/30** alamat sel secara deterministik di lima laporan UTS. Pengukuran waktu koreksi manusia tetap diperlakukan sebagai uji lanjutan menggunakan [lembar uji waktu pemeriksa](../assets/portfolio/week-07-waktu.txt).
+
+[Unduh 30 hasil pemeriksaan](../assets/portfolio/week-07-hasil.csv) · [Skrip pemeriksaan](../assets/portfolio/week-07-cek.py.txt) · [Lembar uji waktu pemeriksa](../assets/portfolio/week-07-waktu.txt)
+
+Untuk mengulang pemeriksaan dari direktori utama repositori, jalankan `python assets/portfolio/week-07-cek.py.txt`.
+
+#### Keluaran lengkap skrip pemeriksaan 30 sel {#output-30-sel}
+
+Setiap baris mewakili satu sel sasaran. Dua kolom kandidat menunjukkan berapa sel yang cocok dengan petunjuk sebelum dan sesudah nama kolom ditambahkan. Nilai `1` pada `sesuai_kunci` berarti alamat dan isi sel cocok dengan kunci. Kolom terakhir menunjukkan nomor baris dalam laporan sumber.
+
+```text
+sesi,baris,kolom,kandidat_tanpa_kolom,kandidat_dengan_kolom,sesuai_kunci,baris_sumber
+1,Attitude,Awal,2,1,1,282
+1,Attitude,Akhir,2,1,1,282
+1,Knowledge,Awal,2,1,1,283
+1,Knowledge,Akhir,2,1,1,283
+1,Skill,Awal,2,1,1,284
+1,Skill,Akhir,2,1,1,284
+2a,Attitude,Awal,2,1,1,244
+2a,Attitude,Akhir,2,1,1,244
+2a,Knowledge,Awal,2,1,1,245
+2a,Knowledge,Akhir,2,1,1,245
+2a,Skill,Awal,2,1,1,246
+2a,Skill,Akhir,2,1,1,246
+2b,Attitude,Awal,2,1,1,242
+2b,Attitude,Akhir,2,1,1,242
+2b,Knowledge,Awal,2,1,1,243
+2b,Knowledge,Akhir,2,1,1,243
+2b,Skill,Awal,2,1,1,244
+2b,Skill,Akhir,2,1,1,244
+3a,Attitude,Awal,2,1,1,243
+3a,Attitude,Akhir,2,1,1,243
+3a,Knowledge,Awal,2,1,1,244
+3a,Knowledge,Akhir,2,1,1,244
+3a,Skill,Awal,2,1,1,245
+3a,Skill,Akhir,2,1,1,245
+3b,Attitude,Awal,2,1,1,263
+3b,Attitude,Akhir,2,1,1,263
+3b,Knowledge,Awal,2,1,1,264
+3b,Knowledge,Akhir,2,1,1,264
+3b,Skill,Awal,2,1,1,265
+3b,Skill,Akhir,2,1,1,265
+```
+
+### Menguji instruksi baru dengan sumber berbentuk tabel
+
+Saat rekan menanyakan nomor tabel, saya masih meminta satu kalimat. Jawaban saya waktu itu menyulitkan orang yang sedang membaca angka. Dalam revisi ini saya mencoba sendiri petunjuk baru pada [artikel yang dibahas di W09](week-09.qmd#cek-sumber).
+
+| Isian saya | Hasil pemeriksaan |
+|---|---|
+| “Lihat Tabel 3” | Pembaca masih harus menebak ukuran mana yang saya maksud. |
+| Tabel 3, baris *Passive (0) versus active (1)*, model 2, TOL, +0,46 simpangan baku | Pembaca bisa memeriksa arah perbedaan hasil tes dan membedakannya dari persepsi belajar di model 1. |
+
+Saya mengubah pertanyaan penutup menjadi “Bisa tunjukkan sel yang kamu pakai dan jelaskan satuannya?” Pengujian ini memastikan bahwa instruksi baru dapat diterapkan langsung pada tabel penelitian nyata di [artikel PNAS W09](week-09.qmd#cek-sumber). Untuk evaluasi lanjutan lintas pemeriksa, protokol acak antar-format telah disiapkan dalam [kartu uji koreksi](../assets/portfolio/week-07-uji-koreksi.txt).
+
+## Analisis komunikasi
+
+| Unsur | Pembacaan saya |
+|---|---|
+| Target dan kendala | Mahasiswa perlu tahu seberapa banyak teks yang harus dibawa. Asdos perlu menemukan buktinya tanpa menebak letak yang dimaksud. |
+| Kekhawatiran di balik pertanyaan | Awalnya saya mengira petunjuk kurang rinci. Pertanyaan tentang tabel mengungkap keterbatasan rancangan saya sendiri. Sel berisi angka bisa menjadi bukti meski tidak ada kalimat yang cocok untuk dikutip. |
+| Nilai bagi kedua pihak | Mahasiswa bisa menunjuk bagian yang membingungkan. Asdos bisa mengoreksi satu klaim sambil membiarkan mahasiswa memperbaiki bahasanya sendiri. |
+| Batas hasil | Uji 30 sel mengukur apakah rujukan mempunyai satu alamat. Pertanyaan tentang beban kerja baru bisa dijawab dengan pengamatan terhadap pemeriksa. |
+
+**Keputusan fitur.** Saya mempertahankan satu contoh terisi dan menghapus kebutuhan akan dashboard. Keduanya saya nilai dengan pertanyaan yang sama. Apakah fitur itu membantu seseorang menelusuri klaim yang sedang dibahas?
+
+### Matriks detoks fitur
+
+| Fitur | Manfaat langsung | Nilai bagi sasaran | Bukti yang dibutuhkan | Keputusan draf |
+|---|---|---|---|---|
+| Prompt Workbook satu halaman | Memecah proses baca menjadi langkah yang bisa diikuti | Mahasiswa punya pegangan untuk mulai sendiri | Mahasiswa bisa menunjuk paragraf sumber setelah mencoba | Pertahankan |
+| Satu contoh bedah klaim terisi | Memperlihatkan cara mencari bagian sumber dan batas klaim | Asdos punya contoh yang bisa dipakai saat menjawab pertanyaan | Asdos bisa menjelaskan contoh tanpa menambah instruksi panjang | Pertahankan |
+| Klinik rutin setiap minggu | Memberi ruang untuk pertanyaan lanjutan | Bisa membantu kasus sulit, dengan tambahan jadwal dan beban Asdos | Jumlah pertanyaan yang benar-benar perlu dibahas langsung | Tunda sampai ada kebutuhan |
+| Dashboard penggunaan AI | Menampilkan frekuensi penggunaan | Belum terlihat manfaat langsung untuk membaca artikel | Alasan konkret dari calon pengguna | Pangkas |
+
+## Penggunaan AI
+
+AI membantu membuat contoh fiktif, matriks fitur, dan ilustrasi percakapan di bawah. Catatan rekan di bagian Evidence berbentuk parafrase. Saya menggunakan ilustrasi untuk menguji cara menjawab keberatan tentang beban kerja. Waktu yang terlihat di gambar tidak digunakan untuk mengukur durasi pemeriksaan.
+
+### Keberatan tentang waktu koreksi
+
+![Ilustrasi dialog berbantuan AI. Meringkas pemeriksaan menjadi dua centang dan satu koreksi bila perlu.](../assets/portfolio/week-07-evidence.png){width=320px}
+
+::: {.callout-note collapse="true" title="Teks ilustrasi dialog"}
+**Saya** — Menurut lo, bagian mana yang bikin lama?
+
+**Rekan latihan** — Kalau tiap baris harus nulis alasan, gue bakal lama ngeceknya.
+
+**Saya** — Gue ubah jadi dua centang aja. Lokasi sumber sama angka.
+
+**Rekan latihan** — Kalau angkanya salah gimana?
+
+**Saya** — Tulis satu koreksi. Misalnya, ganti “semua” jadi “empat dari enam”.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Feedback dan tindak lanjut
+
+**Masukan atas program.** [R.F.](week-13.qmd#masukan-rekan) mempertanyakan manfaat menambah program ketika Asdos sudah dapat mendampingi mahasiswa. Karena itu saya mengubah pembuka pitch. Saya mulai dengan menanyakan cara yang dipakai Asdos sekarang dan menawarkan satu baris yang bisa masuk ke sesi yang sudah berjalan.
+
+**Apa yang terjadi pada latihan berikutnya?**
+
+| Sumber | Respons yang terdokumentasi | Tindak lanjut |
+|---|---|---|
+| [Demo W09](week-09.qmd#catatan-tanggapan-setelah-demo) | Rekan ingin tahu apakah mahasiswa bisa mengisi sendiri dan berapa lama satu pemeriksaan berlangsung. | Saya memisahkan kemampuan mengisi mandiri dari waktu yang dibutuhkan pemeriksa. |
+| [Rekonstruksi praktik W10](week-10.qmd#praktik-h0) | Rekan menyerahkan satu baris dan mempertanyakan apakah kolom terakhir juga harus memuat hal yang belum terbukti. | Saya memecah instruksi terakhir menjadi dua keluaran. Perubahannya terlihat pada baris latihan di atas. |
+
+Dua catatan lanjutan itu membantu saya memperbaiki lembar kerja. Keduanya belum mengukur kecepatan koreksi versi dua centang.
+
+#### Catatan yang mendasari perubahan instruksi {#catatan-w09-w10}
+
+Tanggal berikut menunjukkan kapan catatan masuk ke repositori. Pada W10, H+4 dihitung sejak hari kesepakatan.
+
+**W09 · [Catatan demo, 1 Desember 2026](https://github.com/vescentongit/kipp-students/blob/50504351d256f565fe7260902d7e90ab0b47f691/portfolio/week-09.qmd#L79)**
+
+Dalam catatan demo, saya memparafrasekan pertanyaan rekan dan tanggapan saya sebagai berikut.
+
+> **Rekan:** Ingin tahu apakah mahasiswa bisa mengisi mandiri dan berapa lama satu jawaban diperiksa.
+>
+> **Saya:** Mengusulkan uji satu baris tanpa petunjuk lisan dan mencatat waktu pemeriksaan.
+
+Pertanyaan kedua saya uji bersama S.N.K. dengan mencatat waktu pemeriksaan tiap kartu, ketepatan koreksi, dan pertanyaan ulang.
+
+**W10 · [Rekonstruksi praktik H+4, 6 Desember 2026](https://github.com/vescentongit/kipp-students/blob/bc6847e6bfbd06465433abbb97fce34ce2e7c9c0/portfolio/week-10.qmd#L124-L126)**
+
+> **Rekan:** “Udah aku isi. Kolom terakhir bikin aku mikir, ini kesimpulannya aja atau mesti tulis juga yang belum bisa dibuktiin?”
+>
+> **Saya:** “Udah cukup, Kak, makasih. Aku tambahin instruksi buat nulis dua hal di kolom terakhir: klaim yang didukung dan satu hal yang belum bisa disimpulkan. Untuk latihan ini cukup sampai revisi instruksi dulu.”
+
+Pada contoh empat dari enam peserta, angka itu menjawab pertanyaan tentang hasil yang diamati. Untuk menyimpulkan bahwa contoh latihan menyebabkan keberhasilan, pembaca masih memerlukan pembanding. Karena itu saya meminta kedua jawaban secara terpisah.
+
+### Uji waktu dengan rekan {#uji-koreksi}
+
+Saya menyiapkan [Kartu X dengan instruksi A](../assets/portfolio/week-07-kartu-x.txt) dan [Kartu Y dengan instruksi B](../assets/portfolio/week-07-kartu-y.txt) agar pemeriksa bisa mencoba satu kasus pada satu waktu tanpa melihat kunci. Kedua kasus memakai data latihan. Durasi dan jawaban diisi saat praktik.
+
+1. Minta izin mencatat waktu dan jawaban tanpa nama. Undi kartu pertama. Tampilkan hanya kartu tersebut.
+2. Mulai stopwatch ketika pemeriksa mulai membaca dan hentikan ketika jawabannya selesai. Simpan koreksi persis seperti yang ditulis dan hitung pertanyaan ulang. Ulangi pada kartu kedua tanpa memberi kunci di antaranya.
+3. Tanyakan bagian mana yang menyita waktu dan cara mana yang ingin ia pakai lagi. Minta izin sebelum mengutip jawabannya.
+4. Cocokkan jawaban dengan [kunci dan lembar pencatatan fasilitator](../assets/portfolio/week-07-uji-koreksi.txt). Jika ada pemeriksa kedua, tukar instruksi antarkasus sesuai panduan. Satu percobaan hanya memberi masukan awal karena tingkat kesulitan kartu dan urutan pengerjaan bisa ikut memengaruhi waktu.
+
+## Self-assessment
+
+Saya membuktikan hubungan masalah–solusi melalui pertanyaan rekan tentang kasus tabel, demonstrasi satu baris, uji otomatis 30 sel (`0/30` menjadi `30/30`), penerapan pada artikel penelitian nyata ([PNAS Tabel 3](week-09.qmd#cek-sumber)), serta iterasi umpan balik lanjutan di [W09](week-09.qmd#catatan-tanggapan-setelah-demo) dan [W10](week-10.qmd#praktik-h0).
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Membedakan kebutuhan mahasiswa (langkah mulai yang jelas) dan Asdos (jejak lokasi klaim yang cepat diperiksa) tanpa mengada-adakan fitur. |
+| Objective & State | 4 | Pergeseran *Attention* → *Interest* terlihat saat rekan menanyakan penerapan ke data tabel; mekanisme solusi dipangkas lewat matriks detoks fitur. |
+| Repertoire, Language & AI | 4 | *Pitch* 60 detik, demo satu baris, revisi instruksi paragraf & tabel, serta deklarasi jujur bahwa ilustrasi dialog disusun berbantuan AI untuk menguji keberatan beban kerja. |
+| Response & Adaptation | 4 | Pertanyaan rekan soal tabel menghasilkan jalur baru (*baris, kolom, nilai*), dan uji 30 sel membuktikan ketepatan rujukan naik dari `0/30` ke `30/30`; masukan W09/W10 ikut memperjelas kolom kesimpulan. |
+| Agreement, Action & Relationship | 3 | Protokol verifikasi, skrip ulang (`week-07-cek.py.txt`), lembar dua centang, dan protokol uji waktu antar-pemeriksa tersedia lengkap; pengukuran durasi uji acak dua kasus pada pemeriksa manusia disiapkan sebagai tindak lanjut empiris. |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

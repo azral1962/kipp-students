@@ -1,51 +1,76 @@
-﻿---
+---
 title: "Portfolio Minggu 8 — UTS KIPP"
 week: 8
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Makalah pra-UTS dan lima laporan kasus individual."
 categories: [Assessment, UTS]
 ---
 
-::: {.callout-tip title="Mulai mengisi"}
-Baca [instruksi UTS](../lk/lk-UTS/index.qmd), jalankan ZIP sesuai NIM, lalu isi makalah dan lima laporan pada tabel berikut. [Lihat contoh jawaban Minggu 8](../examples/week-08.qmd) untuk acuan struktur dan analisis. Halaman ini merupakan indeks serta refleksi lintas sesi; transkrip lengkap tetap berada dalam masing-masing laporan.
-:::
+**Muhammad Orkhan · 18225091 · K01** — [Instruksi UTS](../lk/lk-UTS/index.qmd) · [Rekap asesmen](#rekap-uts)
+
+**Penilaian mandiri revisi · 20/20** untuk kelengkapan dokumentasi portfolio. Nilai UTS mengikuti skala 100 dan bobot per komponen.
+
+## Pemeriksaan moderasi UTS {#revisi-w08}
+
+Pada 13 Desember 2026, dosen mengadopsi penilaian ulang kelima sesi. [Catatan keputusan per sesi](https://azral1962.github.io/kipp-assessments-2026/lampiran/f-audit.html#muhammad-orkhan-2) merujuk commit `24b302c`. Usulan awal tiket 890 saya pisahkan dari hasil yang digunakan dalam rekap.
+
+**Yang masih terbuka** adalah nilai resmi makalah pra-UTS. [Rekap komponen](#rekap-uts) dan [tautan laporan](#tautan-ulang) tersedia di bawah.
 
 ## Identitas dan status paket
 
 | Elemen | Isi mahasiswa |
 |---|---|
-| Nama | [Isi] |
-| NIM | [Isi sebagai teks; pertahankan nol di awal] |
-| Kelas | [Isi] |
-| Periode/tanggal pelaksanaan | [Isi tanggal aktual setiap sesi pada laporan] |
-| Versi bank/paket aktif | [Salin dari PENUGASAN.md dalam ZIP Anda] |
-| Modalitas | [Teks/suara; sumber transkripsi] |
-| Status pengumpulan | [Belum diunggah/sudah diunggah; bukti bila tersedia] |
+| Nama | Muhammad Orkhan |
+| NIM | 18225091 |
+| Kelas | K01 |
+| Periode/tanggal pelaksanaan | 15/10/2026 (kelima sesi dan makalah) |
+| Versi bank/paket aktif | Bank 2.0; paket individual 2.0 |
+| Modalitas | Teks (chatbot) |
+| Status pengumpulan | Lengkap (Makalah pra-UTS dan kelima laporan sesi telah selesai) |
 
 ## Makalah dan lima laporan
 
-| Tahap | Template untuk diisi | Target sesuai ZIP | Status | Bukti/ID atau bagian yang masih kurang |
+| Tahap | Bukti lengkap | Target sesuai ZIP | Status | Lokasi bukti |
 |---|---|---|---|---|
-| Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Belum dimulai | [Isi] |
-| 1 | [hasil_1.qmd](UTS/hasil_1.qmd) | Diri; [nama/ID pembanding] | Belum dimulai | [Isi] |
-| 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | [Nama/ID target pertama kasus 2] | Belum dimulai | [Isi] |
-| 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | [Nama/ID target kedua; berbeda dari 2a] | Belum dimulai | [Isi] |
-| 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | [Nama/ID target pertama kasus 3] | Belum dimulai | [Isi] |
-| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | [Nama/ID target kedua; berbeda dari 3a] | Belum dimulai | [Isi] |
+| Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Nilai resmi BT | Naskah lengkap 11 bagian + referensi |
+| 1 | [hasil_1_18225091.qmd](UTS/hasil_1_18225091.qmd) | Diri; pembanding Budi (K1-02) | Sudah dinilai | Transkrip U001-U013 / AI001-AI012 |
+| 2a | [hasil_2a_18225091.qmd](UTS/hasil_2a_18225091.qmd) | Cyntia (K2-03) | Sudah dinilai | Transkrip U001-U009 / AI001-AI008 |
+| 2b | [hasil_2b_18225091.qmd](UTS/hasil_2b_18225091.qmd) | Fajar (K2-06) | Sudah dinilai | Transkrip U001-U008 / AI001-AI007 |
+| 3a | [hasil_3a_18225091.qmd](UTS/hasil_3a_18225091.qmd) | Ali (K3-01) | Sudah dinilai | Transkrip U001-U009 / AI001-AI008 |
+| 3b | [hasil_3b_18225091.qmd](UTS/hasil_3b_18225091.qmd) | Dimas (K3-04) | Sudah dinilai | Transkrip U001-U008 / AI001-AI007 |
 
 {{< include "../includes/uts-penilaian.md" >}}
 
-## Rekap nilai komponen
+## Rekap nilai komponen {#rekap-uts}
 
-| Komponen | Bobot | Self-assessment /100 | Usulan AI /100 | Nilai resmi dosen /100 | Status bukti |
-|---|---:|---|---|---|---|
-| Makalah | 10% | — | — | — | Belum dinilai |
-| Sesi 1 | 18% | — | — | — | Belum dinilai |
-| Sesi 2a | 18% | — | — | — | Belum dinilai |
-| Sesi 2b | 18% | — | — | — | Belum dinilai |
-| Sesi 3a | 18% | — | — | — | Belum dinilai |
-| Sesi 3b | 18% | — | — | — | Belum dinilai |
+Sumber angka berikut adalah [Lampiran C.3.35, NIM 18225091](https://azral1962.github.io/kipp-assessments-2026/lampiran/c-uts.html#uts-18225091).
 
-**Nilai akhir UTS resmi:** Belum dihitung. Isi `assessor_score` dengan nilai akhir /100 hanya setelah seluruh komponen resmi tersedia; jangan memakai total /20.
+| Komponen | Bobot | Asesmen /100 | Bagian yang bisa diperiksa |
+|---|---:|---:|---|
+| Pra-UTS | 10% | BT | [Batas penafsiran profil](UTS/paper.qmd#aplikasi) |
+| 1 | 18% | 83,33 | [U005–U006 dan U011 · memeriksa pemahaman](UTS/hasil_1_18225091.qmd#tinjauan) |
+| 2a | 18% | 95,83 | [U003–U007 · kontribusi visual dan data ambigu](UTS/hasil_2a_18225091.qmd#tinjauan) |
+| 2b | 18% | 87,50 | [U003–U006 · tanggung jawab atas log uji](UTS/hasil_2b_18225091.qmd#tinjauan) |
+| 3a | 18% | 91,67 | [U003–U007 · keberatan staf terhadap demo](UTS/hasil_3a_18225091.qmd#tinjauan) |
+| 3b | 18% | 100 | [U003–U006 · keputusan setelah uji tekanan](UTS/hasil_3b_18225091.qmd#tinjauan) |
+
+**Nilai administratif UTS** masih BT karena perhitungan membutuhkan nilai makalah. Empat sesi profesional sudah dinilai. Pada sesi pertama, saya masih perlu mengecek pemahaman audiens lewat penjelasan kembali. Aplaus hanya menunjukkan respons saat itu.
+
+## Versi laporan untuk pencocokan {#tautan-ulang}
+
+Tabel ini membandingkan naskah lama (7 Desember) dengan laporan yang dapat dibuka sekarang. Empat sesi yang sebelumnya belum tertaut telah diperiksa ulang pada 13 Desember.
+
+| Sesi | Naskah 7 Desember | Halaman laporan |
+|---|---|---|
+| 2a | [Sumber 2a · 22a0c3d](https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UTS/hasil_2a_18225091.qmd) | [Buka sesi 2a](UTS/hasil_2a_18225091.qmd) |
+| 2b | [Sumber 2b · 22a0c3d](https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UTS/hasil_2b_18225091.qmd) | [Buka sesi 2b](UTS/hasil_2b_18225091.qmd) |
+| 3a | [Sumber 3a · 22a0c3d](https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UTS/hasil_3a_18225091.qmd) | [Buka sesi 3a](UTS/hasil_3a_18225091.qmd) |
+| 3b | [Sumber 3b · 22a0c3d](https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UTS/hasil_3b_18225091.qmd) | [Buka sesi 3b](UTS/hasil_3b_18225091.qmd) |
+
+## Refleksi lintas sesi
+
+Saya menemukan kebiasaan yang sama saat menilai tepuk tangan, melihat progres kelompok, dan menawarkan teknologi. Saya terlalu cepat mengambil kesimpulan dari hal yang paling terlihat. Pada sesi 1 saya perlu mendengar cara audiens menjelaskan kembali gagasan. Pada sesi 2 saya perlu memeriksa kontribusi dan log kerja. Pada sesi 3 saya perlu memberi staf kesempatan menolak atau mengoreksi jawaban sistem. Pertanyaan yang ingin saya bawa ke percakapan berikutnya adalah “Jawaban seperti apa yang akan membuat saya mengubah keputusan?”
+
+*Catatan revisi.* AI membantu menyusun analisis tambahan dan memetakan bukti. Transkrip sesi tetap seperti pada pengumpulan awal.

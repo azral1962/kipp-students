@@ -77,4 +77,4 @@ Makalah pra-UTS berbobot **10%**, dan masing-masing sesi **1, 2a, 2b, 3a, 3b ber
 
 ## UAS KIPP Triune Academic Commons
 
-Proyek kelas AI for Academic Work. Baca [panduan UAS](lk/lk-UAS/index.qmd), [portfolio](portfolio/UAS/index.qmd), dan [rubrik usulan](assessment/uas.qmd). Gunakan repositori Triune resmi yang diumumkan koordinator untuk kontribusi dan PR.
+Proyek kelas AI for Academic Work. Baca [panduan UAS](lk/lk-UAS/index.qmd), [portfolio](portfolio/triune/index.qmd), dan [rubrik usulan](assessment/uas.qmd). Gunakan repositori Triune resmi yang diumumkan koordinator untuk kontribusi dan PR.

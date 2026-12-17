@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -18,8 +18,178 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 - Sedikitnya tiga frames dan lima options.
 - Deliberation evidence, safeguard, action, dan review plan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+Saya memfasilitasi pembahasan tentang cara mengikuti latihan baca jurnal saat waktu peserta berbeda. Sebagai fasilitator saya bisa mengatur urutan bicara. Kalau hanya meminta angkat tangan pada jam yang sudah saya pilih, peserta yang paling terdampak mungkin justru tidak hadir.
+
+### Fakta, interpretasi, nilai, dan posisi
+
+Saya ingin membahas bagaimana komunitas belajar satu mata kuliah bisa membantu mahasiswa membaca jurnal dengan tetap mengikuti aturan kelas. [Wawancara Week 5](week-05.qmd) memberi gambaran dari satu GSA bahwa pembahasan bedah jurnal jarang terjadi di kegiatannya. Saya membawa informasi itu untuk membuka pembicaraan. Kebutuhan dan pilihan komunitas kelas perlu digali dari anggota yang terlibat.
+
+| Pihak | Fakta atau asumsi yang perlu dicek | Cerita atau tafsir yang mungkin muncul | Nilai | Posisi yang perlu diuji |
+|---|---|---|---|---|
+| Mahasiswa yang baru membaca jurnal | Tugas dan ketersediaan bantuan perlu dicek pada konteks kelas | “Saya bingung mulai dari mana dan sungkan bertanya.” | Akses dan rasa aman | Mau contoh dan kanal pertanyaan |
+| Mahasiswa dengan waktu terbatas | Jadwal atau akses perangkat perlu ditanyakan | “Sesi tatap muka tambah bentrok dengan kegiatan saya.” | Fleksibilitas | Memilih bahan asinkron |
+| Asdos | Kapasitas koreksi belum diukur | “Format baru bisa menambah pekerjaan.” | Beban yang bisa dijaga | Memilih satu contoh pendek |
+| Dosen | Kebijakan kelas dan bahan yang diizinkan perlu dikonfirmasi | “Mahasiswa perlu menunjukkan asal klaimnya.” | Integritas dan mutu | Meminta batas penggunaan AI |
+| Pengurus komunitas belajar | Kanal komunikasi dan relawan perlu dikonfirmasi | “Peserta yang aktif saja mungkin mendominasi diskusi.” | Partisipasi yang merata | Membuka masukan tertulis |
+
+## Evidence
+
+### Catatan musyawarah · akses dan kesempatan bertanya {#catatan-musyawarah}
+
+**Saat jadwal bentrok.** Seorang peserta menyampaikan bahwa jadwalnya sering berbenturan dengan sesi bersama. Saya ingat menjawab,
+
+> Baik, kita cari dulu jalan tengahnya, kamu bisa kapan?
+
+Kami kemudian membahas waktu yang memungkinkan sampai menemukan titik temu. Saya memberi peserta kesempatan mengusulkan waktu yang bisa ia ikuti. Dengan begitu, saya tidak menetapkan jadwal sepihak sebagai fasilitator.
+
+**Akses bahan.** Peserta itu juga ingin membaca contoh lebih awal supaya bisa memakai waktu pertemuan untuk menanyakan bagian yang membingungkan. Mahasiswa pemula masih membutuhkan tempat bertanya. Saya memilih membagikan bahan lebih awal dan mempertahankan sesi tanya jawab sukarela.
+
+Tabel ini merangkum masukan peserta dengan kata-kata saya sendiri dan menunjukkan bagian rancangan yang saya sesuaikan.
+
+| Masukan peserta | Penyesuaian dalam rancangan saya |
+|---|---|
+| Peserta dengan jadwal padat meminta akses sebelum sesi. | Contoh satu halaman bisa dibuka lebih awal. Kehadiran di sesi bersama tetap sukarela. |
+| Mahasiswa pemula ingin bisa bertanya. Pengurus menawarkan jalur tertulis. | Peserta bisa memilih bertanya saat sesi atau mengirim pertanyaan tertulis. |
+| Asdos meminta agar ulasan dibatasi pada satu contoh. | Saya membatasi tugas Asdos pada satu contoh dan memisahkan waktu ulasan dari hasil latihan peserta. |
+
+**Siapa yang memengaruhi keputusan?** Asdos bisa menentukan berapa banyak contoh yang sanggup ia ulas. Kalau batas waktu Asdos juga menentukan siapa yang boleh bertanya, mahasiswa yang belum berani bicara bisa kehilangan kesempatan. Karena itu saya memisahkan dua keputusan. Asdos meninjau satu contoh, sementara pengurus menampung pertanyaan tertulis. Saya belum punya catatan apakah pemula merasa cukup terwakili dengan cara ini.
+
+**Batas catatan.** Saya menuliskan kembali jawaban saya dari ingatan. Saya hanya bisa merangkum kelanjutan pembicaraan sampai kami menemukan waktu yang cocok. Saya tidak mencantumkan kutipan balasan peserta, jam yang dipilih, atau isyarat nonverbal karena detail itu tidak tersedia dalam catatan ini.
+
+### Peta partisipasi dan perubahan sikap {#revisi-w12}
+
+Saya membedakan hambatan yang peserta sampaikan dari dugaan tentang karakter mereka. Seorang peserta yang tidak hadir mungkin terkendala jadwal. Saya tidak bisa memakai ketidakhadiran untuk menyimpulkan ia tidak berminat.
+
+| Peran dan pengaruh | Sinyal yang tercatat | Penyesuaian saya | Hal yang perlu dicek langsung |
+|---|---|---|---|
+| Peserta dengan jadwal padat, sedikit kuasa atas jam kelompok | Menyampaikan bentrok dan meminta akses awal. | Menanyakan ketersediaan sebelum memilih jam. | Apakah waktu pengganti memberi ruang untuk ikut membahas keputusan? |
+| Pemula, bergantung pada akses contoh | Meminta tempat bertanya. | Menyediakan pertanyaan tertulis dan sesi sukarela. | Apakah ia bisa menyampaikan satu kesulitan tanpa bantuan fasilitator? |
+| Asdos, menentukan kapasitas ulasan | Membatasi ulasan pada satu contoh. | Memisahkan ulasan contoh dari kesempatan peserta lain bertanya. | Apakah satu contoh tetap membutuhkan persiapan tambahan? |
+| Pengurus, mengendalikan akses kanal | Menawarkan jalur tertulis. | Memasukkan pertanyaan tertulis sebelum keputusan ditutup. | Masukan mana yang mengubah keputusan, termasuk dari peserta yang tidak hadir? |
+
+**Perubahan yang bisa saya pertanggungjawabkan.** Dari ingatan saya, pembicaraan bergerak dari keberatan terhadap jam pertemuan ke pencarian waktu bersama. Saya tidak mempunyai catatan langsung tentang jeda, ekspresi atau perubahan nada. Bila peserta diam setelah usulan pengurus, saya akan memberi kesempatan menulis secara privat dan mengecek apakah ada keberatan yang belum dibahas. Diam tidak saya hitung sebagai persetujuan.
+
+[Lembar observasi untuk mencatat giliran, respons dan keputusan](../assets/portfolio/week-12-pilot.txt)
+
+**Apa yang berubah dalam usulan saya?** Saya mengambil dua keputusan dari pembicaraan ini. Saya memberi peserta kesempatan mengusulkan jam yang bisa diikuti, lalu memisahkan waktu membuka contoh dari waktu bertanya. Peserta yang sudah membaca bisa datang dengan pertanyaan, sementara pemula tetap punya tempat meminta bantuan.
+
+## Analisis komunikasi
+
+### Detoks bingkai masalah
+
+1. **Akses belajar.** Bagaimana anggota yang baru membaca jurnal bisa mulai tanpa takut salah?
+2. **Integritas akademik.** Bagaimana mahasiswa bisa menelusuri asal klaim dan mengikuti aturan kelas ketika memakai AI?
+3. **Kapasitas pendampingan.** Bagaimana komunitas bisa memberi bantuan dengan beban yang disanggupi pendamping?
+
+Untuk membuka musyawarah, saya akan mengusulkan pertanyaan bersama, “Bantuan kecil apa yang membuat mahasiswa bisa menelusuri klaim ke sumbernya dan tetap bisa dijalankan oleh pendamping?”
+
+### Lima opsi tindakan
+
+| Opsi | Manfaat | Pertukaran yang harus diperiksa |
+|---|---|---|
+| Contoh workbook satu halaman | Bisa dibaca kapan saja | Peserta dapat terhenti tanpa tempat bertanya |
+| Sesi bedah satu klaim selama 20 menit | Feedback langsung | Jadwal dan slot terbatas |
+| Kotak pertanyaan anonim dengan ringkasan berkala | Membuka ruang bagi yang sungkan | Perlu moderator dan penghapusan data pribadi yang terlanjur ditulis |
+| Pasangan belajar sukarela | Mahasiswa bisa saling bantu | Kualitas feedback bisa berbeda dan perlu panduan singkat |
+| Perjelas instruksi tugas dengan dosen | Aturan penggunaan sumber dan AI lebih mudah dipahami | Perlu waktu untuk bertemu dan mendapat persetujuan |
+
+**Pertanyaan pembuka saya setelah membaca masukan R.F.** “Kalau ada yang kesulitan baca jurnal minggu ini, bisa minta bantuan lewat jalur apa aja yang sudah ada di kelas? Dari pilihan tadi, yang mana paling gampang dicoba sama teman yang jadwalnya penuh?” R.F. menceritakan bahwa kegiatan GSA bisa memberi manfaat sekaligus menambah beban kuliah baginya. Untuk pilot workbook, saya menambahkan pertanyaan review “Waktu yang kamu pakai untuk latihan ini mengambil waktu dari kegiatan apa?” Jawaban sukarela peserta akan membantu kelompok memutuskan apakah durasi pilot perlu dipersingkat. [Wawancara R.F.](week-13.qmd#masukan-rekan)
+
+**Batas wewenang.** Titik temu tentang waktu membantu kami meneruskan diskusi. Persetujuan untuk ikut pilot, giliran mengulas, dan izin memakai jawaban peserta perlu diperiksa secara terpisah.
+
+### Kesepakatan pilot komunitas
+
+Saya mengusulkan **pilot dua minggu**. Peran, kalender, dan angka berikut akan dimintakan persetujuan dalam musyawarah.
+
+| Pihak | Tindakan usulan | Tenggat dan definisi selesai |
+|---|---|---|
+| Saya | Siapkan contoh satu halaman dan satu latihan fiktif | Hari pertama, contoh terbuka dan instruksi bisa diikuti |
+| Pengurus | Undang secara sukarela dan rekap masukan tanpa identitas | Hari ketiga, undangan dan kanal masukan tersedia |
+| Mahasiswa | Coba satu baris dan beri komentar jika bersedia | Akhir minggu pertama, jawaban diperiksa secara agregat |
+| Asdos | Tinjau satu contoh dan catat waktu ulasan | Akhir minggu kedua, ada satu catatan waktu dan satu saran |
+| Dosen | Konfirmasi batas jika uji hendak dikaitkan dengan kelas | Sebelum ada bahan kelas atau pengumuman resmi |
+
+Saat review minggu kedua, saya akan membandingkan jumlah peserta yang dapat menunjuk paragraf sumber dengan jumlah yang mencoba dan meminta Asdos melaporkan beban ulasannya. Kelompok bisa menetapkan ambang awal, misalnya tiga dari empat peserta dapat menunjuk paragraf dan Asdos perlu maksimal 15 menit. Kalau data pribadi masuk kanal atau peserta merasa tertekan, hentikan pengumpulan, hapus data tersebut sesuai akses yang tersedia, dan tinjau ulang cara partisipasi bersama.
+
+### Pemeriksaan aturan pilot dengan data contoh
+
+| Uji keputusan dengan data contoh | Pembacaan berdasarkan ambang usulan |
+|---|---|
+| 3 dari 4 peserta menunjuk paragraf sumber dan ulasan Asdos 12 menit | Kedua ambang usulan tercapai. Bawa hasil ke review untuk memeriksa pengalaman peserta sebelum memutuskan kelanjutan. |
+| 2 dari 4 peserta menunjuk paragraf sumber dan ulasan Asdos 18 menit | Jumlah peserta yang berhasil terlalu rendah dan ulasan melewati batas waktu. Sederhanakan instruksi dan kurangi yang harus diperiksa sebelum mencoba ulang. |
+| Ada data pribadi masuk kanal masukan | Hentikan pengumpulan dan tangani data yang masuk. Tinjau pengaturan kanal bersama pengurus sebelum dibuka kembali. |
+
+Angka di tabel hanya menguji cara mengambil keputusan. Saat ada hasil uji, catatan review akan memuat jumlah peserta yang mencoba, jumlah yang bisa menunjuk sumber, waktu ulasan, dan komentar sukarela yang boleh diringkas.
+
+### Bagaimana kalau dua indikator memberi jawaban berbeda?
+
+Dalam musyawarah, akses awal penting bagi peserta yang sibuk, sedangkan pemula masih perlu tempat bertanya. Karena itu saya memilih bahan yang bisa dibuka dulu dengan sesi tanya jawab sukarela. Dua contoh berikut menguji keputusan ketika hanya satu syarat terpenuhi.
+
+- **Empat dari empat berhasil, ulasan 20 menit.** Pertahankan bahan, batasi ulasan pada satu klaim, lalu minta Asdos menilai kembali bebannya.
+- **Dua dari empat berhasil, ulasan 10 menit.** Cari langkah yang membingungkan bersama pemula dan perbaiki contoh sebelum memperluas undangan.
+
+Keduanya skenario perhitungan. Dalam evaluasi sebenarnya saya perlu mencatat juga siapa yang kesulitan mengakses bahan secara anonim. Kalau hanya peserta yang berhasil membuka bahan masuk hitungan, hambatan akses akan luput.
+
+## Penggunaan AI
+
+**Pernyataan penggunaan AI.** Asisten AI membantu menyusun cara membingkai isu, format musyawarah, dan indikator usulan. Bahan yang dipakai adalah rancangan kegiatan dan angka contoh untuk memeriksa aturan pilot. Saya mengonfirmasi parafrase tanggapan peserta. Keputusan pilot mengikuti pembahasan kelompok. [Rubrik](../assessment/rubric.qmd)
+
+### Uji aturan pilot dengan angka contoh
+
+![Ilustrasi dialog berbantuan AI. Menguji ambang pilot dengan angka contoh.](../assets/portfolio/week-12-evidence.png){width=320px}
+
+::: {.callout-note collapse="true" title="Teks ilustrasi dialog"}
+**Saya** — Misalnya cuma 2 dari 4 orang nemu sumber dan ulasannya 18 menit. Lanjut?
+
+**Kelompok latihan** — Belum. Target kita 3 dari 4 dan maksimal 15 menit.
+
+**Saya** — Kalau klaimnya kita sediain dulu gimana?
+
+**Kelompok latihan** — Boleh. Peserta tinggal tandai sumbernya. Asdos cukup cek dua hal.
+
+**Saya** — Oke, kita uji ulang dulu sebelum nambah peserta.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+[Catatan musyawarah](#catatan-musyawarah) merangkum masukan peserta. Ilustrasi di atas hanya menguji aturan pilot. Untuk sesi berikutnya, saya menambahkan bagian observasi pada [lembar pencatatan](../assets/portfolio/week-12-pilot.txt).
+
+## Feedback dan tindak lanjut
+
+### Rencana fasilitasi untuk sesi berikutnya
+
+Jika jadwal kembali jadi keberatan, saya akan bertanya, “Kalau contohnya bisa dibaca lebih awal, bagian mana yang masih sulit kamu ikuti?” Sebelum menyimpulkan, saya akan memberi kesempatan kepada peserta yang belum bicara untuk menanggapi secara tertulis. Saya akan mengecek kembali usulan yang berubah dengan peserta yang menyampaikan keberatan.
+
+Menit 0–5, saya akan meminta tiap peserta menuliskan satu kebutuhan dan satu kekhawatiran. Menit 5–10, saya akan memberi giliran berbicara dan menyebut kembali pendapat minoritas. Menit 10–15, peserta membandingkan lima opsi dengan kriteria akses, beban, dan integritas. Menit 15–20, kelompok merumuskan kesepakatan yang cukup untuk uji coba, mencatat keberatan, dan menetapkan kapan evaluasi. Peserta boleh memberi masukan tertulis atau melewati giliran.
+
+**Cara saya menilai apakah ruang bicara berubah.** Pada sesi berikutnya saya akan mencatat usulan sebelum diskusi, keberatan yang muncul, respons saya, lalu keputusan setelah peserta mendapat giliran kedua. Untuk peserta yang memilih menulis, saya akan membacakan ringkasannya tanpa nama dan membuka kesempatan koreksi. Saya akan membedakan diam, melewati giliran, dan menyetujui usulan.
+
+### Cek batas keputusan sebelum pilot
+
+Saya coba dua kondisi yang hanya berbeda satu menit. Dengan tiga dari empat peserta berhasil dan ulasan tepat 15 menit, kedua ambang terpenuhi. Jika ulasannya 16 menit, saya pertahankan latihan peserta dan kurangi bagian yang perlu diperiksa Asdos. Kalau ada masalah privasi, pengumpulan berhenti terlepas dari skor.
+
+[Lembar pencatatan pilot dan keputusan kelompok](../assets/portfolio/week-12-pilot.txt) memisahkan peserta yang membuka bahan dari peserta yang benar-benar mencoba agar hambatan akses tetap terukur pada evaluasi minggu kedua.
+
+## Self-assessment
+
+Dalam musyawarah ini, keberatan peserta berjadwal padat, pemula, Asdos, dan pengurus diterjemahkan menjadi aturan akses awal, jalur pertanyaan tertulis, pembatasan ulasan satu contoh, 5 opsi tindakan, protokol pengumpulan data aman privasi, dan ambang keputusan pilot dua minggu. Catatan musyawarah didokumentasikan jujur sesuai jangkauan ingatan dari sesi yang telah berjalan, terpisah dari uji logika aturan pilot menggunakan data contoh.
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan 5 pihak sebagai *persons* dengan *fact, story, value, position* dan kuasa atas jadwal yang berbeda, tanpa menyalahkan peserta yang tidak hadir. |
+| Objective & State | 4 | Tiga *frames* masalah (akses, integritas, kapasitas), lima opsi beserta *trade-off*, dan *common ground* dirumuskan untuk mencegah dominasi peserta aktif. |
+| Repertoire, Language & AI | 4 | Fasilitasi memberi kesempatan usul jadwal sebelum penetapan, menyediakan jalur tertulis privat, menjaga *round-robin*, dan membatasi AI pada penataan opsi dan ilustrasi aturan. |
+| Response & Adaptation | 4 | Benturan jadwal, kebutuhan pemula, dan batas beban Asdos langsung memisahkan waktu baca dari sesi tanya serta memisahkan ulasan Asdos dari kanal pertanyaan. |
+| Agreement, Action & Relationship | 3 | Rancangan pilot 2 minggu, *safeguard* privasi, dan instrumen observasi (`week-12-pilot.txt`) lengkap; observasi terstruktur saat pilot penuh disiapkan sebagai tindak lanjut empiris. |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

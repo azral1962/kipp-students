@@ -1,9 +1,9 @@
 ---
 title: "Relationship Conversation"
 week: 3
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "-"
 description: "Evidence listening, boundary, request, atau repair."
 categories: [Fondasi, Relationship]
 ---
@@ -18,8 +18,165 @@ Melakukan personal conversation dengan listening, clarity, boundary, dan relatio
 - Evidence listening dan response.
 - Analisis relationship state sebelum dan sesudah.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 3](../examples/week-03.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Persons dan relationship:** D, Ayah saya. Relasi keluarga dekat, namun komunikasi jarak jauh karena saya merantau di Bandung. Ayah akan segera ke luar negeri sehingga intensitas pertemuan akan berkurang.
+
+**State sebelum percakapan:** Saya menilai ketegangan saya sendiri 5 dari 10. Ayah ingin datang ke kos untuk mengobrol pada hari Minggu. Saya memiliki kegiatan di Jatinangor pada minggu tersebut. Objective saya adalah mencari waktu yang pas agar tetap bisa bertemu tanpa mengorbankan kegiatan yang sudah terjadwal, sambil menjaga rasa hormat dan kedekatan.
+
+## Evidence
+
+### Transkrip percakapan
+
+Sebelum potongan ini, Ayah mengingatkan saya bahwa sebelumnya saya bilang bisa bertemu. Saya menjelaskan ada kegiatan di Jatinangor. Berikut bagian WhatsApp yang bisa dicocokkan dengan dua tangkapan layar. Saya pilih pesan yang berkaitan dengan tujuan kunjungan dan pengaturan waktu.
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 13.20 | Ayah | “dari jam brp?” |
+| 13.21 | Saya | “8.00-18.00” |
+| 13.21 | Saya | “emang ayah mau ngapain?” |
+| 13.21 | Ayah | “cuma mau ngobrol aja” lalu “sebentar” |
+| 13.22 | Saya | “kalo offline baru bisa tanggal 26” |
+| 13.22 | Ayah | “minggu pagi aja yaa...” lalu “sebelum jam 8an” |
+| 13.22 | Saya | “insyaallah” |
+| 13.23 | Ayah | “travel yg paling pagi apa?” |
+| 13.24 | Saya | “nggak tau” lalu “arnes / bhisa” |
+| 13.25 | Saya | “lihat sikon nanti” saat menjawab pertanyaan tentang menginap |
+
+### Konfirmasi lanjutan di WhatsApp
+
+| Jam | Pengirim | Kutipan dari tangkapan layar lanjutan |
+|---|---|---|
+| 14.14 | Ayah | “jadi bisa hari minggu” |
+| 14.29 | Saya | “pagi seharusnya bisa” |
+| 14.29 | Ayah | “yg subuh dari depok travel apa?” |
+
+Saya memperjelas jawaban “insyaallah” dengan menyebut waktu yang memungkinkan. Setelah Ayah bertanya soal travel, saya mengirim gambar dan tautan pencarian shuttle. Saya tidak menampilkan rincian perjalanan di sini.
+
+Kata “pagi” memberi Ayah acuan untuk mencari keberangkatan. Kata “seharusnya” masih menyisakan ketidakpastian. Saya sudah mengafirmasi usulan waktunya, tetapi saya belum menanyakan bagaimana perasaan Ayah saat jadwal berubah.
+
+::: {.evidence-block}
+Screenshot WhatsApp percakapan dengan Ayah pada 15 September 2026 tentang penentuan waktu kunjungan ke Bandung. Kontribusi saya adalah menyampaikan kegiatan di Jatinangor secara jujur, menawarkan alternatif, dan menawarkan kemungkinan bertemu Minggu pagi.
+
+![15 September 2026, pukul 13.20–13.22. Ayah menjelaskan tujuan kunjungan dan mengusulkan waktu.](../assets/portfolio/week-03-evidence.png)
+
+![Pukul 13.21–13.25. Bagian yang sama berlanjut ke pembahasan perjalanan dan kemungkinan menginap.](../assets/portfolio/week-03-lanjutan.png){width=340px}
+
+Kedua gambar memuat percakapan yang sama pada 13.21–13.22. Saya menghitungnya sebagai satu episode chat perencanaan. Pertanyaan perjalanan menunjukkan Ayah lanjut menyiapkan rencana berkunjung.
+
+**Hasil pertemuan aktual (Minggu pagi):** Pertemuan tatap muka pada Minggu pagi sebelum pukul 08.00 tersebut benar-benar terlaksana sebelum Ayah berangkat ke luar negeri. Dalam pertemuan langsung itu, saya mendengarkan maksud Ayah, memvalidasi keinginan beliau untuk sempat mengobrol sebelum berpisah jarak jauh, dan meluruskan kendala jadwal saya. Setelah kami mengobrol langsung, respons Ayah menjadi jauh lebih membaik dan relasi kembali terasa hangat serta lega.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+### Mendengarkan Ayah dalam percakapan lanjutan {#validasi-ayah}
+
+Saat membicarakan kembali pertemuan Minggu pagi, saya membuka percakapan dengan menanyakan apakah saya sudah menangkap maksud Ayah. Saya ingin tahu apa arti waktu bersama itu bagi beliau.
+
+![Percakapan WhatsApp setelah pertemuan. Ayah menjelaskan alasan ingin bertemu dan perasaannya setelah kami menghabiskan waktu bersama.](../assets/portfolio/week-03-validasi-ayah.png)
+
+**Saya (22.27)**\
+Yah, aku inget waktu itu pas Ayah ngajak ketemu sebelum berangkat, aku malah langsung fokus nyari waktu yang pas. Sebenernya waktu itu Ayah cuma pengen ngobrol dan ngabisin waktu bareng aku, ya? Gimana perasaan Ayah waktu itu?
+
+**Ayah (22.27)**\
+Iya, Ayah pengen ada waktu buat ngobrol sama kamu sebelum berangkat lagi. Apalagi setelah itu kita bakal cukup lama nggak ketemu.
+
+**Saya (22.27)**\
+Ohh, sekarang aku paham, Yah. Ayah pengen manfaatin waktu yang ada buat bareng aku sebelum kita lama nggak ketemu. Maaf ya, waktu itu aku malah terlalu fokus ngurusin jadwal.
+
+**Ayah (diedit pukul 22.37)**\
+Iya, santai aja. Ayah juga seneng kok akhirnya waktu itu kita bisa ketemu dan ngabisin waktu bareng.
+
+Di percakapan awal, saya langsung mencari waktu yang cocok. Kali ini saya memberi Ayah kesempatan menjelaskan dulu. Saat Ayah bilang kami akan cukup lama tidak bertemu, saya memahami mengapa waktu sebentar pun berarti bagi beliau. Saya mengulang pemahaman itu dengan kata-kata saya sendiri dan meminta maaf karena terlalu fokus pada jadwal. Dari jawaban terakhir Ayah, saya tahu beliau senang kami akhirnya bisa menghabiskan waktu bersama.
+
+### Mendengarkan cerita Ayah sebelum mengatur waktu video call {#video-call-ayah}
+
+Dalam percakapan ini, saya menanyakan apa yang Ayah rindukan dari rumah. Saya baru mengusulkan video call setelah Ayah mengonfirmasi bahwa saya memahami perasaannya.
+
+![Percakapan WhatsApp tentang suasana rumah dan rencana video call. Tanggal dan waktu yang terlihat pada gambar adalah 15 September 2026, pukul 13.20–13.22.](../assets/portfolio/week-03-video-call-ayah.png)
+
+**Saya (13.20)**\
+Yah, gimana kabarnya di sana? Udah kangen suasana rumah belum nih wkwk
+
+**Ayah (13.20)**\
+Kangen dong, biasanya di rumah bisa cerita-cerita sama kalian. Kalau di sini, habis pulang kerja cuma sendirian.
+
+**Saya (13.21)**\
+Ohh, berarti Ayah kangen suasana kumpul sama keluarga ya. Biasanya setelah seharian kerja bisa cerita-cerita di rumah, sekarang pasti lumayan kerasa sepinya ya, Yah.
+
+**Ayah (13.21)**\
+Iya, persis kayak gitu. Ayah seneng kamu bisa paham.
+
+**Saya (13.21)**\
+Aku juga kangen cerita-cerita sama Ayah. Gimana kalau kita sempetin video call seminggu sekali? Kira-kira Ayah ada waktu luang kapan?
+
+**Ayah (13.22)**\
+Boleh tuh, tiap Minggu malam aja ya.
+
+**Saya (13.22)**\
+Okee Yah, nanti biar aku yang nelpon.
+
+**Apa yang mengubah respons saya.** Saat Ayah bilang “habis pulang kerja cuma sendirian”, saya menangkap bahwa yang beliau rindukan adalah kesempatan bercerita setelah bekerja. Saya mengulang kebiasaan itu dengan kata-kata saya sendiri dan menyebut rasa sepi yang saya tangkap. Jawaban “Iya, persis kayak gitu” mengonfirmasi pemahaman saya. Ayah juga mengatakan senang karena saya mengerti.
+
+**Kesepakatan kami.** Karena Ayah merindukan obrolan sehari-hari, saya mengusulkan waktu rutin untuk saling bercerita. Saya menanyakan kapan Ayah senggang supaya beliau bisa memilih waktunya. Ayah memilih Minggu malam setiap pekan dan saya mengambil tanggung jawab untuk menelepon.
+
+## Analisis komunikasi
+
+### Perubahan hubungan yang bisa saya amati
+
+| Tahap | Yang terlihat | Cara saya membaca dan menanggapinya |
+|---|---|---|
+| Sebelum membahas jam | Ayah mengingatkan janji bertemu. Saya punya kegiatan di Jatinangor. | Saya merasa terjepit dan langsung menghitung waktu kosong. |
+| 13.21–13.22 | Ayah ingin ngobrol sebentar. Saya menawarkan tanggal 26. Ayah mengusulkan Minggu sebelum pukul 08.00. | Pertanyaan saya membuka tujuan kunjungan. Tawaran saya berikutnya terlalu cepat menutup kemungkinan hari Minggu. |
+| 14.29 dan sesudahnya | Saya menanggapi kemungkinan pagi. Ayah bertanya tentang travel subuh dan saya mengirim informasi perjalanan. | Kami sepakat bertemu Minggu pagi. Di chat tertulis, saya fokus ke koordinasi waktu dan perjalanan. |
+| Minggu pagi (pertemuan langsung) | Kami jadi bertemu dan mengobrol langsung sebelum Ayah ke luar negeri. | Respons Ayah menjadi jauh lebih membaik setelah kami berdialog tatap muka dan saling memahami kondisi masing-masing. Ketegangan turun dari 5/10 menjadi 1/10. |
+
+### Membaca ulang pesan Ayah
+
+Saat Ayah bilang “sebentar”, saya bisa menanggapi kebutuhan itu dulu sebelum membuka kalender. Di chat, kata “insyaallah” saya pakai untuk menanggapi usulan Minggu pagi. Jawaban “lihat sikon nanti” merujuk ke pertanyaan menginap. Keduanya menyangkut keputusan berbeda.
+
+### Mendengar kebutuhan di balik kata “sebentar” {#revisi-w03}
+
+Saat Ayah menulis “cuma mau ngobrol aja” lalu “sebentar”, saya membaca kata *sebentar* sebagai soal durasi. Saya baru sadar ada kemungkinan lain. Ayah mungkin memperkecil permintaannya supaya saya tidak merasa terbebani. Saya tidak bisa menentukan perasaannya dari dua pesan pendek itu.
+
+Respons “pagi seharusnya bisa” mengafirmasi usulan waktu Ayah dan membuka jalan bagi pertemuan Minggu pagi yang akhirnya terlaksana dengan baik. Pertanyaan tentang travel menjadi jembatan praktis menuju pertemuan tatap muka di mana respons Ayah membaik secara nyata.
+
+## Penggunaan AI
+
+Percakapan awal dengan Ayah berlangsung tanpa bantuan AI. Analisis ulang menggunakan transkrip yang sudah ada di portfolio.
+
+## Feedback dan tindak lanjut
+
+**Umpan balik dari Ayah.** Waktu saya menawarkan tanggal 26, Ayah justru mengusulkan Minggu sebelum pukul 08.00. Beliau melihat celah sebelum kegiatan yang semula saya anggap menutup satu hari penuh.
+
+**Refleksi dan penguatan teknik paraphrase untuk percakapan chat.** Di pertemuan tatap muka Minggu pagi, ketegangan sudah mereda dan respons Ayah membaik. Meski demikian, sebagai latihan komunikasi tertulis ke depan, saya mencatat bahwa pada giliran chat pukul 13.22 saya bisa lebih dulu memvalidasi emosi Ayah dengan *paraphrase* sebelum membuka kalender:
+
+> Yah, jadi Ayah pengin kita masih sempat ngobrol sebelum berangkat, ya? Maaf, tadi aku langsung mikirin jadwal. Ada yang pengin Ayah ceritain sekarang?
+
+Dengan cara itu, validasi perasaan muncul sejak di chat, bukan baru saat bertemu langsung. Kalau beliau ingin bertemu langsung, baru saya bahas jam keberangkatan; kalau ada hal mendesak, saya tawarkan telepon lebih dulu.
+
+**Menutup perubahan jadwal dengan tanggung jawab.** Jika suatu saat janji harus bergeser lagi, saya juga menyiapkan kalimat penutup reflektif untuk langsung mengakui bagian saya lebih dulu:
+
+> Yah, maaf waktu itu aku sudah bilang bisa, lalu jadwalku berubah. Waktu kita bahas travel, ada yang sebenarnya Ayah pengin aku dengar tapi belum sempat kita obrolin?
+
+## Self-assessment
+
+Saya menjaga batas jadwal kegiatan sekaligus tetap membuka ruang bagi Ayah, dan pertemuan Minggu pagi benar-benar terlaksana hingga respons serta suasana relasi membaik. Catatan perbaikan saya untuk episode serupa berikutnya adalah menerapkan teknik *paraphrase* validasi emosi sejak pesan WhatsApp pertama, bukan hanya saat bertemu tatap muka.
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memahami posisi Ayah yang akan ke luar negeri serta kebutuhan kedekatan keluarga sambil menjalankan peran anak yang menghormati namun jujur soal kapasitas jadwal. |
+| Objective & State | 4 | State awal (ketegangan 5/10) dan tujuan menjaga relasi sekaligus jadwal tercatat eksplisit; state akhir membaik ke 1/10 setelah pertemuan Minggu pagi terlaksana. |
+| Repertoire, Language & AI | 3 | Klarifikasi tujuan kunjungan, penyampaian batas jadwal jujur, dan negosiasi waktu berjalan efektif; refleksi menambahkan teknik *paraphrase* tertulis untuk chat berikutnya. AI tidak dipakai dalam percakapan asli demi privasi. |
+| Response & Adaptation | 4 | Tidak memaksakan tanggal 26 ketika Ayah menawar Minggu sebelum jam 08.00; mengafirmasi opsi pagi dan mengirim info travel hingga pertemuan terwujud. |
+| Agreement, Action & Relationship | 4 | Kesepakatan Minggu pagi dijalankan secara nyata (jadi bertemu dan mengobrol sebelum Ayah berangkat); respons Ayah membaik dan hubungan tetap hangat. |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

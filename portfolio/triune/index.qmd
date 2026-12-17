@@ -1,0 +1,39 @@
+---
+aliases: ["/portfolio/UAS/index.html"]
+title: "Portfolio UAS — Tim 02 · AI for Learning"
+status: "Revisi 13 Desember 2026"
+---
+
+**Muhammad Orkhan · 18225091 · Tim 02 · AI for Learning**
+
+[Paper K-L02](../UAS/paper.qmd) · [Slide K-L02](../UAS/slides.qmd) · [Lampiran verifikasi](05-lampiran-verifikasi.qmd) · [Daftar bukti](bukti/README.md)
+
+Mengapa 8/10 dan 8/100 sama-sama perlu dikoreksi meskipun pembilangnya tepat? Pertanyaan itu menghubungkan tiga pekerjaan saya. Saya menulis K-L02, mengulas latihan K-L01, lalu mengusulkan agar alasan awal mahasiswa menentukan latihan berikutnya. Pembaca bisa menelusuri masing-masing pekerjaan sampai ke perubahan berkasnya.
+
+[Penugasan dan alur belajar](01-penugasan-kontribusi.qmd) · [Dialog dan data uji](02-review-dan-uji.qmd) · [Demonstrasi](03-showcase.qmd) · [Refleksi](04-refleksi-individual.qmd)
+
+## Mana yang sudah masuk ke Triune?
+
+[PR #53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53) memuat modul awal dan [#78](https://github.com/azral1962/kipp-triune-academic-commons/pull/78) memuat diagnosis, instrumen dan ringkasan dua pembaca. Keduanya sudah digabung. [Usulan alur #77](https://github.com/azral1962/kipp-triune-academic-commons/pull/77) ditutup tanpa digabung. Agar usulan tetap dapat diperiksa, saya menyertakan [versi yang diajukan](https://github.com/ambreluee/kipp-triune-academic-commons/blob/7fdfbc673265f6a88ee1779b81fe0fb7f86c5bf0/learning-paths/01-ai-learning.qmd#L67-L108) dan menjabarkan perbaikan lanjutannya di halaman penugasan. Rosianna dan Winda menyusun alur awal.
+
+## Matriks bukti individual
+
+Bobot mengikuti [rubrik proyek §4.5](https://azral1962.github.io/kipp-assessments-2026/04-rubrik.html). [Asesmen UAS](https://azral1962.github.io/kipp-assessments-2026/lampiran/d-uas.html#uas-18225091) dan [audit individual](https://azral1962.github.io/kipp-assessments-2026/lampiran/f-audit.html#muhammad-orkhan-1) menyoroti atribusi alur dan tindak lanjut review. Kolom terakhir membedakan perubahan yang bisa diperiksa dari manfaat yang masih perlu diuji.
+
+| Kriteria dan bukti langsung | Keputusan, perubahan dan alasan | Dampak dan batas klaim |
+|---|---|---|
+| **K1 · 18,75%** Audiens dan tujuan. [Kebutuhan R01–R03](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L49-L55) dan [petunjuk K-L02](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd#L68-L89) | Untuk pemula yang memahami pecahan, saya meminta mereka memilih kelompok sebelum menulis rumus. Yang sudah lancar membalik syarat agar hafalan terlihat. | Pembaca punya cara memeriksa alasan sendiri. [Dua pembaca](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/docs/k-l02-bukti.md#L23-L29) melaporkan kemudahan, tanpa skor penguasaan. |
+| **K2 · 25%** Makna, struktur dan bukti. [Perubahan modul](https://github.com/azral1962/kipp-triune-academic-commons/commit/723d0694df99f69f00630ae35c1039236c969731) dan [skor per butir](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L128-L135) | Kunci angka saja menyamarkan kesalahan. Saya memisahkan hitungan, alasan dan kritik simulasi karena S4 tetap lemah. | Koreksi 50% bisa diperiksa terhadap dua unsur. Skor paket tidak mengukur efek modul secara terpisah. |
+| **K4 · 25%** Mendengarkan, dialog dan adaptasi. [Usul](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4817041339), [jawaban Farrel](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4817378533), [pemeriksaan kedua](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6214436378) | Sesudah kunci dilipat, saya mengalihkan perhatian ke akses bukti dan pembaca sasaran agar contoh bisa diverifikasi. | [K-L01](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd#L149-L161) mencatat tindak lanjut. Perubahan ditulis tim K-L01. Belum ada ulasan balik atas K-L02. |
+| **K5 · 18,75%** Partisipasi dan tindak lanjut. [Respons Rosianna](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#issuecomment-7473675881), [revisi](https://github.com/azral1962/kipp-triune-academic-commons/commit/a6d3593faf610b5c28be421b1950dd2dcebbac81) dan [alur usulan saya](https://github.com/ambreluee/kipp-triune-academic-commons/blob/7fdfbc673265f6a88ee1779b81fe0fb7f86c5bf0/learning-paths/01-ai-learning.qmd#L79-L108) | Saya menelusuri tindak lanjut lintas PR dan membawa catatan kesalahan ke sesi berikutnya supaya latihan punya dasar pemilihan. | Jejak review tercatat setelah #23 ditutup. Integrasi tiga sesi belum diadopsi atau diuji. |
+| **K6 · 12,5%** Akuntabilitas komunikasi. [Atribusi #53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53), [catatan pembaca](https://github.com/azral1962/kipp-triune-academic-commons/commit/67a5d299c0214b94f105646c9687a1ec4ff15824) dan [protokol](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/docs/k-l02-bukti.md#L31-L78) | Saya memisahkan data tim, parafrasa pembaca, contoh sintetis dan tes yang belum dijalankan agar asal setiap angka jelas. | Kunci dapat dihitung ulang. Tidak ada skor baru, persetujuan reviewer atau verifikasi manusia baru yang diasumsikan. |
+
+## Bahan diseminasi tim
+
+| Artefak | Paper | Deck RevealJS |
+|---|---|---|
+| K-L02 · Metakognisi | [Dari merasa paham ke mampu menjelaskan](../UAS/paper.qmd) | [Deck K-L02](../UAS/slides.qmd) |
+| S-L02 · Latihan formatif | [Kuis yang menunjukkan letak salah paham](paper-s-l02.qmd) | [Deck S-L02](deck-s-l02.qmd) |
+| P-L02 · Prompt penguji | [Prompt penguji yang meminta alasan](paper-p-l02.qmd) | [Deck P-L02](deck-p-l02.qmd) |
+
+Nama, NIM dan peran anggota tercantum di [refleksi](04-refleksi-individual.qmd). Materi diseminasi tersedia untuk dibaca terpisah. Bukti pelaksanaan showcase, uji alur lengkap dan tanggapan peninjau atas versi lanjutan masih terbuka.

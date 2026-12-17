@@ -1,0 +1,53 @@
+---
+aliases: ["/portfolio/UAS/01-penugasan-kontribusi.html"]
+title: "Penugasan dan Kontribusi"
+status: "Revisi 13 Desember 2026"
+---
+
+[Indeks dan matriks bukti](index.qmd)
+
+## Siapa yang perlu dibantu?
+
+Mahasiswa tahun pertama atau kedua yang sudah bisa membaca pecahan dapat mengikuti contoh Bayes tanpa memahami siapa yang masuk penyebut. [Wawancara R01–R03](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L49-L55) oleh Tirta, Athaillah dan Rosianna memberi dasar untuk memakai contoh konkret. Saya memilih inspeksi komponen agar pembaca bisa menunjuk kelompok dengan jari. Tujuannya tercapai pada latihan jika hitungan dan alasan untuk dua soal benar serta kritik menyebut arah peluang dan tanda keliru.
+
+## Pembagian kerja per 13 Desember 2026
+
+| ID / prioritas | Karya di Triune | Kontribusi Tim 02 yang terlacak | Status |
+|---|---|---|---|
+| K-L02 · P0 | [Modul metakognisi di main](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd) · [PR #53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53) · [Paper TAIDA · 2 halaman](../UAS/paper.qmd) · [Deck RevealJS · 5 slide](../UAS/slides.qmd) | Muhammad Orkhan (`@vescentongit`, 18225091) menulis sasaran belajar, siklus cek keyakinan, contoh inspeksi berbasis Bayes dengan tabel 2×2, serta dua latihan beserta kunci dan kriteria skor. Ia juga mencantumkan rujukan dan peran AI dalam draf. [Commit bef60c6](https://github.com/azral1962/kipp-triune-academic-commons/commit/bef60c6309822e419d3a8131f7e1ca77cce0ecdd) · [Riwayat commit PR](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/commits) | Modul awal digabung 7 Desember dan revisi #78 pada 12 Desember. Register masih mencatat draf. |
+| S-L02 · P1 | [Tutorial membuat latihan, kuis, dan umpan balik formatif · PR #52](https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files) | Cecilia Maura Ciptami P menulis prosedur latihan Bayes, dua set soal paralel, dan pemeriksaan kunci manual. [Commit b1d9249](https://github.com/azral1962/kipp-triune-academic-commons/commit/b1d9249a6fd75caa694ba04f310ff135e70fd30c) | Register `draft`. PR digabung. Tutorial dirujuk di kasus bersama. Bukti uji khusus tutorial masih perlu ditautkan. |
+| P-L02 · P1 | [Prompt penguji pemahaman dan miskonsepsi · PR #54](https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files) | Daffa Ramadhan Elengi menyiapkan prompt, batas penggunaan, contoh input–output, dan skenario uji. [Commit beb0d5f](https://github.com/azral1962/kipp-triune-academic-commons/commit/beb0d5f14ac220a38dd796083739b4b0b19b37b4) | Register `draft`. PR digabung. Keluaran contoh berlabel simulasi. Perlu log uji khusus P-L02. |
+| C-L01 · P2 · Tim 01+02 | [Kasus mengukur peningkatan pemahaman · PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files) | Winda ikut menyepakati rute belajar, menjadi penilai kedua, dan memeriksa kunci serta angka bersama Rosianna. Virdhi menjalankan sesi uji bersama Tirta, menyusun bagian TAIDA, nilai, dan dampak, serta menulis refleksinya. [Riwayat commit #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/commits) | Register `draft`. PR digabung. Hasil uji tercatat, dengan batasan pada waktu S4. |
+| Alur belajar dan indeks tema · Tim 01+02 | [Learning Path · PR #63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63) · [Indeks dan Agent Package · PR #64](https://github.com/azral1962/kipp-triune-academic-commons/pull/64) | Winda tercantum sebagai penyusun alur belajar bersama Rosianna. Maura [mengulas kelengkapan sumber](https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286). | Kedua PR digabung. Versi ringkas alur belajar sudah diuji dalam C-L01. Prompt gabungan pada Agent Package masih menunggu uji. |
+
+
+Akun ambreluee membuka #52–54. Penulis ditelusuri melalui deskripsi PR dan commit. [Register](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/ARTIFACT_REGISTER.csv) mencatat kematangan artefak secara terpisah dari status penggabungan.
+
+## Dari modul ke alur belajar
+
+[Alur awal #63](https://github.com/azral1962/kipp-triune-academic-commons/blob/4033780b9e38bf5c3d6d7b4bd4d650cfd454bede/learning-paths/01-ai-learning.qmd) sudah menyebut K-L02. Yang masih sulit dilihat ialah bagaimana jawaban seorang mahasiswa mengubah tugas berikutnya. Dalam [commit 7fdfbc6](https://github.com/ambreluee/kipp-triune-academic-commons/commit/7fdfbc673265f6a88ee1779b81fe0fb7f86c5bf0) saya mengusulkan agar catatan yang sama dibawa dari sesi pertama sampai refleksi. [PR #77](https://github.com/azral1962/kipp-triune-academic-commons/pull/77) ditutup tanpa digabung. Versi di bawah mengembangkan usulan tersebut dengan bantuan Codex. Perubahan tambahan ini masih lokal.
+
+| Sesi dan alokasi | Kegiatan dan keluaran yang diperiksa |
+|---|---|
+| 1 · 55 menit | Tes awal 15, K-L01 20, lalu [K-L02](https://github.com/azral1962/kipp-triune-academic-commons/blob/67a5d299c0214b94f105646c9687a1ec4ff15824/topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd#L73-L118) 15 dan kritik 5. Simpan pecahan, alasan, keyakinan dan koreksi secara berdampingan. |
+| 2 · 60 menit | S-L01 20 untuk menggambar tabel, P-L01 25 untuk bertanya bila buntu atau memeriksa sendiri, S-L02 15 untuk mengulang tanpa catatan. Tandai bantuan yang diterima. |
+| 3 · 50 menit | P-L02 15 untuk memeriksa dugaan miskonsepsi, tes akhir tanpa bantuan 25 termasuk S4 selama 5, lalu pemeriksaan transfer dan refleksi 10. |
+
+### Keputusan berdasarkan alasan
+
+Dalam [versi usulan](https://github.com/ambreluee/kipp-triune-academic-commons/blob/7fdfbc673265f6a88ee1779b81fe0fb7f86c5bf0/learning-paths/01-ai-learning.qmd#L79-L89), 8/10 dan 8/100 masih ditangani bersama. Saya memisahkannya karena peserta pertama sudah membatasi populasi tetapi memilih syarat terbalik. Peserta kedua belum membatasi populasi sama sekali. Jika hanya ada angka, tanya dulu bagaimana penyebut dipilih.
+
+| Alasan yang muncul | Remediasi dan tanda siap lanjut |
+|---|---|
+| 8/10, mulai dari semua yang cacat | Balik pertanyaan. Jelaskan kapan penyebutnya 10 dan kapan 26. |
+| 8/100, semua dihitung | Coret 74 yang tidak ditandai. Jelaskan mengapa 8/100 cocok untuk kejadian bersama. |
+| 8/8, hanya tanda benar | Temukan 18 komponen baik yang ditandai dan bangun kembali penyebut. |
+| Penyebut benar, angka meleset | Periksa jumlah baris dan kolom hingga keduanya 100. Hitung ulang 8/26. |
+| Tetap 30,77% ketika prevalensi naik | Susun tabel baru. Jelaskan mengapa 16 benar dan 16 keliru menghasilkan 50%. |
+| Hanya menulis “50%” saat mengkritik | Jelaskan arah 80% dan asal 16 tanda keliru. Jika sudah lengkap, balik syarat menjadi “tidak ditandai” dan jelaskan 2/74. |
+
+### Uji apakah strategi berpindah
+
+Setelah lembar tes dikumpulkan, gunakan [soal kiriman](03-showcase.qmd#kiriman) selama empat menit, saling periksa tiga menit dan catat keputusan tiga menit. Dua tanda diperlukan, satu untuk pecahan dan satu untuk penjelasan. Bila S5 penuh tetapi S4 belum, ulangi kritik. Bila S5 belum penuh, pisahkan kesalahan syarat dari salah hitung lalu pilih baris yang relevan. Bila tiket keluar gagal walaupun S5 penuh, uji lagi di konteks baru sebelum menyimpulkan penguasaan stabil. Skor tes semula tetap.
+
+Format catatan satu baris untuk teman pemeriksa adalah *jawaban awal → alasan → latihan → bantuan → S4/S5 → hasil tiket → keputusan*. Alokasi 165 menit merupakan rancangan. [Data yang tersedia](02-review-dan-uji.qmd) berasal dari alur ringkas.

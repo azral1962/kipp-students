@@ -1,0 +1,78 @@
+---
+title: "Dari merasa paham ke mampu menjelaskan"
+author: "Muhammad Orkhan (18225091)"
+lang: id
+status: "Siap dinilai"
+aliases: ["/portfolio/UAS/paper-k-l02.html"]
+format:
+  html:
+    toc: false
+  typst:
+    papersize: a4
+    fontsize: 10.5pt
+    margin:
+      x: 21mm
+      y: 18mm
+---
+
+**K-L02 · Modul metakognisi, belajar aktif, dan uji pemahaman**
+Tim 02 · AI for Learning. [Baca modul K-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files)
+
+::: {.content-visible when-format="html"}
+[Slide presentasi](slides.qmd) · [Bukti kontribusi dan refleksi](../triune/index.qmd)
+:::
+
+## Abstrak
+
+Membaca penjelasan AI yang lancar dapat memberi rasa akrab pada sebuah konsep. Saat konteks soal berganti, mahasiswa masih bisa kesulitan menentukan penyebut atau menjelaskan alasannya. K-L02 menawarkan latihan metakognisi singkat menggunakan probabilitas bersyarat dan Teorema Bayes. Mahasiswa memperkirakan keyakinan, mencoba soal tanpa melihat contoh, membandingkan jawabannya dengan kunci, lalu memilih latihan berikutnya berdasarkan kesalahan yang ditemukan. Dalam kasus bersama Tim 01–02, wawancara anonim mengarah pada kebutuhan akan contoh konkret. Uji alur ringkas menunjukkan kenaikan skor pada empat pengguna luar tim, dengan kesulitan yang masih terlihat pada soal kritik chatbot. Paper ini menjelaskan cara memakai modul dan membaca bukti tersebut dalam cakupannya.
+
+**Kata kunci** · metakognisi, belajar aktif, probabilitas bersyarat, uji pemahaman, verifikasi AI
+
+## Attention dan Target · Soal yang memindahkan konteks
+
+Seorang mahasiswa membaca bahwa sebuah tes mendeteksi 90% orang sakit. Ketika hasil seorang pasien positif, ia menggunakan 90% sebagai peluang pasien itu sakit. Untuk memeriksa pemahaman, minta ia menunjuk kelompok pembanding dan menjelaskan apa yang berubah kalau penyakit lebih jarang. Target K-L02 adalah menjelaskan arah kondisi, menghitung peluang dari tabel populasi, dan mempertahankan alasan pada contoh baru tanpa bantuan AI. [Contoh soal C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files)
+
+## Interest · Mengapa jawaban benar saja kurang informatif
+
+Satu jawaban benar bisa muncul dari tebakan atau pola yang dihafal. K-L02 meminta mahasiswa mencatat alasan dan tingkat keyakinan, lalu memeriksa apakah keduanya selaras dengan hasil. Bila jawaban yang diyakini ternyata salah, pengguna punya sasaran latihan yang jelas. Flavell membahas pemantauan proses berpikir, sementara Roediger dan Karpicke meneliti manfaat latihan mengingat bagi retensi. Rujukan tersebut mendasari strategi modul. [Flavell, 1979](https://doi.org/10.1037/0003-066X.34.10.906) · [Roediger dan Karpicke, 2006](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
+
+## Desire · Modul dan bukti yang tersedia
+
+Pada contoh inspeksi, 8 komponen cacat dan 18 komponen baik ditandai. Jawaban 8/10 membalik arah pertanyaan. Jawaban 8/100 memasukkan 74 komponen tanpa tanda. Menulis alasan sebelum membuka kunci memerlukan waktu, tetapi menunjukkan langkah mana yang harus diperbaiki. Setelah mendapatkan 8/26, mahasiswa mengubah proporsi awal dan menguji apakah alasannya masih berlaku.
+
+Dalam C-L01, tiga wawancara bersama memberi konteks. Setelah pilot instrumen pada lima orang, uji alur ringkas pada empat pengguna luar tim mencatat kenaikan rata-rata **3 → 7,5/10**. Dua pengguna memenuhi seluruh kriteria. Belum ada peserta yang mendapat skor penuh pada soal kritik chatbot. K-L02 menjadi salah satu acuan dalam paket dan hasil tersebut belum menunjukkan efek K-L02 secara tersendiri. [PR kasus bersama](https://github.com/azral1962/kipp-triune-academic-commons/pull/61)
+
+```{=typst}
+#pagebreak()
+```
+
+## Action · Coba dalam 15 menit
+
+1. **Menit 0–3.** Pilih satu soal Bayes di modul. Tulis jawaban dan tingkat keyakinan tanpa membuka kunci.
+2. **Menit 3–7.** Gambar tabel 2×2. Lingkari kelompok yang memenuhi kondisi dan tulis penyebutnya.
+3. **Menit 7–10.** Bandingkan hitungan dan alasan dengan kunci. Tandai apakah kesalahannya pada arah kondisi, penyebut, atau prevalensi.
+4. **Menit 10–15.** Ubah prevalensi dan jelaskan efeknya tanpa bantuan. Jika memakai AI sebagai penanya, cocokkan setiap koreksi dengan tabel.
+5. Kirim satu pertanyaan atau temuan yang sudah dianonimkan ke diskusi proyek dengan menyebut ID K-L02. [Forum Triune](https://github.com/azral1962/kipp-triune-academic-commons/discussions)
+
+## Penutup dan integritas AI
+
+Tanda kemajuan yang dicari adalah alasan yang tetap masuk akal ketika angka atau konteks berubah. Latihan singkat ini membantu memilih langkah belajar berikutnya. Uji khusus modul, peninjauan penulis, dan verifikasi rujukan pada PR masih perlu dicatat selesai.
+
+**Atribusi AI.** Artefak mencatat Codex membantu draf modul, contoh sintetis, dan latihan. Codex juga membantu menyusun serta memeriksa draf paper dan deck ini terhadap sumber Triune. Penulis artefak perlu mengesahkan materi sebelum diseminasi. Data uji dirujuk dalam bentuk anonim. [Deklarasi pada K-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files)
+
+## Pustaka dan bukti
+
+- Flavell, J. H. (1979). *Metacognition and cognitive monitoring*. [DOI](https://doi.org/10.1037/0003-066X.34.10.906)
+- Roediger, H. L., & Karpicke, J. D. (2006). *Test-enhanced learning*. [DOI](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
+- MIT OpenCourseWare. (2024). *Mathematics for Computer Science*, kuliah 19. [Catatan kuliah](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/mit6_1200j_s24_lec19.pdf)
+- KIPP Triune Academic Commons. (2026). [Modul K-L02](https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files) · [Kasus C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files)
+
+## Pemetaan TAIDA
+
+| Tahap | Isi |
+|---|---|
+| Target | Jelaskan arah kondisi dan penyebut tanpa AI. |
+| Attention | Sensitivitas 90% sering terbaca sebagai peluang sakit. |
+| Interest | Bandingkan keyakinan, alasan, dan hasil hitung. |
+| Desire | Tabel dan soal baru membantu menemukan letak salah paham. |
+| Action | Coba, cek, ubah prevalensi, lalu kirim satu temuan. |

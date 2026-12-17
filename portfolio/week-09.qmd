@@ -1,8 +1,8 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -18,8 +18,152 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 - Feature–benefit–value–outcome chain.
 - Risk, evidence threshold, response, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+Saya memperagakan workbook kepada rekan yang berperan sebagai Asdos. Di [W06](week-06.qmd#respons-asdos), Asdos menyebut mahasiswa kesulitan menunjukkan kalimat sumber. Saya ingin mengetahui hasil seperti apa yang dinilai berguna oleh rekan sebelum menyimpulkan bahwa kecepatan koreksi adalah prioritasnya.
+
+### Pemetaan jembatan batin
+
+Saya ingin menguji apakah Asdos melihat nilai dari [workbook Week 7](week-07.qmd) untuk satu tugas bacaan. Hipotesis awal saya adalah mahasiswa datang dengan pertanyaan seperti “bagian ini maksudnya apa?” tanpa menunjuk teks yang membingungkan. Asdos mungkin ingin mahasiswa datang dengan satu pertanyaan yang menyertakan kutipan sumber. Saya akan memeriksanya dengan bertanya, “Kalau ada satu hal yang bisa diperbaiki dari diskusi jurnal sekarang, apa yang paling membantu kamu?”
+
+| Fitur | Manfaat | Nilai bagi Asdos | Hasil yang dapat diamati |
+|---|---|---|---|
+| Kolom klaim, paragraf, dan batas klaim | Asdos bisa melihat bagaimana mahasiswa sampai ke kesimpulan | Waktu diskusi bisa dipakai untuk memberi feedback yang spesifik | Mahasiswa menunjuk paragraf dan menyebut satu keterbatasan sebelum meminta bantuan |
+| Satu contoh terisi dan satu baris latihan | Mahasiswa punya model awal yang bisa diikuti | Asdos bisa menguji format dalam lingkup kecil | Rekan bisa mengisi baris latihan dengan instruksi yang tersedia |
+
+| Unsur jembatan batin | Analisis berdasarkan tanggapan |
+|---|---|
+| Keadaan sekarang | Asdos harus meminta mahasiswa menunjukkan kalimat sumber sebelum bisa memberi masukan. |
+| Hipotesis saya tentang keadaan tujuan | Mahasiswa membawa satu kutipan dan satu pertanyaan spesifik. Prioritas Asdos masih perlu diperiksa. |
+| Mekanisme solusi | Lokasi sumber dan batas klaim memberi Asdos jejak yang bisa diperiksa. |
+| Pengorbanan | Mahasiswa mengisi satu baris tambahan. Asdos meluangkan waktu memeriksa. |
+| Risiko kegagalan | Kutipan bisa keliru dan ulasan bisa memakan waktu. Pakai sumber fiktif, cek manual, dan catat durasi ulasan. |
+
+## Evidence
+
+### Rancangan praktik berpasangan 5 menit
+
+| Waktu | Kegiatan |
+|---|---|
+| 0–1 menit | Tanyakan kondisi sekarang dan parafrase satu kesulitan target. |
+| 1–2 menit | Tanyakan seperti apa diskusi jurnal yang ideal bagi target. |
+| 2–3 menit | Hubungkan satu fitur dengan manfaat dan hasil yang diinginkan. |
+| 3–4 menit | Jelaskan mekanisme lalu demonstrasikan langkah, risiko, dan batas buktinya. |
+| 4–5 menit | Tanyakan “Hasil mana yang terasa penting? Bukti tambahan apa yang kamu butuhkan?” Beri ruang untuk menolak atau menunda. |
+
+### Catatan tanggapan setelah demo
+
+Tanggapan di bawah dicatat sebagai parafrase.
+
+| Giliran | Parafrase |
+|---|---|
+| Cek keadaan awal | **Rekan:** Sering perlu menanyakan ulang kalimat yang dimaksud mahasiswa. |
+| Gali hasil yang diinginkan | **Rekan:** Mahasiswa bisa membawa satu kutipan dan pertanyaan spesifik agar diskusi langsung membahas kesulitannya. |
+| Tampilkan dua tingkat bukti | **Saya:** Menjelaskan cara menelusuri sumber dan memperagakan satu baris dengan teks fiktif. |
+| Cek syarat dan kekhawatiran | **Rekan:** Ingin tahu apakah mahasiswa bisa mengisi mandiri dan berapa lama satu jawaban diperiksa. **Saya:** Mengusulkan uji satu baris tanpa petunjuk lisan dan mencatat waktu pemeriksaan. |
+
+**Pembacaan respons.** Minat rekan pada manfaat untuk diskusi disertai pertanyaan tentang bukti. Saya membacanya sebagai tanda awal **Desire**.
+
+### Apa yang berubah sesudah demo?
+
+Rekan menginginkan satu kutipan dan satu pertanyaan spesifik. Setelah melihat contoh, ia menanyakan dua hal yang belum dijawab oleh contoh terisi, yaitu kemandirian mahasiswa dan waktu yang diperlukan untuk memeriksa. Saya memperagakan satu baris, lalu memberi teks baru dengan instruksi tertulis. Saya memisahkan hasil pengisian dari durasi ulasan agar salah satunya tidak dianggap mewakili keduanya.
+
+### Satu contoh jawaban yang bisa diperiksa
+
+> Saya cari baris *Passive (0) versus active (1)* di Tabel 3. Model 1 menunjukkan −0,56 untuk persepsi belajar dan model 2 menunjukkan +0,46 untuk hasil tes. Kalau saya hanya bertanya “sudah paham?”, saya bisa melewatkan perbedaan itu.
+
+Saya cek tanda koefisien dengan membaca urutan kelompok pada baris tersebut. Kode 1 adalah kelas aktif. Membalik urutannya akan membalik arti kedua angka. Jawaban “nilai naik 46%” juga perlu dikoreksi karena tabel memakai skor standar. Inilah alasan saya meminta lokasi dan satuan saat memeriksa klaim.
+
+### Simulasi penolakan target dan adaptasi strategi (Role-play dengan AI)
+
+Untuk menguji skenario apabila target/Asdos menolak usulan bahan fiktif atas pertimbangan etika dan keautentikan data kelas, saya menjalankan sesi **role-play simulasi bersama AI** (secara eksplisit dicatat sebagai simulasi latihan). Dalam skenario penolakan tersebut, strategi saya diadaptasi tanpa memaksa target:
+
+1. **Mengakui keberatan etika target** — menerima bahwa angka fiktif tidak boleh disajikan sebagai bukti dampak kelas yang sesungguhnya.
+2. **Mengganti bahan uji ke sumber empiris terbuka** — menggunakan data publik nyata dari [Deslauriers dkk. (2019), PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC6765278/) (Tabel 3) seperti didokumentasikan pada bagian [Verifikasi terhadap penelitian asli](#cek-sumber), sehingga tidak menyentuh data pribadi mahasiswa sekaligus menguji bacaan akademik asli.
+3. **Menjaga batasan & *informed choice*** — memisahkan antara demo mekanisme (bahan fiktif berlabel jelas) dan verifikasi ilmiah (jurnal publik), lalu membiarkan Asdos menentukan sendiri bagian yang relevan untuk sesi diskusi.
+
+### Verifikasi terhadap penelitian asli {#cek-sumber}
+
+Saya mengganti bahan pemeriksaan kedua dengan artikel [Deslauriers dkk. (2019), PNAS, teks lengkap](https://pmc.ncbi.nlm.nih.gov/articles/PMC6765278/). Saya memakai **Tabel 3**, baris perlakuan pembelajaran aktif, dan penjelasan model di dekat tabel. Pertanyaan saya adalah apakah perasaan paham cukup untuk menilai hasil belajar.
+
+| Hal yang diperiksa | Yang bisa dilacak di artikel |
+|---|---|
+| Persepsi belajar (FOL), model 1 | Kelompok aktif melaporkan persepsi belajar 0,56 simpangan baku lebih rendah. |
+| Hasil tes (TOL), model 2 | Kelompok aktif memperoleh skor tes 0,46 simpangan baku lebih tinggi. |
+| Batas interpretasi | Dua ukuran itu bergerak berlawanan dalam studi kelas fisika ini. Koefisien tersebut tidak menyatakan persentase atau efek workbook saya. |
+
+**Ambang bukti saya.** Jawaban mandiri harus menunjukkan lokasi, membedakan FOL dari TOL, dan menyebut arah kedua hasil dengan benar. Jika salah satu hilang, saya minta pembaca mengecek kembali tabel. Ini memberi Asdos cara memeriksa pemahaman lewat penjelasan mahasiswa. Klaim bahwa workbook mempercepat ulasan tetap membutuhkan pengukuran lokal.
+
+## Analisis komunikasi
+
+**Siapa yang menyatakan prioritas?** Rekan menyebut apa yang ingin dibawa mahasiswa ke sesi asistensi. Saya yang menafsirkan bahwa ini bisa menghemat waktu. Kalaupun mahasiswa berhasil menemukan paragraf, pemeriksa masih mungkin menghabiskan waktu untuk meluruskan kesimpulannya.
+
+**Perubahan state.** Pertanyaan tentang syarat pemakaian memberi saya alasan membaca adanya minat menuju *Desire*. Rekan belum memutuskan memakai workbook di kelas. Saya memilih menjawab syaratnya satu per satu sebelum meminta komitmen.
+
+### Tangga bukti dan batasnya
+
+1. **Tingkat 1, mekanisme.** Meminta lokasi paragraf membuat asal klaim bisa diperiksa. Ini alasan logis untuk mencoba workbook. Pengaruh pada waktu pendampingan masih perlu diukur.
+2. **Tingkat 2, demonstrasi.** Saya akan membuka [workbook Week 7](week-07.qmd#demo-satu-baris) dan menunjukkan cara mengisi contoh pertama. Rekan lalu mencoba latihan pada paragraf fiktif kedua. Ia mengisi lokasi bukti dan menilai klaim bahwa contoh membuat semua peserta dapat menemukan sumber. Demo dipakai untuk mengecek kejelasan langkah.
+3. **Ambang untuk uji kelas.** Saya akan menawarkan uji kecil untuk dibahas jika Asdos bisa menyelesaikan demo, menemukan manfaatnya, dan menyepakati cara mencatat beban koreksi. Penggunaan di kelas tetap memerlukan izin dosen.
+
+Risiko yang saya siapkan adalah kutipan AI yang keliru, tambahan waktu koreksi, dan data tugas yang tidak boleh dibagikan. Untuk uji awal, saya akan menggunakan teks fiktif, satu baris, dan pengecekan manual. Jika Asdos menyebut kendala waktu, saya akan meminta contoh batas waktu yang realistis sebelum menyesuaikan format.
+
+### Antisipasi keberatan sasaran
+
+| Jenis keberatan | Respons dan mitigasi |
+|---|---|
+| Usaha atau kebiasaan baru | Coba satu baris dengan instruksi tertulis. |
+| Biaya waktu | Ukur durasi satu ulasan dan sepakati batasnya sebelum menambah peserta. |
+| Risiko kutipan keliru atau data kelas | Cek kutipan ke sumber. Gunakan teks fiktif. Bahas izin sebelum memakai bahan kelas. |
+
+**Tanggapan saya atas keberatan R.F.** Dari wawancaranya, yang paling relevan buat demo ini justru kalimat “as asdos, lu bisa manfaatin ai tanpa program ini.” Kalau manfaat yang saya jelaskan cuma akses AI, Asdos sudah punya itu. Pertanyaan yang lebih tepat buat demo saya adalah “Setelah lihat satu contoh ini, bagian mana yang membantu Kakak membaca jawaban mahasiswa? Kalau langkahnya sama saja dengan cara Kakak sekarang, bagian mana yang bisa kita buang?” Dengan begitu, Asdos bisa menunjukkan manfaat yang dia rasakan sendiri. [Sumber wawancara](week-13.qmd#masukan-rekan)
+
+## Penggunaan AI
+
+Asisten AI membantu menyusun alur demo, tangga bukti, pertanyaan keberatan, dan menjalankan *role-play* simulasi penolakan bahan fiktif untuk melatih adaptasi strategi saya. Bahan yang dipakai untuk demo mekanisme tetap dilabeli contoh latihan, sedangkan verifikasi klaim ilmiah memakai data nyata dari artikel PNAS (*Deslauriers dkk., 2019*). Saya mengonfirmasi inti tanggapan yang dicatat dan membatasi kesimpulan sesuai isi sumber. [Rubrik](../assessment/rubric.qmd)
+
+## Feedback dan tindak lanjut
+
+### Siapa yang menentukan hasil yang diinginkan? {#revisi-w09}
+
+Asdos di W06 menyebut kesulitan menemukan kalimat sumber. Rekan pada latihan W09 ingin mahasiswa membawa kutipan dan pertanyaan. Saya sempat menggabungkan dua tanggapan ini. Menemukan sumber dengan tepat dan mempersingkat waktu koreksi bisa mengarah ke desain yang berbeda.
+
+**Pertanyaan pertama sebelum menunjukkan workbook**
+
+> Kak, ingat satu diskusi jurnal terakhir yang kurang lancar? Kalau bisa mengubah satu hal dari diskusi itu, Kakak paling ingin apa yang berubah?
+
+Saya akan menunggu contoh dari Asdos, mengulang prioritasnya dengan kata-katanya sendiri dan meminta koreksi. Jika muncul dua tujuan, saya akan bertanya mana yang tetap ingin dipertahankan bila tujuan lain belum tercapai.
+
+| Prioritas jika dikonfirmasi | Uji yang saya pilih | Alasan mengubah atau menghentikan rancangan |
+|---|---|---|
+| Ketepatan sumber | Minta mahasiswa menunjukkan lokasi tanpa arahan. Catat salah sel dan pertanyaan ulang. | Kalau lokasi jelas tetapi tafsir keliru, tambahkan pertanyaan tentang makna data. |
+| Beban ulasan | Bandingkan waktu dua bahan sejenis dengan ketepatan setara. | Jika lebih cepat tetapi lebih banyak salah, pertahankan pemeriksaan isi. |
+| Kualitas pertanyaan | Cek apakah pertanyaan menyebut bagian yang belum dipahami. | Bila lokasi sudah jelas, hilangkan kolom yang tidak membantu percakapan. |
+
+[Uji W07](week-07.qmd#revisi-w07) memverifikasi ketepatan rujukan sel (30/30), sedangkan pemeriksaan pada [Deslauriers dkk. (2019)](#cek-sumber) memvalidasi penerapan instruksi pada artikel jurnal nyata. Tabel prioritas di atas menjadi acuan uji lanjutan bersama Asdos pengampu kelas.
+
+**Dari demonstrasi ke negosiasi.** Saya mempersempit permintaan menjadi satu baris dan satu catatan. Dalam [praktik W10](week-10.qmd#praktik-h0), batas itu memungkinkan rekan menawar tenggat tanpa perlu menerima seluruh tugas pemeriksaan kelas.
+
+## Self-assessment
+
+Saya menggali *desired state* langsung dari tanggapan rekan, memisahkan bahan demo dari verifikasi empiris pada artikel jurnal nyata ([PNAS Tabel 3](#cek-sumber)), menguji penolakan target melalui simulasi *role-play* bersama AI dengan adaptasi ke sumber publik bebas risiko privasi, serta menyambungkan syarat yang muncul ke negosiasi [W10](week-10.qmd#praktik-h0).
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | *Desired state* dirumuskan dari jawaban rekan (mahasiswa datang dengan kutipan & pertanyaan spesifik) dan masukan kritis [R.F.](week-13.qmd#masukan-rekan) tanpa memaksakan asumsi awal. |
+| Objective & State | 4 | *Current state*, *desired state*, pengorbanan, risiko kegagalan, dan *evidence threshold* eksplisit, membedakan **Desire** dari **Action**. |
+| Repertoire, Language & AI | 4 | *Value chain*, pembuktian dua tingkat (contoh fiktif berlabel vs artikel PNAS nyata), dan penggunaan AI untuk simulasi *role-play* penolakan yang jujur batasnya. |
+| Response & Adaptation | 4 | Keberatan rekan soal kemandirian & durasi serta simulasi penolakan etis atas teks fiktif memicu adaptasi menuju pemisahan uji mandiri, pengukuran durasi, dan penggunaan sumber PNAS terbuka. |
+| Agreement, Action & Relationship | 3 | Pilihan bebas target (*informed choice*) dan izin dosen dijaga; tindak lanjut operasional langsung dinegosiasikan sebagai kesepakatan satu baris di [W10](week-10.qmd#praktik-h0). |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

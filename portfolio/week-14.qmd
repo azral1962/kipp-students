@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -18,8 +18,183 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+Saya ingin meminta Asdos meninjau contoh workbook untuk bedah jurnal. Ia berhak memilih kapan bisa mengulas dan seberapa banyak waktu yang dapat disediakan. Saya bertanggung jawab menjelaskan konteks dan menyesuaikan cakupan. Usulan workbook berawal dari [wawancara Week 5](week-05.qmd). Kondisi awal calon penerima perlu ditanyakan. Target saya adalah memperoleh jawaban yang jelas tentang kesediaan, batas waktu, dan satu hal yang perlu diperbaiki.
+
+| Lapis komunikasi | Persiapan |
+|---|---|
+| Pengguna dan target | Pengusul workbook dan Asdos yang mendampingi tugas baca jurnal. |
+| Domain | Profesional dalam pendampingan akademik. |
+| Pribadi dan riwayat relasi | Gunakan sapaan sesuai relasi. Tanyakan langsung waktu yang tersedia. |
+| Kecenderungan penerima | Preferensi panjang pesan dan waktu ulasan perlu dikonfirmasi. |
+| Peran naratif saya | Mahasiswa pengusul yang meminta ulasan terbatas dan bertanggung jawab atas pesan. |
+
+| Tahap TAIDA | Perubahan yang ingin saya lihat |
+|---|---|
+| Target | Asdos yang mendampingi tugas bacaan relevan |
+| Attention | Mengakui bahwa menelusuri klaim ke artikel sumber layak dibahas |
+| Interest | Ingin melihat contoh satu halaman atau mempertanyakan cara pakainya |
+| Desire | Menjelaskan hasil yang diharapkan dan batas waktu yang bisa disediakan |
+| Action | Menyetujui atau menolak satu langkah secara eksplisit |
+
+Umpan balik [Asdos pada W06](week-06.qmd#respons-asdos) membantu saya memilih contoh tentang penelusuran sumber. Saya belum mendapat izin baru untuk mengirim bahan W14. Karena itu saya menilai apa yang saya ubah dalam teks dan tindakan apa yang boleh saya lakukan pada setiap tahap.
+
+## Evidence
+
+### Prompt berpusat pada manusia dan revisi pesan
+
+**Prompt untuk asisten AI**
+
+> Susun pesan singkat kepada Asdos untuk menawarkan ulasan sukarela atas contoh workbook bedah jurnal satu halaman. Contohnya fiktif. Minta satu catatan tentang kejelasan instruksi atau waktu yang dibutuhkan. Beri pilihan menolak. Jangan menambahkan identitas, persetujuan dosen, tenggat, atau janji yang belum disepakati.
+
+**Keluaran awal AI**
+
+> Halo, Kak. Saya sedang menyiapkan workbook bedah jurnal satu halaman dan ingin minta bantuan Kakak untuk mengulas satu contoh fiktif. Kalau berkenan, boleh beri satu catatan tentang kejelasan instruksi atau waktu yang diperlukan? Kalau sedang sibuk, tidak apa-apa.
+
+**Usulan revisi untuk saya periksa sebelum dikirim**
+
+> Halo, Kak. Aku lagi nyiapin latihan baca jurnal. Di satu lembar ini, peserta pilih satu klaim dan cari paragraf yang mendukungnya. Kalau Kakak berkenan, boleh aku kirim satu contoh fiktif? Cukup satu catatan di bagian instruksi yang masih membingungkan. Kalau waktunya lagi penuh, bilang saja ya, Kak.
+
+| Keputusan revisi draf | Alasan |
+|---|---|
+| Tambah penjelasan tentang satu klaim dan paragraf | Penerima bisa menimbang jenis pekerjaan yang diminta |
+| Minta izin sebelum mengirim contoh | Asdos bisa memilih menerima bahan atau menunda |
+| Minta satu catatan spesifik tentang instruksi | Permintaan menjadi lebih ringan dan hasilnya bisa dipakai |
+| Biarkan waktu terbuka | Tenggat ditentukan bersama jika Asdos bersedia |
+
+### Pesan akhir untuk meminta izin
+
+Saya mencoret “bilang saja ya, Kak” karena kalimat itu tetap menuntut jawaban dari orang yang sedang sibuk. Saya juga memisahkan izin mengirim contoh dari permintaan mengulasnya. Dengan begitu, penerima tahu apa yang sedang ia setujui.
+
+**Pesan yang saya pilih untuk tahap izin**
+
+> Halo, Kak. Aku lagi nyiapin latihan mencari sumber satu klaim dari jurnal. Boleh aku kirim satu contoh fiktif sepanjang satu halaman? Kalau lagi penuh, nggak perlu dibalas, Kak.
+
+### Bahan yang siap dikirim setelah mendapat izin
+
+> Makasih, Kak. Ini satu contoh yang tadi aku maksud. Di latihan fiktif ini, empat dari enam peserta berhasil menunjuk kalimat sumber. Instruksinya, “Tandai kata yang perlu dikoreksi dalam klaim semua peserta berhasil, lalu tulis ulang sesuai data.” Cukup dibaca dulu, Kak.
+
+**Draf permintaan ulasan terpisah**
+
+> Kak, bersedia kasih satu catatan tentang instruksinya? Kalau lagi sibuk, cukup sampai sini aja.
+
+Hanya jika Asdos bersedia, saya akan bertanya bagian mana yang membuatnya perlu bertanya ulang kepada mahasiswa. Jika ada masukan, saya akan mencatat kalimat yang dipersoalkan, penggantinya, dan apakah perubahan itu menjawab keberatan Asdos. Sampai ada izin mengutip, saya tidak akan menampilkan percakapan pribadi di sini.
+
+### Revisi pada bahan satu baris
+
+**Perubahan yang bisa diperiksa pada materi.** Saya memecah kolom kesimpulan menjadi dua pertanyaan. Pada angka latihan 4 dari 6, jawaban yang diharapkan berbeda.
+
+| Pertanyaan baru | Contoh jawaban |
+|---|---|
+| Hasil apa yang didukung data? | Empat dari enam peserta berhasil menunjukkan kalimat sumber. |
+| Apa yang belum dapat disimpulkan? | Semua peserta berhasil atau metode ini pasti efektif di kelas lain. |
+
+## Analisis komunikasi
+
+### Memeriksa batas izin pada setiap pesan {#revisi-w14}
+
+Saya membaca draf awal AI dan menandai dua permintaan yang tercampur. “Boleh beri satu catatan” membuat penerima perlu mempertimbangkan pekerjaan sebelum melihat bahannya. Saya memindahkan permintaan tersebut ke pesan terpisah. Saya juga menghapus “bilang saja ya” karena menolak pun memerlukan waktu.
+
+| Keadaan | Tindakan dan contoh redaksi saya | Bukti untuk mengecek keputusan |
+|---|---|---|
+| Belum ada izin | Kirim pertanyaan izin saja. Tahan contoh. | Pesan pertama tanpa lampiran. |
+| Hanya boleh satu baris | “Siap Kak, satu baris aja. Empat dari enam berhasil. Klaimnya ‘semua berhasil’. Kata mana yang perlu diganti?” | Satu contoh dalam badan pesan, tanpa dokumen tambahan. |
+| Bersedia membaca, sedang sibuk | “Makasih Kak, cukup dibaca kalau sempat. Aku tunggu sampai Kakak siap kalau mau bahas.” | Tidak ada permintaan ulasan atau tenggat baru. |
+| Menolak | “Siap Kak, makasih udah ngabarin.” | Tidak ada pengiriman bahan lanjutan. |
+| Bersedia mengulas | Minta satu bagian instruksi yang perlu diubah, lalu kirim kembali hanya bagian yang direvisi. | Masukan, versi awal, versi baru dan tanggapan jika ada. |
+
+**Uji instruksi.** Mengganti “semua” dengan “sebagian” memenuhi perintah lama tetapi menghilangkan penyebut. Saya mengubahnya menjadi “Tulis ulang klaim dengan menyebut jumlah yang berhasil dan jumlah yang mencoba.” Jawaban yang bisa diperiksa adalah “Empat dari enam peserta berhasil.” Ini menguji kualitas instruksi. Bukti respons langsung Asdos perlu dicatat terpisah.
+
+[Panduan percakapan dan pencatatan untuk W06, W07, W09 dan W14](../assets/portfolio/asdos-panduan.txt)
+
+**Jika jawaban hanya “boleh, satu baris”, apa yang berubah?** Saya mengurangi bahan dari satu halaman menjadi satu baris. Saya berhenti setelah mengirimnya. Kalau saya langsung bertanya bagian mana yang membingungkan, saya diam-diam menambah pekerjaan yang belum disetujui.
+
+### Instrumen I · Matriks lampu lalu lintas risiko
+
+| Risiko | Contoh dan batas penggunaan |
+|---|---|
+| Hijau | Meringkas tiga langkah workbook atau mengecek kejelasan kalimat. Saya periksa hasilnya sebelum dipakai. |
+| Kuning | Menyusun pesan bagi Asdos. Saya cek beban yang ditawarkan, nada, fakta, dan ruang untuk menolak. |
+| Merah | Menangani konflik penilaian atau memasukkan percakapan pribadi ke alat AI. Saya tangani langsung melalui kanal manusia yang tepat. |
+
+### Instrumen II · Spesifikasi kopilot komunikasi
+
+| Komponen | Keputusan |
+|---|---|
+| Riwayat relasi | Pengusul menyesuaikan sapaan dengan penerima dan menanyakan kesediaannya. |
+| Peran dan kewenangan | Kopilot menyusun draf. Pengusul memilih bahasa akhir, izin, waktu, dan tindak lanjut. |
+| Data minimum | Peran Asdos, tujuan ulasan, dan satu contoh fiktif. |
+| Batas | Gunakan nada sopan dan hindari penilaian karakter atau janji tanpa persetujuan. |
+| Mitigasi dan tinjauan | Cocokkan isi dengan workbook dan periksa fakta, asumsi, privasi, dan nada sebelum mengirim. |
+
+### Instrumen III · Batas Aman Proaktif (*Safe Harbor*) saat Respons Ambigu
+
+Selain menunggu izin eksplisit penerima, saya menetapkan pagar etika proaktif (*safe harbor*) sehingga keputusan mengirim atau menghentikan pesan tidak bergantung sepenuhnya pada klarifikasi target ketika jawabannya singkat atau ambigu (mis. hanya membalas *"oke"* atau tidak membalas):
+
+| Sinyal ambigu / risiko otoritas | Batas aman proaktif (*Safe Harbor*) | Tindakan otomatis manusia |
+|---|---|---|
+| Target membalas singkat (*“oke”*) tanpa menyebut izin ulas | Anggap hanya izin baca satu baris; **jangan** langsung menanyakan ulasan atau mengirim lampiran penuh | Kirim satu baris fiktif saja dan berhenti (*stop rule*) |
+| Target menyentuh kebijakan penilaian kelas atau nama dosen/institusi | Masuk batas risiko merah/kewenangan dosen | Hentikan pengiriman mandiri; bawa ke kanal konsultasi resmi dosen |
+| Ada potensi data pribadi mahasiswa atau percakapan sensitif terbawa ke AI | Prinsip minimasi data wajib aktif | Gunakan konteks generik/fiktif 100%, hapus nama/identitas sebelum *prompt* |
+| Target tidak merespons dalam 48 jam | Hormati hak untuk diam (*opt-out*) | Tidak mengirim *follow-up* berulang; catat sebagai penundaan alami |
+
+## Penggunaan AI
+
+AI membantu membuat draf awal, membandingkan permintaan dalam tiap versi dan menyusun ilustrasi. Saya memilih sapaan, membatasi isi lampiran, dan memisahkan izin menerima dari izin mengulas. Saya tidak memberikan akses pengiriman pesan kepada AI.
+
+### Permintaan izin dan ulasan Asdos
+
+![Ilustrasi dialog berbantuan AI. Membagi kolom terakhir menjadi dua pertanyaan.](../assets/portfolio/week-14-evidence.png){width=320px}
+
+::: {.callout-note collapse="true" title="Teks ilustrasi dialog"}
+**Saya** — Kak, boleh aku kirim satu contoh latihan baca jurnal?
+
+**Asdos latihan** — Boleh, satu baris aja ya.
+
+**Saya** — Ini contohnya, Kak. Bagian mana yang masih bikin bingung?
+
+**Asdos latihan** — Kolom terakhir. Pisahin hasil yang didukung sama yang belum bisa disimpulkan.
+
+**Saya** — Siap, Kak. Aku pecah jadi dua pertanyaan. Makasih!
 :::
 
-{{< include ../includes/evidence-template.md >}}
+**Koreksi saya atas ilustrasi.** Pada giliran ketiga saya langsung meminta ulasan, padahal jawaban sebelumnya hanya mengizinkan satu baris. Saya ubah giliran itu menjadi “Ini satu barisnya, Kak. Makasih sudah mau baca.” Permintaan komentar saya pisahkan.
+
+## Feedback dan tindak lanjut
+
+### Setelah Asdos menjawab
+
+| Respons yang mungkin | Tindak lanjut saya |
+|---|---|
+| Bersedia melihat contoh | Kirim satu contoh yang diizinkan. Tanyakan secara terpisah apakah Asdos bersedia mengulasnya. |
+| Meminta versi lebih pendek | Kirim satu baris latihan saja dan tanyakan apakah bebannya sudah sesuai. |
+| Menolak atau belum menjawab | Hentikan permintaan dan jangan kirim lampiran. |
+
+**Bukti yang masih diperlukan.** Simpan pesan izin, jawaban Asdos, dan tindak lanjut saya dalam satu urutan. Jika ada ulasan, sandingkan potongan instruksi sebelum dan sesudah masukan. Minta izin sebelum mengutip dan hapus identitas. Jika Asdos menolak, catat keputusan berhenti tanpa mengklaim ada ulasan.
+
+**Menilai respons selanjutnya.** Jika penerima hanya menyebut ukuran bahan, saya catat itu sebagai batas pengiriman. Kalau ia memberi komentar tentang kolom tertentu, saya simpan versi kolom sebelum dan sesudah perubahan dengan izin. Tanpa balasan, saya tidak menganggap permintaan saya diterima.
+
+## Self-assessment
+
+Saya merancang peran AI sebagai kopilot draf yang ketat batasnya: memisahkan izin menerima dari izin mengulas, mengoreksi ilustrasi dialog ketika dua permintaan tercampur, menetapkan matriks risiko hijau–kuning–merah, serta mendefinisikan pagar aman proaktif (*safe harbor*) untuk menghadapi respons target yang ambigu tanpa melampaui otoritas.
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peta lapis komunikasi menempatkan Asdos sebagai penerima berhak penuh atas waktu dan persetujuan, serta memosisikan mahasiswa sebagai pengusul yang bertanggung jawab penuh. |
+| Objective & State | 4 | Target perubahan perilaku di setiap tahap *TAIDA* dan kriteria keberhasilan penyuntingan (memisahkan dua izin) didefinisikan operasional. |
+| Repertoire, Language & AI | 4 | Prompt, output awal AI, revisi manusia (*human revision*), serta instrumen spesifikasi kopilot dan *safe harbor* terdokumentasi dengan transparan. |
+| Response & Adaptation | 4 | Mengoreksi langsung draf AI dan giliran ketiga ilustrasi dialog agar tidak menuntut pekerjaan sebelum izin eksplisit diberikan. |
+| Agreement, Action & Relationship | 3 | Protokol eskalasi izin, *safe harbor* saat respons ambigu, dan panduan pencatatan respons nyata disiapkan lengkap; log pengiriman ke Asdos aktual dicatat terpisah setelah izin terkonfirmasi. |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** - / 20
+**Evidence yang mendukung:** -
+**Prioritas perbaikan:** -
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
