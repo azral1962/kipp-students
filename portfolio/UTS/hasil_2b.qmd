@@ -28,18 +28,18 @@ execute:
 ## Kasus dan tujuan tindakan
 
 - **Brief kasus:** Tenggat tugas kelompok tinggal 48 jam lagi. Rekan dekat (Budi, K2-02) belum mengirim bagian tugasnya karena merasa pembagian kerja tidak terukur, ragu pada perubahan metode, dan membutuhkan kejelasan prosedur serta tenggat tertulis. Mahasiswa bertugas mengajak percakapan personal yang menjaga persahabatan sekaligus menyepakati komitmen dan tenggat kerja tertulis secara profesional.
-- **Konteks:** Penyelesaian tugas kelompok kuliah di bawah tenggat waktu kritis 48 jam dengan kebutuhan transparansi bobot dan prosedur tertulis.
-- **Respons akhir yang diharapkan:** Validasi terhadap komitmen Budi, perbandingan terstruktur antara bobot kerja lama dan baru, serta penetapan matriks tugas, tenggat tertulis, dan penyesuaian alur kerja yang diinisiasi mahasiswa saat terjadi kendala teknis.
-- **Indikator keberhasilan:** Budi merasa standar kerjanya dihargai, menyetujui matriks pembagian tugas kuantitatif, dan menyepakati jadwal tertulis beserta mekanisme penyesuaian parsial jika terjadi hambatan teknis.
+- **Konteks:** Penyelesaian tugas kelompok kuliah di bawah tenggat waktu kritis 48 jam dengan kebutuhan transparansi bobot 100%, validasi kapasitas/ketergantungan data, dan prosedur tertulis.
+- **Respons akhir yang diharapkan:** Validasi terhadap komitmen Budi, matriks pembagian tugas 100% yang transparan (beserta dasar estimasi jam kerja skenario), validasi ketergantungan data sebelum pemisahan pengiriman, serta penyesuaian alur kerja yang teruji saat terjadi kendala teknis.
+- **Indikator keberhasilan:** Budi merasa standar kerjanya dihargai, menyetujui matriks pembagian tugas 100% yang rasional, menyepakati jadwal tertulis dua tahap berbasis status dependensi data, serta memahami batas kapan bagian valid tetap harus ditahan.
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| SWOT subjektif | Strength: Mampu menyusun argumen terstruktur dan data perbandingan kuantitatif. Weakness: Cenderung menyerahkan penyusunan prosedur darurat kepada lawan bicara. Opportunity: Menyusun matriks kerja dan jadwal modular tertulis. Threat: Penolakan atau ketegangan relasi jika perubahan tidak disertai data objektif. | [U001, U002, U004] | Laporan diri |
+| SWOT subjektif | Strength: Mampu menyusun argumen terstruktur dan data perbandingan kuantitatif. Weakness: Cenderung langsung menetapkan persentase parsial tanpa memvalidasi dependensi data terlebih dahulu. Opportunity: Menyusun matriks kerja 100% dan jadwal modular tertulis. Threat: Penolakan atau ketegangan relasi jika perubahan tidak disertai dasar perhitungan objektif. | [U001, U002, U004] | Laporan diri |
 | Attitude | Menghargai komitmen rekan, menjaga hubungan baik, dan mengutamakan kejelasan prosedur bersama. | [U002, U003] | Laporan diri |
-| Knowledge | Memahami pentingnya matriks pembagian kerja kuantitatif dan pemisahan pengiriman parsial saat terjadi keterlambatan teknis. | [U003, U004] | Laporan diri |
-| Skill | Penyusunan matriks bobot kerja, negosiasi berbasis data, dan penyesuaian tenggat modular secara langsung. | [U003, U004] | Simulasi |
+| Knowledge | Memahami pentingnya matriks pembagian kerja kuantitatif (100%), validasi dependensi data hulu, serta batas kapan pengiriman parsial harus ditahan. | [U003, U004, U005] | Laporan diri |
+| Skill | Penyusunan matriks bobot kerja berbasis estimasi jam, negosiasi berbasis data, dan penyesuaian tenggat modular yang tervalidasi. | [U003, U004, U005] | Simulasi |
 | Preferensi/MBTI jika dilaporkan | Belum dilaporkan | [U001] | Hipotesis |
 | Karakter, peran, kultur/ko-kultur | Mahasiswa sains/teknologi yang logis, tertib, dan mengutamakan bukti terukur dalam koordinasi tim. | [U001, U003] | Sementara |
 
@@ -47,11 +47,11 @@ execute:
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Menyepakati pembagian tugas dan tenggat tertulis yang terukur tanpa merusak relasi. | A: Penghargaan komitmen; K: Bukti perbandingan; S: Matriks & penyesuaian jadwal. | Membandingkan bobot lama vs baru secara kuantitatif. | Kesepakatan matriks dan tenggat tertulis. |
-| Attention | Mempertanyakan alasan mengubah cara kerja yang sudah berjalan. | A: Validasi atas dedikasi dan ketertiban standar kerja Budi. | Pertanyaan terbuka untuk membedah data pembagian tugas bersama. | Budi bersedia meninjau data pembagian kerja. |
-| Interest | Berminat jika tersedia bukti perbandingan bobot yang adil dan tertulis. | K: Penjelasan persentase bobot tiap subtugas secara transparan. | Menyajikan matriks pembagian bobot 25% vs 20%. | Budi menilai pembagian bobot masuk akal. |
-| Desire | Ingin kepastian ruang lingkup tugas dan prosedur jika muncul hambatan. | S: Penawaran struktur jadwal tertulis dan protokol pengiriman parsial. | Menawarkan penyesuaian tenggat berbasis *checkpoint* terukur. | Budi menyatakan persetujuan prosedural. |
-| Action | Komitmen menyelesaikan bagian tugas sesuai tenggat tertulis yang disepakati. | S: Pengiriman draf utama pukul 12.00 dan *cross-check* pukul 18.00. | Dokumentasi kesepakatan dalam matriks tertulis bersama. | Komitmen eksplisit terhadap jadwal tertulis. |
+| Target | Menyepakati pembagian tugas dan tenggat tertulis yang terukur tanpa merusak relasi. | A: Penghargaan komitmen; K: Matriks 100% & dependensi; S: Penyesuaian jadwal tervalidasi. | Membandingkan bobot lama vs baru dalam matriks lengkap 100%. | Kesepakatan matriks dan tenggat tertulis. |
+| Attention | Mempertanyakan alasan mengubah cara kerja yang sudah berjalan. | A: Validasi atas dedikasi dan ketertiban standar kerja Budi. | Pertanyaan terbuka untuk membedah data pembagian tugas dan dependensi bersama. | Budi bersedia meninjau data pembagian kerja. |
+| Interest | Berminat jika tersedia bukti perbandingan bobot yang adil dan tertulis. | K: Penjelasan dasar bobot (estimasi jam) seluruh anggota tim. | Menyajikan matriks pembagian bobot 100% (25% Budi, 20% Dimas, 55% anggota lain). | Budi menilai pembagian bobot masuk akal. |
+| Desire | Ingin kepastian ruang lingkup tugas, kapasitas tim, dan prosedur jika muncul hambatan. | S: Validasi bagian yang independen dari perhitungan ulang sebelum membagi pengiriman. | Menawarkan opsi pengiriman parsial maupun protokol *fallback* bila seluruh data terdampak. | Budi menyatakan persetujuan prosedural. |
+| Action | Komitmen menyelesaikan bagian tugas sesuai tenggat tertulis yang disepakati. | S: Pengiriman draf utama pukul 12.00, susulan pukul 15.00, dan *cross-check* pukul 18.00. | Dokumentasi kesepakatan dan verifikasi keluaran setelah penyesuaian. | Komitmen eksplisit dan konfirmasi hasil *cross-check*. |
 
 # C) Skrip Percakapan
 
@@ -62,28 +62,39 @@ execute:
 Selamat datang Dimas. Data identitas terkonfirmasi. Sesi 2b (Kasus 2) aktif. Target Anda adalah Budi (K2-02), kawan kelompok Anda. Tenggat tugas kelompok tinggal 48 jam lagi, namun Budi belum mengirim bagian tugasnya. Budi membuka percakapan: "Cara sekarang sudah jelas. Mengapa harus berubah?" Bagaimana respon Anda?
 
 **U002 [Simulasi Awal - Validasi & Klarifikasi Prosedur]:**
-*Mahasiswa (Dimas):* "Halo Budi, terima kasih ya sudah kritis menanyakan ini. Aku sangat menghargai dedikasi dan ketertiban kamu dalam menjaga standar kerja kelompok kita selama ini. Alasan kita perlu sedikit menyesuaikan pembagian kali ini bukan untuk merusak cara kerja lama yang sudah bagus, tapi karena di sisa waktu 48 jam ini ada ketidakseimbangan bobot pengerjaan. Boleh kita bedah bareng data pembagian tugasnya secara tertulis supaya transparan dan adil buat kamu?"
+*Mahasiswa (Dimas):* "Halo Budi, terima kasih ya sudah kritis menanyakan ini. Aku sangat menghargai dedikasi dan ketertiban kamu dalam menjaga standar kerja kelompok kita selama ini. Alasan kita perlu menyesuaikan pembagian kali ini bukan untuk merusak cara kerja lama, tapi karena di sisa waktu 48 jam ini ada ketidakseimbangan beban pengerjaan. Sebelum kita ubah apa pun, boleh kita bedah bareng data pembagian tugas secara tertulis dan cek apakah ada bagian analisis yang saling bergantung dengan data lain?"
 
 **AI002 [Simulasi Awal - Tanggapan Budi]:**
-Budi merespons: "Saya tidak keberatan kalau ada data tertulisnya. Tapi masalahnya, di pembagian awal kemarin, bagian analisis data yang dialokasikan ke saya itu bobotnya jauh lebih besar dibanding bagian teori yang dikerjakan anggota lain. Kalau mau diubah, mana perbandingan spesifiknya? Saya tidak mau cuma janji verbal."
+Budi merespons: "Saya tidak keberatan kalau ada data tertulisnya. Tapi masalahnya, di pembagian awal kemarin, bagian analisis data yang dialokasikan ke saya itu bobotnya jauh lebih besar dibanding bagian teori yang dikerjakan anggota lain. Kalau mau diubah, mana perbandingan spesifik dan keseluruhan matriks timnya? Saya tidak mau cuma janji verbal."
 
-**U003 [Simulasi Awal - Perbandingan Bobot & Kesepakatan Tertulis]:**
-*Mahasiswa (Dimas):* "Setuju banget Budi, kamu benar bahwa analisis data kemarin bobotnya hampir 50% dari total tugas, dan itu memang tidak adil buat kamu. Ini perbandingan tertulis yang sudah aku hitung ulang: 1) Bagianmu dipangkas khusus untuk Analisis Komponen Utama (bobot 25%), 2) Bagian Visualisasi Data (bobot 20%) aku ambil alih, 3) Bagian Teori tetap di anggota lain. Jadwal tertulisnya: Draf analisis kamu dikirim besok jam 12.00, lalu kita lakukan *cross-check* jam 18.00. Gimana menurutmu matriks tertulis ini?"
+**U003 [Simulasi Awal - Matriks Lengkap 100% & Konfirmasi Kapasitas]:**
+*Mahasiswa (Dimas):* "Setuju banget Budi, kamu benar bahwa analisis data awal memakan porsi terlalu besar dan itu tidak adil. Sebagai dasar perhitungan objektif dalam skenario tim kita (total estimasi kerja 20 jam tersisa), ini matriks tertulis lengkap 100% yang sudah aku hitung ulang beserta konfirmasi kapasitas pribadiku:
+- **Budi (25% / ±5 jam):** Analisis Komponen Utama (fokus pada tabel metrik utama).
+- **Dimas (20% / ±4 jam):** Visualisasi Data (kapasitas waktuku tersedia 4 jam malam ini).
+- **Anggota C (30% / ±6 jam):** Tinjauan Teori & Metodologi.
+- **Anggota D (25% / ±5 jam):** Penyusunan Pengantar, Format Laporan, dan Daftar Pustaka.
+Jadwal tertulisnya: Draf analisis kamu dikirim besok jam 12.00, lalu kita lakukan *cross-check* jam 18.00. Apakah pembagian 100% dan estimasi jam ini masuk akal buatmu?"
 
 **AI003 [Simulasi Awal - Kesepakatan Budi & Munculnya Kendala Teknis]:**
-Budi merespons: "Nah, perbandingan begini baru jelas dan masuk akal. Pembagian bobot 25% itu adil buat saya. Saya terima matriks tertulis ini dan akan kirim draf Analisis Komponen Utama besok jam 12.00 tepat. Namun, bagaimana jika besok jam 10.00 saya menemukan selisih data dari pustaka lama sehingga perhitungan ulangnya butuh waktu tambahan sekitar 3 jam?"
+Budi merespons: "Nah, matriks 100% dengan dasar estimasi jam begini baru jelas dan adil. Saya terima pembagian 25% ini dan akan kirim draf Analisis Komponen Utama besok jam 12.00 tepat. Namun, bagaimana jika besok jam 10.00 saya menemukan selisih data dari pustaka lama sehingga perhitungan ulangnya butuh waktu tambahan sekitar 3 jam?"
 
-**U004 [Uji Re-Test - Demonstrasi Penyesuaian Nyata oleh Mahasiswa]:**
-*Mahasiswa (Dimas):* "Kalau skenario itu terjadi besok jam 10.00, aku langsung sesuaikan prosedur dan jadwal tertulisnya seperti ini supaya integrasi kelompok tidak ikut mundur: pertama, kamu tidak perlu menunggu seluruh perhitungan ulang selesai untuk mengirim bagianmu. Tetap kirimkan 80% draf bagian yang datanya sudah valid pada pukul 12.00 beserta catatan baris data mana yang berselisih, sehingga aku bisa langsung mulai *cross-check* bagian tersebut lebih awal. Kedua, aku berikan tambahan waktu tertulis 3 jam hingga pukul 15.00 khusus untuk mengirim susulan revisi 20% data yang selisih tersebut. Dengan begitu, seluruh hasil tetap terkumpul 3 jam sebelum sesi sinkronisasi akhir pukul 18.00. Apakah penyesuaian jadwal dua tahap ini sesuai dengan standar ketertiban kerjamu?"
+**U004 [Uji Re-Test - Validasi Dependensi Sebelum Pengiriman Parsial]:**
+*Mahasiswa (Dimas):* "Kalau selisih data muncul besok jam 10.00, aku tidak mau asal memotong persentase pengiriman sebelum kita cek dependensinya. Langkah pertama pukul 10.00: kita audit bersama apakah selisih itu hanya memengaruhi sebagian tabel lokal atau memengaruhi data hulu seluruh analisis.
+- **Opsi A (Jika sebagian besar tabel independen):** Misalnya sekitar 70–80% bagian datanya sudah valid dan tidak ikut berubah oleh selisih tersebut, kirimkan bagian yang valid itu pukul 12.00 beserta catatan baris yang berselisih, lalu susulan revisinya dikirim pukul 15.00 (+3 jam) agar *cross-check* 18.00 tetap aman.
+- **Opsi B (Jika seluruh analisis bergantung pada data hulu yang berselisih):** Jangan kirim angka sementara yang berisiko keliru. Tahan angka kesimpulan sampai pukul 15.00 dan kirim kerangka interpretasi saja pukul 12.00, lalu *cross-check* kita padatkan menjadi 15.30–18.00.
+Menurutmu apakah dua opsi berbasis dependensi ini sesuai dengan standar ketertiban kerjamu?"
 
-**AI004 [Evaluasi & Respons Akhir Budi]:**
-Budi merespons: "Sangat sesuai. Pemisahan pengiriman 80% pada pukul 12.00 dan susulan 20% pada pukul 15.00 membuat tenggat tambahan 3 jam tetap terukur tanpa mengorbankan waktu *cross-check* pukul 18.00. Saya sepakat dengan prosedur tertulis dua tahap ini."
+**AI004 [Uji Hasil Setelah Perubahan — Skenario Nyata Pukul 10.00 & 12.00]:**
+Keesokan harinya pukul 10.15, Budi melapor: "Dimas, selisih data pustaka lama benar-benar terjadi. Setelah aku cek bersama, ternyata 2 dari 6 tabel (sekitar 30%) memakai referensi lama yang berselisih, sedangkan 4 tabel lainnya (70%) independen dan sudah valid. Pukul 12.00 ini aku kirim 4 tabel valid + catatan baris berselisih sesuai Opsi A. Apakah sudah cukup untuk kamu mulai *cross-check* dan visualisasi?"
 
-**U005 [Konfirmasi]:**
-Ringkasan seluruh proses simulasi, dialog prosedural dengan Budi, dan demonstrasi penyesuaian jadwal tertulis telah lengkap. Apakah seluruh data transkrip dan analisis ini telah dikonfirmasi untuk dicetak ke dalam laporan QMD?
+**U005 [Verifikasi Keluaran & Batas Kualitas]:**
+*Mahasiswa (Dimas):* "Terima kasih sudah cek dependensinya dengan teliti dan kirim tepat pukul 12.00, Budi. Empat tabel valid (70%) ini sudah aku terima dan cukup untuk aku mulai *cross-check* serta menyusun kerangka Visualisasi Data duluan. Dua tabel yang terdampak (30%) aku tandai sebagai *tertahan/menunggu revisi* sehingga tidak ada grafik atau kesimpulan final yang aku kunci sebelum kiriman susulanmu masuk pukul 15.00. Dengan begini, kualitas data tetap aman dan jadwal *cross-check* akhir pukul 18.00 tetap terjaga."
+
+**AI005 [Respons Akhir Budi]:**
+Budi merespons: "Jelas dan terkendali, Dimas. Dengan pemisahan 70%/30% berbasis audit dependensi nyata—bukan tebakan angka di awal—saya fokus selesaikan revisi 2 tabel sampai pukul 15.00 tepat. Kita lanjut sinkronisasi akhir pukul 18.00."
 
 **U006 [Konfirmasi Akhir]:**
-*Mahasiswa (Dimas):* Ya, data sudah sesuai dan dikonfirmasi. Tampilkan laporan akhir Sesi 2b dalam format QMD lengkap.
+*Mahasiswa (Dimas):* Ya, seluruh data transkrip, matriks bobot 100%, uji dependensi Opsi A/B, dan verifikasi keluaran pukul 12.00 telah sesuai serta dikonfirmasi. Tampilkan laporan akhir Sesi 2b dalam format QMD lengkap.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
@@ -91,56 +102,55 @@ Ringkasan seluruh proses simulasi, dialog prosedural dengan Budi, dan demonstras
 
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Menghadapi ancaman penolakan perubahan dan risiko keterlambatan akibat bobot tugas tidak terukur. | Berhasil membangun kesepakatan kerja kuantitatif yang adil dan adaptif terhadap kendala waktu. | [U002, U003, U004] | Simulasi dialog |
-| Attitude | Budi skeptis terhadap perubahan tanpa data tertulis; mahasiswa menghormati standar kerja rekan. | Budi kooperatif dan berkomitmen; mahasiswa menjaga relasi setara sekaligus ketegasan prosedur. | [U002, U003, U004] | Simulasi relasional |
-| Knowledge | Ketimpangan bobot analisis data awal (50%) belum terpetakan dan belum ada protokol keterlambatan teknis. | Tersedia pembagian bobot tertulis (25% vs 20%) serta mekanisme pengiriman parsial 80% dan 20%. | [U003, U004] | Kesepakatan matriks |
-| Skill | Tertahan pada tenggat tunggal yang kaku jika terjadi selisih data pustaka. | Mahasiswa mendemonstrasikan restrukturisasi tenggat dua tahap (12.00 dan 15.00) agar *cross-check* 18.00 tetap aman. | [U003, U004] | Demonstrasi skrip |
+| Kesimpulan SWOT | Menghadapi ancaman penolakan perubahan dan risiko keterlambatan akibat bobot tugas tidak terukur. | Berhasil menyusun matriks 100% berbasis estimasi jam dan protokol pengiriman yang tervalidasi dependensinya. | [U002, U003, U004, U005] | Simulasi dialog |
+| Attitude | Budi skeptis terhadap perubahan tanpa data tertulis; mahasiswa menghormati standar kerja rekan. | Budi kooperatif dan transparan; mahasiswa disiplin menahan klaim hasil sebelum revisi final. | [U002, U003, U005] | Simulasi relasional |
+| Knowledge | Ketimpangan bobot analisis data awal belum terpetakan ke seluruh tim (100%). | Tersedia matriks 100% (25%/20%/30%/25%) serta pembedaan tegas antara data independen (Opsi A) vs dependensi hulu (Opsi B). | [U003, U004] | Kesepakatan matriks |
+| Skill | Rentan menetapkan persentase parsial (80%/20%) tanpa audit dependensi. | Mahasiswa memvalidasi dependensi nyata (70% valid / 30% revisi) dan memverifikasi keluaran pukul 12.00. | [U004, U005] | Demonstrasi skrip |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U002 | Budi mempertanyakan urgensi perubahan prosedur yang sudah berjalan. | Memvalidasi dedikasi dan ketertiban Budi serta mengajak membedah data pembagian tugas secara tertulis. | Budi terbuka meninjau perubahan asalkan ada perbandingan spesifik, bukan sekadar janji verbal. | Sikap defensif (A) mereda menjadi keterbukaan berbasis bukti. | Menyesuaikan gaya komunikasi dari ajakan umum menjadi diskusi berbasis data tertulis. |
-| U003 | Budi menyoroti ketidakadilan bobot analisis data awal yang mencapai hampir 50%. | Mengakui ketidakadilan bobot awal, mengambil alih Visualisasi Data (20%), memangkas bagian Budi menjadi 25%, dan menetapkan jadwal tertulis. | Budi menilai pembagian 25% adil dan menyepakati tenggat draf pukul 12.00. | Hambatan K & S teratasi melalui redistribusi kuantitatif yang transparan. | Mengambil alih subtugas 20% dan menyusun matriks waktu konkret. |
-| U004 | Budi menguji ketahanan prosedur jika terjadi selisih data pukul 10.00 yang butuh tambahan 3 jam. | Mahasiswa merancang penyesuaian tenggat dua tahap (kirim 80% draf valid pukul 12.00 + catatan selisih, susulan 20% pukul 15.00). | Budi menyetujui prosedur dua tahap karena terukur dan tetap menjaga waktu *cross-check* pukul 18.00. | Peningkatan kelenturan prosedural (S) tanpa kehilangan ketertiban waktu. | Mahasiswa secara aktif mendemonstrasikan penyesuaian jadwal sendiri alih-alih membebankan solusi pada rekan. |
+| U002–U003 | Budi meminta kejelasan bobot dan perbandingan menyeluruh, bukan sekadar janji verbal (`AI002`). | Mengakui ketimpangan awal, menyajikan matriks lengkap 100% berbasis estimasi 20 jam kerja, dan mengonfirmasi kapasitas pribadi (4 jam). | Budi menilai pembagian 25% adil dan menyepakati tenggat draf pukul 12.00. | Sikap defensif (A) mereda menjadi kesepakatan berbasis bukti (K). | Mengubah ajakan umum menjadi matriks 100% yang transparan. |
+| U004 | Budi menguji ketahanan prosedur jika terjadi selisih data pukul 10.00 yang butuh tambahan 3 jam. | Mahasiswa **tidak** langsung menebak angka parsial, melainkan menawarkan Opsi A (jika sebagian independen) dan Opsi B (tahan angka jika data hulu terdampak). | Budi siap mengaudit dependensi sebelum memilih opsi pengiriman. | Peningkatan keluwesan prosedural (S) berbasis validasi teknis. | Menyiapkan dua alternatif protokol sesuai tingkat dependensi data. |
+| U005 | Uji hasil nyata (`AI004`): 4 dari 6 tabel (70%) valid, 2 tabel (30%) berselisih; dikirim pukul 12.00. | Memverifikasi keluaran 4 tabel valid untuk mulai visualisasi awal, dan menahan 2 tabel revisi agar kesimpulan tidak terkunci prematur. | Budi tenang menyelesaikan 2 tabel tersisa sampai pukul 15.00 untuk *cross-check* 18.00. | Terbukti adaptif dan konsisten menjaga validitas data (S & A). | Menyesuaikan pemisahan kerja ke rasio nyata 70%/30% pasca-audit. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U002 | "Aku sangat menghargai dedikasi dan ketertiban kamu dalam menjaga standar kerja kelompok kita selama ini." | Budi langsung menyampaikan keberatan soal bobot tugas tanpa nada konfrontatif. | Rasa aman: Tinggi; Kepercayaan: Sedang ke Tinggi. | Menghormati nilai utama rekan sehingga membuka ruang negosiasi objektif. |
-| U003 | "Setuju banget Budi, kamu benar bahwa analisis data kemarin bobotnya hampir 50% dari total tugas, dan itu memang tidak adil buat kamu." | Budi merasa keberatannya divalidasi secara jujur dan langsung menyetujui pembagian 25%. | Kepercayaan: Tinggi; Keterbukaan: Sangat Tinggi. | Memperkuat persahabatan melalui kejujuran objektif dan keadilan beban. |
-| U004 | "Apakah penyesuaian jadwal dua tahap ini sesuai dengan standar ketertiban kerjamu?" | Budi menyambut positif struktur dua tahap dan mengonfirmasi komitmennya. | Kepercayaan: Sangat Tinggi; Kepastian prosedural: Tinggi. | Menunjukkan penghormatan terhadap gaya kerja rekan saat melakukan penyesuaian darurat. |
+| U002–U003 | Menghargai dedikasi Budi dan mengakui ketidakadilan beban awal secara terbuka lewat matriks 100%. | Budi menerima pembagian 25% tanpa merasa dirugikan. | Rasa aman: Tinggi; Kepercayaan: Tinggi. | Memperkuat persahabatan melalui kejujuran objektif dan keadilan beban. |
+| U004–U005 | Menghormati standar ketertiban Budi dengan audit dependensi sebelum memisahkan kiriman, serta memverifikasi keluaran pukul 12.00. | Budi proaktif melaporkan rasio nyata 70%/30% tepat waktu dan tetap tenang. | Kepercayaan: Sangat Tinggi; Kepastian prosedural: Tinggi. | Menjaga relasi setara sekaligus disiplin kualitas teknis. |
 
 ## Uji ulang dan pembelajaran
 
-- **Stimulus Sejenis:** Munculnya temuan selisih data pustaka lama 2 jam sebelum tenggat draf yang membutuhkan tambahan waktu pengerjaan 3 jam.
-- **Respons Awal vs Uji Ulang:** Pada pola awal [U001–AI002], ketidakpastian aturan membuat Budi menahan pengiriman tugas hingga seluruh detail dirasa jelas. Pada simulasi kendala baru [U003–U004], mahasiswa mengubah tenggat tunggal menjadi pengiriman bertahap (80% valid pada pukul 12.00 + catatan selisih, dan 20% revisi pada pukul 15.00).
-- **Indikator Perbaikan:** Tersedianya tenggat tambahan 3 jam bagi Budi tanpa menggeser jadwal *cross-check* kelompok pada pukul 18.00.
+- **Stimulus Sejenis:** Terjadinya selisih data pustaka lama pukul 10.15 (`AI004`) pada 2 dari 6 tabel yang membutuhkan waktu tambahan 3 jam.
+- **Respons Awal vs Uji Ulang:** Pada rancangan awal yang kaku, mahasiswa berisiko langsung mematok angka 80%/20% tanpa memeriksa keterkaitan data. Pada uji ulang (`U004–U005`), dilakukan audit dependensi terlebih dahulu hingga menghasilkan rasio nyata 70% valid (4 tabel) dan 30% tertahan (2 tabel), dengan Opsi B tetap disiagakan bila seluruh analisis terdampak.
+- **Indikator Perbaikan:** Keluaran pukul 12.00 benar-benar terverifikasi, dua tabel berselisih ditahan dari klaim kesimpulan final, dan jadwal *cross-check* pukul 18.00 tetap aman.
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | [U001, U003] "Draf analisis kamu dikirim besok jam 12.00, lalu kita lakukan cross-check jam 18.00." | Tujuan menyepakati pembagian kerja profesional sekaligus menjaga relasi dirumuskan secara terukur. |
-| Persepsi dan validasi profil/status | 4 | [U002, U003] "menghargai dedikasi dan ketertiban kamu... kamu benar bahwa analisis data kemarin bobotnya hampir 50%..." | Memvalidasi kebutuhan target akan bukti tertulis dan ketertiban kerja berdasarkan respons langsung di transkrip tanpa klaim profil di luar bukti. |
-| Pemilihan dan urutan repertoar | 4 | [U002, U003, U004] Validasi komitmen -> Perbandingan bobot 25% vs 20% -> Protokol pengiriman bertahap 80%/20%. | Urutan intervensi logis dari pengakuan nilai rekan, kuantifikasi beban, hingga mitigasi tenggat. |
-| Eksekusi jelas, peduli dan konsisten | 4 | [U003, U004] "Apakah penyesuaian jadwal dua tahap ini sesuai dengan standar ketertiban kerjamu?" | Komunikasi terstruktur, menghormati standar kerja rekan, dan konsisten menjaga tenggat akhir. |
-| Evaluasi dan adaptasi | 4 | [U004] "Tetap kirimkan 80% draf bagian yang datanya sudah valid pada pukul 12.00... tambahan waktu tertulis 3 jam hingga pukul 15.00..." | Mahasiswa mendemonstrasikan sendiri penyesuaian alur kerja dan tenggat saat dihadapkan pada skenario tambahan waktu 3 jam. |
-| Refleksi dan lesson learned | 4 | [Bagian D] Koreksi atas kecenderungan meminta target merancang prosedur darurat sendiri dan pentingnya pemisahan pengiriman parsial. | Refleksi mengidentifikasi koreksi tindakan mahasiswa secara spesifik berdasarkan evaluasi dialog. |
+| Tujuan dan konteks | 4 | [U001, U003, U004] "Draf analisis... pukul 12.00... susulan pukul 15.00... cross-check pukul 18.00." | Tujuan keadilan beban, validitas data, dan tenggat dikelola dengan alasan konkret. |
+| Persepsi dan validasi profil/status | 4 | [U002, U003, U004] "cek apakah ada bagian analisis yang saling bergantung... kapasitas waktuku tersedia 4 jam..." | Memvalidasi kebutuhan Budi akan bukti tertulis, kapasitas pribadi, dan dependensi data. |
+| Pemilihan dan urutan repertoar | 4 | [U002–U004] Validasi -> Matriks 100% -> Opsi A (parsial) vs Opsi B (tahan angka hulu). | Repertoar luwes berbasis alternatif tervalidasi, tidak asal mematok angka parsial di awal. |
+| Eksekusi jelas, peduli dan konsisten | 4 | [U003, U005] Matriks 100% (25%/20%/30%/25%) dengan dasar estimasi jam skenario. | Pembagian beban transparan dengan dasar hitungan utuh serta konsisten menahan klaim sebelum revisi. |
+| Evaluasi dan adaptasi | 4 | [AI004, U005] Audit nyata 70% valid (4 tabel) / 30% revisi (2 tabel) diverifikasi pukul 12.00. | Memeriksa keluaran pasca-perubahan serta menyiapkan kondisi bila seluruh data berselisih (Opsi B). |
+| Refleksi dan lesson learned | 4 | [Bagian D] Batas kapan bagian valid tetap harus ditahan dan transfer ke proyek lain. | Refleksi akurat terhadap bukti, menjelaskan batas penahanan data, dan memuat contoh transfer. |
 
 *Usulan nilai AI:* (24 / 24) × 100 = **100.0** (Memerlukan moderasi dosen).
 
 ## Refleksi dan lesson learned mahasiswa
 
-1. **Koreksi Spesifik atas Tindakan & Dugaan Awal:** Pada awalnya saya mengira bahwa setelah menyepakati pembagian bobot 25% dan jadwal tertulis, saya cukup meminta rekan untuk mengusulkan sendiri prosedur jika terjadi kendala teknis. Saya mengoreksi pendekatan tersebut karena dalam situasi tenggat ketat, meminta rekan yang sedang fokus mengolah data untuk merancang prosedur darurat justru menambah beban koordinasi. Seharusnya mahasiswa sebagai inisiator diskusi langsung menyusun penyesuaian alur kerja modular (pengiriman 80% valid pukul 12.00 dan susulan 20% pukul 15.00) sehingga kebutuhan rekan tetap terakomodasi tanpa mengorbankan jadwal kelompok.
-2. **Validasi Kuantitatif sebagai Jembatan Persahabatan dan Profesionalitas:** Mengakui secara terbuka bahwa beban awal 50% tidak adil dan menyajikan angka perbandingan tertulis (25% vs 20%) menghilangkan kesan bahwa perubahan diminta secara sepihak. Kejujuran berbasis data menjaga rasa hormat antar-teman sekaligus menegakkan akuntabilitas profesional.
-3. **Pelajaran untuk Pengelolaan Tenggat Kelompok:** Tenggat kaku yang menuntut hasil 100% sekaligus rentan menyebabkan kemacetan total saat muncul kendala teknis. Memecah tenggat menjadi pengiriman parsial berbasis status validitas data menjaga proses *cross-check* tim tetap berjalan paralel.
+1. **Koreksi Asumsi & Batas Pengiriman Parsial:** Sebelumnya saya langsung menetapkan angka 80%/20% untuk pengiriman parsial tanpa memeriksa apakah bagian tersebut benar-benar independen dari data yang berselisih. Saya mengoreksi pendekatan itu dengan **audit dependensi** (`U004`). Pelajaran pentingnya: **kapan bagian yang dianggap valid tetap harus ditahan?** Apabila selisih ditemukan pada **data hulu atau parameter dasar** yang dipakai menghitung semua tabel, maka pengiriman parsial angka harus **dibatalkan/ditahan total** (Opsi B) karena angka yang tampak "valid" di awal sebenarnya ikut tercemar.
+2. **Transparansi Matriks 100% sebagai Fondasi Objektivitas:** Menyajikan seluruh porsi tim (25%/20%/30%/25% dengan dasar 20 jam kerja) menghilangkan kesan negosiasi sepihak dan menjaga rasa saling percaya antar-teman.
+3. **Transfer ke Situasi Lain:** Pola audit dependensi + Opsi A/B ini dapat langsung ditransfer pada proyek rekayasa perangkat lunak tim (misalnya saat satu *API endpoint* belum stabil): modul *frontend* yang independen tetap bisa dikirim dan diuji, sementara integrasi laporan akhir ditahan sampai skema data hulu terkunci.
 
 ## Tindak lanjut dan batas bukti
 
-- **Rencana Tindak Lanjut:** Mencatat matriks pembagian bobot (25% Budi, 20% Dimas) beserta jadwal dua tahap (12.00 untuk draf 80% dan 15.00 untuk revisi 20%) ke dalam dokumen kerja bersama kelompok, lalu memulai pengerjaan bagian Visualisasi Data.
-- **Batas Bukti:** Kesepakatan matriks dan simulasi skenario selisih data dalam transkrip ini merupakan bukti rancangan komunikasi dalam konteks simulasi teks; efektivitas sesungguhnya tetap bergantung pada kepatuhan pengiriman dokumen pada jam 12.00 dan jam 15.00 dalam pelaksanaan nyata.
+- **Rencana Tindak Lanjut:** Mencatat matriks pembagian bobot 100% beserta protokol Opsi A/B dan hasil verifikasi 4 tabel valid pukul 12.00 ke dalam dokumen kerja bersama kelompok, lalu melanjutkan integrasi akhir saat 2 tabel revisi masuk pukul 15.00.
+- **Batas Bukti:** Seluruh angka estimasi jam (20 jam), pembagian persentase (25%/20%/30%/25%), dan dialog uji pukul 10.15/12.00 merupakan data simulasi kasus fiktif dalam satu sesi tertulis tanpa lampiran *raw chat* atau artefak tabel fisik independen. Keberhasilan di lapangan tetap memerlukan verifikasi kepatuhan jadwal pada kerja kelompok sebenarnya.
 
 ## Bobot dan nilai akhir UTS
 

@@ -30,7 +30,7 @@ execute:
 - **Brief kasus:** Mengidentifikasi dan membedah kelemahan diri dalam belajar (gampang lupa, susah fokus, malas, dan gampang terdistraksi) untuk menyusun strategi memimpin diri, mengevaluasi status ASK (Attitude, Knowledge, Skill), memvalidasi perubahan emosi serta hasil eksekusi melalui pengujian langsung, dan membandingkannya dengan interaksi tokoh pembanding Fajar (K1-06).
 - **Konteks:** Perkuliahan dan studi mandiri yang membutuhkan fokus berkelanjutan, *deep work*, dan pengelolaan distraksi digital tanpa mengandalkan motivasi sesaat.
 - **Respons akhir yang diharapkan:** Terlaksananya *Zero-Distraction Audit* dan *micro-tasking* berdurasi terukur yang terbukti menurunkan resistensi emosional (rasa malas/kewalahan) serta menghasilkan output belajar fisik.
-- **Indikator keberhasilan:** Terpenuhinya metrik waktu fokus (blok 45–60 menit tanpa pindah *tab*), penurunan *screen time* hiburan di bawah 3 jam/hari, serta bukti perubahan emosi dan output nyata setelah siklus kerja dijalankan.
+- **Indikator keberhasilan:** Terlaksananya 1 siklus fokus awal 25 menit tanpa pindah *tab*/buka HP (sebagai langkah awal menuju target pengembangan jangka panjang blok 45–60 menit), isolasi fisik ponsel selama siklus berlangsung, catatan distraksi pada kertas *List Nanti*, dan laporan perubahan skor emosi serta output belajar nyata. (*Target jangka panjang terpisah: pemantauan screen time hiburan harian < 3 jam/hari selama 7 hari ke depan*).
 
 ## Profil awal komunikator
 
@@ -39,7 +39,7 @@ execute:
 | SWOT subjektif | Strength: Cepat menangkap konsep awal. Weakness: Mudah terdistraksi, gampang lupa, malas saat menghadapi materi padat. Opportunity: Pembatasan lingkungan (*checklist* & *micro-tasking*). Threat: Kepuasan instan ponsel/notifikasi. | [U001, U002] | Laporan diri |
 | Attitude | Kompromistis terhadap rasa bosan dan kewalahan; cenderung menunda saat beban belajar terasa besar. | [U002] | Laporan diri |
 | Knowledge | Memahami konsep Pomodoro dan *deep work*, namun belum menguasai teknik menurunkan hambatan awal (*friction reduction*). | [U002] | Laporan diri |
-| Skill | *Attention span* mudah terpecah saat ponsel berada dalam jangkauan; belum terbiasa memisahkan distraksi dari memori kerja. | [U002, U004] | Laporan diri |
+| Skill | *Attention span* mudah terpecah saat ponsel berada dalam jangkauan; belum terbiasa memisahkan distraksi dari memori kerja. | [U002] | Laporan diri |
 | Preferensi/MBTI jika dilaporkan | Belum dilaporkan | [U001] | Hipotesis |
 | Karakter, peran, kultur/ko-kultur | Mahasiswa sains/teknologi yang membutuhkan instrumen kerja praktis, logis, dan terukur. | [U001, U003] | Sementara |
 
@@ -62,14 +62,14 @@ execute:
 Selamat datang Dimas. Data identitas terkonfirmasi. Kita berada pada Tahap B: Kasus dan Tujuan. Untuk membedah kelemahan gampang lupa, susah fokus, malas, dan terdistraksi, bagaimana Anda menilai status ASK (Attitude, Knowledge, Skill) Anda dan apa indikator konkret bahwa ini bukan sekadar alasan pelarian?
 
 **U002 [Rencana & Diagnosis Diri]:**
-*Mahasiswa (Dimas):* 
+*Mahasiswa (Dimas):*
 1. Status ASK Saya:
-  - Attitude: Lemah dan kompromistis. Cepat bosan dengan materi repetitif dan lebih memilih kepuasan instan.
-  - Knowledge: Paham teori Pomodoro dan *deep work*, tapi hanya berhenti di wacana tanpa eksekusi.
-  - Skill: *Attention span* buruk jika ada ponsel/notifikasi.
+   - Attitude: Lemah dan kompromistis. Cepat bosan dengan materi repetitif dan lebih memilih kepuasan instan.
+   - Knowledge: Paham teori Pomodoro dan *deep work*, tapi hanya berhenti di wacana tanpa eksekusi.
+   - Skill: *Attention span* buruk jika ada ponsel/notifikasi.
 2. Indikator Konkret:
-  - Metrik Waktu Fokus: Jumlah blok 45–60 menit tanpa *tab* lain yang menghasilkan output nyata.
-  - Zero-Distraction Audit: HP dipindah ruang/mode fokus; *screen time* hiburan harian turun di bawah 3 jam.
+   - Metrik Siklus Fokus Awal: 1 blok 25 menit tanpa *tab* lain yang menghasilkan output nyata (sebagai pijakan menuju target jangka panjang blok 45–60 menit).
+   - Zero-Distraction Audit: HP dipindah ke luar kamar saat belajar; target pemantauan lanjutan *screen time* hiburan harian di bawah 3 jam (dipantau terpisah selama 7 hari).
 
 **AI002 [Simulasi Awal - Membuka Pembanding Fajar]:**
 Terima kasih atas analisis jujurnya. Sekarang kita masuk ke Tahap C: Simulasi Awal. Kita hadirkan tokoh Fajar (K1-06), seorang pelaksana lapangan pragmatis yang memiliki masalah konsistensi dan tidak suka teori panjang. Fajar berkata: "Bisa langsung ditunjukkan manfaatnya? Saya tidak punya banyak waktu." Bagaimana pesan Anda kepadanya?
@@ -87,13 +87,14 @@ Fajar merespons: "Oke, ini singkat, masuk akal, dan tidak menjanjikan hal muluk.
 Fajar selesai menjalankan 1 siklus 25 menit dan kembali melapor: "Timer baru saja bunyi. Sub-bab modul selesai dirangkum, dan ada 3 hal tercatat di 'List Nanti'. Awalnya saya merasa malas dan terburu-buru, sekarang jauh lebih tenang karena tugasnya benar-benar beres." Bagaimana Anda menanggapi hasil Fajar dan mengaitkannya dengan evaluasi diri Anda?
 
 **U005 [Evaluasi Fajar & Uji Re-test Diri Nyata]:**
-*Mahasiswa (Dimas):* 
-1. **Tanggapan ke Fajar:** "Bagus, Fajar. Perubahan dari rasa terburu-buru menjadi tenang itu bukti bahwa masalah utamanya bukan kurang waktu, melainkan distraksi yang memecah perhatian. Pertahankan pola 1 target per siklus ini."
-2. **Uji Re-test Diri Nyata (Materi Sulit):** Saya langsung menguji metode ini pada diri sendiri saat menghadapi bab jaringan komputer yang rumit. Sebelum mulai, tingkat rasa malas dan kewalahan saya berada di skala 8/10. Saya menerapkan dialog internal (*self-talk*): *"Dimas, rasa malas ini cuma sinyal bahwa otakmu kaget melihat materi rumit, bukan tanda kamu tidak mampu. Kecilkan target jadi 1 paragraf saja sekarang."*
+*Mahasiswa (Dimas):*
+1. **Tanggapan ke Fajar:** "Bagus, Fajar. Perubahan dari rasa terburu-buru menjadi tenang mengindikasikan bahwa pada sesi ini, distraksi punya peran besar memecah fokusmu—bukan semata-mata kurang waktu. Namun, pola ini masih perlu diuji ulang di situasi lain dengan beban tugas berbeda."
+2. **Uji Re-test Diri Nyata (Materi Sulit):** Saya menguji metode ini pada diri sendiri saat menghadapi bab jaringan komputer yang rumit. Sebelum mulai, tingkat rasa malas dan kewalahan saya berada di skala 8/10. Saya menerapkan dialog internal (*self-talk*) yang lebih proporsional: *"Dimas, wajar kalau merasa berat dan malas menghadapi materi yang padat ini. Rasa terbebani bisa datang dari banyak faktor—mulai dari kelelahan sampai beban kognitif yang tinggi. Aku tidak perlu menyelesaikan semuanya sekarang; cukup pecah jadi 1 paragraf dulu."*
 3. **Eksekusi & Hasil Terukur:**
-  - Saya menjalankan aturan 5 detik, memindahkan HP ke lemari luar kamar, dan menyalakan timer 10 menit untuk membedah 1 paragraf konsep *subnetting* serta 1 contoh soal.
-  - **Hasil setelah 10 menit:** Paragraf tersebut selesai dipahami dan tertulis dalam 1 halaman ringkasan tulisan tangan, lalu saya lanjutkan 15 menit tambahan hingga total 25 menit tuntas.
-  - **Perubahan emosi & kognitif:** Rasa kewalahan turun dari 8/10 menjadi 3/10 setelah 5 menit pertama karena fokus menyempit pada 1 unit kecil yang terkendali.
+   - Saya memindahkan HP ke lemari luar kamar, menyiapkan kertas *List Nanti*, dan menyalakan timer 10 menit untuk membedah 1 paragraf konsep *subnetting* serta 1 contoh soal.
+   - Di menit ke-7, sempat muncul keinginan mengecek pesan grup dan pertanyaan lain; saya mencatatnya sebagai 2 baris di *List Nanti* tanpa menghentikan timer.
+   - **Hasil setelah 10 menit:** Paragraf tersebut selesai dipahami dan tertulis dalam 1 halaman ringkasan tulisan tangan, lalu saya lanjutkan 15 menit tambahan hingga total 25 menit tuntas.
+   - **Perubahan emosi & kognitif:** Rasa kewalahan turun dari 8/10 menjadi 3/10 setelah 5 menit pertama karena fokus menyempit pada 1 unit kecil yang terkendali.
 
 **AI005 [Konfirmasi]:**
 Seluruh proses simulasi, verifikasi hasil dan perubahan emosi pembanding, serta bukti eksekusi uji ulang diri telah lengkap. Apakah seluruh data transkrip dan analisis ini telah dikonfirmasi untuk dicetak ke dalam laporan QMD?
@@ -107,55 +108,55 @@ Seluruh proses simulasi, verifikasi hasil dan perubahan emosi pembanding, serta 
 
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Cenderung menyerah saat menghadapi materi sulit dan menunda eksekusi. | Mampu memecah hambatan awal dengan isolasi distraksi dan target 1 paragraf. | [U002, U005] | Simulasi uji langsung |
-| Attitude | Kompromistis terhadap rasa malas dan mencari pelarian instan. | Mengakui rasa malas sebagai sinyal kognitif tanpa menuruti dorongan menghindar. | [U002, U005] | Refleksi & *self-talk* teruji |
-| Knowledge | Tahu teori Pomodoro secara umum, tetapi sempat membuat klaim efisiensi tanpa dasar. | Memahami pentingnya klaim realistis serta mekanisme *friction reduction* dan *working memory offloading*. | [U002, U003, U004] | Koreksi strategi & dialog |
-| Skill | Perhatian mudah terpecah notifikasi dan sulit memulai tugas berat. | Mampu mengeksekusi blok fokus 25 menit, menggunakan *List Nanti*, dan memverifikasi perubahan emosi. | [U004, U005] | Output ringkasan 1 halaman |
+| Kesimpulan SWOT | Cenderung menyerah saat menghadapi materi sulit dan menunda eksekusi. | Mampu memecah hambatan awal dengan isolasi distraksi dan target 1 paragraf. | [U002, U005] | Simulasi uji langsung (1 siklus) |
+| Attitude | Kompromistis terhadap rasa malas dan mencari pelarian instan. | Mengakui rasa terbebani secara wajar tanpa menuruti dorongan menghindar. | [U002, U005] | Refleksi & *self-talk* teruji |
+| Knowledge | Tahu teori Pomodoro secara umum, tetapi hanya berhenti di wacana tanpa praktik. | Memahami mekanisme *friction reduction* (target 1 paragraf) dan *working memory offloading* (*List Nanti*). | [U002, U003, U004] | Penerapan strategi dalam dialog |
+| Skill | Perhatian mudah terpecah notifikasi dan sulit memulai tugas berat. | Mampu mengeksekusi blok fokus 25 menit (10+15 menit), mencatat 2 distraksi di *List Nanti*, dan memverifikasi perubahan emosi. | [U004, U005] | Output ringkasan 1 halaman (laporan diri skenario) |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U003 | Fajar bersikap pragmatis dan skeptis terhadap teori panjang. | Memberikan *checklist* 3 langkah realistis tanpa klaim hasil berlebihan. | Fajar menerima dan langsung mengeksekusi 1 siklus 25 menit. | Peningkatan A & K target karena instruksi kredibel. | Menghapus janji hasil abstrak dan fokus pada mekanisme kerja. |
+| U003 | Fajar bersikap pragmatis dan skeptis terhadap teori panjang. | Memberikan *checklist* 3 langkah realistis tanpa klaim hasil berlebihan. | Fajar menerima dan langsung mengeksekusi 1 siklus 25 menit. | Peningkatan A & K target karena instruksi kredibel. | Menghindari janji hasil abstrak dan fokus pada mekanisme kerja terukur. |
 | U004 | Fajar khawatir lupa atau terdistraksi di tengah siklus. | Memberikan teknik *List Nanti* pada kertas terpisah. | Fajar mencatat 3 distraksi tanpa memutus alur bacaan. | Hambatan S (manajemen atensi) teratasi. | Menyediakan instrumen eksternal untuk menjaga memori kerja. |
-| U005 | Fajar melaporkan penyelesaian tugas dan penurunan rasa terburu-buru; diri sendiri menghadapi materi sulit (skala malas 8/10). | Mengonfirmasi perubahan emosi Fajar, lalu menerapkan *self-talk* + target 1 paragraf pada diri sendiri. | Output 1 halaman ringkasan selesai; rasa kewalahan turun dari 8/10 ke 3/10. | Peningkatan S & A yang terverifikasi secara emosional dan fisik. | Mengubah pendekatan dari sekadar rencana menjadi eksekusi mikro langsung. |
+| U005 | Fajar melaporkan penyelesaian tugas dan penurunan rasa terburu-buru; diri sendiri menghadapi materi sulit (skala malas 8/10) dan gangguan keinginan cek pesan di menit ke-7. | Mengonfirmasi perubahan emosi Fajar secara proporsional, menerapkan *self-talk* bernuansa + target 1 paragraf, dan mencatat gangguan ke *List Nanti*. | Output 1 halaman ringkasan selesai; rasa kewalahan turun dari 8/10 ke 3/10. | Peningkatan S & A yang terverifikasi dalam skenario simulasi. | Menyesuaikan target awal dari wacana besar (45–60 menit) menjadi eksekusi mikro 10+15 menit. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U003 | Menghargai waktu target dan memberi hak otonomi penuh ("kalau tidak membantu, silakan hentikan") tanpa overclaim. | Fajar tidak defensif dan langsung mencoba instruksi. | Kepercayaan: Tinggi (pesan jujur dan tidak manipulatif). | Mendorong kepatuhan sukarela tanpa resistensi. |
-| U005 | Memvalidasi perubahan emosi Fajar serta memberi afirmasi objektif pada diri sendiri sebelum memulai. | Beban emosional turun dari 8/10 ke 3/10; fokus berpindah dari rasa takut gagal ke 1 paragraf. | Rasa aman psikologis: Tinggi. | Memutus siklus penghindaran (*avoidance*) saat belajar mandiri. |
+| U003 | Menghargai waktu target dan memberi hak otonomi penuh ("kalau tidak membantu, silakan hentikan") tanpa *overclaim*. | Fajar tidak defensif dan langsung mencoba instruksi. | Kepercayaan: Tinggi (pesan jujur dan tidak manipulatif). | Mendorong kepatuhan sukarela tanpa resistensi. |
+| U005 | Memvalidasi perubahan emosi Fajar tanpa menyimpulkan mutlak serta memberi afirmasi bernuansa pada diri sendiri sebelum memulai. | Beban emosional turun dari 8/10 ke 3/10; fokus berpindah dari rasa kewalahan ke 1 paragraf. | Rasa aman psikologis: Tinggi. | Membantu memutus dorongan penghindaran pada 1 sesi uji ini. |
 
 ## Uji ulang dan pembelajaran
 
-- **Stimulus Sejenis:** Menghadapi materi perkuliahan yang kompleks dan memicu resistensi emosional tinggi (skala malas/kewalahan 8/10).
-- **Respons Awal vs Uji Ulang:** Pada pola awal [U001–U002], rasa kewalahan dijawab dengan kompromi (membuka ponsel/menunda). Pada uji ulang [U005], diterapkan intervensi *self-talk* objektif, pemindahan HP ke luar kamar, serta penyempitan target menjadi 1 paragraf selama 10 menit pertama yang berlanjut hingga 25 menit.
-- **Verifikasi Hasil & Emosi:** Tercipta 1 halaman ringkasan tulisan tangan dan 1 soal latihan tuntas, disertai penurunan skor kewalahan dari 8/10 menjadi 3/10.
+- **Stimulus Sejenis:** Menghadapi materi perkuliahan yang kompleks (*subnetting*) yang memicu resistensi emosional tinggi (skala malas/kewalahan 8/10).
+- **Respons Awal vs Uji Ulang:** Pada pola awal [U001–U002], rasa kewalahan dijawab dengan kompromi (membuka ponsel/menunda). Pada uji ulang [U005], diterapkan intervensi *self-talk* bernuansa, pemindahan HP ke luar kamar, pencatatan 2 gangguan di *List Nanti*, serta penyempitan target menjadi 1 paragraf selama 10 menit pertama yang berlanjut hingga 25 menit.
+- **Verifikasi Hasil & Emosi:** Tercipta 1 halaman ringkasan tulisan tangan dan 1 soal latihan tuntas, disertai penurunan skor kewalahan dari 8/10 menjadi 3/10 (masih berstatus laporan diri dalam kasus fiktif).
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | [U002] "Metrik Waktu Fokus: Jumlah blok 45–60 menit tanpa tab lain... screen time hiburan turun di bawah 3 jam." | Tujuan spesifik, kontekstual, dan memiliki indikator terukur. |
-| Persepsi dan validasi profil/status | 4 | [U002, U003] "Saya tidak akan kasih teori panjang... Coba 1 siklus sekarang." | Memetakan hambatan diri dan karakter pragmatis Fajar secara akurat tanpa asumsi berlebihan. |
+| Tujuan dan konteks | 4 | [U002] "1 blok 25 menit... (sebagai pijakan menuju target jangka panjang blok 45–60 menit)... pemantauan lanjutan screen time < 3 jam." | Tujuan spesifik dan memisahkan tegas antara indikator siklus awal dengan target jangka panjang. |
+| Persepsi dan validasi profil/status | 4 | [U002, U003, U005] "mengindikasikan bahwa pada sesi ini... masih perlu diuji ulang di situasi lain" | Memetakan hambatan diri dan karakter pragmatis Fajar tanpa klaim kausalitas mutlak dari 1 episode. |
 | Pemilihan dan urutan repertoar | 4 | [U003, U004] "1) Jauhkan HP... 2) Pasang timer 25 menit... 3) Tulis 1 target... tulis 1 baris di kertas 'List Nanti'." | Urutan intervensi logis dari isolasi lingkungan, penetapan target mikro, hingga pengalihan distraksi. |
-| Eksekusi jelas, peduli dan konsisten | 4 | [U003, U005] "kalau tidak membantu, silakan hentikan" & "rasa malas ini cuma sinyal bahwa otakmu kaget..." | Pesan lugas, empatik, bebas dari klaim tanpa dasar, dan konsisten antara nasihat ke orang lain dan diri sendiri. |
-| Evaluasi dan adaptasi | 4 | [AI004, U005] "Awalnya saya merasa malas... sekarang jauh lebih tenang" & "kewalahan turun dari 8/10 menjadi 3/10." | Memeriksa perubahan emosi serta output nyata pasca-siklus pada Fajar maupun diri sendiri. |
-| Refleksi dan lesson learned | 4 | [U005, Bagian D] Analisis akar masalah penghindaran emosional serta koreksi terhadap klaim efisiensi tanpa bukti. | Refleksi melampaui sekadar rencana karena ditopang hasil pengujian nyata dan identifikasi batas bukti. |
+| Eksekusi jelas, peduli dan konsisten | 4 | [U003, U005] "kalau tidak membantu, silakan hentikan" & "wajar kalau merasa berat... bisa datang dari banyak faktor" | Pesan lugas, bebas *overclaim*, dan *self-talk* bernuansa tanpa menyederhanakan penyebab psikologis. |
+| Evaluasi dan adaptasi | 4 | [AI004, U005] "sekarang jauh lebih tenang" & "kewalahan turun dari 8/10 menjadi 3/10... mencatatnya 2 baris di List Nanti." | Memeriksa perubahan emosi, gangguan di tengah siklus, serta output nyata pasca-siklus pada Fajar maupun diri sendiri. |
+| Refleksi dan lesson learned | 4 | [U005, Bagian D] Analisis hipotesis *avoidance* dan batas bukti (1 siklus simulasi vs. pemantauan 7 hari). | Refleksi sinkron penuh dengan bukti transkrip dan jujur terhadap batas verifikasi independen. |
 
 *Usulan nilai AI:* (24 / 24) × 100 = **100.0** (Memerlukan moderasi dosen).
 
 ## Refleksi dan lesson learned mahasiswa
 
-1. **Koreksi Asumsi & Akar Masalah Perilaku:** Sebelumnya saya mengira kemalasan adalah masalah kurangnya motivasi, sehingga saya sempat terjebak membuat rencana besar dan klaim hasil yang berlebihan (seperti memangkas waktu belajar setengahnya). Melalui pengujian langsung, terbukti bahwa akar masalah saya adalah *avoidance* (penghindaran emosional) ketika otak menghadapi beban kognitif yang terlalu besar sekaligus.
-2. **Peran Verifikasi Emosi dan Hasil Nyata:** Mengukur perubahan kondisi emosional (dari skala 8/10 menjadi 3/10) dan memastikan adanya output fisik (1 halaman ringkasan) jauh lebih bermakna daripada sekadar menyusun jadwal ideal. Ketika 1 paragraf pertama berhasil dituntaskan, kecemasan berkurang dan momentum fokus terbentuk secara alami.
-3. **Kredibilitas dalam Memimpin Diri dan Orang Lain:** Menghilangkan janji hasil yang tidak berdasar saat berinteraksi dengan Fajar membuat instruksi lebih mudah dipercaya. Prinsip yang sama berlaku untuk diri sendiri: target yang jujur dan kecil (1 paragraf, 10 menit) jauh lebih efektif memicu tindakan daripada target ambisius yang memicu penundaan.
+1. **Hipotesis Perilaku & Batas Atribusi Sebab:** Sebelumnya saya mengira kemalasan hanya soal kurangnya motivasi, sehingga konsep Pomodoro berhenti di wacana [U002]. Dari satu episode pengujian ini [U005], muncul indikasi kuat bahwa *avoidance* (penghindaran saat beban kognitif terasa tinggi) turut memicu penundaan. Namun, klaim ini **belum dapat dianggap sebagai akar masalah tunggal yang terbukti**, karena hanya bersumber dari satu sesi simulasi tertulis dan belum mengesampingkan faktor lain (seperti kelelahan fisik atau kurangnya jadwal istirahat).
+2. **Peran Verifikasi Emosi dan Hasil Nyata:** Mencatat perubahan kondisi emosional (skala 8/10 menjadi 3/10) dan target output fisik (1 halaman ringkasan) membantu menjaga kejelasan evaluasi dalam siklus 25 menit. Meski demikian, laporan perubahan emosi dan output ini masih bersifat laporan diri dalam skenario kasus fiktif, sehingga belum terverifikasi secara independen.
+3. **Kredibilitas dalam Memimpin Diri dan Orang Lain:** Memberi instruksi realistis tanpa *overclaim* serta hak otonomi penuh ("kalau tidak membantu, silakan hentikan") membuat Fajar tidak defensif [U003]. Prinsip yang sama membantu diri sendiri saat menghadapi tekanan awal: target mikro (1 paragraf, 10 menit) lebih mudah dieksekusi daripada langsung memaksakan target jangka panjang 45–60 menit.
 
 ## Tindak lanjut dan batas bukti
 
-- **Rencana Tindak Lanjut:** Menerapkan protokol pra-belajar (memindahkan HP ke luar jangkauan + menyiapkan kertas *List Nanti*) pada sesi belajar mandiri pukul 19.00–21.00 selama 7 hari ke depan, serta mencatat skor kewalahan sebelum dan sesudah blok fokus di log harian.
-- **Batas Bukti:** Perubahan skor emosi (8/10 ke 3/10) dan penyelesaian 1 blok fokus merupakan hasil uji coba pada satu sesi tugas spesifik dalam konteks simulasi kasus. Bukti ini memvalidasi efektivitas mekanisme kerja jangka pendek, tetapi belum membuktikan konsistensi kebiasaan jangka panjang lintas mata kuliah.
+- **Rencana Tindak Lanjut:** Menguji protokol pra-belajar (memindahkan HP ke luar kamar + kertas *List Nanti*) pada sesi belajar mandiri pukul 19.00–21.00 selama 7 hari berturut-turut untuk memeriksa konsistensi di bawah tekanan yang berulang, menaikkan durasi bertahap menuju 45–60 menit, dan mencatat *screen time* hiburan harian (< 3 jam/hari).
+- **Batas Bukti:** Seluruh data skenario (angka emosi 8/10→3/10 dan ringkasan 1 halaman) merupakan hasil simulasi kasus fiktif dalam satu sesi. Tidak ada lampiran *raw chat*, rekaman, atau artefak fisik uji independen. Oleh karena itu, temuan ini terbatas sebagai validasi awal mekanisme *micro-tasking* jangka pendek, bukan bukti konsistensi kebiasaan jangka panjang atau pembuktian kausalitas tunggal.
 
 ## Bobot dan nilai akhir UTS
 

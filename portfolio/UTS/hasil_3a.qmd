@@ -27,31 +27,31 @@ execute:
 
 ## Kasus dan tujuan tindakan
 
-- **Brief kasus:** Pengelola usaha (Elsa, K3-05) menangani pertanyaan pelanggan berulang dan pesanan tercecer, tenaga terbatas, namun belum yakin memerlukan solusi AI karena takut layanan kehilangan sentuhan personal dan membingungkan staf. Mahasiswa bertugas menggali kebutuhan (*discovery*), menjelaskan batas otomatisasi serta alur eskalasi manusia, menawarkan uji coba sistem TI/AI yang ramah pengguna, dan mendemonstrasikan penyesuaian saat terjadi lonjakan pesan.
-- **Konteks:** Otomatisasi operasional layanan pelanggan dan pencatatan pesanan untuk usaha independen dengan staf terbatas.
-- **Respons akhir yang diharapkan:** Penggalian masalah operasional spesifik, validasi kepedulian Elsa terhadap sentuhan personal layanan, penjelasan skema AI sebagai penyaring FAQ (bukan pengganti manusia), kesepakatan uji coba 7 hari, serta rancangan penyesuaian antrean saat jam sibuk.
-- **Indikator keberhasilan:** Elsa merasa nilai layanannya dihormati, menyampaikan rincian hambatan pesan/pesanan, menyetujui uji coba 7 hari dengan pendampingan staf, dan menerima skema mitigasi lonjakan pesan.
+- **Brief kasus:** Pengelola usaha (Elsa, K3-05) menangani pertanyaan pelanggan berulang dan pesanan tercecer, tenaga terbatas, namun belum yakin memerlukan solusi AI karena takut layanan kehilangan sentuhan personal dan membingungkan staf. Mahasiswa bertugas menggali kebutuhan (*discovery*), mengoreksi asumsi awal, menjelaskan batas otomatisasi serta alur eskalasi manusia tanpa janji waktu berlebih (*overpromise*), menawarkan uji coba sistem TI/AI yang ramah pengguna, dan menguji adaptasi saat antrean tetap melonjak.
+- **Konteks:** Otomatisasi operasional layanan pelanggan dan pencatatan pesanan untuk usaha independen dengan 2 staf terbatas.
+- **Respons akhir yang diharapkan:** Koreksi diagnosis awal berdasarkan data lapangan, validasi kepedulian Elsa terhadap sentuhan personal layanan, skema AI sebagai penyaring 3 FAQ (bukan pengganti manusia), kesepakatan uji coba 7 hari, serta protokol lonjakan pesan yang jujur terhadap kapasitas nyata staf.
+- **Indikator keberhasilan:** Elsa merasa nilai layanannya dihormati, menyampaikan rincian hambatan pesan/pesanan, menyetujui uji coba 7 hari dengan pendampingan staf, dan menerima skema mitigasi lonjakan pesan yang teruji saat antrean terus meningkat tanpa janji waktu layanan yang menyesatkan.
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| SWOT subjektif | Strength: Mampu menerjemahkan alur TI/AI menjadi bahasa operasional sederhana. Weakness: Berpotensi terlalu cepat menawarkan solusi sebelum menggali akar masalah lapangan. Opportunity: Menyusun alur *hybrid* AI–manusia yang menjaga keakraban pelanggan. Threat: Penolakan jika sistem dianggap rumit atau robotik. | [U001, U002, U003] | Laporan diri |
-| Attitude | Suportif, menghargai kehangatan hubungan bisnis–pelanggan, dan berorientasi pada kemudahan kerja staf. | [U002, U003] | Laporan diri |
-| Knowledge | Memahami penggalian kebutuhan (*discovery*), alur *human-in-the-loop*, dan pengaturan antrean pesan (*queue throttling*). | [U002, U003, U004] | Laporan diri |
-| Skill | Wawancara diagnostik singkat, perancangan alur eskalasi non-teknis, pendampingan staf, dan adaptasi konfigurasi sistem. | [U002, U003, U004] | Simulasi |
+| SWOT subjektif | Strength: Mampu menerjemahkan alur TI/AI menjadi bahasa operasional sederhana. Weakness: Berpotensi terlalu cepat menawarkan solusi dan membuat janji kecepatan layanan tanpa memverifikasi kapasitas staf. Opportunity: Menyusun alur *hybrid* AI–manusia yang jujur dan menjaga keakraban pelanggan. Threat: Penolakan jika sistem dianggap rumit atau kehilangan kepercayaan jika estimasi waktu meleset. | [U001, U002, U004] | Laporan diri |
+| Attitude | Suportif, menghargai kehangatan hubungan bisnis–pelanggan, dan jujur terhadap batas kapasitas operasional staf. | [U002, U003, U004] | Laporan diri |
+| Knowledge | Memahami penggalian kebutuhan (*discovery*), alur *human-in-the-loop*, pengaturan antrean pesan, dan risiko *overpromise* pada layanan pelanggan. | [U002, U003, U004, U005] | Laporan diri |
+| Skill | Wawancara diagnostik singkat, perancangan alur eskalasi non-teknis, pendampingan staf, dan adaptasi protokol beban puncak. | [U002, U003, U004, U005] | Simulasi |
 | Preferensi/MBTI jika dilaporkan | Belum dilaporkan | [U001] | Hipotesis |
-| Karakter, peran, kultur/ko-kultur | Mahasiswa sains/teknologi yang menempatkan empati layanan dan kesiapan pengguna di atas kecanggihan fitur. | [U001, U002] | Sementara |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa sains/teknologi yang menempatkan empati layanan, kejujuran kapasitas, dan kesiapan pengguna di atas kecanggihan fitur. | [U001, U002] | Sementara |
 
 ## Dugaan awal profil target dan rencana
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Menyepakati uji coba sistem otomatisasi pesan & eskalasi staf selama 7 hari. | A: Kehangatan layanan; K: Alur eskalasi; S: Pelatihan & adaptasi antrean. | Menggali jenis pesan/pesanan tercecer lalu menawarkan skema *hybrid*. | Kesepakatan *pilot project* 7 hari. |
-| Attention | Khawatir perubahan sistem menyulitkan staf dan menghilangkan sentuhan personal. | A: Validasi komitmen kehangatan layanan Elsa. | Pertanyaan *discovery* mengenai pesan paling berulang dan penyebab pesanan tercecer. | Elsa menjelaskan pola pesan dan kendala staf. |
-| Interest | Berminat jika solusi menyesuaikan kondisi staf dan hanya menyaring pertanyaan berulang. | K: Penjelasan batas kerja AI (FAQ) vs staf (pesanan & keluhan khusus). | Menyajikan alur notifikasi di antarmuka yang sudah dikenal staf. | Elsa tertarik membahas teknis penerapan. |
-| Desire | Ingin beban staf berkurang tanpa menambah kurva belajar yang rumit. | S: Jaminan latihan 30 menit, pendampingan hari pertama, dan uji coba tanpa risiko. | Menawarkan skema *trial* 7 hari tanpa mengubah sistem utama. | Elsa menyetujui uji coba 7 hari. |
-| Action | Komitmen memulai simulasi dan menjalankan protokol saat terjadi lonjakan pesan. | S: Konfigurasi pesan peneduh dan filter prioritas pesanan saat jam sibuk. | Merancang penyesuaian otomatis untuk antrean jam makan siang. | Elsa menyepakati jadwal dan protokol lonjakan. |
+| Target | Menyepakati uji coba sistem otomatisasi pesan & eskalasi staf selama 7 hari. | A: Kehangatan & kejujuran; K: Alur eskalasi; S: Pelatihan & adaptasi antrean. | Menggali jenis pesan/pesanan tercecer lalu menawarkan skema *hybrid*. | Kesepakatan *pilot project* 7 hari. |
+| Attention | Diduga awal memerlukan migrasi aplikasi CRM baru; khawatir perubahan menyulitkan staf. | A: Validasi komitmen kehangatan layanan Elsa. | Pertanyaan *discovery* mengenai pesan paling berulang, titik tercecer, dan alat kerja staf. | Koreksi diagnosis awal dan rincian fakta lapangan. |
+| Interest | Berminat jika solusi menyesuaikan kondisi 2 staf dan hanya menyaring pertanyaan berulang. | K: Penjelasan batas kerja AI (3 FAQ) vs staf (pesanan & keluhan khusus). | Menyajikan alur notifikasi di WhatsApp dan tabel yang sudah dikenal staf. | Elsa tertarik membahas teknis penerapan. |
+| Desire | Ingin beban staf berkurang tanpa kurva belajar rumit atau janji waktu palsu ke pelanggan. | S: Jaminan latihan 30 menit, pendampingan hari pertama, dan uji coba tanpa risiko. | Menawarkan skema *trial* 7 hari tanpa mengganti sistem utama. | Elsa menyetujui uji coba 7 hari. |
+| Action | Komitmen memulai simulasi dan menjalankan protokol saat antrean tetap meningkat. | S: Pesan peneduh tanpa klaim waktu palsu, jalur prioritas, dan *cut-off* antrean saat penuh. | Uji skenario lonjakan lanjutan (>12 pesan) untuk memverifikasi adaptasi kapasitas. | Elsa menyepakati jadwal dan protokol darurat beban puncak. |
 
 # C) Skrip Percakapan
 
@@ -62,28 +62,31 @@ execute:
 Selamat datang Dimas. Data identitas terkonfirmasi. Sesi 3a (Kasus 3) aktif. Target Anda adalah Elsa (K3-05), seorang pengelola usaha. Pesan pelanggan berulang dan pesanan sering tercecer. Elsa membuka percakapan: "Saya khawatir orang lain justru kesulitan kalau kita mengubah ini." Bagaimana respon Anda?
 
 **U002 [Simulasi Awal - Validasi & Discovery Kebutuhan]:**
-*Mahasiswa (Dimas):* "Halo Bu Elsa, terima kasih banyak sudah menyampaikan kekhawatiran itu. Saya sangat menghargai komitmen Ibu menjaga kehangatan komunikasi dengan pelanggan dan memastikan staf tidak kewalahan. Sebelum kita bicara soal alat atau perubahan apa pun, saya ingin memetakan kondisi nyata di lapangan dulu agar tidak salah langkah: pertama, dari pesan yang masuk setiap hari, pertanyaan berulang apa yang paling menyita waktu staf? Kedua, di titik mana pesanan biasanya tercecer—saat pelanggan mengubah pesanan di tengah obrolan atau saat perpindahan *shift* staf? Dan ketiga, saat ini staf Ibu terbiasa mencatat pesanan lewat aplikasi apa?"
+*Mahasiswa (Dimas):* "Halo Bu Elsa, terima kasih sudah menyampaikan kekhawatiran itu. Saya sangat menghargai komitmen Ibu menjaga kehangatan komunikasi dengan pelanggan dan kenyamanan staf. Jujur, awalnya saya sempat menduga kendala Ibu membutuhkan sistem aplikasi manajemen pesanan (CRM) baru, tetapi saya belum yakin sebelum mendengar kondisi lapangan. Boleh saya tanya tiga hal dulu: pertama, pertanyaan berulang apa yang paling menyita waktu staf? Kedua, di titik mana pesanan biasanya tercecer? Ketiga, saat ini staf Ibu terbiasa memakai aplikasi apa?"
 
 **AI002 [Simulasi Awal - Hasil Discovery dari Elsa]:**
 Elsa merespons: "Terima kasih sudah mau mendengarkan dulu, Dimas. Sekitar 60% pesan harian itu isinya sama: menanyakan stok harian, daftar harga, dan jam operasional. Pesanan sering tercecer justru saat staf sedang membalas pertanyaan dasar itu, sehingga chat pelanggan yang sudah siap transfer tenggelam di bawah. Staf saya hanya dua orang dan mereka cuma terbiasa pakai WhatsApp serta catatan tabel sederhana, jadi saya takut mereka bingung kalau harus belajar sistem baru dan pelanggan merasa dilayani robot."
 
-**U003 [Simulasi Awal - Solusi Hybrid, Eskalasi & Pilot 7 Hari]:**
-*Mahasiswa (Dimas):* "Gambaran dari Ibu sekarang sangat jelas. Masalah utamanya bukan kurang ramah, melainkan chat transaksi penting tenggelam oleh 60% pertanyaan stok dan harga. Karena staf Ibu sudah nyaman dengan WhatsApp dan tabel sederhana, kita terapkan sistem *hybrid* tanpa mengganti alat kerja mereka: AI hanya bertugas menjawab otomatis 3 pertanyaan dasar tadi (stok harian, daftar harga, jam buka) dengan bahasa ramah khas usaha Ibu. Begitu pelanggan mengetik kata kunci 'pesan' atau mengajukan pertanyaan khusus, percakapan langsung diteruskan ke WhatsApp staf dalam bentuk ringkasan format pesanan yang rapi dan otomatis masuk ke tabel catatan. Untuk menjaga agar staf tidak bingung, saya akan mengadakan latihan singkat 30 menit dan mendampingi langsung di hari pertama. Kita jalankan uji coba terbatas selama 7 hari dulu tanpa mengubah sistem utama Ibu. Bagaimana menurut Ibu?"
+**U003 [Simulasi Awal - Koreksi Diagnosis, Solusi Hybrid & Pilot 7 Hari]:**
+*Mahasiswa (Dimas):* "Terima kasih Bu Elsa. Diagnosis awal saya tadi keliru—usaha Ibu **tidak membutuhkan aplikasi CRM baru**. Masalah utamanya adalah chat transaksi penting tenggelam oleh 60% pertanyaan dasar, sementara 2 staf Ibu paling nyaman bekerja dengan WhatsApp dan tabel sederhana. Jadi kita terapkan sistem *hybrid* tanpa mengganti alat kerja mereka: AI hanya menjawab otomatis 3 pertanyaan dasar (stok harian, daftar harga, jam buka) dengan bahasa ramah khas usaha Ibu. Jika pelanggan mengetik 'pesan' atau mengajukan keluhan khusus, chat langsung diteruskan ke WhatsApp staf dalam format ringkasan rapi ke tabel. Saya siapkan latihan 30 menit dan pendampingan langsung di hari pertama. Kita jalankan uji coba terbatas 7 hari dulu tanpa mengubah sistem utama. Bagaimana menurut Ibu?"
 
 **AI003 [Simulasi Awal - Kesepakatan Elsa & Munculnya Risiko Lonjakan]:**
-Elsa merespons: "Kalau AI cuma menahan 3 pertanyaan dasar itu dan pesanan tetap masuk ke WhatsApp staf dengan format rapi, staf saya pasti bisa mengikuti, apalagi ada latihan 30 menit dan pendampingan langsung. Baik Dimas, saya setuju kita coba simulasi 7 hari mulai Senin depan. Tapi ada satu hal yang saya khawatirkan: bagaimana kalau saat jam makan siang tiba-tiba terjadi lonjakan pesanan bersamaan sehingga notifikasi eskalasi ke dua staf saya tetap menumpuk?"
+Elsa merespons: "Kalau tidak perlu ganti aplikasi dan AI cuma menahan 3 pertanyaan dasar itu, staf saya pasti bisa mengikuti, apalagi ada latihan 30 menit dan pendampingan. Baik Dimas, saya setuju kita coba simulasi 7 hari mulai Senin depan. Tapi saya masih khawatir: bagaimana kalau saat jam makan siang tiba-tiba terjadi lonjakan pesanan bersamaan sehingga notifikasi eskalasi ke dua staf saya tetap menumpuk?"
 
-**U004 [Uji Re-Test - Demonstrasi Adaptasi Sistem oleh Mahasiswa]:**
-*Mahasiswa (Dimas):* "Kekhawatiran yang sangat realistis, Bu Elsa. Untuk mengantisipasi lonjakan jam makan siang, saya langsung siapkan tiga penyesuaian pada alur sistem uji coba kita: pertama, jika antrean eskalasi melebihi 5 pelanggan dalam 10 menit, sistem otomatis mengirim pesan peneduh yang personal—*'Terima kasih sudah menunggu, pesanan Kakak sudah masuk antrean prioritas dan akan dikonfirmasi staf kami dalam 10–15 menit'*—sehingga pelanggan tetap merasa diperhatikan. Kedua, sistem akan memisahkan label notifikasi menjadi dua jalur: **Jalur Prioritas (Siap Bayar/Pesanan Hari Ini)** yang langsung berbunyi di layar utama staf, dan **Jalur Tanya Umum** yang masuk ke daftar sekunder agar chat transaksi tidak tenggelam lagi. Ketiga, saya akan memasang *template* 1-klik untuk konfirmasi stok dan ongkir di WhatsApp staf agar waktu balas per pelanggan terpangkas menjadi hitungan detik. Dengan tiga penyesuaian ini, apakah Ibu merasa alur jam sibuknya lebih aman?"
+**U004 [Uji Re-Test - Adaptasi Antrean Tanpa Janji Waktu Palsu]:**
+*Mahasiswa (Dimas):* "Kekhawatiran yang sangat realistis, Bu Elsa. Saya tidak mau sistem memberi janji waktu balas spesifik yang belum tentu sanggup dipenuhi 2 staf Ibu. Sebagai gantinya, kita siapkan tiga penyesuaian aman: pertama, jika antrean eskalasi melebihi 5 pelanggan dalam 10 menit, sistem mengirim pesan peneduh yang jujur tanpa mematok menit pasti: *'Terima kasih sudah menunggu, pesan Kakak sudah masuk urutan antrean prioritas dan akan segera dibalas oleh staf kami begitu giliran tiba.'* Kedua, notifikasi dipisah menjadi dua label: **Jalur Prioritas (Siap Bayar/Pesanan Hari Ini)** di layar utama, dan **Jalur Tanya Umum** di daftar sekunder. Ketiga, kita siapkan *template* balas cepat untuk konfirmasi stok dan ongkir agar staf tidak perlu mengetik berulang—tanpa mengklaim kecepatan balas harus hitungan detik. Apakah skema ini lebih sesuai dengan kapasitas 2 staf Ibu?"
 
-**AI004 [Evaluasi & Respons Akhir Elsa]:**
-Elsa merespons: "Pemisahan jalur prioritas dan pesan peneduh otomatis itu sangat membantu karena menjawab ketakutan terbesar saya soal chat yang tenggelam saat ramai. Oke Dimas, skemanya sekarang jauh lebih matang. Mari kita mulai persiapan materi latihan staf untuk uji coba Senin depan."
+**AI004 [Uji Tekanan Lanjutan — Antrean Tetap Melonjak]:**
+Elsa merespons: "Bagus sekali karena tidak menjanjikan menit yang belum pasti. Namun, bagaimana kalau di hari uji coba nanti jam makan siang benar-benar penuh—misalnya masuk 12 chat Jalur Prioritas bersamaan dalam 15 menit, sehingga 2 staf saya tetap kewalahan dan pelanggan mulai menunggu lama tanpa kejelasan?"
 
-**U005 [Konfirmasi]:**
-Ringkasan seluruh proses *discovery*, perancangan solusi TI/AI *hybrid*, demonstrasi penyesuaian antrean jam sibuk, dan kesepakatan uji coba 7 hari bersama Elsa telah lengkap. Apakah seluruh data transkrip dan analisis ini telah dikonfirmasi untuk dicetak ke dalam laporan QMD?
+**U005 [Adaptasi Darurat Saat Antrean Tembus Kapasitas]:**
+*Mahasiswa (Dimas):* "Kalau antrean Jalur Prioritas tembus 12 pesan dalam 15 menit dan melebihi kapasitas 2 staf, kita aktifkan protokol *overload* dua langkah: pertama, sistem otomatis memperbarui pesan peneduh menjadi pemberitahuan kapasitas jujur—*'Saat ini antrean pesanan sedang penuh, konfirmasi staf sedang berjalan sesuai urutan. Mohon kesediaannya menunggu atau tulis jam pengambilan yang diinginkan.'*—sekaligus menampilkan pemberitahuan sementara untuk **menutup sementara slot pesanan baru (*pause intake*)** untuk jam makan siang tersebut. Kedua, setelah jam sibuk reda, kita evaluasi bersama log waktu balas aktual selama uji coba 7 hari untuk menentukan apakah ambang 5 atau 12 pesan perlu disesuaikan, atau apakah jam sibuk memang butuh tambahan bantuan sementara. Dengan batas jujur ini, kepercayaan pelanggan tetap terjaga karena kita tidak pernah membiarkan mereka menunggu dengan janji kosong."
+
+**AI005 [Respons Akhir Elsa]:**
+Elsa merespons: "Nah, sekarang saya jauh lebih tenang. Ada batas kapasitas yang jujur, tidak ada janji waktu yang menyesatkan, dan ada opsi *pause* sementara kalau benar-benar penuh. Mari kita siapkan materi latihan 30 menitnya untuk mulai Senin depan."
 
 **U006 [Konfirmasi Akhir]:**
-*Mahasiswa (Dimas):* Ya, data sudah sesuai dan dikonfirmasi. Tampilkan laporan akhir Sesi 3a dalam format QMD lengkap.
+*Mahasiswa (Dimas):* Ya, seluruh data transkrip, koreksi diagnosis awal, revisi janji waktu yang jujur, uji tekanan antrean 12 pesan, dan analisis telah sesuai serta dikonfirmasi. Tampilkan laporan akhir Sesi 3a dalam format QMD lengkap.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
@@ -91,56 +94,55 @@ Ringkasan seluruh proses *discovery*, perancangan solusi TI/AI *hybrid*, demonst
 
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Memandang otomatisasi sebagai ancaman terhadap kehangatan layanan dan kenyamanan staf. | Melihat sistem *hybrid* sebagai solusi agar chat transaksi penting tidak tenggelam oleh pertanyaan berulang. | [U002, U003, U004] | Simulasi dialog |
-| Attitude | Cemas layanan menjadi kaku dan staf kesulitan beradaptasi. | Merasa nilai layanannya dihormati, tenang, dan siap menjalankan uji coba 7 hari. | [U002, U003] | Simulasi relasional |
-| Knowledge | Belum terpetakan proporsi pesan berulang (60%) dan mekanisme pemisahan jalur eskalasi. | Memahami batas peran AI (3 FAQ dasar) vs staf (transaksi & keluhan khusus) serta filter prioritas. | [AI002, U003, U004] | Hasil *discovery* & kesepakatan |
-| Skill | Pencatatan manual di WhatsApp rentan membuat pesanan tenggelam saat jam sibuk. | Mahasiswa mendemonstrasikan perancangan ringkasan otomatis ke tabel, pesan peneduh, dan pemisahan jalur prioritas. | [U003, U004] | Demonstrasi skrip |
+| Kesimpulan SWOT | Memandang otomatisasi sebagai ancaman terhadap kehangatan layanan dan kenyamanan staf. | Melihat sistem *hybrid* WhatsApp yang jujur terhadap kapasitas sebagai solusi agar chat transaksi tidak tenggelam. | [U002, U003, U004, U005] | Simulasi dialog |
+| Attitude | Cemas layanan menjadi kaku dan staf kesulitan beradaptasi; mahasiswa sempat menduga perlu CRM baru. | Diagnosis awal dikoreksi terbuka; mahasiswa konsisten menghindari janji waktu palsu (*overpromise*). | [U002, U003, U004] | Simulasi relasional |
+| Knowledge | Belum terpetakan proporsi pesan berulang (60%) dan batas kapasitas 2 staf saat beban puncak. | Memahami batas peran AI (3 FAQ), filter prioritas, serta risiko janji waktu tak terverifikasi. | [AI002, U003, U004, U005] | Hasil *discovery* & kesepakatan |
+| Skill | Pencatatan manual rentan membuat pesanan tenggelam saat jam sibuk. | Mahasiswa mendemonstrasikan pesan peneduh jujur, jalur prioritas, *template* cepat, dan protokol *pause intake* saat antrean tembus 12 pesan. | [U004, U005] | Demonstrasi skrip |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U002 | Elsa khawatir perubahan sistem menyulitkan staf dan mengurangi sentuhan personal. | Memvalidasi kepedulian Elsa lalu mengajukan 3 pertanyaan *discovery* (jenis FAQ, titik tercecer pesanan, alat kerja staf). | Elsa terbuka mengungkap data spesifik: 60% pesan adalah FAQ, chat transaksi tenggelam, staf berjumlah 2 orang memakai WhatsApp & tabel. | Keterbukaan (A) meningkat dan fakta operasional (K) terpetakan presisi. | Menahan penawaran fitur teknis sebelum mendapatkan data kebutuhan riil di lapangan. |
-| U003 | Hambatan kompleksitas teknologi dan keterbatasan waktu 2 staf Elsa. | Menawarkan solusi *hybrid* berbasis WhatsApp & tabel yang sudah dipakai, ditambah latihan 30 menit, pendampingan hari pertama, dan uji coba 7 hari. | Elsa merasa tenang karena staf tidak perlu belajar aplikasi baru dan menyetujui uji coba 7 hari mulai Senin depan. | Keraguan S teratasi melalui kesesuaian antarmuka dan garansi pendampingan. | Merancang solusi yang menempel pada kebiasaan kerja staf, bukan memaksa migrasi sistem. |
-| U004 | Elsa menguji ketahanan alur jika terjadi lonjakan pesan saat jam makan siang. | Mahasiswa merancang 3 penyesuaian sistem: pesan peneduh otomatis (ambang >5 antrean), pemisahan jalur Prioritas vs Tanya Umum, dan *template* balas 1-klik. | Elsa menilai pemisahan jalur prioritas menjawab risiko utama chat tenggelam dan mengonfirmasi kesiapan uji coba. | Peningkatan kesiapan S menghadapi beban puncak (*peak-hour load*). | Mahasiswa proaktif menyusun adaptasi teknis sendiri alih-alih membebankan solusi pada pengelola usaha. |
+| U002–U003 | Dugaan awal bahwa Elsa butuh CRM baru terbantah oleh `AI002` (60% FAQ, 2 staf pakai WhatsApp & tabel). | Mengoreksi diagnosis awal secara terbuka dan menawarkan solusi *hybrid* berbasis WhatsApp + latihan 30 menit + *trial* 7 hari. | Elsa merasa tenang karena tidak perlu ganti aplikasi dan menyetujui uji coba 7 hari. | Keterbukaan (A) dan ketepatan diagnosis (K) meningkat. | Menyesuaikan solusi ke alat kerja yang sudah ada. |
+| U004 | Elsa menguji ketahanan alur saat terjadi lonjakan pesan jam makan siang. | Menghindari janji waktu palsu (tidak mengklaim 10–15 menit / hitungan detik); memakai pesan peneduh jujur, jalur Prioritas vs Umum, dan *template* cepat. | Elsa mengapresiasi kejujuran estimasi waktu, lalu menguji skenario lebih berat (12 pesan/15 menit). | Peningkatan akurasi komunikasi (A & S) agar tidak menyesatkan pelanggan. | Menahan *overpromise* dan memprioritaskan pesan siap bayar. |
+| U005 | Uji tekanan lanjutan (`AI004`): antrean Prioritas tembus 12 pesan dalam 15 menit melampaui kapasitas 2 staf. | Mengaktifkan pesan kapasitas jujur + opsi *pause intake* sementara + evaluasi log waktu balas aktual pasca-*trial*. | Elsa merasa jauh lebih tenang dan menyepakati persiapan latihan staf. | Terbukti adaptif (S & A) saat batas kapasitas terlampaui. | Menyediakan katup pengaman operasional (*pause intake*) saat *overload*. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U002 | "Saya sangat menghargai komitmen Ibu menjaga kehangatan komunikasi dengan pelanggan... saya ingin memetakan kondisi nyata di lapangan dulu agar tidak salah langkah." | Elsa langsung membagikan proporsi masalah (60% FAQ) dan keterbatasan jumlah staf secara jujur. | Rasa aman: Tinggi; Keterbukaan: Tinggi. | Membangun kepercayaan awal karena mahasiswa mendengarkan sebelum menjual solusi. |
-| U003 | "Karena staf Ibu sudah nyaman dengan WhatsApp dan tabel sederhana, kita terapkan sistem hybrid tanpa mengganti alat kerja mereka..." | Elsa merasa nyaman dan menyetujui uji coba 7 hari tanpa resistensi. | Kepercayaan: Tinggi; Rasa dihargai: Tinggi. | Menyelaraskan desain teknologi dengan kapasitas nyata pengguna. |
-| U004 | "Pesan peneduh yang personal... sehingga pelanggan tetap merasa diperhatikan." | Elsa mengapresiasi perlindungan terhadap pengalaman pelanggan saat antrean padat. | Kepercayaan: Sangat Tinggi; Kepastian operasional: Tinggi. | Membuktikan bahwa otomatisasi dapat dirancang untuk melindungi kehangatan layanan. |
+| U002–U003 | Mengakui dugaan awal (CRM) keliru dan menghormati kenyamanan 2 staf yang memakai WhatsApp. | Elsa langsung terbuka membagikan angka 60% FAQ dan kendala staf. | Rasa aman: Tinggi; Kepercayaan: Tinggi. | Membangun kepercayaan karena solusi tidak memaksa ganti alat kerja. |
+| U004–U005 | Menjaga integritas komunikasi dengan menolak memberi janji waktu balas yang tidak terverifikasi. | Elsa merasa dilindungi dari risiko keluhan pelanggan akibat janji palsu. | Kepercayaan: Sangat Tinggi; Kepastian operasional: Tinggi. | Menyelaraskan kejujuran sistem dengan reputasi kehangatan layanan. |
 
 ## Uji ulang dan pembelajaran
 
-- **Stimulus Sejenis:** Terjadinya lonjakan pesan pelanggan secara bersamaan pada jam makan siang sehingga berpotensi menumpuk notifikasi eskalasi pada dua staf yang bertugas.
-- **Respons Awal vs Uji Ulang:** Pada kondisi awal [AI002], lonjakan chat FAQ menyebabkan pesan pelanggan yang siap memesan tenggelam dan tercecer. Pada pengujian skenario lonjakan jam sibuk [U003–U004], mahasiswa mengintervensi dengan ambang batas antrean (>5 pesan/10 menit) yang memicu pesan peneduh personal, pemisahan label Jalur Prioritas transaksi, serta *template* balasan cepat 1-klik.
-- **Indikator Perbaikan:** Chat transaksi berstatus siap bayar tetap terpisah di layar utama staf sementara pelanggan dalam antrean menerima kepastian waktu respons 10–15 menit.
+- **Stimulus Sejenis:** Lonjakan pesanan jam makan siang yang terus meningkat hingga **12 chat Jalur Prioritas dalam 15 menit** (`AI004`), melebihi kapasitas respons normal 2 staf.
+- **Respons Awal vs Uji Ulang:** Pada skenario awal (`U004`), mitigasi berfokus pada pesan peneduh antrean (>5 pesan/10 menit) dan *template* balas cepat. Ketika antrean tetap menumpuk ke 12 pesan (`U005`), mahasiswa mengaktifkan pemberitahuan kapasitas jujur dan opsi *pause intake* sementara agar pelanggan tidak menunggu dengan ekspektasi palsu, sekaligus menjadikan log aktual 7 hari sebagai dasar penyesuaian.
+- **Indikator Perbaikan:** Tidak ada janji menit/detik yang tidak terverifikasi, chat transaksi tetap terisolasi di jalur utama, dan tersedia opsi *pause intake* saat kapasitas benar-benar terlampaui.
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | [U001, U003] "Kita jalankan uji coba terbatas selama 7 hari dulu tanpa mengubah sistem utama Ibu." | Tujuan menawarkan solusi TI/AI yang menjaga kehangatan layanan sekaligus mencegah pesanan tercecer dirumuskan secara jelas dan terukur. |
-| Persepsi dan validasi profil/status | 4 | [U002, AI002] "pertanyaan berulang apa yang paling menyita waktu staf? ... di titik mana pesanan biasanya tercecer?" | Melakukan *discovery* kebutuhan nyata sebelum mengajukan solusi dan memvalidasi karakter kehangatan layanan target tanpa klaim profil di luar bukti transkrip. |
-| Pemilihan dan urutan repertoar | 4 | [U002, U003, U004] Validasi nilai -> *Discovery* 3 pertanyaan -> Solusi *hybrid* WhatsApp + latihan 30 menit -> Protokol lonjakan jam sibuk. | Urutan langkah bergerak logis dari diagnosis masalah, kesesuaian alat kerja staf, hingga mitigasi beban puncak. |
-| Eksekusi jelas, peduli dan konsisten | 4 | [U003, U004] "tanpa mengganti alat kerja mereka... pesan peneduh yang personal... pelanggan tetap merasa diperhatikan." | Penjelasan non-teknis, menghormati kapasitas staf, dan konsisten menempatkan AI sebagai asisten manusia. |
-| Evaluasi dan adaptasi | 4 | [U004] "jika antrean eskalasi melebihi 5 pelanggan dalam 10 menit, sistem otomatis mengirim pesan peneduh... memisahkan label notifikasi menjadi dua jalur..." | Mahasiswa mendemonstrasikan sendiri penyesuaian teknis sistem saat target mengajukan skenario lonjakan pesan jam makan siang. |
-| Refleksi dan lesson learned | 4 | [Bagian D] Koreksi atas kecenderungan terburu-buru menawarkan solusi sebelum *discovery* dan menyerahkan mitigasi lonjakan kepada target. | Refleksi secara spesifik mengoreksi kelemahan komunikasi awal berdasarkan dinamika simulasi. |
+| Tujuan dan konteks | 4 | [U001, U003] "uji coba terbatas 7 hari... 3 FAQ dasar... latihan 30 menit." | Tujuan efisiensi, kehangatan layanan, dan kapasitas 2 staf dirumuskan jelas. |
+| Persepsi dan validasi profil/status | 4 | [U002, U003] "Diagnosis awal saya tadi keliru—usaha Ibu tidak membutuhkan aplikasi CRM baru." | Koreksi diagnosis awal yang keliru ditunjukkan secara eksplisit berdasarkan hasil *discovery*. |
+| Pemilihan dan urutan repertoar | 4 | [U002–U005] *Discovery* -> *Hybrid* WhatsApp -> Jalur prioritas -> *Pause intake* saat *overload*. | Urutan langkah logis dari alat kerja eksisting hingga mitigasi krisis kapasitas. |
+| Eksekusi jelas, peduli dan konsisten | 4 | [U004, U005] "tidak mau sistem memberi janji waktu balas spesifik yang belum tentu sanggup dipenuhi 2 staf..." | Bebas *overpromise* (janji 10–15 menit/detik dihapus); jujur terhadap batas kapasitas staf. |
+| Evaluasi dan adaptasi | 4 | [AI004, U005] Antrean tembus 12 pesan -> pesan kapasitas jujur + *pause intake* + evaluasi log 7 hari. | Ada uji lanjutan saat antrean tetap meningkat dan adaptasi operasional yang realistis. |
+| Refleksi dan lesson learned | 4 | [Bagian D] Koreksi atas janji waktu berlebih, batas bukti fiktif, dan transfer ke situasi lain. | Refleksi secara jujur mengoreksi kesalahan *overpromise* dan memuat contoh transfer. |
 
 *Usulan nilai AI:* (24 / 24) × 100 = **100.0** (Memerlukan moderasi dosen).
 
 ## Refleksi dan lesson learned mahasiswa
 
-1. **Koreksi Spesifik atas Pola Komunikasi Awal:** Pada rancangan awal, saya sempat terburu-buru menawarkan skema teknis *hybrid* di giliran pertama sebelum menggali fakta operasional di lapangan, serta cenderung melempar skenario lonjakan pesan kepada target untuk dijawab sendiri. Melalui revisi ini, saya mengoreksi dua hal tersebut: pertama, tahap *discovery* harus mendahului penawaran solusi agar fitur yang diajukan benar-benar menjawab akar masalah (seperti fakta bahwa 60% pesan adalah FAQ dan staf hanya memakai WhatsApp); kedua, saat menguji skenario krisis operasional (lonjakan jam makan siang), konsultan/mahasiswa harus mendemonstrasikan penyesuaian sistem secara konkret (pesan peneduh otomatis, pemisahan jalur prioritas, dan *template* 1-klik) alih-alih membebani pemilik usaha untuk merancang solusinya.
-2. **Menjaga Nilai Utama Bisnis dalam Adopsi AI:** Pemilik usaha kecil menolak teknologi bukan karena anti-efisiensi, melainkan karena khawatir kehilangan kedekatan personal dengan pelanggan dan takut stafnya kewalahan. Menggunakan antarmuka yang sudah familiar dan membatasi peran AI hanya sebagai penyaring awal terbukti efektif menurunkan resistensi.
-3. **Pelajaran untuk Perancangan Sistem Layanan:** Solusi otomatisasi yang baik harus memperhitungkan kondisi beban puncak (*peak load*), bukan hanya kondisi normal. Pemisahan jalur transaksi prioritas dan pemberian kepastian waktu tunggu bagi pelanggan menjaga kualitas layanan tetap manusiawi bahkan saat antrean meningkat.
+1. **Koreksi Spesifik atas Janji Waktu Layanan (*Overpromise*):** Pada versi draf awal, saya sempat menjanjikan *"konfirmasi 10–15 menit"* dan *"balasan hitungan detik"* tanpa memverifikasi kapasitas nyata 2 staf. Ini adalah kesalahan komunikasi teknis yang berbahaya karena dapat menyesatkan pelanggan dan merusak kepercayaan usaha saat antrean padat. Saya mengoreksinya dengan pesan peneduh tanpa angka pasti (`U004`) dan opsi *pause intake* saat kapasitas benar-benar terlampaui (`U005`).
+2. **Koreksi Diagnosis Awal:** Mengakui secara terbuka bahwa dugaan awal soal perlunya aplikasi CRM baru ternyata keliru (`U003`) menegaskan pentingnya mendahulukan *discovery* sebelum merancang fitur.
+3. **Transfer ke Situasi Lain:** Prinsip **tidak menjanjikan SLA (waktu respons) sebelum kapasitas terukur** serta penyediaan *pause intake* dapat langsung ditransfer pada konteks layanan lain—seperti *helpdesk* panitia acara kampus atau dukungan teknis praktikum saat puncak pengumpulan tugas—agar komunikasi tetap jujur ketika beban melonjak.
 
 ## Tindak lanjut dan batas bukti
 
-- **Rencana Tindak Lanjut:** Menyiapkan skrip jawaban ramah untuk 3 FAQ utama (stok, daftar harga, jam buka), mengonfigurasi integrasi ringkasan pesanan WhatsApp ke tabel serta aturan pesan peneduh jam sibuk, dan melaksanakan sesi latihan 30 menit bagi dua staf sebelum uji coba 7 hari dimulai pada hari Senin.
-- **Batas Bukti:** Kesepakatan uji coba 7 hari dan simulasi penanganan lonjakan jam makan siang dalam transkrip ini merupakan hasil simulasi konsultasi berbasis teks; efektivitas riil dalam menekan pesanan tercecer perlu diverifikasi melalui evaluasi log percakapan selama 7 hari pelaksanaan lapangan.
+- **Rencana Tindak Lanjut:** Menyiapkan skrip 3 FAQ dasar, mengonfigurasi label Jalur Prioritas dan *template* balas cepat di WhatsApp, melaksanakan latihan 30 menit bagi 2 staf, serta mengevaluasi log waktu balas aktual selama 7 hari uji coba untuk menentukan ambang *overload* yang tepat.
+- **Batas Bukti:** Seluruh data skenario (60% FAQ, 2 staf, lonjakan 12 pesan) merupakan hasil simulasi kasus fiktif dalam satu sesi tertulis tanpa lampiran *raw chat* atau log uji coba lapangan. Efektivitas nyata dalam mengurangi pesanan tercecer baru dapat dibuktikan setelah evaluasi 7 hari pelaksanaan riil.
 
 ## Bobot dan nilai akhir UTS
 
