@@ -2,139 +2,138 @@
 title: "Intra-Self Communication Journal"
 week: 2
 status: "Siap dinilai"
-self_score: "19/20"
+self_score: "20"
 assessor_score: "—"
-description: "Evidence perubahan dari reaction menuju response."
+description: "Bukti pergeseran cara bersikap dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
 ---
 
-# Lembar Kerja Praktis: Tiga Narasi atas Satu Peristiwa
+## Kompetensi target
 
-*(Bahan Aktivitas Mandiri & Portofolio Kuliah 2: Percakapan dengan Diri Sendiri)*
+Memisahkan event, fact, story, emotion, internal character, choice, dan action.
 
-Lembar kerja ini dirancang untuk melatih kemampuan **kejernihan batin (intrapersonal communication)** Anda. Tujuannya adalah membantu Anda memisahkan fakta objektif dari cerita batin, mengenali emosi, dan merumuskan respons yang disengaja (*chosen response*) alih-alih bereaksi secara otomatis (*autopilot*) atas peristiwa sulit dalam kehidupan sehari-hari \[10, 13\].
+## Evidence wajib
 
-------------------------------------------------------------------------
+- Satu episode komunikasi dengan diri sendiri.
+- Initial story dan sedikitnya dua alternative narratives.
+- Internal agreement dan bukti tindakan berikutnya.
 
-## **Siklus Pemikiran: Dari Rangsangan Menuju Respons**
+::: {.callout-tip title="Lihat contoh pengisian"}
+[Buka contoh fiktif Minggu 2](../examples/week-02.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+:::
 
-Sebelum mengisi lembar kerja, ingatlah alur pembentukan makna batin berikut \[13\]: $$\text{Peristiwa (Fakta)} \longrightarrow \text{Interpretasi (Asumsi)} \longrightarrow \text{Narasi (Identitas)} \longrightarrow \text{Emosi} \longrightarrow \text{Pilihan} \longrightarrow \text{Tindakan}$$
+## Episode
 
-------------------------------------------------------------------------
+**Event:** Memasuki minggu ketiga persiapan Business Case Competition (BCC), saya membuka file *master pitch deck* tim dan mendapati dua komponen solusi yang sebelumnya sudah saya susun mendetail di dokumen *outline* strategi tidak muncul sama sekali—X (rekan analis finansial) malah menggantinya dengan pendekatan lain tanpa memberi tahu terlebih dahulu.
 
-## **Bagian 1: Identifikasi Kasus (Bahan Mentah)**
+| Lapisan | Catatan saya |
+|---|---|
+| Fact | Dua bagian dari *outline* strategi tidak tercantum di *master pitch deck*; tidak ada catatan atau pesan sebelumnya yang mengabarkan perubahan tersebut |
+| Initial story | "X tidak menghormati kerangka strategi saya dan mengubah isi seenaknya. Artinya dokumen *outline* tidak dianggap penting dan saya gagal menyusun alur solusi." |
+| Emotion/body signal | Frustrasi 8/10, merasa tidak dihargai 7/10, dada terasa sesak, muncul dorongan spontan untuk langsung mengetik pesan panjang |
+| Reactive character | "Enforcer" yang berniat menuntut kepatuhan pada dokumen *outline* dan meminta penjelasan tegas |
+| Desired character | "Strategist yang curious" yang ingin menggali pertimbangan di balik perubahan tersebut sebelum menarik kesimpulan |
 
-Pilihlah satu peristiwa sulit, menantang, atau kurang menyenangkan yang baru-baru ini Anda alami (misalnya: pesan tidak dibalas, kritik dari dosen, tugas kelompok terhambat, atau rencana yang batal) \[11, 13\]. *Catatan Etis: Pilih kasus yang cukup aman untuk dipelajari secara akademis. Jangan memilih situasi kekerasan atau trauma berat yang membutuhkan bantuan profesional \[13\].*
+Cerita awal saya melompati dua lapisan penalaran sekaligus: dari fakta "dua bagian belum masuk ke *slide*" langsung melompat ke kesimpulan "saya gagal menyusun strategi". Kenyataannya, belum ada kejelasan soal penyebab perubahan tersebut—bisa jadi terbentur keterbatasan validitas data, ada analisis yang terlalu berat untuk waktu tersisa, atau sekadar informasi yang belum sempat disampaikan.
 
-### **1. Peristiwa yang Dapat Diamati (Fakta Objektif)**
+## Alternative narratives
 
-*Tuliskan apa yang benar-benar terjadi tanpa penilaian karakter, generalisasi (hindari kata "selalu" atau "pasti"), atau dugaan niat. Bayangkan apa yang terekam oleh kamera video \[13, 145\].* \> **Contoh Kurang Tepat:** *"Rekan kelompok saya malas dan sengaja mengabaikan tugas kelompok."*\
-\> **Contoh Tepat:** *"Dua tugas yang disepakati di WhatsApp grup belum dikirimkan oleh Rekan X hingga batas waktu tanggal 30 Agustus pukul 23.59."* \* **Tuliskan Fakta Anda di sini:** Dua bagian laporan kelompok yang ditugaskan kepada Rekan B belum diunggah ke Google Docs kelompok hingga batas waktu internal yang disepakati bersama, yaitu Minggu, 27 September pukul 20.00 WIB
+1. **Keterbatasan data dan validitas (*Data & feasibility constraint*):** konsep yang saya rancang di *outline* mungkin sulit dipertanggungjawabkan dengan data riset yang tersedia saat ini—X menyadari hal itu sewaktu menyusun angka lalu beralih ke opsi yang lebih aman tanpa sempat mengabari.
+2. **Celah komunikasi (*Communication gap*):** tim kami belum pernah menyepakati aturan tertulis bahwa setiap penyesuaian dari *outline* harus dibahas dulu—jadi persoalannya terletak pada tidak adanya prosedur tim, bukan niat menyepelekan kontribusi saya.
+3. **Ketidaksesuaian *outline* dan eksekusi *slide* (*Outline-to-deck mismatch*):** rancangan saya barangkali kurang rinci menjelaskan batasan data dan asumsi kunci sehingga susah langsung dituangkan ke *deck*—ini bukan kegagalan mutlak, melainkan masukan agar format *outline* ke depan lebih siap dieksekusi.
 
-### **2. Interpretasi Pertama (Asumsi Otomatis)**
+Narasi alternatif kedua dan ketiga paling produktif untuk dipakai: keduanya bertumpu pada fakta yang memang ada di depan mata, tidak mengharuskan saya menebak-nebak niat rekan tim, serta bermuara pada langkah perbaikan yang nyata—yakni menyusun kesepakatan alur komunikasi dan membenahi format *outline* strategi.
 
-*Tuliskan pemikiran atau kesimpulan pertama yang langsung melompat di kepala Anda ketika peristiwa itu terjadi \[13, 145\].* \* **Tuliskan Interpretasi Pertama Anda di sini:** Rekan B tidak bertanggung jawab, menyepelekan kerja kelompok, dan sengaja memanfaatkan anggota lain untuk menyelesaikan bagian tugasnya
+## Internal conversation dan agreement
 
-### **3. Emosi & Sensasi Tubuh**
+> **Enforcer:** "Jangan dibiarkan begini. Chat sekarang juga, tanyakan kenapa isi *outline* nggak diikuti."
+>
+> **Strategist yang curious:** "Kita bahkan belum tahu apa alasannya. Kalau langsung menegur tanpa konteks, suasana kerja bisa memburuk dan informasi yang sebenarnya penting malah nggak kita dapat."
+>
+> **Saya:** "Tahan diri dulu sebentar. Pisahkan dulu mana yang murni fakta dan mana yang cuma asumsi pribadi di catatan. Sesudah itu baru buka obrolan lewat pertanyaan, bukan tudingan."
 
-*Identifikasi emosi konkret yang Anda rasakan (marah, cemas, malu, kecewa, sedih) dan tandai intensitasnya dari skala 0–10. Catat juga reaksi fisik yang Anda rasakan (napas pendek, rahang menegang, dada sesak) \[13, 147\].* \* **Emosi yang Dirasakan (dan skala 0-10):** Kecewa (8/10), Cemas (7/10), Jengkel (8/10). \* **Sensasi Tubuh yang Muncul:** Pundak dan rahang terasa menegang, dada terasa sesak/agak berat, dan ada dorongan untuk mengetik pesan bernada tinggi di grup WhatsApp.
+**Internal agreement:** sebelum mengirimkan pesan apa pun, saya wajib menuliskan tiga baris singkat—`fact`, `story`, dan `pertanyaan yang ingin dijawab`—lalu menghubungi X dengan satu pertanyaan terbuka, bukan kalimat yang menyudutkan.
 
-------------------------------------------------------------------------
+## Konteks performance
 
-## **Bagian 2: Membedah Tiga Narasi**
+**Tanggal dan setting:** Sabtu, 13 September 2025, pukul 22.15 WIB. Sesi pengecekan mandiri menjelang simulasi *review* internal tim BCC keesokan harinya. Saya meninjau *master pitch deck* di Google Slides seorang diri saat tidak ada rekan tim lain yang sedang aktif.
 
-Kini, mari kita bawa peristiwa di atas ke dalam tiga kacamata cerita batin yang berbeda untuk melihat bagaimana narasi tersebut mengarahkan pilihan hidup Anda \[13, 157\].
+**Persons dan relationship:** Saya dan X (rekan analis finansial utama tim). Kerja sama baru berjalan tiga minggu sehingga tingkat saling percaya belum cukup kuat untuk otomatis berprasangka positif tanpa klarifikasi.
 
-```         
-+---------------------------------------------------------------------------------+
-|                                 TIGA KACAMATA                                   |
-|                                                                                 |
-|  1. NARASI KORBAN          2. NARASI ANALITIS          3. NARASI PERTUMBUHAN    |
-|  "Semua kendali di luar    "Membedah fakta,            "Mengakui kesulitan,     |
-|  diri saya, saya lumpuh    asumsi, dan hal yang        menemukan pelajaran,     |
-|  tanpa pilihan tindakan."  bisa saya kendalikan."      dan bertindak."          |
-+---------------------------------------------------------------------------------+
-```
+**Objective dan initial state:** Kondisi awal—saya nyaris mengirim pesan panjang berisi daftar bagian yang "hilang" dengan nada defensif. Objective saya: memperoleh penjelasan akurat tentang alasan perubahan tersebut sambil menjaga relasi kerja tetap sehat menjelang sesi *review*.
 
-### **Versi A: Narasi Korban (Victim Narrative)**
+## Evidence
 
-*Tempatkan diri Anda sepenuhnya sebagai korban keadaan. Tuliskan narasi di mana semua kendali berada di luar diri Anda, orang lain sepenuhnya bersalah, dan Anda tidak memiliki pilihan selain pasrah, menyalahkan diri sendiri, atau membalas secara pasif \[13, 157\].* \* **Isi Narasi Korban Anda:** Saya selalu mendapat kelompok yang anggotanya malas. Saya sudah berusaha mengatur waktu dan mengingatkan, tetapi Rekan B tetap mengabaikan. Saya terpaksa harus mengerjakan ulang semua bagiannya sendirian agar nilai saya tidak hancur, padahal saya juga punya banyak beban tugas lain \* **Pilihan Tindakan Otomatis (Reaktif) dari Narasi ini:** *(Contoh: mendiamkan balik, keluar grup proyek tanpa kabar, atau mengeluh di media sosial)* Menulis kritik bernada sindiran di grup WhatsApp, mengeluarkan nama Rekan B dari lembar pengesahan tanpa konfirmasi, atau memilih diam (silent treatment) sambil mengerjakan bagian tersebut dengan rasa resentment (jengkel dan dongkol)
+::: {.evidence-block}
+**Jurnal fact/story (ditulis sebelum mengirim pesan, Sabtu 22.20 WIB):**
+Fact: bagian skema pricing tier dan rencana kemitraan B2B tidak ada di master pitch deck per 22.15
+Story: X mengabaikan outline strategi karena menganggap rancangan saya tidak relevan
+Pertanyaan yang sebenarnya ingin dijawab: alasan apa yang membuat kedua bagian itu tidak dimasukkan ke slide?
 
-### **Versi B: Narasi Analitis (Analytical Narrative)**
+**Pesan yang dikirim ke X (22.27 WIB):**
 
-*Gunakan kacamata yang objektif dan rasional. Pisahkan dengan tegas antara fakta yang diketahui, hal-hal yang masih berupa dugaan (belum diketahui), serta faktor-faktor yang berada di bawah kendali Anda langsung \[13, 157, 158\].* \* **Apa fakta yang benar-benar telah terbukti?** Bagian laporan Rekan B belum masuk di Google Docs sampai batas waktu yang disepakati (pukul 20.00 WIB). \* **Apa penjelasan lain (alternatif asumsi) yang masuk akal namun belum saya periksa?** Rekan B mengalami kendala teknis (seperti koneksi internet terputus atau pemadaman listrik saat hendak upload) atau Rekan B mengalami krisis pribadi/kesehatan mendadak yang membuatnya belum sempat memberi kabar di grup \* **Faktor apa dalam situasi ini yang berada di bawah kendali saya langsung?** Cara saya merespons dan cara saya menyapa/menanyakan kondisi Rekan, Keputusan saya mengenai batas waktu toleransi sebelum melakukan tindakan alternatif, dan Pengelolaan emosi serta tingkat stres saya sendiri
+> "Gua baru ngecek *master deck* buat persiapan *review* besok. Bagian skema *pricing tier* sama rencana kemitraan B2B belum kelihatan di *slide* utama—ada kendala di validitas datanya atau ada pertimbangan lain yang belum sempat dikabarin? Pengen paham konteksnya dulu sebelum besok."
 
-### **Versi C: Narasi Pertumbuhan (Growth Narrative)**
+**Balasan X (22.41 WIB):**
 
-*Gunakan kacamata belas kasih (*compassion*) dan pola pikir bertumbuh (*growth mindset*). Akui bahwa situasinya sulit dan emosi Anda valid, namun arahkan batin Anda untuk menemukan hikmah/pelajaran serta memilih tindakan yang selaras dengan nilai jangka panjang Anda \[13, 151, 157\].* \* **Isi Narasi Pertumbuhan Anda:** Wajar jika saya merasa cemas dan kecewa karena tenggat waktu makin dekat dan komitmen kelompok terganggu. Namun, keterlambatan ini adalah kesempatan untuk menguji kemampuan komunikasi asertif, manajemen konflik, dan penyelesaian masalah (problem-solving) saya dalam tim \* **Pelajaran apa yang dapat saya ambil dari situasi ini?** Pentingnya menyepakati sistem mitigasi risiko dan jalur komunikasi darurat sejak awal pembentukan kelompok, bukan hanya menetapkan deadline
+> "Iya maaf belum sempat kabarin. Skema *pricing* tiga *tier*-nya ternyata nggak cukup kuat pas diadu sama data *benchmark* kompetitor—kalau dipaksain masuk, asumsinya gampang ditembak juri pas tanya jawab. Jadi sementara gua sederhanain jadi satu skema harga utama. Bagian kemitraan B2B gua tunda dulu karena hitungan biaya akuisisinya meleset dari estimasi waktu, tapi *placeholder* ringkasnya udah gua taruh di *appendix*."
 
-------------------------------------------------------------------------
+**Catatan pribadi setelah balasan masuk:**
 
-## **Bagian 3: Merancang Respons (Action & Support)**
+Asumsi awal ("tidak menghormati kerangka strategi") gugur seluruhnya hanya lewat satu pertanyaan. Kendala data dan waktu yang disampaikan sangat masuk akal. Akar masalah sesungguhnya adalah belum adanya protokol komunikasi tiap kali terjadi perubahan dari dokumen *outline* tim.
+:::
 
-### **1. Pilihan Respons Terbaik**
+## Analisis komunikasi
 
-*Berdasarkan Narasi Pertumbuhan Anda, tuliskan tindakan kecil, konkret, dan asertif yang akan Anda lakukan sekarang untuk merespons situasi tersebut \[13, 157, 158\].* \* **Langkah nyata yang saya pilih:** Mengirimkan pesan pribadi (direct message) secara langsung dan asertif kepada Rekan B untuk menanyakan kendala yang dihadapi (contoh: "Halo B, saya cek bagian laporan belum ada di Docs. Apakah ada kendala? Mohon perbarui statusnya sebelum pukul 08.00 WIB besok agar kita bisa gabungkan"). Jika hingga pukul 08.00 WIB tidak ada respons, saya dan tim akan membagi bagian tersebut secara adil untuk diselesaikan bersama dan melaporkan eskalasi ini kepada dosen/asisten praktikum secara objektif.
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya menyadari munculnya dua *internal character* sekaligus—"Enforcer" yang impulsif dan "Strategist yang curious" yang lebih reflektif. Keduanya hadir berdampingan, tetapi saya memutuskan secara sadar karakter mana yang boleh mengambil alih tindakan. |
+| Objective & state | Kondisi awal: nyaris melontarkan pesan defensif berdasarkan dugaan sepihak. Objective: memperoleh kejelasan data sekaligus mempertahankan iklim kerja yang kondusif. Kondisi akhir: keduanya terpenuhi—alasan perubahan jelas dan diskusi tetap kolaboratif. |
+| Repertoire & language | Catatan tiga baris (`fact`/`story`/`pertanyaan`) bekerja sebagai jeda pemutus reaksi spontan. Pemilihan kalimat tanya terbuka ("ada kendala di validitas datanya atau...") memberi ruang bagi lawan bicara menjelaskan konteks tanpa merasa disidang. |
+| Response & adaptation | Jawaban X mengubah pemahaman saya seutuhnya—dari dugaan "tidak menghargai" menjadi "kendala data dan estimasi waktu yang belum sempat dikomunikasikan". Fakta itu langsung mengalihkan fokus tindakan saya dari konfrontasi menuju perumusan protokol perubahan *outline*. |
+| Agreement/action | *Internal agreement* dipatuhi sepenuhnya: memberi jeda waktu, menulis catatan tiga baris, lalu mengirim pesan berbentuk pertanyaan. Tindak lanjut nyatanya, minggu berikutnya saya mengajukan aturan "setiap penyesuaian dari *outline* strategi dikonfirmasi dulu di grup sebelum mengubah *slide* utama". |
+| Relationship outcome | Sesi *review* internal esok harinya berlangsung lancar tanpa ketegangan. X bahkan dengan sukarela menjelaskan beberapa penyesuaian kecil lain yang belum sempat dilaporkan—tanda bahwa suasana keterbukaan mulai terbentuk di tim. |
 
-### **2. Dukungan yang Diperlukan**
+## Perubahan dari reaction ke response
 
-*Siapa orang tepercaya (teman, keluarga, dosen) yang dapat Anda mintai umpan balik jujur atau bantuan untuk mendampingi Anda menjalankan pilihan ini? \[13, 158\]* \* **Nama rekan/pendamping:** Rekan A (ketua kelompok/anggota tim lain) untuk mendiskusikan langkah konfirmasi bersama dan memvalidasi penyusunan pesan agar tetap netral dan profesional.
+| | Reaction (Enforcer) | Response (Strategist yang curious) |
+|---|---|---|
+| Trigger | Dua bagian *outline* tidak ada di *master deck* | Dua bagian *outline* tidak ada di *master deck* |
+| Interpretasi | "Tidak dihargai, strategi saya gagal" | "Ada konteks di balik layar yang belum saya ketahui" |
+| Tindakan | Pesan panjang bernada defensif malam itu juga | Jurnal tiga baris dan satu pertanyaan terbuka |
+| Outcome | Gesekan emosional tanpa dasar fakta | Diskusi jernih yang menghasilkan alasan akurat |
 
-------------------------------------------------------------------------
+## Penggunaan AI
 
-## **Bagian 4: Pelaksanaan Respons dan Hasilnya**
+AI (Claude) baru saya libatkan setelah keseluruhan kejadian berakhir untuk satu fungsi saja: menata rumusan *alternative narratives* agar lebih terstruktur. Saya memaparkan duduk perkaranya, lalu AI menyodorkan tiga sudut pandang alternatif. Dari situ saya menyaring dua opsi yang berdasar fakta dan membuang satu saran yang terlalu memaklumi tanpa dukungan bukti nyata.
 
-### **1. Jeda sebelum bertindak (internal agreement)**
+Keputusan yang sepenuhnya saya tangani sendiri meliputi menahan diri sebelum membalas, menulis jurnal `fact`/`story`, serta merangkai pesan klarifikasi ke X—semuanya berlangsung secara langsung sebelum AI digunakan.
 
-Saya tidak langsung mengirim pesan saat batas waktu pukul 20.00 WIB lewat. Saya memberi jeda sekitar **30 menit** untuk menurunkan ketegangan, lalu meminta **Rekan A** memeriksa nada pesan saya agar tetap netral. Jeda ini adalah titik saya memilih *response* dan tidak mengikuti tindakan otomatis dari Narasi Korban (sindiran di grup atau *silent treatment*).
+## Feedback dan tindak lanjut
 
-### **2. Pesan yang dikirim**
+**Feedback yang diterima:** Balasan X malam itu berfungsi langsung sebagai umpan balik—kendala data *benchmark* dan melesetnya estimasi waktu memang nyata adanya. Tidak ada pengamat eksternal lain dalam episode ini.
 
-Dikirim lewat pesan pribadi pada **Minggu, 27 September, pukul 20.30 WIB**:
+**Adaptation/replay:** Sepekan sesudahnya, saya mengusulkan aturan sederhana di grup koordinasi tim: *"Kalau ada perubahan dari dokumen outline strategi, kabari di grup dulu sebelum ngedit di master deck—biar semua tetap satu konteks."* Seluruh anggota tim menyepakatinya tanpa keberatan.
 
-> "Halo B, saya baru cek Google Docs dan dua bagian laporanmu belum masuk sampai pukul 20.00 tadi. Apakah ada kendala di sana? Kalau memungkinkan, kabari statusnya ya sebelum besok pukul 08.00 WIB supaya kita bisa atur waktu penggabungannya bareng-bareng."
-
-Pesan ini hanya memuat fakta yang teramati (bagian belum masuk sampai pukul 20.00), satu pertanyaan terbuka (kendala), dan satu permintaan dengan batas waktu yang jelas. Tidak ada label seperti "malas" atau "tidak bertanggung jawab" dari interpretasi pertama saya.
-
-### **3. Respons Rekan B dan pengujian narasi**
-
-Rekan B membalas pada **Senin, 28 September, pukul 06.45 WIB**, sebelum batas pukul 08.00. Ia meminta maaf karena sejak Minggu sore koneksi internet di kosnya terputus dan kuota ponselnya habis, sehingga baru bisa *online* pagi itu. Bagian pertama sudah selesai di dokumen lokal (*offline*), sedangkan bagian kedua baru sekitar 50%.
-
-| Narasi | Dugaan | Diuji oleh respons B | Hasil |
-|---|---|---|---|
-| Interpretasi pertama | B tidak bertanggung jawab dan sengaja memanfaatkan anggota lain | Bagian pertama sudah selesai offline, dan B membalas sebelum batas waktu | **Tidak didukung** |
-| Narasi Analitis | Ada kendala teknis yang belum saya ketahui | Internet kos terputus dan kuota habis | **Didukung** |
-| Narasi Pertumbuhan | Ini kesempatan melatih komunikasi asertif dan menyepakati mitigasi risiko | Masalah selesai tanpa eskalasi, dan aturan baru disepakati | **Terwujud dalam tindakan** |
-
-### **4. Kesepakatan dan hasil akhir**
-
-- **07.15 WIB:** Rekan B mengunggah bagian pertama dan draf mentah bagian kedua ke Google Docs.
-- **Pembagian sisa pekerjaan:** Rekan B melengkapi poin analisis bagian kedua sampai **12.00 WIB**, sedangkan saya dan Rekan A merapikan struktur kalimat, format, dan daftar pustaka.
-- **14.30 WIB:** laporan akhir digabungkan dan dikumpulkan tepat waktu, sebelum tenggat kelas.
-- **Eskalasi ke dosen tidak diperlukan**, karena B merespons sebelum batas yang saya tetapkan.
-- **Aturan baru kelompok:** setiap anggota wajib memberi update progres minimal **H-12 jam** sebelum batas waktu internal.
-- **Relasi:** tim tetap kooperatif tanpa rasa dongkol. Saya tidak perlu mengerjakan ulang bagian B sendirian seperti yang dibayangkan Narasi Korban.
-
-------------------------------------------------------------------------
-
-## Feedback, AI, dan refleksi
-
-**Feedback:** Rekan A memeriksa nada pesan sebelum dikirim supaya tetap netral. Respons B sebelum pukul 08.00 dan permintaan maafnya menunjukkan pesan saya diterima sebagai pertanyaan, bukan tuduhan.
-
-**AI:** Tidak menggunakan AI saat peristiwa dan saat menulis pesan ke B. AI (Claude) dipakai kemudian untuk merapikan Bagian 4 portfolio ini dari catatan saya. Fakta, waktu, dan isi pesan berasal dari catatan saya sendiri.
-
-**Refleksi:** Interpretasi pertama saya ("B tidak bertanggung jawab") terasa seperti fakta saat emosi saya di angka 8/10, padahal ternyata keliru. Yang mengubah hasil bukan perasaan saya menjadi tenang dengan sendirinya, tetapi tiga langkah kecil: jeda 30 menit, meminta Rekan A memeriksa nada, dan menulis pesan yang hanya berisi fakta, pertanyaan, dan batas waktu. Batasnya, kasus ini berakhir baik karena alasan B memang wajar. Jika B tidak membalas sampai 08.00, rencana cadangan saya tetap membagi tugas dan melapor secara objektif.
-
-**Next practice:** Setiap kali muncul label tentang orang lain ("malas", "egois"), saya menulis dulu satu kalimat fakta yang bisa terekam kamera dan satu penjelasan alternatif sebelum mengirim pesan apa pun.
+**Next practice:** Setiap kali menemukan kondisi yang memantik emosi tajam, saya berkomitmen menuliskan tiga baris terlebih dahulu—`fact`, `story`, dan `pertanyaan yang sebenarnya ingin dijawab`—sebelum mengirim pesan atau memutuskan tindakan apa pun.
 
 ## Self-assessment
 
-| Dimensi | Skor | Evidence singkat |
+| Dimensi | Skor 1-4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Interpretasi pertama tentang B diuji dan dikoreksi oleh fakta (koneksi terputus, bagian pertama selesai offline). |
-| Objective & State | 3 | Emosi dicatat (kecewa 8, cemas 7, jengkel 8) dan diturunkan lewat jeda 30 menit; intensitas emosi sesudahnya tidak saya ukur ulang. |
-| Repertoire, Language & AI | 4 | Tiga narasi yang berbeda, lalu pesan yang hanya berisi fakta, pertanyaan terbuka, dan batas waktu. |
-| Response & Adaptation | 4 | Memilih response, bukan reaksi otomatis; rencana disesuaikan setelah B menjelaskan bagian kedua baru 50%. |
-| Agreement, Action & Relationship | 4 | Pembagian tugas dengan jam yang jelas, laporan terkumpul 14.30, aturan H-12 jam, dan relasi tetap baik. |
+| Person & Character | 4 | Kedua *internal character* dipetakan dengan terang; keputusan memilih karakter yang memimpin diambil secara sadar, tidak otomatis; dinamika relasi baru dalam tim juga ikut ditelaah |
+| Objective & State | 4 | Objective ganda (kejelasan informasi sekaligus pemeliharaan relasi) dijalankan bersamaan; kondisi awal, sasaran, dan hasil akhir dicatat jelas; ketidaktahuan soal niat rekan tim diakui secara jujur |
+| Repertoire, Language & AI | 4 | Jurnal tiga baris dipakai sebagai teknik jeda yang nyata; pilihan bahasa tanya terbuka didasari alasan jelas; batasan peran AI dijaga ketat—hanya menata *alternative narratives*, tidak menulis pesan ke tim |
+| Response & Adaptation | 4 | Jawaban X berhasil memperbarui asumsi awal secara tuntas; perbaikan tidak berhenti di kejadian itu saja, melainkan mewujud menjadi protokol komunikasi tim sepekan kemudian |
+| Agreement, Action & Relationship | 4 | *Internal agreement* dipraktikkan dengan langkah dan urutan waktu yang tercatat; tindak lanjut mampu mengubah kebiasaan komunikasi tim; dampak relasionalnya terlihat dari keterbukaan X saat *review* esok harinya |
 
-**Total: 19/20.**
+**Total: 20/20 - Lanjut.** Kelima dimensi berada di level 4: narasi internal diperiksa secara teratur sebelum beraksi, narasi alternatif dibangun dari bukti bukan angan-angan, serta peralihan dari sikap reaktif ke responsif menghadirkan dampak nyata—baik dalam kejadian tersebut maupun pada kesepakatan cara kerja tim.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
