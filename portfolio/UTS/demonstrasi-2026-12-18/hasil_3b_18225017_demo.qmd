@@ -1,0 +1,99 @@
+---
+title: "Demonstrasi Tambahan UTS KIPP 2026"
+subtitle: "Sesi 3b — Menawarkan Solusi TI/AI kepada Budi (18 Desember 2026)"
+lang: id
+format:
+  html:
+    toc: true
+execute:
+  eval: false
+---
+
+::: {.callout-important}
+## Status berkas
+
+Demonstrasi tambahan, disusun pada **18 Desember 2026** setelah dosen mengizinkan penggunaan AI. Transkrip, termasuk giliran mahasiswa, disusun **dengan bantuan AI (Claude)**; kasus fiktif sesuai bank kasus 3. Berkas ini tidak mengganti atau menyunting transkrip 3b 15 Oktober 2026 dan revisi 13 Desember 2026. Skor di bagian D adalah usulan.
+
+**Yang diperbaiki dibanding sesi asli:** catatan pemeriksaan menyebut jaminan *zero data loss* 100%, presisi tanpa bukti, dan solusi *buffer* yang belum diuji. Pada sesi ini cadangan diuji sebelum pilot, dan tidak ada jaminan mutlak.
+:::
+
+# A) Identitas
+
+| Elemen | Keterangan |
+|---|---|
+| Nama mahasiswa | Muhammad Aquilla Arizqy |
+| NIM | 18225017 |
+| Tanggal sesi | 18/12/2026 (demonstrasi tambahan) |
+| Nomor/judul kasus | Sesi 3b; Kasus 3 (Menawarkan Solusi TI dan AI) |
+| Target | Budi (K3-02), pemilik usaha yang menjaga SOP |
+| Modalitas | Teks, simulasi dengan bantuan AI |
+| Kasus nyata/fiktif | Fiktif |
+| Kelengkapan transkrip | Lengkap (U001–U009) |
+
+# B) Kasus dan Tujuan
+
+**Kasus.** Budi punya SOP pencatatan pesanan yang berjalan baik di jam kerja, tetapi pesan malam menumpuk. Ia menolak perubahan yang mengganggu SOP.
+
+**Tujuan.** Menyepakati uji coba yang tidak mengubah SOP inti, dengan cadangan yang diuji lebih dulu dan pembagian tanggung jawab yang jelas.
+
+| Dugaan awal | Cara memeriksa |
+|---|---|
+| Budi menolak karena tidak suka perubahan | Menanyakan kejadian konkret yang membuatnya waspada |
+
+# C) Transkrip Percakapan
+
+**AI000 (Budi):** Cara sekarang sudah jelas. Kenapa harus diubah?
+
+**U001:** Saya tidak mengusulkan mengubah SOP jam kerja, karena itu yang membuat pesanan Bapak rapi. Saya hanya ingin bertanya tentang pesan yang masuk malam hari. Bagaimana nasibnya sekarang?
+
+**AI001 (Budi):** Dibaca pagi. Kadang ada yang terlewat, tapi jarang.
+
+**U002:** Kalau boleh, saya ingin tahu kenapa Bapak waspada terhadap sistem baru. Pernah ada kejadian yang membuat Bapak tidak percaya?
+
+**AI002 (Budi):** Dulu pakai aplikasi kasir baru, datanya hilang setengah hari. Karyawan saya yang disalahkan pelanggan, padahal sistemnya yang error. Saya tidak mau anak buah saya kena lagi.
+
+**U003:** Terima kasih sudah cerita. Berarti dugaan saya keliru: Bapak bukan anti-perubahan, tapi melindungi karyawan dari kesalahan yang bukan kesalahan mereka. Jadi sebelum bicara fitur, saya usulkan dua hal. Pertama, selama uji coba semua pesan malam tetap juga masuk ke WhatsApp seperti sekarang, jadi kalau sistem error, tidak ada yang berubah dari kondisi sekarang. Kedua, kesalahan dari sistem dicatat sebagai kesalahan sistem di lembar harian, bukan kesalahan karyawan.
+
+**AI003 (Budi):** Kalau datanya hilang seperti dulu?
+
+**U004:** Saya tidak bisa menjamin tidak ada yang hilang sama sekali. Yang bisa saya lakukan: sebelum uji coba, kita latihan cadangan sekali. Sistem sengaja dimatikan selama 10 menit, lalu kita cek apakah semua pesan selama 10 menit itu tetap ada di WhatsApp. Kalau ada yang tidak tercatat, uji coba tidak dimulai.
+
+**AI004 (Budi):** Siapa yang mengecek setiap pagi? Saya tidak mau karyawan dapat kerja tambahan tanpa jelas.
+
+**U005:** Usul saya: satu karyawan shift pagi, maksimal 10 menit, mencocokkan jumlah pesan di sistem dengan jumlah pesan di WhatsApp. Kalau angkanya beda, ia cukup menulis "beda" di lembar, dan saya yang menelusuri, bukan dia. Apakah 10 menit itu masuk akal untuk shift pagi Bapak?
+
+**AI005 (Budi):** Pagi itu sibuk. 10 menit di jam 08.00 susah.
+
+**U006:** Baik, saya ubah: pencocokan dilakukan jam 10.30 setelah pesanan pagi beres, dan untuk tiga hari pertama saya ikut mengecek supaya bebannya terlihat. Kalau ternyata lebih dari 10 menit, kita sederhanakan lembarnya. Supaya kita sama-sama jelas, bisa Bapak sebutkan langkah yang akan terjadi?
+
+**AI006 (Budi):** Latihan cadangan 10 menit dulu. Kalau aman, uji coba. WhatsApp tetap jalan. Jam 10.30 dicocokkan, kalau beda kamu yang urus. Tiga hari pertama kamu ikut.
+
+**U007:** Tepat. Satu lagi: Bapak boleh menghentikan uji coba kapan saja tanpa perlu alasan, cukup kabari saya. Saya akan datang Kamis untuk latihan cadangan.
+
+**AI007 (Budi):** Baik. Kita lihat Kamis.
+
+**U008:** [Uji pemahaman diri] Hal yang belum saya ketahui: berapa banyak pesan malam sebenarnya, dan apakah lembar pencocokan benar-benar di bawah 10 menit. Keduanya baru terlihat dari tiga hari pertama.
+
+**U009:** [Refleksi] Saya menduga Budi tidak suka perubahan, ternyata ia melindungi karyawannya setelah kejadian kehilangan data. Dengan menanyakan kejadian konkret, saya bisa mengganti fokus dari fitur ke perlindungan: jalur WhatsApp tetap jalan, kesalahan sistem tidak dibebankan ke karyawan, dan cadangan diuji sebelum pilot. Saya juga belajar untuk tidak menjanjikan *zero data loss*; yang bisa dijanjikan hanyalah pengecekan. Batasnya: Budi adalah tokoh simulasi, dan kesepakatan ini belum diuji di lapangan.
+
+# D) Hasil, Evaluasi, dan Refleksi
+
+| Unsur | Awal | Akhir | Bukti |
+|---|---|---|---|
+| Alasan penolakan | Dianggap anti-perubahan | Melindungi karyawan dari kesalahan sistem (dikoreksi) | U002–U003 |
+| Risiko data | Jaminan mutlak (sesi asli) | Latihan cadangan sebelum pilot; jalur WhatsApp tetap jalan | U003–U004 |
+| Tanggung jawab | Belum jelas | Karyawan mencocokkan, mahasiswa menelusuri selisih | U005 |
+| Jadwal | 08.00 | 10.30, setelah keberatan Budi | U005–U006 |
+
+## Usulan skor enam dimensi
+
+| Dimensi | Usulan | Giliran bukti | Alasan |
+|---|---|---|---|
+| Tujuan dan konteks | 4 | U001, U004, U007 | SOP inti dipertahankan; syarat mulai dan hak berhenti jelas |
+| Persepsi dan validasi | 4 | U002–U003, U008 | Dugaan keliru dikoreksi dari cerita konkret; hal yang belum diketahui dinyatakan |
+| Pemilihan dan urutan repertoar | 4 | U003–U006 | Perlindungan dulu, lalu cadangan, lalu pembagian tugas |
+| Eksekusi jelas, peduli, konsisten | 4 | U003–U005, U007 | Peduli pada karyawan Budi; tidak menjanjikan nol kehilangan |
+| Evaluasi dan adaptasi | 4 | U005–U006 | Jadwal diubah setelah keberatan; pemahaman dicek dengan meminta Budi mengulang |
+| Refleksi dan lesson learned | 4 | U008–U009 | Pelajaran tentang klaim mutlak dan dugaan keliru; batas simulasi dinyatakan |
+
+Batas: simulasi tertulis dengan bantuan AI; tidak ada pelaksanaan nyata.

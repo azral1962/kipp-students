@@ -1,0 +1,121 @@
+---
+title: "Demonstrasi Tambahan UTS KIPP 2026"
+subtitle: "Sesi 1 — Memimpin Diri dan Terus Belajar (18 Desember 2026)"
+lang: id
+format:
+  html:
+    toc: true
+execute:
+  eval: false
+---
+
+::: {.callout-important}
+## Status berkas
+
+Demonstrasi tambahan, disusun pada **18 Desember 2026** setelah dosen mengizinkan penggunaan AI ("Data/Cerita yang berupa promptingan hasil AI saya perbolehkan").
+
+- Transkrip dan laporan disusun **dengan bantuan AI (Claude)**, termasuk giliran mahasiswa. Angka latihan di dalamnya adalah **skenario simulasi**, bukan hasil pengukuran rekaman nyata.
+- Berkas ini **tidak mengganti atau menyunting** transkrip UTS 15 Oktober 2026 maupun revisi 13 Desember 2026. Keduanya tetap utuh.
+- Skor enam dimensi di bagian D adalah **usulan**. Penilaian tetap di tangan dosen.
+:::
+
+# A) Identitas
+
+| Elemen | Keterangan |
+|---|---|
+| Nama mahasiswa | Muhammad Aquilla Arizqy |
+| NIM | 18225017 |
+| Tanggal sesi | 18/12/2026 (demonstrasi tambahan) |
+| Nomor/judul kasus | Sesi 1; Kasus 1 (Memimpin Diri dan Terus Belajar) |
+| Target | Diri mahasiswa: "suara cemas" sebelum presentasi kelas |
+| Modalitas | Teks, simulasi dengan bantuan AI |
+| Kasus nyata/fiktif | Masalah nyata (tempo bicara terlalu cepat, tercatat pada feedback capstone Minggu 15 dan latihan 13 Des); angka latihan dalam sesi adalah simulasi |
+| Kelengkapan transkrip | Lengkap (U001–U012) |
+
+# B) Kasus dan Tujuan
+
+**Situasi.** Presentasi kelompok mata kuliah lain minggu depan; saya membawakan bagian 3 menit. Pola lama: dialog diri berupa dorongan umum ("ayo kil, kau pasti bisa"), lalu bicara terlalu cepat dan tersendat.
+
+**Tujuan terukur sesi.**
+
+1. Mengganti dorongan umum dengan pesan diri yang bisa dijalankan.
+2. Memeriksa dugaan penyebab cemas dari respons, bukan langsung menganggapnya benar.
+3. Satu latihan 60 detik, satu perubahan, satu uji ulang. Indikator: jumlah jeda pengisi ("eee") turun dan tidak ada henti panik lebih dari 3 detik.
+
+| Dugaan awal | Alasan dugaan | Cara memeriksa |
+|---|---|---|
+| Saya cemas karena takut dinilai jelek oleh teman | Begitu yang saya tulis saat UTS (U002 asli) | Menanyakan langsung ke "suara cemas" kapan tepatnya panik muncul, lalu mencocokkan dengan data latihan |
+
+# C) Transkrip Percakapan
+
+> Peran AI: "suara cemas" diri saya, merespons maksimal tiga kalimat, tidak memberi saran. Penanda [DATA LATIHAN] berisi angka skenario simulasi.
+
+**AI000 (suara cemas):** Minggu depan kamu bicara tiga menit di depan kelas. Kamu tahu sendiri kan, terakhir kali kamu ngebut terus semua orang bengong.
+
+**U001:** Iya, aku ingat. Hari ini aku nggak mau cuma bilang "pasti bisa". Tujuanku kecil: latihan 60 detik satu kali, perbaiki satu hal, ulangi sekali. Ukurannya jumlah "eee" dan apakah aku berhenti lebih dari 3 detik.
+
+**AI001:** Tiga poin, enam puluh detik, oke. Tapi tetap saja, yang bikin takut itu tatapan mereka.
+
+**U002:** Dugaanku memang begitu: aku takut dinilai jelek. Tapi aku mau cek dulu. Kapan persisnya kamu paling keras? Waktu aku berdiri, waktu mulai, atau di tengah?
+
+**AI002:** Waktu berdiri sih biasa saja. Yang paling parah di tengah, waktu kamu selesai poin pertama dan tiba-tiba nggak ingat poin kedua apa. Di situ rasanya semua orang melihat kamu kosong.
+
+**U003:** Jadi dugaanku tadi kurang tepat. Bukan tatapan dari awal yang bikin panik, tapi momen lupa urutan di perpindahan poin, lalu tatapan terasa berat karena aku kosong. Aku belum yakin ini satu-satunya penyebab, jadi aku uji dulu lewat latihan. Pesan diriku sebelum merekam: "Boleh gugup. Tiga poin: masalah, cara, hasil. Selesai satu poin, tarik napas, lihat kartu."
+
+**AI003:** Lihat kartu? Nanti kelihatan nggak siap.
+
+**U004:** Bisa jadi ada yang menganggap begitu, aku nggak bisa mengontrol itu. Yang bisa kukontrol: kartunya cuma tiga kata, dan aku lihat sekali per perpindahan. Itu lebih baik daripada berhenti panik. Aku rekam sekarang.
+
+**U005:** [DATA LATIHAN R1, skenario simulasi] Durasi 52 detik (target 60, jadi terlalu cepat). "Eee" 9 kali, 6 di antaranya di perpindahan poin 1 ke 2. Satu henti sekitar 4 detik di detik ke-24. Kartu tidak kulihat sama sekali.
+
+**AI005:** Tuh kan, berhenti empat detik. Memalukan.
+
+**U006:** Datanya justru menunjukkan sesuatu: 6 dari 9 "eee" dan satu-satunya henti panjang ada di perpindahan poin. Itu cocok dengan jawabanmu di AI002, bukan dengan dugaan awalku soal tatapan. Masalah kedua: aku tidak memakai kartu, padahal sudah kurencanakan. Jadi perubahannya bukan "lebih percaya diri", tapi dua langkah konkret: (1) kartu kutaruh di tangan, bukan di meja; (2) setiap selesai poin, aku ucapkan kalimat jembatan yang sudah kusiapkan, "Itu masalahnya. Lalu apa yang saya lakukan?", baru lanjut.
+
+**AI006:** Kalimat jembatan itu kedengaran kaku.
+
+**U007:** Mungkin agak kaku. Aku coba sekali dulu dan lihat apakah lebih kaku daripada diam empat detik. Kalau terdengar kaku, kalimatnya kuganti, bukan langkahnya.
+
+**U008:** [DATA LATIHAN R2, skenario simulasi] Durasi 61 detik. "Eee" 4 kali, 1 di perpindahan poin. Tidak ada henti lebih dari 3 detik. Kartu kulihat dua kali. Kalimat jembatan pertama terdengar kaku, yang kedua lebih wajar. Tempo di bagian hasil masih cepat.
+
+**AI008:** Hmm. Ya, lebih tenang. Tapi itu cuma latihan sendirian di kamar, di depan kelas beda.
+
+**U009:** Setuju, itu batasnya. Dua rekaman di kamar belum membuktikan aku akan tenang di kelas. Yang terbukti hari ini baru: di kondisi latihan, masalah utamanya di perpindahan poin, dan kartu plus kalimat jembatan menurunkan "eee" dari 9 ke 4. Tempo di bagian akhir belum membaik. Rencananya: Senin latihan di depan satu teman, dengan ukuran yang sama; teman itu cukup menghitung "eee" dan menandai kalau aku ngebut.
+
+**AI009:** Kalau di depan teman ternyata aku kosong lagi?
+
+**U010:** Maka datanya beda dan aku cek lagi apa penyebabnya: apakah tetap di perpindahan, atau ada pemicu baru, misalnya pertanyaan dari teman. Aku nggak akan langsung bilang "aku memang nggak bisa". Kalimatku kalau kosong: "Sebentar," lihat kartu, lanjut.
+
+**AI010:** ...Oke. Itu masih masuk akal.
+
+**U011:** [Refleksi] Yang kupelajari: dugaan pertama soal diriku sendiri bisa keliru, sama seperti dugaan tentang orang lain. Aku mengira masalahnya tatapan, ternyata momen lupa urutan. Pesan diri yang berguna adalah instruksi yang bisa dijalankan ("selesai satu poin, napas, lihat kartu"), bukan dorongan umum. Ini juga bisa kupakai di diskusi kelompok, waktu aku sering memotong karena takut lupa poin.
+
+**U012:** [Batas bukti] Respons "suara cemas" adalah simulasi AI, dan angka R1/R2 adalah skenario simulasi yang disusun dengan bantuan AI. Perubahan kebiasaan hanya bisa dibuktikan oleh latihan lanjutan yang benar-benar terjadi, mulai Senin.
+
+# D) Hasil, Evaluasi, dan Refleksi
+
+## Validasi dugaan
+
+| Dugaan awal | Respons/data pemeriksa | Kesimpulan | Yang masih belum pasti |
+|---|---|---|---|
+| Cemas karena takut dinilai sejak awal (U002) | AI002: panik paling kuat di perpindahan poin; R1: 6 dari 9 "eee" dan henti 4 detik di perpindahan (U005–U006) | Keliru sebagian; dikoreksi menjadi "lupa urutan di perpindahan, lalu tatapan terasa berat" (U003, U006) | Apakah pola sama di depan orang sungguhan (U009–U010) |
+
+## Adaptasi dan uji ulang
+
+| Langkah awal | Respons/data | Perubahan yang diperagakan | Respons setelah perubahan |
+|---|---|---|---|
+| Kartu di meja, tanpa jembatan (U003–U004) | R1: kartu tidak dipakai, henti 4 detik (U005) | Kartu di tangan + kalimat jembatan (U006) | R2: "eee" 9→4, tanpa henti >3 detik; tempo akhir masih cepat (U008) |
+| Kalimat jembatan (U006) | AI006: terdengar kaku | Dicoba dulu, siap ganti kalimat bukan langkah (U007) | R2: jembatan pertama kaku, kedua wajar (U008) |
+
+## Usulan skor enam dimensi
+
+| Dimensi | Usulan | Giliran bukti | Alasan |
+|---|---|---|---|
+| Tujuan dan konteks | 4 | U001, U009 | Tujuan kecil dengan indikator terukur dan langkah lanjut bertanggal |
+| Persepsi dan validasi | 4 | U002–U003, U006, U009 | Dugaan awal diperiksa, dikoreksi dari respons dan data, dengan ketidakpastian dinyatakan |
+| Pemilihan dan urutan repertoar | 4 | U003–U004, U006–U007 | Pesan diri spesifik, kartu, kalimat jembatan; urutan disesuaikan saat langkah tidak dijalankan |
+| Eksekusi jelas, peduli, konsisten | 4 | U003, U004, U010 | Pesan diri diperagakan, tidak menghakimi diri, konsisten saat suara cemas menekan |
+| Evaluasi dan adaptasi | 4 | U005–U008 | Perubahan diperagakan dan diuji ulang; hasil yang belum membaik (tempo akhir) tetap dilaporkan |
+| Refleksi dan lesson learned | 4 | U011–U012 | Transfer ke diskusi kelompok; batas simulasi dan angka skenario dinyatakan |
+
+Batas: seluruh sesi adalah simulasi tertulis yang disusun dengan bantuan AI; angka latihan adalah skenario, bukan rekaman yang diukur.

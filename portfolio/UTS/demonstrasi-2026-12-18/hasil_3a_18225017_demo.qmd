@@ -1,0 +1,99 @@
+---
+title: "Demonstrasi Tambahan UTS KIPP 2026"
+subtitle: "Sesi 3a — Menawarkan Solusi TI/AI kepada Dimas (18 Desember 2026)"
+lang: id
+format:
+  html:
+    toc: true
+execute:
+  eval: false
+---
+
+::: {.callout-important}
+## Status berkas
+
+Demonstrasi tambahan, disusun pada **18 Desember 2026** setelah dosen mengizinkan penggunaan AI. Transkrip, termasuk giliran mahasiswa, disusun **dengan bantuan AI (Claude)**; kasus fiktif sesuai bank kasus 3. Berkas ini tidak mengganti atau menyunting transkrip 3a 15 Oktober 2026 dan revisi 13 Desember 2026. Skor di bagian D adalah usulan.
+
+**Yang diperbaiki dibanding sesi asli:** catatan pemeriksaan menyebut klaim akurasi stok 100% dan pembagian 80:20 tanpa verifikasi, serta refleksi yang mengklaim hambatan selesai sepenuhnya. Pada sesi ini angka diperlakukan sebagai target pilot yang diukur, bukan jaminan.
+:::
+
+# A) Identitas
+
+| Elemen | Keterangan |
+|---|---|
+| Nama mahasiswa | Muhammad Aquilla Arizqy |
+| NIM | 18225017 |
+| Tanggal sesi | 18/12/2026 (demonstrasi tambahan) |
+| Nomor/judul kasus | Sesi 3a; Kasus 3 (Menawarkan Solusi TI dan AI) |
+| Target | Dimas (K3-01), pemilik usaha, skeptis terhadap AI |
+| Modalitas | Teks, simulasi dengan bantuan AI |
+| Kasus nyata/fiktif | Fiktif |
+| Kelengkapan transkrip | Lengkap (U001–U009) |
+
+# B) Kasus dan Tujuan
+
+**Kasus.** Dimas kewalahan dengan pertanyaan pelanggan berulang dan pesanan tercecer, tetapi ragu AI lebih baik daripada cara manual.
+
+**Tujuan.** Memahami kebutuhan Dimas yang sebenarnya, lalu menyepakati uji coba kecil yang bisa dihentikan, dengan ukuran yang dicatat sendiri oleh Dimas.
+
+| Dugaan awal | Cara memeriksa |
+|---|---|
+| Keberatan utama Dimas adalah akurasi jawaban AI | Bertanya apa yang paling ia takutkan jika uji coba gagal |
+
+# C) Transkrip Percakapan
+
+**AI000 (Dimas):** Saya sudah sering ditawari chatbot. Semua bilang hemat waktu. Buktinya apa?
+
+**U001:** Wajar Bapak ragu, dan saya belum bisa membuktikan apa-apa sebelum dicoba di usaha Bapak sendiri. Boleh saya tanya dulu: dalam seminggu, kira-kira berapa pesan yang isinya pertanyaan yang sama, misalnya harga, jam buka, atau ongkir?
+
+**AI001 (Dimas):** Saya tidak pernah menghitung. Banyak, mungkin separuh lebih.
+
+**U002:** "Separuh lebih" itu perkiraan, jadi saya tidak mau memakainya sebagai dasar. Saya kira yang paling Bapak khawatirkan adalah AI salah jawab ke pelanggan. Betul begitu, atau ada yang lebih Bapak takutkan kalau uji coba gagal?
+
+**AI002 (Dimas):** Salah jawab bisa dikoreksi. Yang saya takutkan, karyawan saya habis waktu mengurus sistemnya: memperbarui daftar harga, mengecek log. Itu justru menambah kerja.
+
+**U003:** Terima kasih, berarti dugaan saya meleset. Masalahnya bukan terutama akurasi, tapi beban perawatan sistem. Karena itu saya ubah usulannya. Sebelum ada sistem apa pun, minggu ini karyawan Bapak cukup menandai setiap pesan masuk dengan satu kode: B (pertanyaan berulang) atau P (pesanan). Kira-kira 5 detik per pesan. Hasilnya angka nyata, bukan "separuh lebih".
+
+**AI003 (Dimas):** Itu masih menambah kerja juga.
+
+**U004:** Betul, ada tambahan kerja kecil, dan saya tidak akan bilang nol. Bisakah dibatasi tiga hari saja, dan Bapak boleh hentikan kalau ternyata lebih dari 15 menit sehari? Setelah itu kita lihat angkanya bersama. Kalau pesan berulangnya sedikit, Bapak tidak perlu chatbot, dan itu juga jawaban yang berguna.
+
+**AI004 (Dimas):** Hm. Tiga hari bisa. Kalau ternyata banyak?
+
+**U005:** Kalau banyak, langkah berikutnya uji coba 7 hari, khusus 10 pertanyaan paling sering, dengan daftar jawaban yang Bapak setujui sendiri. Ukurannya tiga: berapa pesan dijawab otomatis, berapa yang dialihkan ke karyawan, dan berapa menit sehari karyawan memperbarui daftar. Kalau menit perawatannya lebih besar dari waktu yang dihemat, uji coba dihentikan. Saya tidak menjanjikan angka akurasi tertentu; angkanya kita lihat dari log.
+
+**AI005 (Dimas):** Kalau ada pelanggan tanya pesanan khusus di luar 10 pertanyaan itu?
+
+**U006:** Sistem tidak menjawab, hanya membalas "Pertanyaan Anda kami teruskan ke admin, dibalas paling lambat jam 09.00," lalu masuk daftar admin. Risikonya: pelanggan menunggu lebih lama di malam hari. Itu harus Bapak putuskan apakah bisa diterima. Bagaimana menurut Bapak?
+
+**AI006 (Dimas):** Untuk pesanan khusus, saya mau dibalas karyawan malam itu juga kalau masih jam kerja. Jam 09.00 terlalu lama.
+
+**U007:** Baik, saya sesuaikan: di jam kerja, pesanan khusus langsung dialihkan ke karyawan; janji "jam 09.00" hanya untuk pesan di luar jam kerja. Supaya kita sepakat hal yang sama, boleh Bapak ulangi dengan kata-kata Bapak apa yang terjadi tiga hari ke depan?
+
+**AI007 (Dimas):** Karyawan menandai B atau P, maksimal 15 menit sehari, tiga hari. Lalu kita lihat angkanya, baru putuskan uji coba atau tidak.
+
+**U008:** Tepat. Saya akan kirim lembar penanda sore ini dan menghubungi Bapak hari Senin untuk melihat angkanya. Kalau di tengah jalan penandaan ternyata mengganggu, Bapak cukup kirim pesan "stop" dan kita bahas cara lain.
+
+**U009:** [Refleksi] Dugaan saya bahwa Dimas takut soal akurasi ternyata keliru; ia takut beban perawatan. Dengan bertanya apa yang ia takutkan jika gagal, saya mendapat keberatan yang sebenarnya dan bisa mengubah usulan menjadi pengukuran tiga hari sebelum sistem apa pun. Saya juga belajar untuk tidak menjanjikan angka (100%, 80:20) sebelum ada data. Batasnya: Dimas adalah tokoh simulasi, dan kesepakatan di sini belum menunjukkan hasil uji coba yang sesungguhnya.
+
+# D) Hasil, Evaluasi, dan Refleksi
+
+| Unsur | Awal | Akhir | Bukti |
+|---|---|---|---|
+| Keberatan Dimas | Dianggap soal akurasi | Beban perawatan sistem (dikoreksi) | U002–U003 |
+| Data masalah | "Separuh lebih" (perkiraan) | Rencana pengukuran B/P tiga hari | U002–U004 |
+| Kesepakatan | Belum ada | Penandaan 3 hari dengan batas 15 menit dan jalur berhenti | U004, U007–U008 |
+| Klaim | — | Tidak ada janji akurasi; penghentian jika perawatan > waktu dihemat | U005 |
+
+## Usulan skor enam dimensi
+
+| Dimensi | Usulan | Giliran bukti | Alasan |
+|---|---|---|---|
+| Tujuan dan konteks | 4 | U001, U004–U005 | Tujuan bertahap dengan indikator dan kriteria berhenti |
+| Persepsi dan validasi | 4 | U002–U003 | Dugaan keliru dikoreksi dari respons; perkiraan "separuh" tidak dipakai sebagai fakta |
+| Pemilihan dan urutan repertoar | 4 | U003–U006 | Mengukur dulu, baru uji coba; pengalihan pesanan khusus |
+| Eksekusi jelas, peduli, konsisten | 4 | U004, U006, U008 | Mengakui beban kecil, tidak menjanjikan nol risiko, memberi jalur berhenti |
+| Evaluasi dan adaptasi | 4 | U006–U007 | Usulan "jam 09.00" diubah setelah keberatan; pemahaman dicek dengan meminta Dimas mengulang |
+| Refleksi dan lesson learned | 4 | U009 | Pelajaran tentang dugaan keliru dan klaim angka; batas simulasi dinyatakan |
+
+Batas: simulasi tertulis dengan bantuan AI; tidak ada pelaksanaan nyata.
