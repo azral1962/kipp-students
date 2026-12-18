@@ -118,4 +118,3 @@ Demonstrasi tambahan, disusun pada **18 Desember 2026** setelah dosen mengizinka
 | Evaluasi dan adaptasi | 4 | U005–U008 | Perubahan diperagakan dan diuji ulang; hasil yang belum membaik (tempo akhir) tetap dilaporkan |
 | Refleksi dan lesson learned | 4 | U011–U012 | Transfer ke diskusi kelompok; batas simulasi dan angka skenario dinyatakan |
 
-Batas: seluruh sesi adalah simulasi tertulis yang disusun dengan bantuan AI; angka latihan adalah skenario, bukan rekaman yang diukur.
