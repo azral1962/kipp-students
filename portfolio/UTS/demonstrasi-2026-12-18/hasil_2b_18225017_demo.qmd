@@ -1,0 +1,87 @@
+---
+title: "Demonstrasi Tambahan UTS KIPP 2026"
+subtitle: "Sesi 2b — Persahabatan dan Profesionalitas, Fajar (18 Desember 2026)"
+lang: id
+format:
+  html:
+    toc: true
+execute:
+  eval: false
+---
+
+::: {.callout-important}
+## Status berkas
+
+Demonstrasi tambahan, disusun pada **18 Desember 2026** setelah dosen mengizinkan penggunaan AI. Transkrip, termasuk giliran mahasiswa, disusun **dengan bantuan AI (Claude)**. Berkas ini tidak mengganti atau menyunting transkrip 2b 15 Oktober 2026 dan revisi 13 Desember 2026. Skor di bagian D adalah usulan.
+
+**Yang diperbaiki dibanding sesi asli:** catatan pemeriksaan menyebut janji "tugas 100% clear tanpa revisi" yang melampaui kendali dan kesimpulan uji ulang yang terlalu pasti. Pada sesi ini tidak ada janji hasil mutlak, dan hasil uji ulang dilaporkan beserta ketidakpastiannya.
+:::
+
+# A) Identitas
+
+| Elemen | Keterangan |
+|---|---|
+| Nama mahasiswa | Muhammad Aquilla Arizqy |
+| NIM | 18225017 |
+| Tanggal sesi | 18/12/2026 (demonstrasi tambahan) |
+| Nomor/judul kasus | Sesi 2b; Kasus 2 (Persahabatan dan Profesionalitas) |
+| Target | Fajar (K2-06), teman dekat dan rekan kelompok |
+| Modalitas | Teks, simulasi dengan bantuan AI |
+| Kelengkapan transkrip | Lengkap (U001–U008) |
+
+# B) Kasus dan Tujuan
+
+**Kasus.** Tenggat tugas kelompok 48 jam lagi. Fajar belum mengirim bagiannya dan merasa pembagian tugas tidak adil.
+
+**Tujuan.** Menyepakati langkah konkret dan pembagian yang Fajar anggap adil, tanpa merusak pertemanan.
+
+| Dugaan awal | Cara memeriksa |
+|---|---|
+| Fajar merasa tidak adil karena bagiannya paling banyak | Bertanya bagian mana yang terasa tidak adil |
+
+# C) Transkrip Percakapan
+
+**AI000 (Fajar):** Jujur ya, gw males ngerjain. Pembagiannya nggak adil.
+
+**U001:** Makasih udah jujur, Jar. Gw nggak mau maksa sebelum ngerti. Bagian mana yang menurut lu nggak adil?
+
+**AI001 (Fajar):** Gw dapet bab analisis, yang lain cuma bikin slide.
+
+**U002:** Gw kira lu ngerasa kebanyakan. Bener soal jumlahnya, atau ada hal lain?
+
+**AI002 (Fajar):** Bukan jumlah. Gw nggak ngerti cara analisisnya, dan nggak ada yang nanya waktu bagi tugas. Gw malu bilang.
+
+**U003:** Oke, berarti dugaan gw salah. Masalahnya bukan beban, tapi lu nggak dikasih kesempatan bilang belum paham. Itu salah kami juga waktu bagi tugas. Gimana kalau malam ini kita call 30 menit, gw tunjukin contoh analisis dari tugas lama, terus lu coba satu subbab dulu?
+
+**AI003 (Fajar):** Malam ini gw kerja part-time sampai jam 9.
+
+**U004:** Oke, gw sesuaiin: call jam 21.30 aja, 30 menit. Kalau lu capek, bisa besok jam 7 pagi. Lu pilih yang mana?
+
+**AI004 (Fajar):** Besok jam 7 aja.
+
+**U005:** Siap. Biar adil juga, bagian slide penutup gw ambil, jadi beban lu berkurang satu. Gw nggak bisa janji hasilnya langsung beres tanpa revisi, tapi target kita draf satu subbab jam 12 siang besok, terus gw cek. Coba lu ulang, kita sepakat apa aja?
+
+**AI005 (Fajar):** Call jam 7, lu kasih contoh, gw bikin satu subbab sampai jam 12, lu ambil slide penutup.
+
+**U006:** Tepat. Kalau jam 12 ternyata belum jadi, kabarin aja kendalanya, kita cari jalan lain, bukan saling nyalahin.
+
+**AI006 (Fajar):** Oke. Makasih udah nanya dulu.
+
+**U007:** [Uji ulang] Hal yang belum pasti: apakah satu contoh cukup buat Fajar paham analisisnya. Itu baru kelihatan dari draf jam 12, bukan dari kesepakatan ini.
+
+**U008:** [Refleksi] Gw mengira Fajar keberatan karena bebannya, ternyata karena ia belum paham dan malu bilang. Bertanya dulu sebelum menekan membuka masalah sebenarnya. Di kelompok berikutnya gw akan nanya "ada bagian yang belum jelas?" waktu bagi tugas. Batasnya: Fajar tokoh simulasi, dan kesepakatan belum diuji pelaksanaannya.
+
+# D) Hasil, Evaluasi, dan Refleksi
+
+## Usulan skor enam dimensi
+
+| Dimensi | Usulan | Giliran bukti | Alasan |
+|---|---|---|---|
+| Tujuan dan konteks | 4 | U003, U005 | Target draf bertenggat, menjaga pertemanan dan tenggat |
+| Persepsi dan validasi | 4 | U002–U003, U007 | Dugaan "kebanyakan beban" dikoreksi dari respons; ketidakpastian dinyatakan |
+| Pemilihan dan urutan repertoar | 4 | U001–U005 | Bertanya, mengakui kesalahan pembagian, contoh, lalu tugas kecil |
+| Eksekusi jelas, peduli, konsisten | 4 | U003, U005–U006 | Peduli tanpa menyalahkan; tanpa janji "100% tanpa revisi" |
+| Evaluasi dan adaptasi | 4 | U004–U005 | Jadwal diubah setelah kendala kerja; pemahaman dicek dengan meminta Fajar mengulang |
+| Refleksi dan lesson learned | 4 | U007–U008 | Transfer ke pembagian tugas berikutnya; batas simulasi dinyatakan |
+
+Batas: simulasi tertulis dengan bantuan AI; tidak ada pelaksanaan nyata.
