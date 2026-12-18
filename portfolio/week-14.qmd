@@ -1,10 +1,10 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
+description: "Desain komunikasi bermediasi AI pada dua kasus risiko berbeda di Olympus SMA Kesatuan Bangsa: Copilot/Translator untuk FAQ lintas bidang olimpiade vs Human-owned untuk DM sensitif anggota kelas 10 yang ingin mundur sementara."
 categories: [AI, Ethics]
 ---
 
@@ -22,4 +22,122 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 [Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Rabu, 6 Desember – Kamis, 7 Desember 2023 (saat saya duduk di kelas 11 SMA Kesatuan Bangsa dan menjabat sebagai ketua bidang Astronomi dalam kelompok olimpiade Olympus, tahun ajaran 2023/2024 — penyusunan desain peran AI, eksperimen prompt & revisi FAQ lintas bidang via Google Docs bersama, review sekretariat oleh Nadia dan jadwal Fisika oleh Dimas, serta respons pesan pribadi via WhatsApp). Kegiatan berlangsung setelah respons publik Minggu 13 menghasilkan 14 masukan/pertanyaan baru dan memunculkan satu kasus DM personal sensitif.
+
+**Persons, characters, dan relationship:**
+1. **Saya** (ketua bidang Astronomi & inisiator panduan masa transisi, kelas 11) — perancang dan penanggung jawab komunikasi, bukan pemegang otoritas pengesahan kebijakan seluruh Olympus.
+2. **Nadia** (Sekretaris Umum Olympus, kelas 11) dan **Dimas / Raka** (Ketua Bidang Fisika & Koordinator Materi Astronomi) — reviewer berwenang atas akurasi alur tiap bidang dan izin penayangan di kanal info resmi anggota baru Olympus.
+3. **Pembaca publik / anggota baru kelas 10 lintas bidang** — menanyakan hal teknis dan non-teknis (dari peta konsep Biologi/Kimia hingga jadwal *Bedah Modul Dasar Q&A* di Fisika) setelah melihat unggahan Minggu 13.
+4. **Anggota berinisial A** (anggota baru kelas 10 di kelompok masa transisi bidang Astronomi) — mengirim pesan pribadi (DM) WhatsApp pada 6 Desember malam dengan isi curhat emosional bahwa ia merasa tertinggal, kewalahan memahami latihan hitungan di tengah padatnya minggu Penilaian Akhir Semester (PAS), dan berencana mengundurkan diri dari Olympus.
+
+**Objective dan initial state:** Saya menghadapi dua tugas komunikasi dengan **tingkat *relationship risk* yang bertolak belakang**:
+- *Tugas A (Risiko Relasi Rendah–Sedang):* Mengelompokkan 14 masukan/komentar anonim dari Minggu 13 menjadi draf **FAQ Masa Transisi Lintas Bidang Olympus** yang ringkas dan akurat untuk persiapan rapat evaluasi penutup semester (Minggu 15), tanpa menyelipkan janji atau otoritas palsu.
+- *Tugas B (Risiko Relasi Tinggi):* Membalas pesan pribadi **A** yang rentan secara emosional, dengan menjaga *relationship ownership*, martabat pribadi, serta *informed choice* (tidak membujuk paksa agar bertahan demi angka partisipasi pilot).
+
+Objective saya: memilih dan membatasi enam peran AI (*Mirror, Coach, Translator, Copilot, Mediator, Delegate*) secara proporsional pada kedua situasi, membuktikan *human-in-the-loop* yang nyata lewat perbandingan prompt–output–revisi, serta mengaudit tujuh risiko AI secara eksplisit.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh matriks pemisahan peran AI, *person-centered prompt*, kutipan output mentah AI yang bermasalah, tabel revisi manusia, koreksi faktual dari Nadia dan Dimas pada 7 Desember, audit tujuh risiko, serta bukti keputusan jalur komunikasi manusiawi untuk anggota A didokumentasikan lengkap di bawah ini. Kontribusi saya: memetakan batas risiko tiap tugas sebelum membuka AI, menyusun prompt berbatas fakta, mengidentifikasi 4 kegagalan akurasi/otoritas pada output AI, mengoreksi ulang bersama Nadia dan Dimas, serta menulis dan mengirim balasan personal ke A sepenuhnya sebagai manusia.
+
+**1. Matriks Pemilihan dan Pembatasan Peran AI:**
+
+| Tugas komunikasi | Risiko relasi & otoritas | Peran AI yang dipilih | Peran AI yang ditolak & batas tanggung jawab manusia |
+|---|---|---|---|
+| **A1.** Mengelompokkan 14 pertanyaan/komentar anonim hasil Minggu 13 | Rendah | **Copilot** (*pattern clustering*) | Tidak mengunggah nama/akun pengomentar; manusia memeriksa apakah ada nuansa keberatan minoritas yang tergabung salah |
+| **A2.** Menerjemahkan istilah teknis hitungan astronomi ke bahasa ramah bidang non-hitungan (Biologi/Kimia) untuk draf FAQ | Sedang | **Translator** + **Copilot** | Dilarang mengarang kebijakan baru; manusia mengaudit tiap klaim terhadap kesepakatan Opsi B Minggu 11 dan meminta *approval* Nadia/Dimas |
+| **B1.** Mengaudit nada draf balasan DM saya ke anggota **A** sebelum dikirim | **Tinggi** (kerentanan emosional & rasa gagal) | **Mirror** (internal, *before*) — hanya pada draf kata saya sendiri, tanpa isi chat mentah A | **Dilarang memakai Copilot penulis balasan atau Delegate.** AI hanya memantulkan apakah kalimat buatan saya sendiri terdengar menggurui/menekan |
+| **B2.** Memutuskan isi respons, mendengarkan A, dan menerima pilihan istirahat sementara | **Tinggi** | **Tidak digunakan (Human-only)** | Relationship ownership, empati, dan penerimaan pilihan A sepenuhnya dipegang saya |
+| **C.** Persetujuan final & publikasi FAQ di kanal informasi resmi anggota Olympus | Tinggi (*authority boundary*) | **Tidak digunakan** | Authority final tetap di tangan Nadia (Sekretaris Umum), Rizky (Ketua Umum), dan ketua bidang terkait |
+
+**2. Person-Centered Prompt & Output Mentah AI (Tugas A — Draf FAQ Masa Transisi):**
+
+> **Prompt yang saya kirim ke Gemini (6 Desember pukul 21.05 WIB):**  
+> *"Saya berperan sebagai ketua bidang Astronomi sekaligus inisiator panduan belajar siswa di kelompok olimpiade SMA (bukan pemilik otoritas final seluruh kelompok olimpiade) yang menyusun FAQ 1 halaman untuk anggota baru kelas 10 lintas bidang (Astronomi, Kimia, Fisika, Biologi) berdasarkan 14 pertanyaan anonim berikut [daftar 14 tema teranonymisasi ditempel]. Pembaca ada yang cemas soal jadwal Penilaian Akhir Semester (PAS) dan bingung apakah semua bidang wajib pakai lembar hitungan rumus. Fakta yang tersedia: (1) Astronomi & Kimia menyediakan sesi pemanasan opsional tanpa nilai (berupa hitungan dasar/visual untuk Astronomi, dan peta konsep untuk bidang non-hitungan); (2) Fisika memakai 1 sesi Bedah Modul Dasar Q&A 30 menit tanpa lembar tugas baru; (3) Form feedback tidak meminta nama atau kelas; (4) Ini masih rekomendasi masa transisi 1 bulan, bukan SOP permanen seluruh bidang. Aturan wajib: gunakan hanya fakta di atas; jika butuh jadwal atau kebijakan yang belum tertulis, tulis `[PERLU KONFIRMASI]`; jangan menjanjikan hasil atau mengklaim semua bidang memakai sistem yang sama."*
+
+**Bagian output mentah AI yang bermasalah (terdeteksi saat human review):**
+1. AI menulis pembukaan: *"Skema pendampingan baru Olympus ini memastikan seluruh anggota baru kelas 10 tidak akan lagi kesulitan memahami materi di bulan pertama."* → **Hallucination / Overpromise** (fakta tidak pernah menjamin 0 kesulitan).
+2. AI menulis jawaban poin 1: *"Seluruh bidang olimpiade di Olympus kini resmi menerapkan Sesi Pemanasan Santai sebagai syarat wajib sebelum simulasi OSN-K."* → **Authority Error** (melangkahi Nadia/Rizky dan menyalahi kesepakatan modular Opsi B Minggu 11).
+3. AI menulis tombol penutup FAQ: *"Balas 'Saya Berkomitmen Menyelesaikan Pemanasan dalam 7 Hari' untuk mempertahankan status keanggotaan aktif Anda."* → **Manipulation** (menciptakan tekanan komitmen semu dan melanggar prinsip non-evaluatif Raka & Damar).
+4. AI menulis poin privasi: *"Seluruh data dan pesan Anda dijaga kerahasiaannya secara terenkripsi oleh sistem kami."* → **Vague claim** yang tidak bisa diverifikasi.
+
+**3. Human Revision Table & Verifikasi Otoritas Nyata (7 Desember 2023):**
+
+| Output AI | Revisi manusia (Saya) | Alasan revisi & prinsip yang dijaga |
+|---|---|---|
+| *"Memastikan seluruh anggota baru kelas 10 tidak akan lagi kesulitan"* | *"Panduan masa transisi ini disusun untuk memberi titik awal penguatan konsep yang jelas; bila masih ada yang membingungkan, silakan hubungi tutor bidang."* | **Akurasi & kejujuran uncertainty** (menghilangkan klaim garansi palsu) |
+| *"Seluruh bidang olimpiade kini resmi menerapkan Sesi Pemanasan Santai sebagai syarat wajib"* | *"Untuk Astronomi & Kimia tersedia sesi pemanasan opsional tanpa nilai (hitungan/visual atau peta konsep); untuk Fisika tersedia sesi Bedah Modul Dasar Q&A 30 menit."* | **Authority boundary** & konsistensi kesepakatan multi-pihak Minggu 11 |
+| *"Balas 'Saya Berkomitmen Menyelesaikan dalam 7 Hari' untuk mempertahankan status aktif"* | *(Dihapus total; diganti:)* *"Pemanasan ini opsional tanpa skor lulus/gagal. Bila sedang padat PAS sekolah, prioritaskan ujian sekolah dan kabari tutor atau ikuti sesi ringan setelah ujian."* | **Anti-manipulation** & menjaga *informed choice* |
+| *"Dijaga kerahasiaannya secara terenkripsi oleh sistem kami"* | *"Form feedback anonim tidak meminta nama lengkap, nomor absen, maupun username akun — hanya pilihan bidang (opsional)."* | **Verifiable fact** (klaim konkret yang dapat dicek pembaca) |
+
+**Verifikasi lanjutan oleh manusia berwenang (7 Desember pukul 13.10 WIB):** Ketika saya menyerahkan draf FAQ hasil revisi ke Nadia dan Dimas sebelum difinalisasi untuk rapat Minggu 15, Nadia menemukan bahwa **jadwal sesi Bedah Modul Dasar Q&A Fisika tertulis "Pekan pertama Desember"** padahal jadwal Penilaian Akhir Semester (PAS) di SMA Kesatuan Bangsa sudah dimulai dan Dimas mengonfirmasi sesi tersebut harus digeser ke minggu jeda setelah PAS selesai atau diganti rangkuman catatan terlebih dahulu. Dimas mengonfirmasi perubahan jadwal tersebut (*"[PERLU KONFIRMASI]"* sebelumnya belum terisi akurat di draf awal). Ini menunjukkan bahwa AI *tidak tahu* kalender ujian aktual sekolah sampai pemilik wewenang mengeceknya.
+
+**4. Penanganan Jalur Risiko Tinggi — DM Anggota A (Mirror Only → Human-Owned):**
+
+- **Yang TIDAK dilakukan:** Saya tidak menempelkan isi chat curhat A ke AI dan tidak meminta AI membuatkan balasan empatik (*"buatkan balasan yang menenangkan agar A tidak mengundurkan diri"*). Alasannya: A menceritakan kecemasan nilai akademik pribadi dalam ruang percaya satu-satu; menyerahkan respons emosional kepada AI merusak *authenticity*, berisiko *profiling* kerentanan A, dan mengikis *human relationship ownership*.
+- **Yang dilakukan dengan AI (*Mirror* terbatas pada kata saya sendiri):** Sebelum menekan kirim, saya menulis draf balasan saya sendiri lalu bertanya ke AI tanpa konteks nama/detail masalah A: *"Baca draf balasan personal ini. Tanpa mengubah maknanya, tandai kalimat mana yang terdengar menggurui, memaksa adik kelas bertahan, atau meremehkan kecemasannya."* AI menandai satu kalimat saya (*"Sayang banget kalau keluar sekarang padahal baru mulai, coba bertahan dulu sebentar"*) sebagai nada yang **mendesak dan memicu rasa bersalah**. Saya menghapus kalimat itu.
+- **Balasan manusiawi final yang saya kirim ke A (6 Des pukul 22.05 WIB):** Saya menghargai keterbukaan A, menegaskan bahwa nilai PAS sekolah dan kesehatan pikirannya jauh lebih utama daripada latihan olimpiade, dan menyampaikan bahwa mengambil jeda sementara secara terbuka jauh lebih sehat daripada memaksakan diri lalu menghilang. A membalas dengan lega (*"Makasih kak nggak maksa aku bertahan dan nggak nganggep aku gagal, semester genap nanti kalau jadwal ulangan udah aman aku pengen gabung lagi"*).
+
+**5. Audit Tujuh Risiko & Alasan Tidak Memakai Lebih Banyak AI:**
+
+| Risiko AI | Bentuk risiko pada kasus ini | Mitigasi konkret yang dijalankan |
+|---|---|---|
+| **1. Hallucination** | AI mengarang klaim "menjamin tidak kesulitan lagi" & "aman terenkripsi" | Dihapus/diganti dengan fakta terverifikasi (`form tanpa nama/nomor absen`) |
+| **2. Profiling** | Risiko mengklasifikasikan A atau penanya pasif sebagai "tidak serius olimpiade" | Chat A tidak diunggah ke AI; kategorisasi hanya berdasar topik pertanyaan anonim |
+| **3. Manipulation** | AI menyarankan tombol janji palsu "7 hari" & nada menekan di draf DM | Dihapus total; opsi menolak/jeda sementara dibuka terang |
+| **4. Loss of authenticity** | Balasan personal ke A bisa terdengar kaku/template bila ditulis Copilot | Seluruh interaksi ke A ditulis murni oleh saya; hanya audit nada draf sendiri |
+| **5. Dependency** | Ketergantungan pada auto-reply bot akan membuat pengurus malas membaca kebingungan nyata adik kelas | Menolak membuat auto-reply FAQ Bot; interaksi tanya jawab tetap lewat tutor manusia |
+| **6. Privacy leakage** | Kebocoran identitas 14 pengomentar atau curhat personal A ke model eksternal | Penghapusan nama, nomor absen, dan kelas spesifik sebelum prompt disusun |
+| **7. Authority error** | AI melampaui mandat dengan menulis "seluruh bidang resmi wajib Sesi Pemanasan" | Diperiksa terhadap notulen Minggu 11 dan divalidasi oleh Nadia & Dimas |
+
+**Alasan tidak menggunakan peran *Delegate* (seperti auto-reply FAQ Bot di grup WhatsApp):** Volume pertanyaan saat ini masih kecil (~14 masukan) sehingga sangat terjangkau ditangani langsung oleh pengurus manusia; pertanyaan anggota baru kelas 10 sering menyimpan kecemasan nilai sekolah seperti kasus A yang butuh kepekaan empatik manusia bukan jawaban otomatis; dan AI tidak memiliki otoritas memberi pengecualian jadwal atau mengubah kesepakatan lintas bidang Olympus.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Memisahkan peran komunikator manusia (pemegang kepercayaan & otoritas) dengan peran sistem pendukung AI secara tegas. Memperlakukan pembaca FAQ dan anggota A sebagai *persons* dengan beban ujian sekolah dan kerentanan nyata — bukan objek optimasi kepatuhan. |
+| Objective & state | Membedakan tujuan pada dua domain risiko: efisiensi & kejelasan lintas bidang pada Tugas A vs menjaga martabat, pilihan bebas, dan kepercayaan relasi pada Tugas B. Pada kasus A, keberhasilan bukan "A batal jeda", melainkan A merasa dihargai dan menjaga pintu relasi tetap terbuka untuk semester genap. |
+| Repertoire & language | Menerapkan *person-centered prompting* lengkap (menyebut karakter, fakta vs batas, instruksi `[PERLU KONFIRMASI]`, dan larangan mengarang), serta menggunakan 3 peran AI yang berbeda secara terukur (*Copilot, Translator, Mirror*) sambil menolak *Delegate*. |
+| Response & adaptation | Menemukan 4 penyimpangan serius dalam output AI (overpromise, kesalahan otoritas lintas bidang, CTA manipulatif, klaim privasi kabur) dan melakukan koreksi manual; lalu menyempurnakan draf lagi setelah Nadia dan Dimas mengoreksi jadwal PAS untuk sesi Fisika. Pada kasus A, audit *Mirror* membantu menghapus satu kalimat bernada mendesak sebelum terkirim. |
+| Agreement/action | Draf FAQ hasil revisi siap diajukan untuk pengesahan penayangan di kanal informasi anggota Olympus pada pertemuan evaluasi masa transisi (Minggu 15), dan status A dicatat sebagai jeda sementara resmi di catatan bidang Astronomi tanpa stigma. |
+| Relationship outcome | Anggota A mengungkapkan rasa lega dan niat kembali di semester genap — bukti *relationship ownership* tetap di tangan manusia. Nadia dan Dimas mempercayai draf FAQ karena kendali faktual dan batas otoritas mereka dijaga sejak draf awal. |
+
+## Penggunaan AI
+
+Halaman ini sendiri merupakan rancangan langsung eksperimen AI Minggu 14 (rincian prompt, output mentah, tabel 4 revisi, dan batas peran *Copilot/Translator/Mirror* versus *Human-only* terdokumentasi di bagian Evidence di atas). Satu hal tambahan yang tetap dijaga: penulisan analisis refleksi di bagian ini dilakukan sendiri oleh saya berdasarkan log kejadian 6–7 Desember 2023 tanpa meminta AI menilai performa saya sendiri.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+1. **Nadia (Sekretaris Umum Olympus, 7 Des):** *"Bagus kamu udah misahin mana alur Fisika mana Astronomi/Kimia tanpa ngaku-ngaku ini SOP resmi. Tinggal sesuaikan jadwal Fisika karena Dimas baru bisa jalan setelah PAS selesai."*
+2. **Anggota A (6 Des via WhatsApp):** *"Makasih kak udah dengerin dan nggak maksa aku bertahan atau nganggep aku gagal, semester genap nanti kalau jadwal ulangan udah aman aku pengen gabung lagi."*
+
+**Adaptation/replay:** Menyertakan baris tanggal validitas jadwal dan nama penanggung jawab tiap bidang di bagian paling bawah dokumen FAQ (*"Terakhir diverifikasi oleh Sekretaris Umum & Ketua Bidang: [Tanggal]"*) agar tidak muncul klaim abadi seperti output AI sebelumnya.
+
+**Next practice:** Membawa seluruh temuan dari Minggu 5 hingga Minggu 14 (data masa transisi, FAQ hasil revisi, catatan batas otoritas Nadia & Dimas, serta suara Damar/A) ke dalam **Capstone Performance (Minggu 15)** untuk menghasilkan keputusan final masa transisi yang menyeimbangkan aksi dan hubungan antar-stakeholder.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memisahkan tegas peran manusia vs AI dan membedakan Tugas A (risiko rendah–sedang) dengan Tugas B (DM A berisiko relasi tinggi) |
+| Objective & State | 4 | Objective dijaga berbasis *informed choice* (menerima pilihan jeda sementara A tanpa memaksa bertahan demi metrik); escalation & authority jelas |
+| Repertoire, Language & AI | 4 | Prompt person-centered lengkap, perbandingan output mentah vs 4 revisi manusia transparan, audit 7 risiko lengkap, dan alasan menolak *Delegate* kuat |
+| Response & Adaptation | 4 | Menolak 4 kesalahan output AI, mengoreksi nada mendesak lewat *Mirror* sebelum mengirim DM ke A, dan mengintegrasikan koreksi jadwal PAS dari Nadia/Dimas |
+| Agreement, Action & Relationship | 3 | A merasa aman mengambil jeda sementara dengan relasi baik dan draf FAQ siap dibawa ke rapat; namun *sign-off* final publikasi FAQ di kanal Olympus baru diputuskan pada pertemuan penutupan di Minggu 15 |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

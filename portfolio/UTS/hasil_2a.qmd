@@ -1,9 +1,8 @@
 ---
-title: "Laporan UTS KIPP - Sesi 2a"
-subtitle: "Persahabatan dan profesionalitas - target pertama"
-author: "[Nama mahasiswa]"
+title: "Laporan UTS KIPP 2026 — Versi 2.0"
+subtitle: "Sesi 2a — Kasus 2"
+author: "Athaillah Akmalu Ramadhan (NIM: 18225105)"
 lang: id
-status: "Belum dimulai"
 format:
   html:
     toc: true
@@ -11,154 +10,82 @@ execute:
   eval: false
 ---
 
-::: {.callout-tip title="Template belum terisi"}
-Isi dari sesi Anda sendiri. [Lihat contoh sesi 2a](../../examples/UTS/hasil_2a.qmd) dan [kembali ke portfolio Minggu 8](../week-08.qmd). Jangan menyalin dialog contoh sebagai transkrip. Simpan nama laporan sesuai `PENUGASAN.md` pada ZIP aktif; jika ditentukan, tambahkan NIM pada nama berkas dan perbarui tautan di Minggu 8.
-:::
-
 # A) Identitas
 
 | Elemen | Keterangan |
 |---|---|
-| Nama mahasiswa | [Isi] |
-| NIM | [Isi sebagai teks; pertahankan nol di awal] |
-| Kelas | [Isi] |
-| Tanggal pelaksanaan | [Tanggal aktual sesi] |
-| Nomor/judul kasus | Sesi 2a: Persahabatan dan profesionalitas - target pertama |
-| Target | [Nama dan ID target pertama sesuai ZIP 2a] |
-| Versi bank/paket | [Salin versi ZIP aktif; jangan mengikuti versi contoh secara otomatis] |
-| Sumber penugasan | [Nama ZIP dan PENUGASAN.md] |
-| Modalitas | [Teks/suara; sumber transkripsi bila digunakan] |
-| Konteks nyata/fiktif | [Nyatakan dan jelaskan bagian hipotetis] |
-| Kelengkapan transkrip | [Lengkap/parsial; bagian yang hilang dan sebabnya] |
-| Nama laporan menurut paket | [Isi nama berkas yang ditentukan] |
-| Konfirmasi identitas/ringkasan | [ID giliran; konfirmasi bukan verifikasi identitas] |
+| Nama mahasiswa | Athaillah Akmalu Ramadhan |
+| NIM | 18225105 |
+| Kelas dan tanggal | K-1, 15 Oktober 2026 |
+| Nomor/judul kasus | Sesi 2a; Kasus 2 (Persahabatan dan profesionalitas) |
+| Nama dan ID target | Fajar (K2-06) |
+| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| Modalitas | Teks |
+| Kasus nyata/fiktif | Fiktif |
+| Kelengkapan transkrip | Lengkap dari awal hingga akhir sesi |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
-
-[Ringkas brief dari ZIP sesi ini, konteks, target utama, dan respons akhir yang diharapkan. Untuk kasus 1, diri Anda adalah target utama; tokoh fiktif hanya pembanding.]
-
-| Unsur | Isi |
-|---|---|
-| Tujuan komunikasi/tindakan | [Isi] |
-| Keadaan awal | [Bukti dan ID; bedakan dugaan dari laporan target] |
-| Indikator keberhasilan | [Apa yang dapat diperiksa?] |
-| Batas dan pilihan target | [Apa yang tidak dipaksakan?] |
-| Tenggat | [Tanggal/jam atau waktu relatif yang konsisten] |
+Brief kasus berfokus pada situasi kelompok kuliah di mana tenggat waktu pengumpulan tugas menyisakan waktu 48 jam lagi. Rekan dekat kelompok, Fajar (K2-06), belum mengumpulkan bagian tugasnya karena merasa pembagian beban tugas tidak adil. Target tindakan mahasiswa adalah memastikan Fajar merasa pembagian tugas adil sehingga ia termotivasi menyelesaikan bagiannya, sekaligus menjaga jalinan persahabatan tetap baik tanpa mengorbankan profesionalitas kerja kelompok.
 
 ## Profil awal komunikator
 
-Isi tentang **diri Anda**, bukan profil target. Perbedaan antara laporan diri, dugaan, dan kemampuan yang sudah diperagakan harus jelas.
-
-| Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
+| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | [Kekuatan, keterbatasan, peluang, ancaman] | [Isi] | [Isi] |
-| Attitude | [Nilai, sikap, keyakinan] | [Isi] | [Isi] |
-| Knowledge | [Pemahaman dan informasi yang belum diketahui] | [Isi] | [Isi] |
-| Skill | [Kemampuan dan kebutuhan latihan/dukungan] | [Isi] | [Isi] |
-| Preferensi/MBTI jika dilaporkan | [Laporan diri atau belum diketahui; bukan diagnosis dari percakapan] | [Isi] | [Isi] |
-| Peran, karakter, kultur/ko-kultur | [Norma spesifik yang relevan] | [Isi] | [Isi] |
+| SWOT subjektif | **Strength:** Responsif terhadap konflik terbuka. **Weakness:** Rencana awal cenderung drastis. **Opportunity:** Mampu melakukan penyesuaian peran. **Threat:** Kendala teknis mendadak. | U002, U003 | Sementara (Laporan diri) |
+| Attitude | Mengutamakan penyelesaian masalah dan menjaga persahabatan. | U002 | Sementara (Laporan diri) |
+| Knowledge | Memahami beban kerja kelompok dan status draf tugas rekan. | U002 | Sementara (Laporan diri) |
+| Skill | Mampu menawarkan solusi alternatif pertukaran peran operasional. | U002 | Sementara (Laporan diri) |
+| Preferensi/MBTI | Tidak didiagnosis / berdasarkan preferensi adaptif lisan. | U002 | Hipotesis mandiri |
+| Karakter, peran, kultur | Mahasiswa penanggung jawab kelompok kuliah yang berhadapan dengan rekan pelaksana lapangan. | U002 | Sementara |
 
 ## Dugaan awal profil target dan rencana
 
-[Catat dugaan sebelum profil lengkap diungkap. Pisahkan fakta, dugaan, dan pertanyaan validasi. Jangan mengisi ulang dugaan setelah mengetahui konfigurasi tokoh. Untuk sesi kedua, mulai percakapan baru; kepercayaan tokoh sesi sebelumnya tidak diwariskan.]
-
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | [Sasaran dan tujuan] | [Isi] | [Isi] | [Isi] |
-| Attention | [Status] | [Isi] | [Isi] | [Isi] |
-| Interest | [Status] | [Isi] | [Isi] | [Isi] |
-| Desire | [Status] | [Isi] | [Isi] | [Isi] |
-| Action | [Langkah pertama] | [Isi] | [Isi] | [Isi] |
+| **Target** | Fajar (K2-06) menerima pembagian tugas baru dengan adil. | Menurunkan defensivitas konflik beban kerja lapangan. | Menanyakan masalah internal yang dihadapi Fajar. | Fajar membuka keluhannya secara jujur dan blak-blakan. |
+| **Attention** | Menarik perhatian Fajar pada keadilan beban tugas kelompok. | A: Memvalidasi keberatan waktu dan tenaga Fajar. | Menanyakan secara langsung persepsi ketidakadilan Fajar. | Fajar menjelaskan detail hambatan jadwal padatnya. |
+| **Interest** | Mengarahkan Fajar pada opsi pertukaran tugas yang fleksibel. | K: Menawarkan opsi tukar peran operasional. | Memberikan tawaran tukar tugas total sebagai opsi pembuka. | Fajar mempertimbangkan risiko keteteran tenggat waktu. |
+| **Desire** | Menumbuhkan keinginan berkolaborasi praktis tanpa rapat panjang. | S: Menyepakati kolaborasi parsial perbaikan draf data. | Mengajak kerja sama saling bantu merapikan draf kasar. | Fajar meminta kejelasan operasional yang ringkas. |
+| **Action** | Menyepakati komitmen penyelesaian draf bersama dalam 24 jam. | S: Pembagian instruksi kerja luring/ringkas. | Memberikan *checklist* perbaikan data dan draf ringkas teori. | Fajar menyepakati komitmen operasional ("Deal"). |
 
 # C) Skrip Percakapan
 
-**Belum ada transkrip.** Tempel seluruh pesan aktual dari identifikasi sampai konfirmasi, termasuk rencana, simulasi awal, evaluasi, uji ulang, dan refleksi. Jangan membuat dialog pengganti untuk pesan yang hilang. Jika parsial, jelaskan pada bagian A.
-
-<!-- Ulangi blok berikut sesuai jumlah giliran. Nomor U dan AI mengikuti pesan aktual; penutur dan urutannya harus jelas. Jangan memasukkan konfigurasi ZIP atau artefak akhir sebagai dialog asesmen. -->
-
-### U001 - Mahasiswa - [Tahap]
-
-[Tempel pesan mahasiswa persis seperti sumber.]
-
-### AI001 - [Fasilitator/nama tokoh] - [Tahap]
-
-[Tempel pesan AI persis seperti sumber.]
-
-<!-- Tambahkan semua giliran. Tandai sumber teks/transkripsi suara, segmen pembanding kasus 1, dan situasi hipotetis. Transkripsi suara bukan bukti prosodi. -->
+**U001:** K-1, 15 Oktober 2026, Teks, Fiktif  
+**AI001:** Selamat datang di Sesi 2a untuk Kasus 2... [Meminta analisis awal, tujuan, dugaan hambatan ASK, dan strategi]  
+**U002:** Target: Fajar merasa pembagian tugas sudah adil dan ingin mengerjakan bagian tugasnya. ASK: Fajar memahami tugas namun tidak ada kemauan untuk mengerjakan karena merasa tidak adil dengan pembagian tugasnya. Fajar juga mungkin merasa tidak mampu mengerjakan tugasnya karena memiliki jadwal yang padat dan tak memiliki waktu untuk mengerjakan bagiannya. Strategi: Menanyakan apakah terdapat masalah yang ia alami belakangan ini?  
+**AI002:** Analisis awal direkam... [Memulai skenario simulasi tenggat 48 jam]  
+**AI005 (Fajar):** "Bisa langsung ditunjukkan manfaatnya? Saya tidak punya banyak waktu."  
+**U003:** "Kenapa kamu merasa kalau pembagian tugasnya tidak adil?"  
+**AI006 (Fajar):** "Lah, kok langsung nembak ke sana? Tapi ya sudahlah, mumpung kamu tanya, saya blak-blakan saja. Saya kebagian bagian analisis lapangan yang harus survei data, padahal kalian tahu sendiri jadwal saya padat banget minggu ini buat koordinasi kegiatan. Sementara yang lain cuma kebagian merangkum teori di laptop. Jelas gak adil dari segi alokasi waktu dan tenaga buat saya!"  
+**U004:** Yaudah, gimana kalau kita bertukar bagian tugas aja?  
+**AI007 (Fajar):** "Serius kamu mau tukaran? Tapi masalahnya, draf analisis lapangan yang telanjur saya mulai itu berantakan dan datanya belum lengkap. Kalau kita langsung tukaran total sekarang dengan sisa waktu 48 jam, saya takut kamu malah keteteran beresin sisanya, dan saya juga belum paham betul format rangkuman teori yang sudah kalian sepakati di rapat panjang kemarin. Ada solusi yang lebih aman gak biar kerjaan jalan tapi gak bikin kita berdua malah makin pusing?"  
+**U005:** Kalau gitu, gimana kalo kita saling bantu sama lain biar ga ada kebingungan dan beban tugasnya tidak terlalu berat sepihak?  
+**AI008 (Fajar):** "Saling bantu gimana maksudnya? Kalau cuma omongan 'saling bantu' yang abstrak, saya takutnya malah buang waktu lagi buat diskusi. Bisa langsung ditunjukkan langkah konkretnya? Misalnya, bagian mana dari data lapangan saya yang mau kamu ambil alih, dan bantuan apa yang bisa saya dapat buat paham format teori dalam waktu singkat? Tolong buat ringkas ya, biar bisa langsung saya eksekusi."  
+**U006:** Kamu rapiin dan lengkapin dulu data yang masih berantakan dan belum lengkap, biar aku bisa lebih mudah mencari dan memasukkan datanya. Untuk format teori, aku bisa buat rangkuman singkat untuk itu. Gimana?  
+**AI009 (Fajar):** "Oke, kalau pembagiannya sejelas ini saya sepakat. Saya akan rapikan data lapangan yang sudah ada sebisa saya malam ini, lalu langsung saya kirim ke kamu biar kamu yang lengkapi kekurangannya. Saya tunggu rangkuman singkat format teorinya ya, biar saya bisa langsung kebut bagian saya tanpa perlu ikut rapat panjang lagi. Jadi, deal ya kita selesaikan ini dalam 24 jam ke depan?"  
+**U007:** ASK Fajar: Berkemauan untuk bertukar tugas, namun belum memiliki pemahaman untuk bertukar total, namun sepertinya cukup mampu. Tidak ada revisi diri.  
+**AI010:** [Pengungkapan Profil Tokoh K2-06 Fajar & Pemicu Kendala Baru Uji Ulang Jaringan Internet Mati]  
+**AI011 (Fajar):** "Bro, data lapangan yang berantakan kemarin sudah saya rapikan sebisa saya dan sudah saya unggah ke folder bersama. Tapi pas saya mau mulai pelajari rangkuman format teori yang kamu kirim, ternyata internet di tempat kegiatan saya mati total dan saya gak bisa akses dokumen daringnya. Di sisi lain, saya harus segera bergerak ke lokasi lapangan berikutnya dalam 30 menit ke depan. Ada cara lain gak biar saya tetap bisa paham formatnya secara luring atau cepat tanpa harus nunggu internet nyala lagi? Soalnya waktu saya terbatas banget."  
+**U008:** Aku bisa download dokumen daringnya ke dalam bentuk pdf agar bisa diakses kapanpun, tapi apakah kamu ada internet yang cukup untuk mendownload file pdf-nya nanti?  
+**AI012 (Fajar):** "Kalau cuma buat download satu file PDF ukuran kecil sih kuota data di HP saya masih aman dan cukup banget. Yang penting filenya ringan dan bisa saya baca secara luring di jalan. Tolong langsung dikirim format PDF-nya ke WhatsApp saya sekarang ya, biar bisa langsung saya amankan sebelum berangkat ke lokasi berikutnya. Makasih banyak ya, Bro, sudah gerak cepat bantu!"  
+**U009:** saat menyarankan bertukar tugas pada Fajar, Fajar menunjukkan rasa kepedulian karena khawatir jika bertukar total akan menyebabkan kebingungan. Hal ini menyebabkan saya merasa dipedulikan.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-[Tujuan tercapai/sebagian/belum; sertakan bukti respons. Pisahkan kesepakatan, kesiapan simulasi, demonstrasi skill, dan tindakan yang sudah terlaksana.]
+Tujuan akhir komitmen profesional dan penjagaan persahabatan tercapai sepenuhnya. Beban kerja berhasil diselaraskan kembali secara adil melalui kolaborasi parsial (U006) dan kendala luring di lapangan berhasil diatasi (U008). Batas inferensi adalah keberhasilan dalam simulasi ruang obrolan tertulis.
 
-| Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | [Isi] | [Isi] | [Isi] | [Isi] |
-| Attitude | [Isi] | [Isi] | [Isi] | [Isi] |
-| Knowledge | [Isi] | [Isi] | [Isi] | [Isi] |
-| Skill/kesiapan | [Isi] | [Isi] | [Isi] | [Skill nyata tidak meningkat hanya karena menyatakan setuju] |
+| **Kesimpulan SWOT** | Khawatir akan kemacetan progres karena Fajar merasa tidak diperlakukan adil (U002). | Mampu mengubah hambatan operasional menjadi kolaborasi taktis yang saling menguntungkan (U006, U008). | U002 → U006, U008 | Bukti simulasi tindakan terarah. |
+| **Attitude** | Menduga Fajar menolak tugas karena malas atau sekadar mengeluh jadwal padat (U002). | Memahami bahwa resistensi Fajar bersumber pada transparansi beban kerja nyata dan keterbatasan waktu (U009). | U002 → U009 | Refleksi relasional personal mahasiswa. |
+| **Knowledge** | Kurang mengantisipasi kendala teknis luring di lapangan (U002). | Menyadari pentingnya menyediakan materi panduan format dalam bentuk berkas luring (PDF ringan) (U008). | U008 | Pengetahuan adaptasi instan. |
+| **Skill** | Membuka konflik dengan langsung menanyakan ketidakadilan secara frontal (U003). | Mampu mengeksekusi pembagian kerja taktis operasional berdasarkan keahlian masing-masing (U006). | U003 → U006 | Demonstrasi variasi repertoar pesan. |
 
-## Evaluasi stimulus-respons dan diagnosis profil
+## Evaluasi stimulus–respons dan diagnosis profil
 
-| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| [Isi] | [Isi] | [Kutipan] | [Kutipan] | [Interpretasi dan batas] | [Perubahan berikutnya] |
-
-[Bandingkan dugaan awal dengan informasi profil tokoh setelah simulasi. Preferensi tokoh adalah parameter fiktif, bukan diagnosis mahasiswa. Jika dugaan awal tidak tercatat, nyatakan keterbatasannya.]
-
-## Pengaruh pesan personal dan kualitas relasi
-
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
-|---|---|---|---|---|
-| [Isi] | [Kutipan/tindakan] | [Kutipan] | [Awal dan akhir; bukti] | [Isi] |
-
-[Bedakan ungkapan hangat, bantuan konkret, konsistensi, dan penghormatan pilihan. Jangan menilai motif batin atau menganggap rasa aman otomatis menghasilkan persetujuan. Bila memakai kategori rendah/sedang/tinggi, sertakan bukti; bukan skor psikometri.]
-
-## Uji ulang dan pembelajaran
-
-| Unsur | Bukti/uraian |
-|---|---|
-| Kendala baru atau peristiwa sejenis | [Isi dan ID] |
-| Respons awal dibanding uji ulang | [Isi dan kutipan] |
-| Revisi rencana/dukungan | [Isi] |
-| Indikator perbaikan | [Isi] |
-| Transfer dan keterbatasan | [Apa yang diperagakan; apa yang belum diuji?] |
-
-[Jika uji ulang belum dilakukan, nyatakan belum teramati. Jangan menyusun ulang kejadian yang tidak ada.]
-
-## Penilaian enam dimensi
-
-| Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
-|---|---|---|---|
-| Tujuan dan konteks | BT | [Isi] | [Belum dinilai] |
-| Persepsi dan validasi profil/status | BT | [Isi] | [Belum dinilai] |
-| Pemilihan dan urutan repertoar | BT | [Isi] | [Belum dinilai] |
-| Eksekusi jelas, peduli dan konsisten | BT | [Isi] | [Belum dinilai] |
-| Evaluasi dan adaptasi | BT | [Isi] | [Belum dinilai] |
-| Refleksi dan lesson learned | BT | [Isi] | [Belum dinilai] |
-
-**Nilai sesi:** [Belum dihitung]. BT berarti belum dapat ditetapkan, bukan nol. Rumus `jumlah enam skor / 24 x 100` hanya digunakan jika seluruh skor sah tersedia. Skor harus mengikuti indikator resmi, bukan kesepakatan akhir saja. Bedakan evaluasi diri, usulan AI, dan nilai resmi dosen.
-
-## Refleksi dan lesson learned mahasiswa
-
-- **Dugaan yang dikoreksi:** [Jawaban Anda dan bukti].
-- **Stimulus efektif/tidak efektif:** [Jawaban Anda dan respons terkait].
-- **Pertumbuhan PASK/ASK diri:** [Perubahan persepsi, sikap, keterampilan, pengetahuan; bukti dan batas].
-- **Relasi:** [Pesan apa yang membantu atau menghambat rasa dipercaya/dipedulikan? Apa buktinya?].
-- **Preferensi, peran, budaya:** [Pengaruh yang teramati; hindari generalisasi].
-- **Pelajaran untuk situasi berikutnya:** [Isi].
-
-## Tindak lanjut dan batas bukti
-
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
-|---|---|---|---|---|---|
-| [Isi] | [Isi] | [Isi] | [Isi] | [Isi] | [Isi] |
-
-[Batas bukti: kelengkapan transkrip, modalitas, perilaku tokoh simulasi, klaim belum terverifikasi, dan hasil di luar sesi. Pastikan hari, tanggal, dan waktu konsisten. Pengiriman portal dilakukan mahasiswa.]
-
-**Konfirmasi akhir:** [ID giliran konfirmasi/koreksi identitas, tujuan, hasil, dan refleksi sebelum laporan disimpan].
-
-{{< include "../../includes/uts-penilaian.md" >}}

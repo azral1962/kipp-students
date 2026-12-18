@@ -1,9 +1,8 @@
 ---
-title: "Laporan UTS KIPP - Sesi 3a"
-subtitle: "Menawarkan solusi TI dan AI - target pertama"
-author: "[Nama mahasiswa]"
+title: "Laporan UTS KIPP 2026 — Versi 2.0"
+subtitle: "Sesi 3a — Kasus 3"
+author: "Athaillah Akmalu Ramadhan (NIM: 18225105)"
 lang: id
-status: "Belum dimulai"
 format:
   html:
     toc: true
@@ -11,154 +10,65 @@ execute:
   eval: false
 ---
 
-::: {.callout-tip title="Template belum terisi"}
-Isi dari sesi Anda sendiri. [Lihat contoh sesi 3a](../../examples/UTS/hasil_3a.qmd) dan [kembali ke portfolio Minggu 8](../week-08.qmd). Jangan menyalin dialog contoh sebagai transkrip. Simpan nama laporan sesuai `PENUGASAN.md` pada ZIP aktif; jika ditentukan, tambahkan NIM pada nama berkas dan perbarui tautan di Minggu 8.
-:::
-
 # A) Identitas
 
 | Elemen | Keterangan |
 |---|---|
-| Nama mahasiswa | [Isi] |
-| NIM | [Isi sebagai teks; pertahankan nol di awal] |
-| Kelas | [Isi] |
-| Tanggal pelaksanaan | [Tanggal aktual sesi] |
-| Nomor/judul kasus | Sesi 3a: Menawarkan solusi TI dan AI - target pertama |
-| Target | [Nama dan ID customer sesuai ZIP 3a] |
-| Versi bank/paket | [Salin versi ZIP aktif; jangan mengikuti versi contoh secara otomatis] |
-| Sumber penugasan | [Nama ZIP dan PENUGASAN.md] |
-| Modalitas | [Teks/suara; sumber transkripsi bila digunakan] |
-| Konteks nyata/fiktif | [Nyatakan dan jelaskan bagian hipotetis] |
-| Kelengkapan transkrip | [Lengkap/parsial; bagian yang hilang dan sebabnya] |
-| Nama laporan menurut paket | [Isi nama berkas yang ditentukan] |
-| Konfirmasi identitas/ringkasan | [ID giliran; konfirmasi bukan verifikasi identitas] |
+| Nama mahasiswa | Athaillah Akmalu Ramadhan |
+| NIM | 18225105 |
+| Kelas dan tanggal | K-1, 15 Oktober 2026 |
+| Nomor/judul kasus | Sesi 3a; Kasus 3 (Menawarkan solusi TI dan AI) |
+| Nama dan ID target | Elsa (K3-05) |
+| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| Modalitas | Teks |
+| Kasus nyata/fiktif | Fiktif |
+| Kelengkapan transkrip | Lengkap dari awal hingga akhir sesi |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
-
-[Ringkas brief dari ZIP sesi ini, konteks, target utama, dan respons akhir yang diharapkan. Untuk kasus 1, diri Anda adalah target utama; tokoh fiktif hanya pembanding.]
-
-| Unsur | Isi |
-|---|---|
-| Tujuan komunikasi/tindakan | [Isi] |
-| Keadaan awal | [Bukti dan ID; bedakan dugaan dari laporan target] |
-| Indikator keberhasilan | [Apa yang dapat diperiksa?] |
-| Batas dan pilihan target | [Apa yang tidak dipaksakan?] |
-| Tenggat | [Tanggal/jam atau waktu relatif yang konsisten] |
+Brief kasus berfokus pada situasi pengelolaan usaha di mana pemilik usaha, Elsa (K3-05), kewalahan menangani pertanyaan pelanggan yang berulang dan pesanan yang sering tercecer akibat keterbatasan tenaga kerja. Target tindakan mahasiswa adalah menawarkan solusi otomatisasi TI/AI yang mampu meringankan beban kerja operasional, sekaligus meyakinkan Elsa bahwa sistem baru ini tetap mempertahankan nilai keramahan dan sentuhan personal layanan pelanggan sebagai ciri khas usahanya.
 
 ## Profil awal komunikator
 
-Isi tentang **diri Anda**, bukan profil target. Perbedaan antara laporan diri, dugaan, dan kemampuan yang sudah diperagakan harus jelas.
-
-| Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
+| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | [Kekuatan, keterbatasan, peluang, ancaman] | [Isi] | [Isi] |
-| Attitude | [Nilai, sikap, keyakinan] | [Isi] | [Isi] |
-| Knowledge | [Pemahaman dan informasi yang belum diketahui] | [Isi] | [Isi] |
-| Skill | [Kemampuan dan kebutuhan latihan/dukungan] | [Isi] | [Isi] |
-| Preferensi/MBTI jika dilaporkan | [Laporan diri atau belum diketahui; bukan diagnosis dari percakapan] | [Isi] | [Isi] |
-| Peran, karakter, kultur/ko-kultur | [Norma spesifik yang relevan] | [Isi] | [Isi] |
+| SWOT subjektif | **Strength:** Penenang situasi krisis dan konsisten mendampingi. **Weakness:** Penawaran awal logistik (pelatihan gratis) kurang presisi. **Opportunity:** Mampu menyusun pembagian kerja hibrida (mesin-manusia). **Threat:** Stres emosional staf senior saat uji coba di jam sibuk. | U002, U008 | Sementara (Laporan diri) |
+| Attitude | Mengedepankan rasa aman pelanggan, kesinambungan bisnis, dan komitmen kehadiran fisik. | U002 | Sementara (Laporan diri) |
+| Knowledge | Memahami dasar alokasi beban kerja otomatisasi serta eskalasi pengawasan manual. | U002 | Sementara (Laporan diri) |
+| Skill | Mampu memberikan jaminan verbal penenang kendala operasional transisi sistem. | U008 | Sementara (Laporan diri) |
+| Preferensi/MBTI | Tidak didiagnosis / berdasarkan gaya komunikasi menenangkan-mendampingi. | U002 | Laporan diri |
+| Karakter, peran, kultur | Mahasiswa konsultan solusi TI yang berfokus pada mitigasi risiko psikologis pelanggan tradisional. | U002 | Sementara |
 
 ## Dugaan awal profil target dan rencana
 
-[Catat dugaan sebelum profil lengkap diungkap. Pisahkan fakta, dugaan, dan pertanyaan validasi. Jangan mengisi ulang dugaan setelah mengetahui konfigurasi tokoh. Untuk sesi kedua, mulai percakapan baru; kepercayaan tokoh sesi sebelumnya tidak diwariskan.]
+[Catat sebelum pengungkapan profil; untuk kasus 3 target utama adalah pelanggan fiktif Elsa. Pisahkan fakta, dugaan, dan pertanyaan validasi.]
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | [Sasaran dan tujuan] | [Isi] | [Isi] | [Isi] |
-| Attention | [Status] | [Isi] | [Isi] | [Isi] |
-| Interest | [Status] | [Isi] | [Isi] | [Isi] |
-| Desire | [Status] | [Isi] | [Isi] | [Isi] |
-| Action | [Langkah pertama] | [Isi] | [Isi] | [Isi] |
+| **Target** | Elsa menerima uji coba implementasi sistem otomatisasi pesanan skala kecil. | Mengatasi ketakutan hilangnya sentuhan ramah manusia. | Menanyakan kabar pengelolaan usaha yang dijalankan Elsa. | Elsa langsung membuka kekhawatiran perubahan sistem. |
+| **Attention** | Menenangkan kecemasan awal target terhadap perubahan radikal. | A: Memvalidasi kebutuhan bertahap tanpa merombak total. | Mengajukan opsi pencarian solusi tanpa mengubah sistem dasar. | Elsa mempertanyakan cara meringankan pesanan tercecer. |
+| **Interest** | Mengarahkan target pada konsep hibrida pengawasan staf. | K: Menjelaskan pembagian peran supervisor manusia vs mesin. | Mengusulkan otomatisasi tugas rutin dengan retensi agen manusia. | Elsa mempertanyakan kejelasan mekanisme alur eskalasi. |
+| **Desire** | Menumbuhkan keinginan mencoba melalui skema pelatihan terarah. | S: Menyepakati pendampingan implementasi langsung di lapangan. | Menjelaskan peran supervisor penanggung jawab kendala data. | Elsa meminta jaminan pelatihan dan uji coba bertahap. |
+| **Action** | Mengeksekusi uji coba pendampingan langsung dan meredakan panik staf. | S: Menghadirkan jaminan fisik kehadiran konsultan di lokasi. | Menawarkan draf sistem sederhana disertai jaminan kehadiran besok. | Elsa menyepakati draf dan menentukan jadwal ("Deal"). |
 
 # C) Skrip Percakapan
 
-**Belum ada transkrip.** Tempel seluruh pesan aktual dari identifikasi sampai konfirmasi, termasuk rencana, simulasi awal, evaluasi, uji ulang, dan refleksi. Jangan membuat dialog pengganti untuk pesan yang hilang. Jika parsial, jelaskan pada bagian A.
-
-<!-- Ulangi blok berikut sesuai jumlah giliran. Nomor U dan AI mengikuti pesan aktual; penutur dan urutannya harus jelas. Jangan memasukkan konfigurasi ZIP atau artefak akhir sebagai dialog asesmen. -->
-
-### U001 - Mahasiswa - [Tahap]
-
-[Tempel pesan mahasiswa persis seperti sumber.]
-
-### AI001 - [Fasilitator/nama tokoh] - [Tahap]
-
-[Tempel pesan AI persis seperti sumber.]
-
-<!-- Tambahkan semua giliran. Tandai sumber teks/transkripsi suara, segmen pembanding kasus 1, dan situasi hipotetis. Transkripsi suara bukan bukti prosodi. -->
-
-# D) Hasil, Evaluasi, dan Refleksi
-
-## Hasil tujuan dan perubahan SWOT/ASK
-
-[Tujuan tercapai/sebagian/belum; sertakan bukti respons. Pisahkan kesepakatan, kesiapan simulasi, demonstrasi skill, dan tindakan yang sudah terlaksana.]
-
-| Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
-|---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | [Isi] | [Isi] | [Isi] | [Isi] |
-| Attitude | [Isi] | [Isi] | [Isi] | [Isi] |
-| Knowledge | [Isi] | [Isi] | [Isi] | [Isi] |
-| Skill/kesiapan | [Isi] | [Isi] | [Isi] | [Skill nyata tidak meningkat hanya karena menyatakan setuju] |
-
-## Evaluasi stimulus-respons dan diagnosis profil
-
-| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
-|---|---|---|---|---|---|
-| [Isi] | [Isi] | [Kutipan] | [Kutipan] | [Interpretasi dan batas] | [Perubahan berikutnya] |
-
-[Bandingkan dugaan awal dengan informasi profil tokoh setelah simulasi. Preferensi tokoh adalah parameter fiktif, bukan diagnosis mahasiswa. Jika dugaan awal tidak tercatat, nyatakan keterbatasannya.]
-
-## Pengaruh pesan personal dan kualitas relasi
-
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
-|---|---|---|---|---|
-| [Isi] | [Kutipan/tindakan] | [Kutipan] | [Awal dan akhir; bukti] | [Isi] |
-
-[Bedakan ungkapan hangat, bantuan konkret, konsistensi, dan penghormatan pilihan. Jangan menilai motif batin atau menganggap rasa aman otomatis menghasilkan persetujuan. Bila memakai kategori rendah/sedang/tinggi, sertakan bukti; bukan skor psikometri.]
-
-## Uji ulang dan pembelajaran
-
-| Unsur | Bukti/uraian |
-|---|---|
-| Kendala baru atau peristiwa sejenis | [Isi dan ID] |
-| Respons awal dibanding uji ulang | [Isi dan kutipan] |
-| Revisi rencana/dukungan | [Isi] |
-| Indikator perbaikan | [Isi] |
-| Transfer dan keterbatasan | [Apa yang diperagakan; apa yang belum diuji?] |
-
-[Jika uji ulang belum dilakukan, nyatakan belum teramati. Jangan menyusun ulang kejadian yang tidak ada.]
-
-## Penilaian enam dimensi
-
-| Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
-|---|---|---|---|
-| Tujuan dan konteks | BT | [Isi] | [Belum dinilai] |
-| Persepsi dan validasi profil/status | BT | [Isi] | [Belum dinilai] |
-| Pemilihan dan urutan repertoar | BT | [Isi] | [Belum dinilai] |
-| Eksekusi jelas, peduli dan konsisten | BT | [Isi] | [Belum dinilai] |
-| Evaluasi dan adaptasi | BT | [Isi] | [Belum dinilai] |
-| Refleksi dan lesson learned | BT | [Isi] | [Belum dinilai] |
-
-**Nilai sesi:** [Belum dihitung]. BT berarti belum dapat ditetapkan, bukan nol. Rumus `jumlah enam skor / 24 x 100` hanya digunakan jika seluruh skor sah tersedia. Skor harus mengikuti indikator resmi, bukan kesepakatan akhir saja. Bedakan evaluasi diri, usulan AI, dan nilai resmi dosen.
-
-## Refleksi dan lesson learned mahasiswa
-
-- **Dugaan yang dikoreksi:** [Jawaban Anda dan bukti].
-- **Stimulus efektif/tidak efektif:** [Jawaban Anda dan respons terkait].
-- **Pertumbuhan PASK/ASK diri:** [Perubahan persepsi, sikap, keterampilan, pengetahuan; bukti dan batas].
-- **Relasi:** [Pesan apa yang membantu atau menghambat rasa dipercaya/dipedulikan? Apa buktinya?].
-- **Preferensi, peran, budaya:** [Pengaruh yang teramati; hindari generalisasi].
-- **Pelajaran untuk situasi berikutnya:** [Isi].
-
-## Tindak lanjut dan batas bukti
-
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
-|---|---|---|---|---|---|
-| [Isi] | [Isi] | [Isi] | [Isi] | [Isi] | [Isi] |
-
-[Batas bukti: kelengkapan transkrip, modalitas, perilaku tokoh simulasi, klaim belum terverifikasi, dan hasil di luar sesi. Pastikan hari, tanggal, dan waktu konsisten. Pengiriman portal dilakukan mahasiswa.]
-
-**Konfirmasi akhir:** [ID giliran konfirmasi/koreksi identitas, tujuan, hasil, dan refleksi sebelum laporan disimpan].
-
-{{< include "../../includes/uts-penilaian.md" >}}
+**U001:** K-1, 15 Oktober 2026, Teks, Fiktif  
+**AI001:** Selamat datang di Sesi 3a untuk Kasus 3... [Meminta analisis awal, tujuan, dugaan hambatan ASK, dan strategi]  
+**U002:** Tujuan: Membantuan atau menawarkan solusi untuk Elsa agar tidak terlalu kewalahan menangani pertanyaan berulang. Dugaan ASK awal: mau dan mampu, tapi tidak paham atau mengerti cara menangani pertanyaan berulang. Strategi awal: menanyakan bagaimana kabar usaha yang ia kelola  
+**AI002:** Analisis awal direkam... [Memulai skenario simulasi keluhan pelanggan]  
+**AI005 (Elsa):** "Saya khawatir orang lain justru kesulitan kalau kita mengubah ini."  
+**U003:** kalau begitu, kita bisa mencari solusi yang tidak memerlukan kita untuk mengubah ini  
+**AI006 (Elsa):** "Maksudnya bagaimana ya? Kalau tidak mengubah sistem yang sekarang, pesanan-pesanan pelanggan kami yang sering tercecer ini akan tetap sulit tertangani, dan tenaga kami juga terbatas sekali untuk membalas pertanyaan yang itu-itu saja setiap hari. Tapi kalau harus pakai sistem otomatisasi atau AI yang canggih, saya takut sentuhan personal dan pelayanan ramah yang selama ini jadi ciri khas usaha kami malah hilang dan bikin pelanggan tidak nyaman. Memangnya ada solusi yang tetap mempertahankan cara kerja kami tapi bisa meringankan beban operasional?"  
+**U004:** jika kekhawatiranmu adalah kehilangan sentuhan personal, kita bisa tetap mempekerjakan personel untuk bagian yang berinteraksi dengan pelanggan. Untuk pekerjaan berulang atau penerimaan pesanan, bisa kita serahkan kepada mesin/AI. Dengan begitu, kita akan tetap memiliki kesan pelayanan ramah, tetapi dengan lebih sedikit workload karena sebagian pekerjaan sudah diotomatisasi oleh mesin/AI  
+**AI007 (Elsa):** "Mendengar kalau layanan manusia tetap dipertahankan untuk interaksi langsung membuat saya sedikit lebih tenang. Tapi jujur saja, saya masih belum kebayang bagaimana pembagian kerjanya di lapangan. Ketika mesin atau AI menerima pesanan pelanggan secara otomatis, bagaimana caranya staf saya tahu kalau ada pesanan yang masuk atau butuh penanganan khusus jika terjadi masalah? Saya khawatir proses transisi dari mesin ke petugas kami di belakang layar malah jadi membingungkan bagi staf yang terbiasa dengan cara manual."  
+**U005:** tentunya, kita tidak akan sepenuhnya menyerahkan pekerjaan teknis kepada mesin/AI. Kita akan menempatkan beberapa personel/orang untuk menjadi supervisor/pengawas yang akan mengawasi pekerjaan AI tersebut. Jadi, jika terjadi masalah, kita bisa langsung mengetahuinya dan dapat menyelesaikannya secepatnya  
+**AI008 (Elsa):** "Oh, jadi sistemnya seperti itu ya? Ada staf kami yang bertindak sebagai supervisor untuk mengawasi dan langsung mengambil alih kalau ada kendala pada sistem otomatisnya. Itu masuk akal dan membuat saya merasa lebih aman untuk mencobanya. Tapi, karena staf kami sama sekali belum pernah menyentuh sistem TI atau AI seperti ini, saya khawatir mereka akan kesulitan dan bingung di awal. Apakah ada program pelatihan atau pendampingan langsung untuk kami selama masa transisi ini? Dan bagaimana kita bisa menguji sistem ini dalam skala kecil dulu tanpa mengganggu layanan pelanggan yang sudah berjalan?"  
+**U006:** terdapat beberapa pelatihan gratis yang tersedia di internet. Jika kalian mau, aku dapat mencarikannya untukmu agar kamu bisa memberikan dan mengajarkannya kepada staf-stafmu. Kita juga tidak perlu langsung merombak secara total, kita bisa melakukannya secara bertahap. Kita bisa memulai pada 1 pekerjaan untuk AI untuk pertama kalinya. Jika staf sudah paham dan terbiasa, kita bisa memperluas cakupan pekerjaan AI agar beban pekerjaan para staf tidak terlalu berlebih  
+**AI009 (Elsa):** "Kalau solusinya bertahap mulai dari satu pekerjaan dulu dan ada pelatihan, saya sangat tertarik untuk mencoba. Tapi kalau staf saya diminta belajar mandiri lewat video internet gratisan tanpa didampingi, saya khawatir mereka kesulitan bertanya kalau bingung di tengah jalan. Bagaimana kalau langkah pertamanya kamu yang bantu buatkan satu sistem otomatisasi sederhana untuk pesanan tercecer itu, lalu kamu dampingi staf saya langsung saat uji coba besok? Kalau kamu bersedia mendampingi langsung, kita deal untuk mulai besok."  
+**U007:** Elsa yang pada awalnya sangat enggan menggunakan AI karena takut sentuhan personal yang menjadi ciri khas perusahaannya akan menghilang, setelah diberikan saran dan sedikit persuasi, kini menjadi lebih terbuka terhadap AI. Elsa menjadi lebih paham mengenai kegunaan mesin/AI. Tidak ada revisi diri.  
+**AI010:** [Pengungkapan Profil Tokoh K3-05 Elsa & Pemicu Kendala Baru Staf Senior Menangis Bingung Tombol Verifikasi]  
+**AI011 (Elsa):** "Aduh, maaf ya, staf senior saya sampai tertekan seperti ini karena belum terbiasa dengan sistem baru. Saya jadi panik dan kepikiran untuk kembali ke cara manual saja dulu hari ini supaya pesanan pelanggan tidak berantakan di jam sibuk ini. Bagaimana ini? Apa ada langkah penyelamatan darurat yang cepat tanpa membuat staf saya makin stres?"  
+**U008:** menurutku, kita tidak perlu langsung kembali ke cara manual, anggap saja ini sebagai salah satu proses yang diperlukan untuk bertransisi. Kamu tidak perlu panik, aku ada disini untuk mengawasi juga untuk membimbing kalian jika-jika terjadi kejadian seperti ini  
+**AI012 (Elsa):** "Mendengar kamu tenang dan menegaskan kalau kamu ada di sini untuk membimbing kami membuat saya merasa jauh lebih tenang, terima kasih banyak. Staf senior saya juga sepertinya mulai reda paniknya setelah tahu kita tidak dibiarkan sendirian menghadapi eror ini. Baiklah, kalau begitu mohon bantuannya untuk menuntun staf saya pelan-pelan ya pada bagian tombol verifikasi tadi, biar kami bisa melanjutkan uji cobanya dengan rasa aman."  

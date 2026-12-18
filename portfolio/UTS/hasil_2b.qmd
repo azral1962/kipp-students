@@ -1,9 +1,8 @@
 ---
-title: "Laporan UTS KIPP - Sesi 2b"
-subtitle: "Persahabatan dan profesionalitas - target kedua"
-author: "[Nama mahasiswa]"
+title: "Laporan UTS KIPP 2026 — Versi 2.0"
+subtitle: "Sesi 2b — Kasus 2"
+author: "Athaillah Akmalu Ramadhan (NIM: 18225105)"
 lang: id
-status: "Belum dimulai"
 format:
   html:
     toc: true
@@ -11,154 +10,84 @@ execute:
   eval: false
 ---
 
-::: {.callout-tip title="Template belum terisi"}
-Isi dari sesi Anda sendiri. [Lihat contoh sesi 2b](../../examples/UTS/hasil_2b.qmd) dan [kembali ke portfolio Minggu 8](../week-08.qmd). Jangan menyalin dialog contoh sebagai transkrip. Simpan nama laporan sesuai `PENUGASAN.md` pada ZIP aktif; jika ditentukan, tambahkan NIM pada nama berkas dan perbarui tautan di Minggu 8.
-:::
-
 # A) Identitas
 
 | Elemen | Keterangan |
 |---|---|
-| Nama mahasiswa | [Isi] |
-| NIM | [Isi sebagai teks; pertahankan nol di awal] |
-| Kelas | [Isi] |
-| Tanggal pelaksanaan | [Tanggal aktual sesi] |
-| Nomor/judul kasus | Sesi 2b: Persahabatan dan profesionalitas - target kedua |
-| Target | [Nama dan ID target kedua sesuai ZIP 2b; berbeda dari 2a] |
-| Versi bank/paket | [Salin versi ZIP aktif; jangan mengikuti versi contoh secara otomatis] |
-| Sumber penugasan | [Nama ZIP dan PENUGASAN.md] |
-| Modalitas | [Teks/suara; sumber transkripsi bila digunakan] |
-| Konteks nyata/fiktif | [Nyatakan dan jelaskan bagian hipotetis] |
-| Kelengkapan transkrip | [Lengkap/parsial; bagian yang hilang dan sebabnya] |
-| Nama laporan menurut paket | [Isi nama berkas yang ditentukan] |
-| Konfirmasi identitas/ringkasan | [ID giliran; konfirmasi bukan verifikasi identitas] |
+| Nama mahasiswa | Athaillah Akmalu Ramadhan |
+| NIM | 18225105 |
+| Kelas dan tanggal | K-1, 15 Oktober 2026 |
+| Nomor/judul kasus | Sesi 2b; Kasus 2 (Persahabatan dan profesionalitas) |
+| Nama dan ID target | Cyntia (K2-03) |
+| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| Modalitas | Teks |
+| Kasus nyata/fiktif | Fiktif |
+| Kelengkapan transkrip | Lengkap dari awal hingga akhir sesi |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
-
-[Ringkas brief dari ZIP sesi ini, konteks, target utama, dan respons akhir yang diharapkan. Untuk kasus 1, diri Anda adalah target utama; tokoh fiktif hanya pembanding.]
-
-| Unsur | Isi |
-|---|---|
-| Tujuan komunikasi/tindakan | [Isi] |
-| Keadaan awal | [Bukti dan ID; bedakan dugaan dari laporan target] |
-| Indikator keberhasilan | [Apa yang dapat diperiksa?] |
-| Batas dan pilihan target | [Apa yang tidak dipaksakan?] |
-| Tenggat | [Tanggal/jam atau waktu relatif yang konsisten] |
+Brief kasus berfokus pada situasi kelompok kuliah dengan sisa waktu tenggat 48 jam. Rekan dekat kelompok, Cyntia (K2-03), belum mengumpulkan bagian rancangan kreatifnya karena merasa pembagian beban tidak adil di tengah padatnya jadwal eksternal. Target tindakan mahasiswa adalah membantu Cyntia menyelaraskan prioritas tugas kelompok melalui pembatasan fokus dan panduan yang jelas, sehingga ia termotivasi menyelesaikan tanggung jawabnya secara tepat waktu tanpa merusak hubungan persahabatan.
 
 ## Profil awal komunikator
 
-Isi tentang **diri Anda**, bukan profil target. Perbedaan antara laporan diri, dugaan, dan kemampuan yang sudah diperagakan harus jelas.
-
-| Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
+| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | [Kekuatan, keterbatasan, peluang, ancaman] | [Isi] | [Isi] |
-| Attitude | [Nilai, sikap, keyakinan] | [Isi] | [Isi] |
-| Knowledge | [Pemahaman dan informasi yang belum diketahui] | [Isi] | [Isi] |
-| Skill | [Kemampuan dan kebutuhan latihan/dukungan] | [Isi] | [Isi] |
-| Preferensi/MBTI jika dilaporkan | [Laporan diri atau belum diketahui; bukan diagnosis dari percakapan] | [Isi] | [Isi] |
-| Peran, karakter, kultur/ko-kultur | [Norma spesifik yang relevan] | [Isi] | [Isi] |
+| SWOT subjektif | **Strength:** Suportif dan menghargai keahlian rekan. **Weakness:** Kurang konfrontatif di awal. **Opportunity:** Mampu menyediakan fasilitas pendukung. **Threat:** Hambatan teknis lisensi software. | U002, U008 | Sementara (Laporan diri) |
+| Attitude | Mengutamakan empati, transparansi, dan pengakuan kompetensi rekan. | U002 | Sementara (Laporan diri) |
+| Knowledge | Memahami tenggat waktu kritis kelompok dan kebutuhan referensi terarah. | U002 | Sementara (Laporan diri) |
+| Skill | Mampu memberikan delegasi penugasan ulang berbasis penguatan motivasi. | U008 | Sementara (Laporan diri) |
+| Preferensi/MBTI | Tidak didiagnosis / berdasarkan preferensi komunikasi suportif-antarpribadi. | U002 | Laporan diri |
+| Karakter, peran, kultur | Mahasiswa fasilitator yang mengedepankan iklim kerja suportif bagi rekan penggerak komunitas. | U002 | Sementara |
 
 ## Dugaan awal profil target dan rencana
 
-[Catat dugaan sebelum profil lengkap diungkap. Pisahkan fakta, dugaan, dan pertanyaan validasi. Jangan mengisi ulang dugaan setelah mengetahui konfigurasi tokoh. Untuk sesi kedua, mulai percakapan baru; kepercayaan tokoh sesi sebelumnya tidak diwariskan.]
+[Catat sebelum pengungkapan profil; untuk kasus 2 target utama adalah tokoh fiktif Cyntia. Pisahkan fakta, dugaan, dan pertanyaan validasi.]
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | [Sasaran dan tujuan] | [Isi] | [Isi] | [Isi] |
-| Attention | [Status] | [Isi] | [Isi] | [Isi] |
-| Interest | [Status] | [Isi] | [Isi] | [Isi] |
-| Desire | [Status] | [Isi] | [Isi] | [Isi] |
-| Action | [Langkah pertama] | [Isi] | [Isi] | [Isi] |
+| **Target** | Cyntia (K2-03) bersedia fokus menyelesaikan draf desain dengan panduan spesifik. | Membantu penentuan prioritas di tengah jadwal padat. | Menanyakan ketersediaan waktu luang secara personal. | Cyntia menceritakan tumpukan komitmen eksternalnya. |
+| **Attention** | Menyadarkan Cyntia pada sisa linimasa kritis kelompok. | A: Mengakui beban kepanitiaan target secara empati. | Mengingatkan sisa tenggat waktu 48 jam dengan nada suportif. | Cyntia menyadari lepas kendalinya linimasa personalnya. |
+| **Interest** | Mengarahkan Cyntia pada metode pembatasan ruang lingkup eksplorasi. | K: Menawarkan penyediaan referensi gaya visual terarah. | Menawarkan bantuan pencarian inspirasi visual bersama. | Cyntia meminta pembatasan contoh agar tidak bias. |
+| **Desire** | Membangun keinginan berkomitmen melalui mekanisme pendampingan. | S: Menyetujui agenda pemeriksaan progres berkala (*check-in*). | Meminta izin melakukan pengawasan *check-in* secara rutin. | Cyntia menyambut baik dan mengusulkan jam *check-in*. |
+| **Action** | Mengeksekusi draf awal dan mengatasi kendala lisensi perangkat lunak. | S: Fasilitasi peminjaman perangkat keras cadangan. | Meminjamkan laptop personal demi menjaga orisinalitas karya target. | Cyntia mengonfirmasi waktu pengambilan laptop ("Deal"). |
 
 # C) Skrip Percakapan
 
-**Belum ada transkrip.** Tempel seluruh pesan aktual dari identifikasi sampai konfirmasi, termasuk rencana, simulasi awal, evaluasi, uji ulang, dan refleksi. Jangan membuat dialog pengganti untuk pesan yang hilang. Jika parsial, jelaskan pada bagian A.
-
-<!-- Ulangi blok berikut sesuai jumlah giliran. Nomor U dan AI mengikuti pesan aktual; penutur dan urutannya harus jelas. Jangan memasukkan konfigurasi ZIP atau artefak akhir sebagai dialog asesmen. -->
-
-### U001 - Mahasiswa - [Tahap]
-
-[Tempel pesan mahasiswa persis seperti sumber.]
-
-### AI001 - [Fasilitator/nama tokoh] - [Tahap]
-
-[Tempel pesan AI persis seperti sumber.]
-
-<!-- Tambahkan semua giliran. Tandai sumber teks/transkripsi suara, segmen pembanding kasus 1, dan situasi hipotetis. Transkripsi suara bukan bukti prosodi. -->
+**U001:** K-1, 15 Oktober 2026, Teks, Fiktif  
+**AI001:** Selamat datang di Sesi 2b untuk Kasus 2... [Meminta analisis awal, tujuan, dugaan hambatan ASK, dan strategi]  
+**U002:** Tujuan: Membantu Cyntia memahami. Dugaan hambatan: Cyntia mau dan mampu, namun tidak paham. Strategi: Menanyakan apakah perlu bantuan dalam memahami  
+**AI002:** Analisis awal direkam... [Memulai skenario simulasi tenggat 48 jam]  
+**AI005 (Cyntia):** "Menarik! Tapi minggu ini banyak hal yang harus saya kerjakan."  
+**U003:** Apakah kamu memiliki waktu luang minggu ini?  
+**AI006 (Cyntia):** "Waduh, kalau waktu luang yang benar-benar kosong sih jujur susah banget minggu ini, Bro. Jadwal saya lagi padat banget sama urusan kepanitiaan festival kampus dan ada beberapa proyek komunitas yang kebetulan *milestone*-nya tabrakan minggu ini. Makanya tugas kelompok kita ini belum sempat saya sentuh lagi. Kenapa tuh memangnya?"  
+**U004:** Wah, tenggat waktu untuk tugas kelompoknya sisa 48 jam lagi nih. Apakah sama sekali ga ada waktu untuk mengerjakan bagianmu?  
+**AI007 (Cyntia):** "Hah? Serius sisa 48 jam lagi? Ya ampun, saya benar-benar lepas kendali sama linimasa minggu ini karena terlalu fokus ke urusan kepanitiaan. Kalau dibilang sama sekali gak ada waktu sih saya bakal usahakan selipkan, tapi masalahnya tugas saya kan bagian rancangan kreatif yang butuh eksplorasi ide visual dan itu makan waktu lama banget kalau dari nol. Saya takut hasilnya malah gak maksimal atau telat kalau dipaksakan sekarang. Ada saran gak kita harus mulai dari mana dulu biar cepat selesai?"  
+**U005:** Kalau mulai dari mana, mungkin kita bisa mulai dari mencari inspirasi atau referensi?  
+**AI008 (Cyntia):** "Mencari inspirasi atau referensi bareng boleh juga sih! Tapi kalau saya harus cari semuanya sendiri dari awal lagi, saya takut waktunya bakal habis di proses *scrolling* Pinterest atau situs desain tanpa arah. Bisa gak kalau kita batasi saja fokusnya? Misalnya, kamu ada contoh atau referensi 1-2 gaya visual spesifik dari tugas angkatan atas yang sudah pasti disukai dosen? Jadi saya tinggal kembangkan dari sana dan gak usah tebak-tebak buah manggis lagi."  
+**U006:** Boleh tuh! Nanti secepatnya akan aku kasih referensinya, nanti kamu cuma perlu kembangin. Kamu ga masalah kan kalau misal aku cek secara berkala?  
+**AI009 (Cyntia):** "Sama sekali gak masalah, Bro! Justru kalau kamu cek secara berkala (*check-in*), itu ngebantu banget biar saya gak gampang terdistraksi atau melenceng ke mana-mana. Oke, saya tunggu kiriman 1-2 referensi gaya visualnya di WhatsApp ya. Begitu masuk, saya langsung eksekusi draf pertamanya. Gimana kalau kita sepakati *check-in* pertama besok pagi jam 09.00 WIB? Jadi kalau ada yang kurang pas, masih ada sisa waktu buat saya revisi sebelum tenggat."  
+**U007:** ASK Cyntia: Cyntia sangat memahami tugasnya dan terpampang jelas memiliki kemauan untuk mengerjakan. Namun, karena padatnya jadwal yang ia miliki, ia jadi sulit untuk menentukan prioritas dan memerlukan bimbingan/arahan. Tidak ada revisi diri.  
+**AI010:** [Pengungkapan Profil Tokoh K2-03 Cyntia & Pemicu Kendala Baru Uji Ulang Lisensi Software Error]  
+**AI011 (Cyntia):** "Pagi, Bro! Draf rancangan kreatifnya sudah saya buat berdasarkan referensi yang kamu kirim semalam. Konsep visual utamanya sudah aman sih menurut saya. Tapi ini mendadak aplikasi editor premium di laptop saya *error* dan lisensinya habis, padahal saya masih butuh buat memoles detail palet warna dan ekspor aset resolusi tinggi. Di sisi lain, 1 jam lagi saya harus memimpin rapat pleno festival kampus sampai sore. Bisa tolong dibantu gak, entah kamu yang bantu moles detail warnanya dari mentah atau ada alternatif lain? Saya panik banget nih takut menghambat kelompok."  
+**U008:** Jujur saja, kalau aku yang mengerjakan, aku ga yakin hasilnya bakal sebagus kalau kamu yang buat. Gimana kalau kamu kupinjamkan dulu saja laptopku untuk mengerjakan, bagaimana?  
+**AI012 (Cyntia):** "Wah, beneran boleh pinjam laptop, Bro? Ya ampun, penyelamat banget! Kepedulian kamu ini bikin saya ngerasa dihargai banget kreativitasnya, apalagi kamu sampai billing kalau hasil buatan saya lebih bagus. Oke, kalau gitu nanti sore jam 16.00 WIB setelah rapat pleno selesai, saya langsung meluncur ke tempat kamu buat ambil laptop dan langsung poles detail warna serta ekspor asetnya. Makasih banyak ya, Bro, sudah pengertian banget sama situasi saya!"  
+**U009:** Cyntia jelas sangat memercayaiku, dan dia juga tampak sangat peduli pada tugas kelompok ini.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-[Tujuan tercapai/sebagian/belum; sertakan bukti respons. Pisahkan kesepakatan, kesiapan simulasi, demonstrasi skill, dan tindakan yang sudah terlaksana.]
+Tujuan membantu Cyntia mengelola prioritas tugas di tengah hambatan teknis tercapai sepenuhnya. Hasil akhir berupa draf rancangan kreatif berhasil diselamatkan tanpa menurunkan standar kualitas berkat peminjaman fasilitas (U008). Batas validitas data terbatas pada simulasi tertulis interpersonal.
 
-| Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | [Isi] | [Isi] | [Isi] | [Isi] |
-| Attitude | [Isi] | [Isi] | [Isi] | [Isi] |
-| Knowledge | [Isi] | [Isi] | [Isi] | [Isi] |
-| Skill/kesiapan | [Isi] | [Isi] | [Isi] | [Skill nyata tidak meningkat hanya karena menyatakan setuju] |
+| **Kesimpulan SWOT** | Cyntia memiliki risiko gagal tindak lanjut akibat dispersi fokus kegiatan (U002). | Pemanfaatan kreativitas Cyntia berhasil dioptimalkan lewat batasan instrumen kendali (*check-in*) (U006). | U002 → U006 | Bukti pengalihan fokus taktis. |
+| **Attitude** | Menduga Cyntia tidak memahami urgensi pengumpulan tugas kelompok (U002). | Mengonfirmasi antusiasme target yang tinggi yang hanya terhambat manajemen prioritas dan kendala eksternal (U007). | U002 → U007 | Rekaman perubahan asumsi awal. |
+| **Knowledge** | Target kebingungan menentukan arah awal eksplorasi visual (U004). | Target memahami batasan gaya visual spesifik dari contoh angkatan atas (U006). | U006 | Klarifikasi pemahaman operasional. |
+| **Skill** | Rentan terdistraksi dalam pencarian referensi daring tanpa batas (AI008). | Mampu menghasilkan draf konsep visual utama yang aman dalam semalam (AI011). | AI008 → AI011 | Demonstrasi unjuk kemampuan mandiri. |
 
-## Evaluasi stimulus-respons dan diagnosis profil
+## Evaluasi stimulus–respons dan diagnosis profil
 
-| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| [Isi] | [Isi] | [Kutipan] | [Kutipan] | [Interpretasi dan batas] | [Perubahan berikutnya] |
-
-[Bandingkan dugaan awal dengan informasi profil tokoh setelah simulasi. Preferensi tokoh adalah parameter fiktif, bukan diagnosis mahasiswa. Jika dugaan awal tidak tercatat, nyatakan keterbatasannya.]
-
-## Pengaruh pesan personal dan kualitas relasi
-
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
-|---|---|---|---|---|
-| [Isi] | [Kutipan/tindakan] | [Kutipan] | [Awal dan akhir; bukti] | [Isi] |
-
-[Bedakan ungkapan hangat, bantuan konkret, konsistensi, dan penghormatan pilihan. Jangan menilai motif batin atau menganggap rasa aman otomatis menghasilkan persetujuan. Bila memakai kategori rendah/sedang/tinggi, sertakan bukti; bukan skor psikometri.]
-
-## Uji ulang dan pembelajaran
-
-| Unsur | Bukti/uraian |
-|---|---|
-| Kendala baru atau peristiwa sejenis | [Isi dan ID] |
-| Respons awal dibanding uji ulang | [Isi dan kutipan] |
-| Revisi rencana/dukungan | [Isi] |
-| Indikator perbaikan | [Isi] |
-| Transfer dan keterbatasan | [Apa yang diperagakan; apa yang belum diuji?] |
-
-[Jika uji ulang belum dilakukan, nyatakan belum teramati. Jangan menyusun ulang kejadian yang tidak ada.]
-
-## Penilaian enam dimensi
-
-| Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
-|---|---|---|---|
-| Tujuan dan konteks | BT | [Isi] | [Belum dinilai] |
-| Persepsi dan validasi profil/status | BT | [Isi] | [Belum dinilai] |
-| Pemilihan dan urutan repertoar | BT | [Isi] | [Belum dinilai] |
-| Eksekusi jelas, peduli dan konsisten | BT | [Isi] | [Belum dinilai] |
-| Evaluasi dan adaptasi | BT | [Isi] | [Belum dinilai] |
-| Refleksi dan lesson learned | BT | [Isi] | [Belum dinilai] |
-
-**Nilai sesi:** [Belum dihitung]. BT berarti belum dapat ditetapkan, bukan nol. Rumus `jumlah enam skor / 24 x 100` hanya digunakan jika seluruh skor sah tersedia. Skor harus mengikuti indikator resmi, bukan kesepakatan akhir saja. Bedakan evaluasi diri, usulan AI, dan nilai resmi dosen.
-
-## Refleksi dan lesson learned mahasiswa
-
-- **Dugaan yang dikoreksi:** [Jawaban Anda dan bukti].
-- **Stimulus efektif/tidak efektif:** [Jawaban Anda dan respons terkait].
-- **Pertumbuhan PASK/ASK diri:** [Perubahan persepsi, sikap, keterampilan, pengetahuan; bukti dan batas].
-- **Relasi:** [Pesan apa yang membantu atau menghambat rasa dipercaya/dipedulikan? Apa buktinya?].
-- **Preferensi, peran, budaya:** [Pengaruh yang teramati; hindari generalisasi].
-- **Pelajaran untuk situasi berikutnya:** [Isi].
-
-## Tindak lanjut dan batas bukti
-
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
-|---|---|---|---|---|---|
-| [Isi] | [Isi] | [Isi] | [Isi] | [Isi] | [Isi] |
-
-[Batas bukti: kelengkapan transkrip, modalitas, perilaku tokoh simulasi, klaim belum terverifikasi, dan hasil di luar sesi. Pastikan hari, tanggal, dan waktu konsisten. Pengiriman portal dilakukan mahasiswa.]
-
-**Konfirmasi akhir:** [ID giliran konfirmasi/koreksi identitas, tujuan, hasil, dan refleksi sebelum laporan disimpan].
-
-{{< include "../../includes/uts-penilaian.md" >}}

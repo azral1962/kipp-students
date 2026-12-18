@@ -1,10 +1,10 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
+description: "Fasilitasi negosiasi 5 stakeholder Olympus SMA Kesatuan Bangsa pasca micro-pilot Sesi Pemanasan Astronomi - memecah false consensus, membuka suara anggota kelas 10, dan mencatat specific dissent."
 categories: [Negotiation, Stakeholder]
 ---
 
@@ -22,4 +22,116 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 [Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Rabu sore, tepat pada *review point* dua pekan setelah micro-pilot Minggu 10 di semester ganjil tahun ajaran 2023/2024, pukul 15.30–16.45 WIB. Rapat evaluasi lintas bidang olimpiade Olympus di ruang pertemuan SMA Kesatuan Bangsa (menggunakan papan tulis dan catatan Google Docs bersama).
+
+**Persons dan relationship:** Saya berperan sebagai **fasilitator sekaligus ketua bidang Astronomi (kelas 11)** menghadapi lima stakeholder di lingkungan kelompok olimpiade Olympus SMA Kesatuan Bangsa dengan wewenang, prioritas, dan TAIDA state berbeda:
+1. **Rizky** (Ketua Umum Olympus, kelas 12) — otoritas tertinggi pengurus siswa, masa jabatannya tinggal beberapa bulan menjelang pergantian kepengurusan akhir tahun ajaran.
+2. **Nadia** (Sekretaris Umum Olympus, kelas 11) — pemegang otoritas standar administrasi presensi dan pengumuman resmi ke seluruh anggota baru lintas bidang.
+3. **Raka** (Koordinator Materi & Bank Soal Astronomi, kelas 11) — mitra micro-pilot 14 hari di bidang Astronomi.
+4. **Dimas** (Ketua Bidang Fisika Olympus, kelas 11) — belum pernah terlibat dalam uji coba ini, tim tutor kelas 11 di bidangnya sedang mengejar target simulasi OSN-K dengan jumlah pengajar terbatas.
+5. **Damar** (Perwakilan anggota baru kelas 10 bidang Astronomi sekaligus peserta micro-pilot) — stakeholder dengan posisi struktural paling junior di ruang rapat.
+
+**Objective dan initial state:** Hasil micro-pilot 14 hari "Sesi Pemanasan Santai" di bidang Astronomi (4 dari 5 anggota kelas 10 yang pasif merespons, 3 menyelesaikan pemanasan ringan dan siap bergabung ke latihan konsep tata koordinat serta magnitudo, sementara 1 orang memilih jujur fokus perbaikan ulangan harian sekolah terlebih dahulu tanpa menghilang diam-diam) menarik perhatian Ketua Umum untuk diterapkan ke bidang olimpiade lain. Namun di awal rapat muncul ketegangan antara dorongan Rizky untuk mewajibkan format ini secara seragam vs keberatan tersembunyi ketua bidang lain dan rasa segan anggota kelas 10. Objective saya: memfasilitasi pergeseran dari perdebatan *position* menuju penggalian *interest*, mencegah *false consensus* akibat ketimpangan senioritas (*power imbalance*), menghasilkan *option space* beserta *trade-off* yang transparan, dan mencapai kesepakatan feasible yang tetap mencatat *specific dissent*.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh catatan peta stakeholder sebelum/sesudah, papan opsi & trade-off, transkrip poin krusial rapat evaluasi, notulen kesepakatan + dissent, serta log chat *repair* pasca-rapat dengan Damar dan catatan feedback Raka didokumentasikan langsung di bawah ini. Kontribusi saya: menyusun stakeholder map lintas TAIDA state, menginterupsi dominasi pengurus senior untuk memanggil suara yang diam, merumuskan *common ground* yang bisa diuji, memfasilitasi opsi modular dua jalur, dan mendokumentasikan dissent secara utuh.
+
+**1. Stakeholder Person Map dan Multi-State TAIDA:**
+
+| Person & Character | Position awal | Underlying Interest & Constraint | Authority | TAIDA state saat masuk rapat |
+|---|---|---|---|---|
+| **Rizky** (Ketua Umum Olympus, kelas 12) — mengejar capaian kaderisasi akhir periode | "Wajibkan Sesi Pemanasan ini ke semua bidang sains Olympus mulai minggu depan dengan target 80% selesai!" | Ingin laporan retensi anggota baru Olympus terlihat kuat di hadapan pembina menjelang akhir masa jabatan; constraint waktu kepengurusan tersisa ~2 bulan | Final sign-off kebijakan lintas bidang siswa | **Action terburu-buru** (ingin langsung scale penuh tanpa melihat constraint bidang lain) |
+| **Nadia** (Sekretaris Umum, kelas 11) — penjaga ketertiban data & SOP | "Semua alur pelacakan keaktifan dan undangan pemanasan harus terpusat lewat 1 lembar rekap sekretariat, jangan tiap bidang bikin format sendiri." | Mencegah data keaktifan terpecah dan pengumuman ke kelas 10 tumpang tindih; constraint waktu belajar kelas 11 yang padat | Menyetujui SOP administrasi anggota | **Interest** (setuju manfaatnya, skeptis bila desentralisasi mengacaukan rekap sekretariat) |
+| **Raka** (Koordinator Materi Astronomi, kelas 11) — praktisi hasil pilot | "Jangan dijadiin program wajib pakai target angka 80%! Yang bikin berhasil kemarin justru sifatnya opsional dan tanpa penilaian." | Mempertahankan kenyamanan psikologis adik kelas 10 & kejelasan kesiapan konsep dasar tanpa menambah beban koreksi tutor | Pemilik teknis materi Astronomi | **Desire / Protektif** terhadap *must-keep condition* non-evaluatif |
+| **Dimas** (Ketua Bidang Fisika, kelas 11) — pragmatis yang kekurangan tutor | *(Awalnya diam)* lalu: "Bidang Fisika nggak sempat bikin & meriksa lembar pemanasan baru — pakai modul PDF dasar yang sudah ada aja cukup." | Menjaga jam belajar 2 tutor utama kelas 11 Fisika menjelang simulasi OSN-K; kekurangan pendamping | Penentu alur kerja bidang Fisika | **Target / Unaware-Resistant** (belum melihat kecocokan solusi untuk beban bidangnya) |
+| **Damar** (Anggota baru kelas 10, peserta pilot) — senioritas paling rendah | *(Diam ~20 menit awal karena segan kepada kakak kelas 12 & ketua bidang)* lalu: "Yang bikin jalan kemarin itu check-in santainya, tapi jangan dipaksa selesai seminggu pas minggu ulangan harian." | Rasa aman bertanya konsep dasar tanpa takut dianggap tertinggal & fleksibilitas jadwal tugas sekolah | Bisa memilih hadir aktif atau pasif | **Desire bersyarat** (butuh jaminan fleksibilitas & ruang aman) |
+
+**2. Common Ground spesifik (dirumuskan untuk menilai opsi):**
+
+> *"Semua pihak membutuhkan cara agar anggota baru kelas 10 tahu langkah awal penguatan konsep dasarnya sebelum masuk ke latihan soal olimpiade dan tidak menghilang tanpa kabar, tanpa membebani jam belajar tutor kelas 11 yang terbatas maupun membuat adik kelas merasa seperti mengikuti tes seleksi tambahan di minggu ulangan."*
+
+**3. Cuplikan Negosiasi — Menguji Silence dan Menangani Power Imbalance:**
+
+Pada menit ke-25, Rizky mendorong agar "semua bidang langsung wajib jalan minggu depan", dan Nadia mengangguk setuju soal penyatuan lembar rekap sekretariat. Sementara itu, Dimas memilih diam dan Damar sempat mengangkat tangan sedikit lalu menurunkannya kembali ketika Rizky masih berbicara (*power imbalance* senior-junior). Saya memutuskan menahan keputusan rapat untuk menguji keheningan (*silence ≠ consent*):
+
+> **Saya:** "Tunggu sebentar semuanya sebelum kita ketok kewajiban ke semua bidang. Dari tadi yang banyak bersuara baru Kak Rizky, Nadia, dan Raka. Saya lihat dua pihak masih diam: Dimas dari bidang Fisika yang belum ikut uji coba kemarin, dan Damar sebagai satu-satunya perwakilan kelas 10 di ruangan ini — tadi saya lihat kamu sempat mau angkat tangan pas Kak Rizky ngomong. Biar nggak jadi kesepakatan semu, saya minta dua suara ini dulu: **Damar**, kalau sistem ini diwajibin lintas bidang dan dipasang target 80%, efek nyatanya ke teman-teman kelas 10 gimana? Lalu **Dim**, dengan kondisi tutor kelas 11 di Fisika sekarang, beban bikin lembar pemanasan realistis nggak?"
+>
+> **Damar:** *(agak ragu di awal)* "Maaf kak baru ngomong... Jujur kemarin aku berani ikut justru karena nggak ada tulisan 'wajib selesai' atau nilai lulus. Kalau langsung diwajibin 80% terus tenggatnya mepet minggu ulangan harian fisika atau kimia, aku sama teman-teman kelas 10 pasti nganggepnya kayak tugas sekolah tambahan — malah bikin takut salah dan makin sungkan datang."
+>
+> **Dimas:** "Nah, dari sisi bidang Fisika juga jujur nggak realistis kalau harus bikin lembar pemanasan baru dan meriksa kerjaan tiap anak. Di kelas 11 Fisika sekarang cuma berdua yang pegang pembahasan soal OSN-K. Bukan nggak peduli sama adik kelas, tapi tutor kami nggak cukup."
+>
+> **Saya:** "Oke, sekarang kepentingan aslinya keluar semua: Kak Rizky perlu bukti progres pendampingan anggota baru yang terukur sebelum akhir semester; Nadia butuh pencatatan satu pintu di sekretariat; Raka & Damar perlu suasana aman tanpa label wajib-lulus; dan Dimas nggak sanggup bikin lembar tugas tambahan karena hanya punya 2 tutor aktif. Dengan empat syarat ini, opsi 'wajib seragam semua bidang' jelas tidak feasible di lapangan."
+
+**4. Option Space dan Trade-Off Table (ditulis di papan & Google Docs bersama):**
+
+| Opsi | Pemenuhan Interest Rizky (Laporan) | Keseragaman Data Nadia (Sekretariat) | Beban Tutor Dimas (Fisika) | Rasa Aman Kelas 10 (Raka & Damar) | Keputusan |
+|---|---|---|---|---|---|
+| **Opsi A:** Wajib seragam semua bidang + target 80% | Tinggi | Tinggi | Sangat berat (tak feasible) | Rendah (terasa seperti ulangan) | Ditolak |
+| **Opsi B:** **Modular Opt-In 2 Jalur + 1 Sheet Sekretariat Terpadu** | Sedang (terukur partisipasi, bukan angka lulus) | Tinggi (1 lembar pelacakan sekretariat) | Ringan (Fisika cukup 1× sesi *Bedah Modul Dasar Q&A* 30 menit, tanpa koreksi lembar baru) | Tinggi (tetap opsional di Astronomi & Kimia; tanpa skor lulus/gagal) | **Dipilih (Sufficient Agreement)** |
+| **Opsi C:** Check-in lisan saja tanpa panduan/Q&A sama sekali | Rendah | Sedang | Ringan | Tinggi, tapi tak memberi sinyal kesiapan materi ke koordinator | Ditolak |
+| **Opsi D:** Tunda penuh ke tahun ajaran berikutnya | Nol sebelum laporan akhir semester | Tinggi | Nol sekarang | Kehilangan momentum pembinaan kelas 10 tahun ini | Ditolak |
+
+**5. Final Sufficient Agreement dan Specific Dissent (masa transisi 1 bulan sebelum evaluasi akhir semester):**
+
+- **Disepakati (Sufficient Agreement):** Menerapkan **Opsi B** selama 1 bulan masa transisi menjelang akhir semester ganjil: (1) Nadia membuat 1 sheet pelacakan terpadu status aktif/butuh arahan bagi anggota baru; (2) Bidang Astronomi (saya & Raka) serta Bidang Kimia (yang menyatakan siap mengadaptasi template) menjalankan *Sesi Pemanasan Santai* opsional 2 minggu; (3) Bidang Fisika (Dimas) cukup mengadakan 1 sesi *Bedah Modul Dasar Q&A* 30 menit gabungan tanpa lembar tugas baru; (4) Evaluasi bersama dengan pembina olimpiade pada **akhir bulan berikutnya** untuk rekomendasi semester genap.
+- **Specific Dissent yang Tetap Dicatat:**
+  1. **Rizky** tetap mencatat ketidaksetujuan bahwa tanpa target persentase penyelesaian yang tegas, laporan keaktifan kaderisasi ke guru pembina kurang memiliki angka capaian keras — disepakati solusinya ia melaporkan *jumlah anggota kelas 10 yang terbantu dan penurunan kasus menghilang tanpa kabar*, bukan persentase wajib.
+  2. **Dimas** mencatat syarat darurat bahwa jika jadwal simulasi OSN-K Fisika memadat di pekan ketiga, sesi live Q&A 30 menit boleh diganti menjadi pembagian catatan ringkasan konsep + tanya jawab singkat di grup bidang.
+
+**6. Relationship Review & Repair Pasca-Rapat:**
+
+- **Repair kepada Damar (via chat WhatsApp pukul 18.30 WIB):** *"Mar, makasih banget tadi udah berani ngomong jujur di depan Kak Rizky dan ketua bidang lain. Maaf tadi di menit awal saya kurang cepet motong pembicaraan buat kasih giliran waktu kamu mau angkat tangan."* Damar membalas: *"Sama-sama kak, awalnya emang grogi banget takut nyela Kak Rizky, tapi pas kakak lempar pertanyaan terus poin 'jangan kayak tugas sekolah tambahan' beneran masuk kesepakatan, aku ngerasa pendapat kelas 10 beneran didengerin."*
+- **Cek hubungan dengan Rizky (via chat pukul 19.00 WIB):** Saya mengonfirmasi ulang apakah Rizky nyaman dengan pencatatan keberatannya soal laporan pembina di notulen; Rizky menjawab: *"Aman, saya ngerti posisi Dimas sama anak kelas 10. Selama data partisipasi di sheet sekretariat rapi buat laporan akhir semester, ini udah cukup kuat buat dibawa ke pembina."*
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Lima stakeholder dipetakan dengan *TAIDA state* yang berbeda-beda (Rizky di *Action* terburu-buru, Nadia di *Interest*, Raka di *Desire*, Dimas di *Target*, Damar di *Desire bersyarat*), mencegah kesalahan memakai satu argumen seragam untuk pengurus kelas 12, sesama kelas 11, dan anggota kelas 10. |
+| Objective & state | Memisahkan *position* ("harus wajib 80%!" / "nggak usah lembar baru!") dari *underlying interest* (akuntabilitas laporan pembina, konsistensi sheet sekretariat, keterbatasan 2 tutor Fisika, rasa aman kelas 10). Menguji keheningan Dimas dan Damar berhasil mencegah *false consensus* di menit ke-25. |
+| Repertoire & language | Menggunakan teknik fasilitasi: menahan keputusan prematur, memanggil secara spesifik suara paling junior (*turn-giving*), *fair paraphrasing* empat kepentingan secara sejajar, dan menyajikan matriks *trade-off* di papan. Namun, feedback Raka menunjukkan saya sempat merangkum perdebatan antara Rizky dan Nadia terlalu panjang sebelum memberi giliran kepada Dimas. |
+| Response & adaptation | Penolakan Dimas akibat hanya punya 2 tutor kelas 11 mengubah desain program dari "wajib lembar pemanasan seragam semua bidang" menjadi "arsitektur modular 2 jalur" (*Sesi Pemanasan Santai* untuk Astronomi/Kimia, *Bedah Modul Dasar Q&A* 30 menit untuk Fisika) — opsi yang lahir langsung dari *constraint* lapangan. |
+| Agreement/action | Menghasilkan *sufficient agreement* yang operasional lengkap dengan pembagian owner per bidang, jadwal evaluasi akhir bulan berikutnya, sekaligus mendokumentasikan dua *specific dissent* (Rizky & Dimas) alih-alih menghapusnya demi konsensus semu. |
+| Relationship outcome | Seluruh pihak keluar dari rapat tanpa rasa dikalahkan: Dimas merasa kapasitas tutor bidangnya dihormati, Rizky tetap mendapat data partisipasi untuk laporan pembina, dan *repair* personal dengan Damar memulihkan rasa aman suara anggota kelas 10. |
+
+## Penggunaan AI
+
+AI (Gemini) digunakan **sebelum** rapat sebagai simulator latihan untuk menguji kemungkinan benturan *position* antar-stakeholder Olympus.
+- **Instruksi penting:** *"Saya akan memfasilitasi rapat evaluasi dengan Ketua Umum kelas 12 yang ingin mewajibkan program pemanasan ke semua bidang olimpiade, Ketua Bidang Fisika yang kekurangan tutor, dan 1 anggota baru kelas 10 yang cenderung diam. Bantu buatkan daftar 4 opsi kompromi dan format tabel trade-off kosong untuk saya uji di rapat."*
+- **Output yang digunakan, diubah, dan ditolak:** Kerangka tabel perbandingan opsi berdasarkan 4 kolom kepentingan dipakai di papan & Google Docs saat rapat, namun isi konkret *Opsi B* (jalur *Bedah Modul Dasar Q&A* 30 menit + opsi fallback catatan ringkasan) serta dua *specific dissent* lahir murni dari dialog aktual Dimas, Damar, Nadia, dan Rizky di ruang rapat. Saya **menolak** usulan AI untuk memakai *voting angkat tangan langsung* di menit ke-20 karena voting sebelum menggali *constraint* bidang Fisika akan memojokkan Dimas dan membuat Damar ikut suara terbanyak karena segan.
+- **Pemeriksaan accuracy, privacy, dan authority:** Tidak ada nama lengkap atau data pribadi anggota Olympus yang dikirimkan ke AI; seluruh kesepakatan dan catatan *dissent* dikonfirmasi langsung oleh kelima peserta rapat sebelum notulen ditutup.
+- **Yang tetap dipelajari secara mandiri:** Kepekaan membaca bahasa tubuh kecil di ruang kelas (gerakan tangan Damar yang sempat terangkat lalu turun saat Rizky berbicara), keberanian menahan dorongan Ketua Umum kelas 12 agar tidak terjadi *false consensus*, dan empati melakukan *repair* pribadi setelah rapat.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Raka mengirim komentar via WhatsApp setelah rapat (18.15 WIB): *"Bagus banget tadi kamu berani nahan Kak Rizky pas hampir langsung mutusin wajib semua bidang, apalagi pas nanya Damar sama Dimas. Cuma pas di tengah sebelum ngoper ke Dimas, rangkumanmu soal argumen Kak Rizky dan Nadia agak kepanjangan — hampir bikin ritme diskusi melambat."*
+
+**Adaptation/replay:** Di catatan panduan fasilitator pribadi saya untuk diskusi komunitas berikutnya (Minggu 12), saya menetapkan batas aturan untuk diri sendiri: *ringkasan fasilitator maksimal 20–30 detik (maksimum 3 kalimat) sebelum wajib melempar giliran ke peserta lain*, terutama ke pihak yang belum bersuara.
+
+**Next practice:** Menerapkan fasilitasi multi-pihak pada skala **komunitas dengan sejarah interaksi dan ketimpangan akses informasi yang lebih beragam** (Minggu 12) dengan ringkasan yang lebih ringkas dan giliran bicara merata sejak awal sesi.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Lima stakeholder dipetakan lintas character, authority, constraint, dan TAIDA state; secara aktif melindungi suara Damar (anggota kelas 10) |
+| Objective & State | 4 | Memecah *false consensus* di menit ke-25 dengan menguji diamnya Damar & Dimas; memisahkan *position* dari *interest* serta membangun *common ground* teruji |
+| Repertoire, Language & AI | 3 | Fair paraphrase, matriks trade-off 4 opsi, dan batas penggunaan AI berjalan baik; namun ringkasan tengah rapat agak bertele-tele sebelum mengoper giliran ke Dimas sesuai feedback Raka |
+| Response & Adaptation | 4 | Keterbatasan 2 tutor di bidang Fisika langsung menggeser desain menjadi 2-jalur modular opt-in + fallback catatan ringkasan |
+| Agreement, Action & Relationship | 3 | Sufficient agreement + 2 specific dissent tercatat utuh dan repair personal ke Damar menjaga kepercayaan, meski tindak lanjut persetujuan pembina baru dijadwalkan di evaluasi akhir bulan |
+
+**Total:** 18 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

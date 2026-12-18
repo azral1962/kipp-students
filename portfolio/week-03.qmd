@@ -1,10 +1,10 @@
 ---
 title: "Relationship Conversation"
 week: 3
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
-description: "Evidence listening, boundary, request, atau repair."
+description: "Evidence listening, boundary, request, dan repair saat miskomunikasi jadwal dan materi peer-tutoring Astronomi."
 categories: [Fondasi, Relationship]
 ---
 
@@ -22,4 +22,76 @@ Melakukan personal conversation dengan listening, clarity, boundary, dan relatio
 [Buka contoh fiktif Minggu 3](../examples/week-03.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Kamis malam, H-1 sebelum pertemuan rutin *peer-tutoring* bidang Astronomi dalam kelompok olimpiade Olympus di SMA Kesatuan Bangsa (semester genap tahun ajaran 2023/2024). Koordinasi awalnya berlangsung di grup WhatsApp bidang Astronomi lalu dilanjutkan melalui panggilan suara (*voice call*) berdua sekitar pukul 20.45 WIB.
+
+**Persons dan relationship:** Saya (ketua bidang Astronomi Olympus, kelas 11) dan Farhan (rekan seangkatan kelas 11 yang menjadi koordinator bank soal dan pemateri pendamping). Saya dan Farhan sudah cukup lama belajar olimpiade bersama sehingga tingkat kepercayaan antar-rekan cukup baik. Namun, dalam kepengurusan *peer-tutoring* kali ini, kami belum pernah menyepakati aturan tertulis terkait batas perubahan jadwal dan pembagian durasi antar-sesi; semuanya berjalan atas dasar saling mengerti lewat dokumen silabus bersama.
+
+**Objective dan initial state:** Saya mendapati bahwa pada dokumen jadwal *peer-tutoring* di Google Docs, Farhan menambah durasi pembahasan latihan soal mekanika benda langit selama 25 menit tanpa memberi tahu saya terlebih dahulu. Perubahan itu otomatis memotong sesi pengenalan konsep dasar tata koordinat langit yang sudah saya janjikan kepada adik-adik kelas 10 untuk pekan tersebut. State awal: saya merasa dilangkahi dalam kapasitas sebagai ketua bidang, ketegangan sekitar 6/10. Objective: meluruskan batas koordinasi perubahan jadwal, memahami alasan di balik perubahan tersebut, dan menyepakati prosedur bersama ke depan tanpa merusak kekompakan tim kelas 11 menjelang sesi keesokan harinya.
+
+## Evidence
+
+::: {.evidence-block}
+Catatan percakapan direkonstruksi dari ingatan langsung sekitar 10 menit setelah panggilan suara berakhir, lalu saya tulis di catatan ponsel agar tidak terlewat. Bagian yang menjadi kontribusi saya: menginisiasi percakapan personal, melakukan *paraphrase* atas situasi Farhan, menyampaikan dampak serta batasan tanggung jawab secara jelas, dan menawarkan kesepakatan alur koordinasi ke depan.
+
+**Ringkasan percakapan (voice call sekitar pukul 20.45 WIB):**
+
+> **Saya:** "Han, aku mau bahas soal susunan jadwal *peer-tutoring* besok—ada waktu sebentar?"
+> **Farhan:** "Boleh, kenapa?"
+> **Saya:** "Aku lihat di Google Docs, sesi bedah soal mekanika benda langit ditambah 25 menit. Aku belum tahu latar belakangnya—boleh ceritain pertimbangan dari sisi kamu?"
+> **Farhan:** "Oh itu—tadi sore pembina olimpiade sempat nitip paket soal simulasi OSN-K baru dan nyaranin biar anak-anak kelas 11 langsung nyoba sebagian. Aku pikir langsung aku tambahin aja durasinya biar kebahas tuntas, terus langsung aku ubah di dokumen."
+> **Saya:** "Jadi kamu nerima arahan soal simulasi dari pembina tadi sore dan langsung menyesuaikan durasinya di dokumen supaya materinya langsung kepegang?"
+> **Farhan:** "Iya, soalnya tadi pas ketemu pembina posisi aku lagi sendirian dan kesannya perlu segera dimasukin ke latihan minggu ini."
+> **Saya:** "Oke, aku paham—situasinya memang mendadak dan niatmu baik supaya kelas 11 nggak ketinggalan latihan soal simulasi dari pembina. Aku nggak menyalahkan inisiatif itu. Yang jadi perhatianku: tambahan 25 menit itu memotong jatah pengantar tata koordinat langit yang sudah aku janjiin ke adik-adik kelas 10 buat besok. Aku kaget karena belum ada info sebelumnya, dan khawatir kalau pola seperti ini berulang, target materi kelas 10 jadi keteteran."
+> **Farhan:** "Waduh, aku nggak kepikiran efeknya sampai ke sesi kelas 10. Aku cuma fokus ngepasin durasi soal simulasi tanpa ngecek potongan waktu di bagian awal."
+> **Saya:** "Makasih sudah jelasin konteksnya. Ke depan aku butuh satu kesepakatan: kalau ada titipan materi atau permintaan ubah durasi lebih dari 10 menit, kabari dulu di chat berdua sekitar 30 menit sebelum dokumen dikunci supaya kita bisa atur ulang komposisinya bareng. Gimana menurutmu?"
+> **Farhan:** "Setuju. Aku juga minta maaf ya—harusnya aku chat kamu dulu walaupun singkat sebelum ngedit jadwal."
+> **Saya:** "Aku juga minta maaf kalau komentar awalku di grup tadi terkesan menegur di depan adik kelas—harusnya aku langsung hubungi kamu secara pribadi."
+
+Setelah panggilan selesai, saya dan Farhan langsung memperbarui dokumen Google Docs bersama: menambahkan catatan pembagian waktu yang seimbang (15 menit soal simulasi dan mempertahankan porsi dasar kelas 10) serta menuliskan aturan bahwa perubahan durasi di atas 10 menit wajib dikonfirmasi kedua pemateri terlebih dahulu.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya menyadari bahwa Farhan tidak bermaksud mengabaikan posisi saya sebagai ketua bidang—ia merespons titipan langsung dari pembina olimpiade secara mendadak saat sendirian. Memahami konteks tersebut mengubah cara pandang saya dari "Farhan bertindak sepihak" menjadi "alur koordinasi kita saat menerima arahan mendadak belum jelas". Pergeseran sudut pandang ini mencegah sikap menyalahkan dan menjaga percakapan tetap objektif. |
+| Objective & state | State awal: ketegangan 6/10, merasa dilangkahi, dan khawatir adik kelas 10 kehilangan materi dasar yang sudah dijanjikan. Objective saya bukan memenangkan perdebatan, melainkan memastikan sesi *peer-tutoring* besok tetap adil bagi kedua angkatan dan menghasilkan prosedur koordinasi yang jelas. Tujuan ini membuat saya memilih kata secara lebih tenang saat Farhan memaparkan alasannya. |
+| Repertoire & language | Saya menerapkan pola O-F-N-R secara bertahap: *Observation* ("aku lihat sesi bedah soal ditambah 25 menit, aku belum tahu latar belakangnya"), *Feeling* ("aku kaget dan khawatir target materi kelas 10 keteteran"), *Need* ("aku butuh koordinasi singkat sebelum jadwal diubah"), dan *Request* ("kabari dulu sekitar 30 menit sebelum dokumen dikunci"). Penggunaan *paraphrase* di tengah percakapan ("jadi kamu nerima arahan soal simulasi tadi sore dan langsung menyesuaikan durasinya?") membuka fakta baru mengenai peran pembina yang sebelumnya tidak saya ketahui. |
+| Response & adaptation | Ketika Farhan menjelaskan bahwa arahan itu datang mendadak dari pembina saat ia sendirian, saya mengakui niat baiknya terlebih dahulu sebelum menyampaikan dampaknya terhadap sesi kelas 10. Jika saya melewatkan pengakuan tersebut dan langsung memprotes pemotongan waktu, Farhan berisiko bersikap defensif. Saya juga melakukan *repair* dua arah dengan meminta maaf atas komentar awal saya di grup umum. |
+| Agreement/action | Disepakati secara konkret: pemberitahuan minimal 30 menit sebelumnya jika ada perubahan durasi di atas 10 menit, serta penyesuaian ulang komposisi waktu pada Google Docs silabus saat itu juga. Kesepakatan ini terukur dan terdokumentasi secara tertulis sehingga tidak bergantung pada ingatan lisan semata. |
+| Relationship outcome | Tingkat ketegangan turun dari 6/10 menjadi 1/10 setelah panggilan suara berakhir. Saya dan Farhan dapat memandu sesi *peer-tutoring* keesokan harinya secara kompak tanpa rasa canggung. Pengalaman ini juga menegaskan bahwa mengandalkan dokumen bersama tanpa komunikasi langsung tidak cukup ketika muncul arahan mendadak dari luar forum. |
+
+## Penggunaan AI
+
+Tidak menggunakan AI dalam pelaksanaan percakapan ini. Diskusi berlangsung secara langsung melalui panggilan suara dan menyangkut relasi kerja sama dengan rekan seangkatan di bidang Astronomi Olympus. Rekonstruksi catatan percakapan ditulis sendiri berdasarkan ingatan sesaat setelah panggilan selesai tanpa melibatkan AI dalam menyusun tanggapan maupun kesepakatan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Di akhir panggilan suara, Farhan menyampaikan, *"Makasih ya sudah nanya konteksnya dulu sebelum langsung protes soal jadwal."* Umpan balik ini menunjukkan bahwa langkah *paraphrase* dan pengakuan atas niat baiknya sebelum menyampaikan keberatan benar-benar membuat percakapan terasa setara. Pada pertemuan *peer-tutoring* keesokan harinya, adik-adik kelas 10 tetap mendapatkan materi dasar tata koordinat langit secara utuh, sementara kelas 11 tetap sempat membahas contoh soal simulasi dari pembina.
+
+**Adaptation/replay:** Setelah kejadian tersebut, saya mengubah kebiasaan koordinasi di kepengurusan bidang Astronomi: setiap kali ada arahan tambahan dari pembina atau usulan mendadak terkait materi lomba, saya langsung membuat utas diskusi singkat berdua dengan pemateri terkait sebelum menyunting dokumen silabus utama. Cara ini jauh lebih cepat dibandingkan rapat mendadak, tetapi tetap menjaga keterbukaan informasi.
+
+**Next practice:** Melatih *check-in* dan *repair* lebih dini—tidak menunggu munculnya ketegangan akibat perubahan mendadak, melainkan rutin mengecek keselarasan beban materi bersama rekan pemateri setiap awal pekan sebelum jadwal dibagikan ke anggota.
+
+## Self-assessment
+
+| Dimensi | Skor 1-4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Konteks arahan pembina yang diterima Farhan dikenali terlebih dahulu sebelum menyampaikan dampak; sudut pandang bergeser dari menyalahkan individu ke perbaikan sistem koordinasi |
+| Objective & State | 4 | State awal (ketegangan 6/10, kekhawatiran atas porsi materi kelas 10) dan objective (kesepakatan alur koordinasi) dirumuskan secara eksplisit sebelum percakapan dimulai |
+| Repertoire, Language & AI | 4 | Pola O-F-N-R diterapkan secara runtut; *paraphrase* berhasil menggali informasi baru mengenai arahan pembina yang mengubah arah diskusi menjadi kolaboratif |
+| Response & Adaptation | 4 | Pengakuan atas niat baik rekan disampaikan sebelum menyatakan kebutuhan pribadi; *repair* dilakukan secara timbal balik atas komentar di grup umum |
+| Agreement, Action & Relationship | 4 | Prosedur konfirmasi 30 menit dan catatan aturan pada Google Docs disepakati serta langsung diterapkan; ketegangan turun dari 6/10 ke 1/10 |
+
+**Total:** 20 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

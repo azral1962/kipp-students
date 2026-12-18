@@ -1,7 +1,7 @@
 ---
-title: "[Judul makalah MBTI, komunikasi efektif, dan PASK]"
-subtitle: "[Subjudul jika diperlukan]"
-author: "[Nama mahasiswa - NIM]"
+title: "Analisis Pola Preferensi Bawaan dengan MBTI untuk Mencapai Komunikasi yang Efektif dan Bermakna"
+subtitle: "Makalah Pra-UTS - KIPP - II2100"
+author: "Athaillah Akmalu Ramadhan - 18225105"
 lang: id
 status: "Belum dimulai"
 format:
@@ -11,22 +11,25 @@ format:
     number-sections: true
 ---
 
-::: {.callout-tip title="Template makalah pra-UTS"}
-Isi dengan kajian dan argumentasi Anda. [Lihat makalah contoh](../../examples/UTS/paper.qmd) dan [kembali ke portfolio Minggu 8](../week-08.qmd). Pertahankan nama `paper.qmd` sesuai instruksi pra-UTS. Hapus panduan pengisian setelah naskah selesai.
-:::
-
 ## Abstrak {.unnumbered}
+
+Makalah ini bertujuan untuk mencapai pola komunikasi yang efektif dengan cara memahami setiap kategori *personality* dalam MBTI (Myers-Briggs Type Indicator).
+
+[Pokok pembahasan]
+
+[Kesimpulan]
 
 [Tulis tujuan, metode, pokok pembahasan/hasil kajian, dan kesimpulan setelah isi makalah selesai. Jangan mengklaim penelitian lapangan jika tidak dilakukan.]
 
-**Kata kunci:** [Isi].
+**Kata kunci:** MBTI, Komunikasi.
 
 ## Pendahuluan
 
-[Latar belakang komunikasi interpersonal, relevansi MBTI dan PASK, masalah, tujuan, dan ruang lingkup.]
+Komunikasi interpersonal merupakan suatu cara bagi dua individu untuk berhubungan dan berkomunikasi secara personal antar satu sama lainnya agar dapat memahami satu sama lain. Cara tiap individu dalam mengekspresikan isi hatinya, atau dalam kata lain mengomunikasikan dirinya, dapat bervariasi antara satu individu dengan individu lainnya. Agar komunikasi dapat berjalan dengan lebih efektif, kita dapat menyesuaikan cara berkomunikasi kita dengan preferensi bawaan lawan bicara kita. Dengan menggunakan Myers-Briggs Type Indicator (MBTI), kita dapat menentukan preferensi bawaan yang menentukan cara lawan bicara kita berperilaku. ASK juga dapat digunakan untuk membantu memahami lawan bicara dengan memahami Attitude, Skill, dan juga Knowledge lawan bicara. Dengan memanfaatkan dua hal tersebut, kita dapat memahami bagaimana setiap orang akan merespon dan pendekatan apa yang perlu kita gunakan agar komunikasi berjalan dengan lebih efektif.
+
+Tak terhitung jumlahnya interaksi atau komunikasi yang berujung kepada hal yang tidak mengenakkan karena seorang individu tidak dapat memahami lawan bicaranya. Hal ini akan berujung pada situasi yang canggung atau *awkward*, dan terkadang sulit untuk mengembalikan situasi menjadi lebih baik. Oleh karena itu, untuk mencegah terjadinya hal tersebut, makalah ini dibuat untuk membantu memahami pola perilaku seorang individu melalui *personality* MBTI mereka dan juga framework ASK. 
 
 Makalah ini menjawab empat pertanyaan:
-
 1. Apa itu kategori personalitas MBTI dan apa pengaruhnya terhadap pola komunikasi efektif?
 2. Bagaimana cara efektif berkomunikasi dengan orang yang memiliki profil MBTI tertentu?
 3. Bagaimana mengenali kemungkinan preferensi MBTI melalui pola percakapan, beserta batas ketepatannya?
@@ -34,7 +37,7 @@ Makalah ini menjawab empat pertanyaan:
 
 ## Metode dan Kedudukan Kerangka
 
-[Jelaskan jenis kajian, cara memilih sumber, dan langkah analisis. Pisahkan literatur, bahan percakapan AI, dan usulan sendiri. Jelaskan definisi operasional serta status bukti MBTI, SWOT-like, dan PASK.]
+Jenis kajian yang digunakan dalam membentuk makalah ini adalah jenis kajian pustaka dengan cara memilih jurnal, buku, maupun artikel yang beredar di internet. Jurnal, buku, dan artikel yang akan digunakan tidak dipilih dengan asal, namun akan dilakukan *crosscheck* dengan sumber lain yang serupa sebelum digunakan.
 
 ## Kategori MBTI dan Komunikasi Efektif
 
@@ -44,14 +47,10 @@ Makalah ini menjawab empat pertanyaan:
 
 | Pasangan | Pengertian preferensi | Implikasi yang mungkin bagi komunikasi | Batas/generalisasi yang dihindari |
 |---|---|---|---|
-| E/I | [Isi] | [Isi] | [Isi] |
-| S/N | [Isi] | [Isi] | [Isi] |
-| T/F | [Isi] | [Isi] | [Isi] |
-| J/P | [Isi] | [Isi] | [Isi] |
-
-### Implikasi dan batas ilmiah
-
-[Definisikan komunikasi efektif; nilai kekuatan dan keterbatasan bukti. Bedakan preferensi, perilaku, kemampuan, serta kematangan.]
+| E/I | Extrovert akan mendapat energi dari berinteraksi dengan orang lain, dan akan menggunakannya untuk beraktivitas dengan orang lain. Namun, introvert mendapat energi dari *Me Time* dan akan menggunakannya untuk hal-hal yang berkaitan dengan diri sendiri. | Extrovert cenderung lebih menyukai komunikasi aktif yang dibarengi dengan aktivitas atau berkumpul dengan orang banyak. Introvert cenderung lebih menyukai komunikasi 4 mata di tempat yang tenang. | Extrovert tidak selalu aktif dan Introvert tidak selalu pasif. |
+| S/N | Sensing akan berfokus terhadap fakta yang ada dan masa kini, sedangkan Intuition akan berfokus pada pola, hubungan, gambaran besarnya, dan masa depan. | Sensing cenderung lebih tertarik dan terbuka terhadap percakapan yang melibatkan fakta konkret. Intuition cenderung lebih tertarik dan terbuka terhadap percakapan yang melibatkan banyak hal yang memiliki pola (kaitan) antara satu dengan yang lainnya. | Sensing tidak selalu menyukai penggunaan fakta dalam komunikasi dan Intuition tidak selalu menyukai adanya pola dalam suatu komunikasi. |
+| T/F | Thinking lebih mengutamakan logika dalam mengambil keputusan. Lain halnya dengan Feeling yang lebih mengutamakan perasaan dan empati. | Thinking cenderung lebih mengedepankan dan mengandalkan logika. Sensing cenderung lebih mengedepankan empati dan dampak perasaan. | Thinking tidak selalu hanya mengandalkan logika & Feeling tidak selalu hanya mengandalkan perasaan. |
+| J/P | Judging seringkali berpikiran tertutup dan sistematis, sedangkan Perceiving seringkali berpikiran terbuka dan fleksibel  | Judging cenderung lebih menyukai hal-hal atau topik yang terstruktur. Perceiving cenderung fleksibel dan adaptif. | Judging tidak selalu berpikiran tertutup dan Perceiving tidak selalu berpikiran terbuka. |
 
 ## Strategi Komunikasi untuk Profil Tertentu
 
@@ -59,7 +58,10 @@ Makalah ini menjawab empat pertanyaan:
 
 | Profil/preferensi | Kebutuhan yang perlu dikonfirmasi | Strategi dan contoh ungkapan | Cara memeriksa efektivitas |
 |---|---|---|---|
-| [Isi] | [Isi] | [Isi] | [Isi] |
+| NT (Analis) | Rasionalitas & Ketidakberpihakan | Menggunakan pendekatan dengan rasionalitas. "Menurut data, cara mengajar yang baru menyebabkan peningkatan sebesar 10% pada nilai murid-murid, tetapi cara ini membutuhkan pelatihan baru untuk para guru. Bagaimana pendapatmu?"  | [Isi] |
+| NF (Diplomat) | Empati & Makna | Menggunakan pendekatan dengan empati. | [Isi] |
+| SJ (Sentinel/Penjaga) | Kepraktisan & Kejelasan | Menggunakan pendekatan dengan | [Isi] | 
+| SP (Penjelajah) | Kecerdikan & Fleksibilitas | [Isi] | [Isi] | 
 
 ### Umpan balik dan konflik
 
@@ -119,6 +121,12 @@ Makalah ini menjawab empat pertanyaan:
 [Jawab keempat pertanyaan secara ringkas berdasarkan argumentasi dan sumber yang sudah dibahas.]
 
 ## Daftar Pustaka {.unnumbered}
+
+Adinata, E.B.. (2025, 8 Mei). *Apa Itu Komunikasi Interpersonal? Manfaat dan Contohnya*. Telkom University. https://bcomms.telkomuniversity.ac.id/apa-itu-komunikasi-interpersonal-manfaat-dan-contohnya/
+Noviyanti, H. (n.d.). *Komunikasi Efektif Melalui Pendekatan MBTI (Myers Briggs Type Indicator)*. Slideshare. https://www.slideshare.net/slideshow/komunikasi-efektif-dengan-pendekatan-myersbriggs-type-indicator-mbti/238931839
+Myers & Briggs Foundation. (2026). *Myers Briggs Type Preference Perception Judgement*. Myers & Briggs Foundation. https://www.myersbriggs.org/my-mbti-personality-type/myers-briggs-overview/
+Wikipedia. (2025, 7 November). *Komunikasi efektif*. Wikipedia. https://id.wikipedia.org/wiki/Komunikasi_efektif
+16Personalities. (2026). *Personality Types*. 16Personalities. https://www.16personalities.com/personality-types
 
 [Cantumkan hanya sumber yang benar-benar dibaca/digunakan. Gunakan format konsisten dan tautan/DOI yang tepat; pastikan setiap sitasi memiliki entri.]
 

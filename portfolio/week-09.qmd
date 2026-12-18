@@ -1,10 +1,10 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
-description: "Current state, desired state, value, evidence, dan risk."
+description: "Membangun desired state bersama koordinator materi kelas 11 bidang Astronomi Olympus - menggeser tujuan dari angka kehadiran menuju kejelasan kesiapan materi tanpa penilaian kaku."
 categories: [TAIDA, Desire]
 ---
 
@@ -22,4 +22,95 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 [Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Senin sore, satu pekan setelah diskusi Minggu 7 di pertengahan semester ganjil tahun ajaran 2023/2024, pukul 15.45–16.20 WIB, sesi diskusi tatap muka di selasar ruang kelas SMA Kesatuan Bangsa (ditambah konfirmasi tindak lanjut via WhatsApp ke Kak Bima sebagai senior mentor pada keesokan harinya). Pertemuan dilakukan sesuai kesepakatan sebelumnya untuk meninjau contoh konkret paket latihan pengantar *Jembatan Konsep Awal* dan menyelaraskan *desired state* Raka.
+
+**Persons dan relationship:** Saya (ketua bidang Astronomi dalam kelompok olimpiade Olympus, kelas 11) dan Raka (koordinator materi dan penyusun bank soal latihan *peer-tutoring*, sesama kelas 11). Raka sudah melewati tahap *Attention* dan *Interest*; kini posisinya berada pada tahap evaluatif — menilai apakah hasil yang dijanjikan rancangan ini memang keadaan yang ia inginkan bagi kelancaran latihan bidang Astronomi, lengkap dengan risiko dan syarat batasnya.
+
+**Objective dan initial state:** State awal Raka: *Interest* terhadap konsep template statis + pengecekan oleh ketua bidang & tutor pendamping, namun belum tentu menginginkan penerapan di kelas karena masih mengkhawatirkan dampak psikologis bagi adik kelas 10 ("takut terkesan seperti ujian seleksi tambahan atau menambah beban pelajaran sekolah"). Asumsi awal saya sebelum masuk sesi: *desired state* Raka adalah menaikkan persentase kehadiran rutin anggota kelas 10 dari ~64% (9 dari 14 siswa) menjadi di atas 85%. Objective saya: menggali *desired state* nyata milik Raka (bukan memaksakan target angka versi saya), menyajikan rantai *feature–benefit–value–outcome* sebagai hipotesis yang terbuka terhadap koreksi, serta membahas risiko dan ambang bukti (*evidence threshold*) secara jujur dengan tetap menjaga *informed choice*.
+
+## Evidence
+
+::: {.evidence-block}
+Artefak berupa draf perbandingan *current–desired state* (yang direvisi langsung setelah pernyataan Raka), rantai hipotesis *value chain*, rekonstruksi percakapan hari Senin sore, dan catatan feedback Kak Bima yang dihubungi keesokan harinya. Kontribusi saya: mengajukan *future-state questions* terbuka sebelum mempresentasikan target versi sendiri, mengakui ketidakpastian rantai hipotesis, serta mengubah desain status latihan pengantar menjadi non-evaluatif.
+
+**1. Dialog penggalian desired state, koreksi asumsi, dan pembahasan risiko:**
+
+> **Saya:** "Rak, sebelum kita bedah contoh soal pengantar yang aku bawa, aku mau pastiin satu hal biar arah kita sama. Kalau konsep ini beneran jalan sesuai harapanmu, kondisi nyata apa di awal bulan depan yang bikin kamu ngerasa kendala sesi latihan kita teratasi? Sebelumnya aku sempat nebak mungkin kamu ngejar tingkat kehadiran kelas 10 naik di atas 85%?"
+>
+> **Raka:** "Jujur ya, aku nggak ngejar angka kehadiran 85–90% terus anak kelas 10 dipaksa datang padahal mungkin mereka lagi padat jadwal lomba lain atau tugas sekolah. Yang paling bikin aku pusing sekarang itu **ketidakpastian** — pas masuk bulan kedua, aku harus nebak-nebak siapa yang beneran sudah pegang dasar tata koordinat dan magnitudo buat diajak bahas soal OSN-K, dan siapa yang sebenarnya masih bingung tapi diam aja. Desired state versi aku simpel: pas sesi bedah soal bulan depan dibuka, aku punya gambaran jelas adik kelas mana yang sudah siap ikut latihan hitungan tanpa harus aku ulang penurunan trigonometri bola dari nol di tengah sesi — dan kalaupun ada yang masih fokus penguatan dasar, posisinya jelas sejak awal."
+>
+> **Saya:** "Oke, itu ngubah sudut pandangku cukup jauh. Jadi targetnya bukan menahan semua orang dengan angka kehadiran tinggi, tapi **kejelasan kesiapan konsep dasar dan pemetaan kelompok belajar** di awal bulan depan. Nah, kalau menurutmu gitu, ini risiko yang aku masih jujur ragu: di contoh lembar latihan pengantar yang aku bawa ini, ada kemungkinan adik kelas yang belum sempat nyelesain dalam 2 minggu malah merasa minder dan menganggap *peer-tutoring* Olympus itu kaku kayak ulangan harian — efeknya malah bikin mereka makin sungkan datang."
+>
+> **Raka:** "Nah iya, itu persis yang aku khawatirkan! Kemarin Kak Bima juga pernah ngingetin jangan sampai *peer-tutoring* terasa kayak tes seleksi berlapis. Kalau di lembar latihanmu ada label 'lulus/belum lulus', aku kurang setuju."
+>
+> **Saya:** "Sepakat, aku juga nggak mau ada label lulus atau gagal. Gimana kalau kita ubah formatnya: judulnya bukan 'Uji Prasyarat', tapi **'Latihan Pemanasan Mandiri (Opsional)'** — tanpa skor lulus/gagal. Dan kalau di akhir pekan pertama ada adik kelas yang merasa hitungan astrofisika masih terlalu berat di tengah jadwal ujian sekolah, di lembar check-in singkat langsung ada opsi memilih jalur *penguatan konsep visual & observasi* dulu sebelum masuk ke hitungan OSN-K. Dengan batas 14 hari dan hanya dicoba ke 5 anggota kelas 10 yang kemarin mulai jarang hadir, kamu sendiri kepengin nggak lihat suasana sesi latihan kayak gitu bulan depan?"
+>
+> **Raka:** "Kalau formatnya tanpa label 'lulus/gagal' plus ada jalur penguatan konsep bertahap buat yang masih menyesuaikan diri, jujur aku pengen banget lihat bulan depan sesi soal kita udah nggak perlu nebak-nebak kesiapan peserta lagi. Tapi sebelum jalan, aku tetap harus mastiin ke Nadia (sekretaris Olympus) soal pencatatan keaktifan dan ngabarin Pak Hendra (pembina Astronomi) — soalnya aku nggak berwenang ngumumin skema belajar baru atas nama bidang Astronomi sendirian."
+
+**2. Tabel Current State vs Desired State milik Raka (diperbarui pasca-dialog):**
+
+| Elemen | Rumusan milik Raka (bukan asumsi awal saya) |
+|---|---|
+| **Current state** | 5 dari 14 anggota kelas 10 mulai pasif tanpa kabar; koordinator materi menebak-nebak kesiapan konsep dasar peserta dan sering mengulang penjelasan dasar di tengah sesi latihan OSN-K |
+| **Desired state** | Kejelasan peta kesiapan konsep dasar di awal bulan berikutnya: koordinator materi tahu pasti siapa yang siap masuk latihan hitungan OSN-K tanpa pengulangan dasar dari nol, sementara adik kelas yang masih beradaptasi punya jalur penguatan konsep bertahap secara terbuka |
+| **Must-keep conditions** | Tidak ada label "lulus/gagal" yang terasa seperti seleksi tambahan; tidak menyita waktu persiapan soal tim kelas 11 |
+| **Value bagi Raka** | Kepastian penyusunan tingkat kesulitan paket soal dan kelancaran ritme pembahasan tanpa harus mengulang materi prasyarat di tengah forum |
+| **Acceptable risk** | Uji coba skala kecil (5 anggota kelas 10 yang mulai pasif selama 14 hari), dapat dihentikan kapan saja di hari ke-7 bila peserta merasa terbebani |
+| **Evidence threshold** | Minimal 3 dari 5 peserta uji coba menyelesaikan 1 lembar pemanasan atau menyampaikan pilihan jalur belajarnya secara terbuka dalam 14 hari tanpa keluhan bahwa formatnya menekan |
+
+**3. Feature → Benefit → Value → Outcome Chain (sebagai hipotesis terbuka):**
+
+`1 lembar latihan pemanasan opsional + pilihan jalur penguatan konsep dasar` → adik kelas 10 berlatih konsep prasyarat dengan aman tanpa takut dinilai atau dihakimi → ketua bidang & tutor mendapat peta kesiapan konkret dan adik kelas merasa punya pilihan belajar sesuai ritme masing-masing → koordinator materi membuka sesi bulan berikutnya dengan kelompok diskusi yang jelas kesiapannya dan minim kebingungan mendadak.
+
+*Uncertainty yang dinyatakan eksplisit saat sesi:* Rantai ini tetap hipotesis; jika alasan pasif adik kelas ternyata murni karena padatnya jadwal ujian harian atau kegiatan sekolah lain dan bukan kebingungan konsep dasar, lembar pemanasan saja tidak akan mengubah pola kehadiran mereka secara signifikan.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Mengenali karakter Raka sebagai koordinator materi yang menjaga suasana belajar Olympus tetap suportif dan tidak mengintimidasi adik kelas, di samping tanggung jawabnya menjaga efektivitas latihan soal lomba. Pertanyaan terbuka di awal memberi ruang penuh bagi Raka untuk mendefinisikan arti "berhasil" menurut kebutuhannya. |
+| Objective & state | Membedakan *Interest* ("gimana contoh soal pengantarnya?") dengan *Desire* ("aku pengen banget lihat bulan depan sesi soal kita udah nggak perlu nebak-nebak kesiapan peserta lagi"). Saya tidak memaksakan urgensi buatan ("kalau nggak diterapkan sekarang, adik kelas bakal mundur semua") dan menghormati syarat otoritas eksternal (Nadia selaku sekretaris & Pak Hendra selaku pembina) sebagai bagian dari *informed choice*. |
+| Repertoire & language | Menggunakan *future-state question* ("kondisi nyata apa di awal bulan depan..."), transparansi risiko (mengakui sendiri potensi rasa minder adik kelas sebelum ditegur Raka), dan penyajian *value chain* sebagai hipotesis. Namun pada menit pembuka, saya sempat menyinggung asumsi angka kehadiran 85% terlebih dahulu sebelum Raka mengoreksinya ke "kejelasan kesiapan konsep". |
+| Response & adaptation | Ketika Raka menolak format "lulus/belum lulus" karena risiko kesan tes seleksi berlapis, saya langsung menghapus istilah uji prasyarat, menggantinya menjadi *Latihan Pemanasan Mandiri (Opsional)*, dan menambahkan opsi jalur *penguatan konsep visual & observasi*. Perubahan desain ini lahir langsung dari respons Raka, bukan sekadar penghalusan kata. |
+| Agreement/action | Tercapai *state Desire* yang matang dan pengakuan batas otoritas: sebelum eksekusi uji coba, perlu koordinasi administrasi dengan Nadia (sekretaris Olympus) dan pemberitahuan kepada Pak Hendra (pembina Astronomi) pada tahap berikutnya. Belum ada keputusan eksekusi final di sesi ini karena memang belum melewati pemegang otoritas terkait. |
+| Relationship outcome | Relasi berkembang menjadi sejajar dan terbuka — Raka nyaman mengatakan "aku kurang setuju" tanpa khawatir mengecilkan draf yang sudah saya susun, justru karena risiko sudah dibuka bersama sejak awal diskusi. |
+
+## Penggunaan AI
+
+AI (Gemini) digunakan **sebelum** pertemuan sebagai *outcome critic* untuk mengecek rantai `feature–benefit–value–outcome` dan mendeteksi asumsi tersembunyi.
+- **Instruksi penting:** *"Tinjau rantai value dan draf desire pitch ini. Pisahkan feature, benefit, value, dan outcome. Tandai lompatan logika, overpromise, atau asumsi tentang apa yang sebenarnya diinginkan koordinator materi olimpiade."*
+- **Output yang digunakan, diubah, dan ditolak:** AI mengkritik asumsi saya bahwa koordinator materi pasti menginginkan "angka kehadiran tinggi (85%)" karena bisa jadi target justru menginginkan *kejelasan kesiapan* kelompok belajar meskipun jumlah pesertanya bertahap. Insight itu memicu saya menyiapkan pertanyaan pembuka tentang definisi keberhasilan Raka sendiri — yang terbukti akurat saat Raka mengoreksi target angka kehadiran saya. Sebaliknya, saya **menolak** kalimat penutup yang disarankan AI (*"tanpa pemanasan ini, bidang Astronomi berisiko kehilangan separuh kader potensialnya"*) karena menggunakan rasa takut dan tidak memiliki bukti kausal.
+- **Pemeriksaan accuracy, privacy, dan authority:** Tidak ada data nama lengkap siswa lain yang dimasukkan ke AI. Semua ambang batas risiko (*evidence threshold* 3 dari 5 peserta, 14 hari) dirumuskan dan disepakati bersama Raka sebagai pemegang konteks lapangan nyata.
+- **Yang tetap dipelajari secara mandiri:** Menangkap nilai budaya belajar Olympus ("tidak boleh terasa seperti tes seleksi berlapis") dari pengingat historis Kak Bima & Raka, serta menjaga keberanian mengakui kelemahan konsep sendiri di hadapan rekan kerja.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Keesokan harinya, saya mengirim ringkasan dua paragraf *current–desired state* hasil revisi kepada Kak Bima (senior kelas 12/mantan ketua bidang dari Minggu 5) via WhatsApp. Kak Bima merespons: *"Bagus banget kamu nggak ngotot ngejar angka kehadiran. Fokus ke 'kejelasan kesiapan konsep tanpa kesan tes berlapis' itu jauh lebih sehat buat suasana belajar Olympus dan nggak bikin adik kelas ngerasa tertekan."*
+
+**Adaptation/replay:** Berdasarkan penegasan Raka tentang jalur penguatan konsep bertahap dan komentar Kak Bima, saya merevisi dokumen *Jembatan Konsep Awal* di Google Docs dengan menghapus seluruh kata "tes/evaluasi/lulus" dan menambahkan menu *Pilih Jalur Belajar Awal* di bagian paling atas halaman sebelum koordinasi izin dengan sekretaris Olympus (Nadia) dan pembina (Pak Hendra) minggu berikutnya.
+
+**Next practice:** Memetakan seluruh *barrier* (waktu, tenaga, risiko, perubahan alur) dan pemegang *authority* (Nadia selaku sekretaris, Pak Hendra selaku pembina, serta tutor pendamping) untuk mengubah **Desire** Raka yang sudah jelas ini menjadi **Agreement & Action** yang operasional tanpa melangkahi wewenang siapa pun.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Desired state dibangun langsung dengan bahasa dan nilai Raka ("kejelasan kesiapan konsep", anti kesan seleksi berlapis), membuang proyeksi target pribadi saya |
+| Objective & State | 4 | Current state, desired state, must-keep conditions, risk, dan evidence threshold (3/5 dalam 14 hari) eksplisit dan membedakan Desire dari Action |
+| Repertoire, Language & AI | 3 | Value chain disajikan sebagai hipotesis dengan pengakuan risiko jujur; AI dipakai sebagai critic dan saran fear-appeal ditolak. Masih perlu memperbaiki pembukaan agar tidak membawa angka target asumsi (85%) sebelum bertanya |
+| Response & Adaptation | 4 | Penolakan Raka terhadap format "lulus/belum lulus" langsung mengubah desain solusi menjadi pemanasan opsional + opsi jalur penguatan konsep bertahap |
+| Agreement, Action & Relationship | 3 | Informed choice dan batas otoritas (perlu koordinasi Nadia & Pak Hendra) dijaga dengan jujur; hubungan tetap terbuka meski eksekusi uji coba baru akan dinegosiasikan dengan pihak berwenang di tahap berikutnya |
+
+**Total:** 18 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

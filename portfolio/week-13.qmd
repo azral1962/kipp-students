@@ -1,10 +1,10 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
+description: "Carousel publik di kanal media sosial Olympus SMA Kesatuan Bangsa tentang ruang aman belajar konsep awal Astronomi - context-collapse test, batas uji coba, dan koreksi cepat soal latihan hitungan vs pengamatan visual."
 categories: [Public, Contribution]
 ---
 
@@ -22,4 +22,116 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 [Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Senin, 4 Desember 2023 (saat saya duduk di kelas 11 SMA Kesatuan Bangsa dan menjabat sebagai ketua bidang Astronomi dalam kelompok olimpiade Olympus, tahun ajaran 2023/2024 — penyusunan draf, *context-collapse check*, persetujuan izin penayangan bersama Nadia dan Rizky, serta publikasi pukul 19.00 WIB) hingga Selasa, 5 Desember 2023 (pemantauan respons publik dan koreksi terbuka pukul 14.30 WIB). Medium publik: unggahan carousel 4 panel dan caption di akun Instagram komunitas Olympus SMA Kesatuan Bangsa (dengan penanda peran kontributor bidang Astronomi, bukan pengumuman resmi kebijakan seluruh bidang Olympus).
+
+**Persons dan relationship:** Saya hadir di ruang publik dengan character **Ketua Bidang & Student Contributor Astronomi** (pengurus kelas 11 yang membagikan pelajaran dari uji coba awal pendampingan anggota baru) — bukan juru bicara kebijakan final Ketua Umum Olympus maupun guru pembina sekolah. Target publik dipetakan ke dalam tiga tingkat pengakuan agar tetap memperlakukan publik sebagai *persons*, bukan massa anonim:
+1. **General public:** siswa SMA Kesatuan Bangsa lintas kelas/jurusan, alumni, dan pengikut akun Olympus yang tidak mengikuti rapat koordinasi internal.
+2. **Characters:** (a) anggota baru kelas 10 di kelompok olimpiade yang pasif atau sungkan bertanya karena takut salah mengerjakan soal di forum; (b) pengurus bidang olimpiade lain atau pengurus klub belajar sekolah yang mencari cara pendampingan awal yang ringan; (c) guru pembina serta calon anggota baru tahun ajaran berikutnya yang menilai budaya belajar Olympus.
+3. **Individual persons:** pembaca spesifik yang merespons lewat kolom komentar atau DM, termasuk satu anggota kelas 10 dari bidang Biologi/Kimia yang menemukan celah keterangan teknis pada istilah latihan yang saya tulis.
+
+**Objective dan initial state:** Objective saya bukanlah mengejar jumlah *likes* atau mengklaim skema *Sesi Pemanasan Santai* sudah berhasil mutlak, melainkan membagikan *core meaning* temuan lapangan Minggu 5–11 secara jujur (*"rasa takut salah dan sungkan bertanya pada materi awal olimpiade dapat diturunkan lewat panduan konsep bertahap + lembar pemanasan opsional tanpa skor lulus/gagal"*), menjaga batas klaim uji coba skala kecil, dan mengarahkan pembaca yang tertarik ke satu *primary action* yang jelas. State awal publik yang jarang mengikuti internal tim olimpiade: sebagian besar siswa kelas 10 menganggap mereka pasif karena "kurang berbakat" atau "kalah cepat di hitungan", bukan karena belum adanya ruang aman mencoba konsep prasyarat.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh perencanaan karakter publik, peta TAIDA, teks lengkap 4 panel carousel + caption sumber evidence, hasil *screenshot/context-collapse test*, log respons dan koreksi per 5 Desember 2023, serta catatan observer Farhan didokumentasikan langsung di bawah ini. Kontribusi saya: menulis seluruh naskah carousel dan caption, menjalankan uji distorsi & screenshot sebelum publikasi, meminta izin redaksi dari Nadia (Sekretaris Umum) dan Rizky (Ketua Umum) agar tidak melampaui otoritas Olympus, serta merespons komentar dan menerbitkan revisi caption pada 5 Desember.
+
+**1. Public Character, Objective, dan TAIDA Map:**
+
+- **Public character:** *Ketua bidang & student contributor Astronomi kelas 11* (menjelaskan pengalaman uji coba nyata lengkap dengan ketidakpastian dan batas sampel, tanpa nada menggurui atau mengklaim otoritas kelembagaan penuh).
+- **Primary objective:** *Understanding & Informed Contribution* — pembaca memahami penyebab wajar kecemasan anggota baru dan memiliki titik awal mencoba panduan atau memberi masukan anonim.
+
+| Tahap TAIDA | Makna untuk target publik | Elemen artefak yang melayani tahap ini |
+|---|---|---|
+| **Target** | Anggota baru kelas 10 yang diam/sungkan di kelompok olimpiade & pengurus klub belajar sekolah | Bahasa bebas rumus rumit di Panel 1; konteks lintas bidang sains |
+| **Attention** | Pengakuan: *"Wah, rasa sungkan nanya karena takut dianggap nggak ngerti dasar itu aku banget"* | Hook pertanyaan pengalaman nyata di Panel 1 tanpa menakut-nakuti |
+| **Interest** | Rasa ingin tahu pada mekanisme ruang latihan terpisah tanpa label nilai | Ringkasan data kecil & 2 komponen solusi + batasnya di Panel 2–3 |
+| **Desire** | Membayangkan bisa mulai belajar konsep awal tanpa takut dihakimi | Penjelasan opsi jalur ringan (penguatan konsep visual/dasar) tanpa label lulus/gagal |
+| **Primary Action** | Membaca ringkasan panduan 1 halaman atau mengirim pertanyaan/feedback anonim | CTA tunggal di Panel 4: buka ringkasan panduan di tautan profil & isi form feedback singkat |
+
+**2. Public Artifact (Naskah Carousel 4 Panel + Caption Sumber Evidence):**
+
+> **Panel 1 (Attention):**  
+> *"Udah gabung kelompok olimpiade atau klub belajar di sekolah, tapi malah diam di sesi peer-tutoring karena takut jawabanmu salah di papan?"*
+>
+> **Panel 2 (Evidence & Batasnya):**  
+> *"Dalam pengecekan awal di bidang Astronomi kami (14 anggota baru kelas 10; 5 mulai pasif, 4 kami ajak ngobrol santai dan 3 menyebut sungkan nanya konsep dasar), kendalanya bukan malas belajar — melainkan belum ada ruang aman untuk salah. Pada uji coba mini 2 minggu ke 5 anggota pasif: 4 merespons, 3 menyelesaikan latihan pemanasan ringan tanpa penilaian, dan 1 menyampaikan jujur sedang fokus ulangan harian sekolah terlebih dahulu."*
+>
+> **Panel 3 (Core Meaning & Batas Uji Coba):**  
+> *"Kuncinya bukan tambahan jam wajib yang berat, melainkan 2 hal sederhana: Peta Prasyarat 2 Pekan + Lembar Pemanasan Opsional tanpa skor lulus/gagal. Catatan batas: ini masih uji coba skala kecil di satu bidang selama masa transisi semester ganjil, bukan aturan wajib permanen semua bidang."*
+>
+> **Panel 4 (Primary Action & Transparansi Peran):**  
+> *"Disusun oleh ketua bidang & tim tutor Astronomi kelas 11 (bukan pengumuman kebijakan final seluruh Olympus). Cek contoh panduan pemanasan 1 halaman atau opsi jalur penguatan konsep bertahap melalui tautan ringkasan, lalu beri tahu kami bagian materi awal mana yang masih membingungkan lewat form feedback tanpa nama."*
+>
+> **Caption publik (diterbitkan 4 Des 2023 pukul 19.00 WIB):**  
+> *"Catatan kecil dari uji coba masa transisi di bidang Astronomi Olympus SMA Kesatuan Bangsa (Oktober–November 2023). Sumber data berasal dari wawancara discovery dengan alumni ketua bidang (Minggu 5), rekap observasi internal 14 anggota baru kelas 10 di bidang Astronomi, dan log uji coba 14 hari terhadap 5 peserta. Tidak ada nama atau identitas peserta yang dipublikasikan. Hasil awal ini terlalu kecil untuk disimpulkan sebagai solusi universal semua bidang olimpiade, namun cukup memberi pelajaran bahwa kejelasan konsep awal lebih menolong daripada menuntut kesiapan instan."*
+
+**3. Context-Collapse Test, Screenshot Test, dan Reputation Check (sebelum publish):**
+
+- **Screenshot test Panel 2 & 3:** Pada draf awal, saya menulis di Panel 2: *"Pola pembinaan tahun-tahun sebelumnya membuat banyak adik kelas mundur di tengah jalan karena langsung dijejali soal lomba tanpa bimbingan dasar."* Ketika Farhan dan saya menguji kalimat itu terpisah dari keseluruhan carousel (*jika di-screenshot alumni atau pembaca luar*), kalimat itu terdengar menyalahkan kepengurusan senior tahun sebelumnya secara tidak adil dan memicu kesan konflik antar-angkatan. Saya **menghapus** kalimat tersebut dan menggantinya dengan deskripsi faktual (*"dalam pengecekan awal di bidang Astronomi kami... belum ada ruang aman untuk salah"*).
+- **Authority & reputation check:** Sebelum diposting di akun komunitas Olympus, saya mengirim draf ke Nadia (Sekretaris Umum) dan Rizky (Ketua Umum). Nadia mengingatkan agar label *"bukan pengumuman kebijakan final seluruh Olympus"* tidak hanya ditaruh di caption bawah yang sering terlewat pembaca, melainkan langsung masuk ke **Panel 4** visual sehingga tidak terjadi salah paham sebagai aturan resmi lintas bidang bila gambar dibagikan ulang di grup angkatan.
+
+**4. Response Publik, Pertanyaan Kritis, dan Correction Log (5 Desember 2023):**
+
+- **Data interaksi 24 jam pertama (4 Des 19.00 – 5 Des 19.00 WIB):** 138 tayangan, 22 klik tautan panduan, 7 balasan/komentar, dan 4 pengisian singkat di form feedback anonim (saya catat secara eksplisit bahwa jumlah tayangan/klik bukan ukuran keberhasilan pemecahan masalah).
+- **Komentar kritis dari anggota kelas 10 bidang Biologi/Kimia (5 Des pukul 11.20 WIB):**  
+  > *"Kak, di caption sama panduan yang ditautkan contoh latihannya fokus ke 'lembar pemanasan penurunan rumus & hitungan dasar' ya? Kalau di bidang yang banyak hafalan konsep atau pemahaman proses kayak Biologi, bentuk pemanasannya berarti nggak cocok atau cuma buat bidang hitungan kayak Astronomi & Fisika aja?"*
+- **Evaluasi atas kesalahan penyederhanaan (*simplification gap*):** Komentar ini membuka celah nyata: ketika menyederhanakan istilah dari uji coba Astronomi ke audiens publik lintas bidang olimpiade, frasa *"lembar pemanasan penurunan rumus & hitungan dasar"* terasa eksklusif bagi bidang non-hitungan dan mengaburkan *core meaning*-nya (yakni latihan pengenalan konsep prasyarat bertahap tanpa tekanan penilaian, apa pun karakter mata pelajarannya).
+- **Correction Log Nyata (5 Des pukul 14.30 WIB):**  
+  1. Membalas komentar anggota kelas 10 tersebut secara terbuka: *"Terima kasih koreksinya! Betul banget, panduan ini bukan cuma untuk bidang hitungan rumus. Maksud 'lembar pemanasan' adalah latihan pengenalan konsep dasar bertahap sebelum masuk soal lomba — untuk Astronomi/Fisika memang berupa hitungan dasar & visual langit, sedangkan untuk Biologi/Kimia tentu bisa berupa peta konsep proses atau identifikasi istilah dasar tanpa tekanan skor. Saya perbarui keterangan di caption dan panduan supaya lebih jelas."*
+  2. Mengubah frasa di caption publik menjadi *"lembar pemanasan konsep prasyarat bertahap (berupa hitungan dasar & pengenalan visual untuk bidang seperti Astronomi, atau peta konsep & istilah dasar untuk bidang non-hitungan)"* dan menambahkan catatan `[Pembaruan 5 Des: bentuk latihan pemanasan menyesuaikan karakter tiap bidang — tidak terbatas pada hitungan rumus]`.
+  3. Menambahkan catatan contoh adaptasi non-hitungan di halaman panduan ringkasan sehingga pembaca dari bidang olimpiade lain langsung melihat relevansinya di bagian atas.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Publik tidak diperlakukan sebagai angka *reach* semata. Membedakan tiga level (general public, characters di tiap kelas/bidang olimpiade, dan individu pemberi komentar), serta menjaga agar karakter *ketua bidang & student contributor* tetap sesuai batas otoritas nyata di luar kebijakan resmi seluruh Olympus. |
+| Objective & state | Tujuan disetel realistis ke *understanding & informed feedback*, bukan persuasi berlebihan. Menggunakan kerangka *public narrative* (situasi → ketegangan → bukti dengan batas ukuran sampel → kemungkinan → satu aksi bermakna) tanpa menyembunyikan bahwa sampel baru 5 peserta pilot di bidang Astronomi. |
+| Repertoire & language | Menerapkan *simplification* tanpa *distortion*: jargon akademik diringkas menjadi "ruang aman untuk salah" dan "peta prasyarat 2 pekan", disertai *screenshot test* yang memangkas kalimat menyalahkan kepengurusan senior tahun sebelumnya. Namun, penekanan contoh "penurunan rumus & hitungan dasar" di versi publik perdana masih menyisakan bias bidang Astronomi (terlupa karakter bidang non-hitungan seperti Biologi) sebelum dikoreksi pembaca. |
+| Response & adaptation | Saat anggota kelas 10 mempertanyakan kecocokan panduan untuk bidang non-hitungan, saya tidak membela diri ("itu kan memang contoh Astronomi"), melainkan langsung mengakui kekurangjelasannya secara publik, memperbarui caption dengan penanda tanggal pembaruan transparan, dan menyesuaikan halaman panduan. |
+| Agreement/action | Primary action bersifat etis dan terukur (baca panduan + isi feedback anonim tanpa paksaan komitmen wajib), serta menghasilkan interaksi substantif (14 masukan/pertanyaan gabungan hingga 6 Desember yang menjadi bahan langsung perancangan FAQ Minggu 14). |
+| Relationship outcome | Reputasi keterbukaan dan akuntabilitas terjaga: sekretaris umum (Nadia) dan ketua umum (Rizky) merasa otoritasnya dihormati lewat penempatan disclaimer di Panel 4, sementara anggota kelas 10 merasa pertanyaannya dihargai dan langsung ditindaklanjuti dalam 3 jam. |
+
+## Penggunaan AI
+
+AI (Gemini) digunakan **sebelum** publikasi sebagai penguji *jargon, distortion, dan context collapse*.
+- **Instruksi penting:** *"Periksa draf 4 panel carousel publik dan caption ini dari sudut pandang siswa kelas 10 baru, alumni pengurus tahun lalu, dan pembaca luar yang hanya melihat satu panel lewat screenshot. Tandai klaim absolut, jargon teknis astronomi yang membingungkan, atau kalimat yang terdengar melebih-lebihkan bukti."*
+- **Output yang digunakan, diubah, dan ditolak:** AI menyarankan menambahkan sumber agregat secara jelas agar angka "3 dari 5" tidak tampak seperti karangan fiktif — saran ini saya terapkan di paragraf caption. Namun saya **menolak** tiga saran hook pembuka dari AI (seperti *"90% Anggota Baru Olimpiade Mengalami Ini di Bulan Pertama!"* dan *"Rahasia Menyelamatkan Tim Olimpiade Sekolah dari Sepi Peminat"*) karena tidak ada basis data 90%, bersifat sensasional (*clickbait*), dan merusak kredibilitas tim. AI juga tidak mendeteksi bahwa penyebutan "penurunan rumus & hitungan dasar" berisiko membingungkan siswa bidang non-hitungan — celah ini baru tertangkap oleh *feedback* manusia nyata di kolom komentar.
+- **Pemeriksaan accuracy, privacy, dan authority:** Angka (14 anggota, 5 pasif, 4 obrolan santai, 3 menyebut kendala dasar, 4 respons pilot, 3 selesai, 1 fokus ulangan harian) diperiksa ulang terhadap catatan Minggu 6–11; tidak ada nama atau akun pribadi peserta yang dimasukkan ke AI maupun ke unggahan publik; izin tayang dikonfirmasi manual oleh Nadia dan Rizky.
+- **Yang tetap dipelajari secara mandiri:** Menimbang sensitivitas sejarah kepengurusan saat menjalankan *screenshot test* agar tidak menjatuhkan senior tahun sebelumnya, dan keberanian mengakui kekeliruan cakupan contoh secara terbuka di ruang publik alih-alih menghapus komentar atau mengedit diam-diam.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+1. **Nadia (Sekretaris Umum Olympus, sebelum publish):** Meminta penanda *"bukan pengumuman kebijakan final seluruh Olympus"* dipindah ke Panel 4 visual, bukan hanya di akhir caption, agar aman dari *context collapse* jika gambar dibagikan ulang.
+2. **Anggota kelas 10 bidang Biologi/Kimia (5 Des di kolom komentar):** Mengkritik fokus contoh *"penurunan rumus & hitungan dasar"* yang terkesan hanya untuk bidang hitungan seperti Astronomi dan Fisika.
+3. **Farhan (observer, 5 Des malam):** *"Respons koreksimu cepat dan nggak defensif, bagus dikasih tag `[Pembaruan 5 Des]`. Tapi pelajaran jelasnya: kalau bikin publikasi lintas bidang olimpiade, selalu uji dulu ke minimal satu teman dari bidang non-hitungan sebelum diposting."*
+
+**Adaptation/replay:** Mengubah seluruh rujukan contoh latihan di panduan publik dan caption menjadi istilah netral-bidang (*"latihan pemanasan konsep prasyarat bertahap — baik hitungan dasar maupun peta konsep"*), serta menyiapkan pengelompokan 14 masukan/komentar publik yang terkumpul sebagai dasar penyusunan FAQ bersama AI secara terkontrol di Minggu 14.
+
+**Next practice:** Sebelum memublikasikan artefak komunikasi lintas latar belakang di masa depan, melakukan *jargon & audience test* langsung kepada minimal satu pembaca dari bidang/karakter pelajaran yang berbeda (misal Biologi/Kebumian) — bukan hanya mengandalkan uji pembacaan AI.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan 3 level public persons; menjaga peran sebagai *ketua bidang & student contributor Astronomi* (bukan juru bicara kebijakan final) dan menempatkannya di Panel 4 |
+| Objective & State | 4 | TAIDA map jelas menuju primary action non-manipulatif; batas ukuran sampel dan uncertainty dinyatakan eksplisit di Panel 3 & caption |
+| Repertoire, Language & AI | 3 | *Screenshot test* berhasil menghapus kalimat menyalahkan kepengurusan tahun lalu, saran clickbait AI ditolak; namun fokus istilah awal "penurunan rumus & hitungan dasar" masih menyisakan bias bidang Astronomi sebelum dikoreksi anggota kelas 10 |
+| Response & Adaptation | 4 | Mengakui komentar kritis anggota kelas 10 dalam 3 jam, merevisi caption dengan penanda pembaruan transparan, dan memperbaiki dokumen panduan |
+| Agreement, Action & Relationship | 3 | Primary action jelas dan aman secara reputasi serta menghasilkan 4 feedback anonim + 7 komentar; namun jangkauan lintas bidang di luar Astronomi/Biologi baru mulai terbentuk pasca-koreksi |
+
+**Total:** 18 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

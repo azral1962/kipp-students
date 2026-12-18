@@ -1,10 +1,10 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
-description: "Target map, attention pitch, response, dan state assessment."
+description: "Target map dan attention pitch ke koordinator tutor kelas 11 bidang Astronomi Olympus tentang penurunan kehadiran adik kelas 10 - koreksi cakupan angka dan kesepakatan cek data angkatan."
 categories: [TAIDA, Attention]
 ---
 
@@ -22,4 +22,95 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 [Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Senin sore di pertengahan semester ganjil tahun ajaran 2023/2024, sekitar pukul 15.45–16.10 WIB. Obrolan tatap muka singkat di selasar ruang kelas SMA Kesatuan Bangsa tepat setelah pertemuan koordinasi rutin pengurus bidang Astronomi Olympus. Di sekitar kami ada Farhan (rekan pemateri kelas 11) yang ikut menyimak percakapan dan kemudian memberi catatan observer.
+
+**Persons dan relationship:** Saya (ketua bidang Astronomi dalam kelompok olimpiade Olympus, kelas 11) dan Raka (koordinator materi dan penyusun soal latihan *peer-tutoring*, sesama kelas 11). Hubungan kami kolaboratif dan akrab sebagai rekan satu angkatan di tim olimpiade, tetapi selama ini Raka lebih berfokus pada penyusunan paket soal latihan OSN-K/OSN-P dan belum melihat pola kehadiran adik-adik kelas 10 sebagai tanggung jawab yang terkait langsung dengan struktur materi awal.
+
+**Objective dan initial state:** Menindaklanjuti *shared problem statement* hasil *discovery interview* bersama Kak Bima di Minggu 5 (pendaftar awal Astronomi di kepengurusan sebelumnya sekitar ~18 orang namun yang rutin bertahan setelah dua bulan tersisa ~7–8 orang karena ketiadaan jembatan materi dasar). State awal Raka: tahu jumlah peserta *peer-tutoring* menyusut di tengah semester, tetapi menganggap hal itu sebagai "seleksi alam minat lomba yang wajar" dan belum mengaitkannya dengan jeda penguasaan konsep dasar di bulan pertama. Objective saya: **bukan** langsung memaksakan perombakan modul, melainkan memilih satu target paling tepat di dalam tim dan mendapatkan pengakuan eksplisit bahwa pola penurunan kehadiran di bulan pertama relevan bagi kualitas latihan bersama — sekaligus menyepakati pengecekan data kehadiran angkatan berjalan.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh catatan *target map*, draf *pitch*, transkrip rekonstruksi percakapan, dan catatan *observer* ditulis malam hari yang sama sekitar pukul 20.15 WIB dari catatan singkat di ponsel segera setelah sesi diskusi. Kontribusi saya: memetakan empat target lintas peran di lingkungan Olympus, memilih target awal berdasarkan *pain* dan *influence*, menyampaikan *attention pitch* berbasis data wawancara Minggu 5 beserta batas sampelnya, serta mengadaptasi langkah berikutnya setelah koreksi Raka.
+
+**1. Target map sebelum percakapan (masalah drop-off peserta peer-tutoring Astronomi):**
+
+| Person / Character | Relevance & dampak yang dialami | Pengaruh | Authority | Current TAIDA state |
+|---|---|---|---|---|
+| **Raka** (Koordinator materi & bank soal Astronomi, kelas 11) — pengatur alur latihan *peer-tutoring* | Mengalami langsung sesi latihan sepi dan harus mengulang penjelasan soal dari awal saat jumlah peserta menyusut di bulan ke-2 | Tinggi di teknis penyusunan materi & jadwal latihan bidang | Dapat membuka catatan kehadiran sesi & menguji coba penyesuaian jembatan materi di kelas, belum berwenang mengubah aturan umum lintas bidang Olympus | **Target / Problem aware parsial** (merasakan peserta berkurang, belum melihat kaitannya dengan jeda materi dasar) |
+| **Nadia** (Sekretaris & koordinator absensi umum Olympus, kelas 11) — pengelola administrasi anggota | Merekap daftar hadir seluruh bidang olimpiade, tetapi tidak merasakan langsung dampak terhambatnya diskusi soal teknis di kelas Astronomi | Sedang–tinggi | Mengatur format presensi dan laporan keaktifan umum di tingkat pengurus Olympus | **Target / Defensive gap** (cenderung menganggap tugas administrasi selesai setelah daftar hadir direkap tiap pekan) |
+| **Pak Hendra** (Guru pembina olimpiade Astronomi) — pembimbing akademis sekolah | Menjaga kesiapan tim menuju OSN-K/OSN-P, namun fokus pembinaan beliau saat ini tertuju pada pendalaman soal tingkat lanjut bagi siswa yang sudah siap seleksi | Tinggi | Pengambil keputusan utama terkait rekomendasi peserta seleksi dan kebijakan pembinaan resmi sekolah | **Unaware / Netral** (memandang penyusutan peserta di awal sebagai proses seleksi motivasi alami) |
+| **Damar** (Anggota baru Astronomi, kelas 10) — peserta *peer-tutoring* | Mengalami langsung kebingungan saat materi cepat berpindah dari tata koordinat ke soal hitung astrofisika | Rendah secara struktural | Dapat memilih tetap hadir rutin atau perlahan berhenti datang ke sesi sore | **Problem aware personal** (belum memiliki ruang formal untuk menyampaikan kesulitan belajar ke kakak kelas) |
+
+**Alasan memilih satu target awal (Raka, bukan Pak Hendra atau Nadia):** Saya sengaja tidak langsung menghadap guru pembina (Pak Hendra) maupun koordinator absensi umum (Nadia). Jika langsung ke Nadia tanpa bukti dampak di kelas, isu ini mudah terbaca sebagai kritik atas pencatatan presensi; jika langsung ke Pak Hendra, masalahnya masih terlalu umum karena saya belum memiliki rekap data angkatan tahun ajaran 2023/2024 ini. Raka berada di posisi paling strategis untuk fase *Target → Attention*: ia menanggung langsung dampaknya saat memandu sesi soal, punya kepercayaan kerja yang kuat dengan saya sebagai sesama pengurus kelas 11, dan memegang kendali langsung atas urutan materi latihan mingguan.
+
+**2. Attention pitch (disampaikan ~35 detik, problem-oriented):**
+
+> **Saya:** "Rak, aku barusan ngecek catatan obrolan sama Kak Bima kemarin soal pola peserta Astronomi Olympus. Dari pengalaman kepengurusan tahun lalu yang dia pegang, pendaftar awal bisa sekitar 18 anak, tapi yang rutin datang setelah dua bulan tinggal 7 sampai 8 orang — dan efeknya pas masuk bulan ketiga kita kekurangan anggota yang siap diajak latihan simulasi OSN-K. Aku belum berani menyimpulkan angka itu kejadian persis di angkatan kita sekarang karena belum ngecek rekap hadir bulan ini. Dari pengamatan kamu selama pegang sesi soal bulan ini, pola adik kelas 10 mulai jarang datang gara-gara bingung mengejar konsep dasar kejadian juga nggak di kelas kita?"
+
+**3. Rekonstruksi respons aktual dan adaptasi:**
+
+> **Raka:** "Eh sebentar, angka 18 turun jadi 7–8 itu catatan tahun lalu secara keseluruhan kan ya? Kalau di angkatan sekarang kayaknya belum seekstrem itu deh, paling baru sekitar sepertiga anak kelas 10 aja yang mulai bolong-bolong. Tapi kalau soal 'bingung mengejar konsep dasar' — jujur Jumat kemarin dua anak kelas 10 yang aku kasih latihan soal magnitudo mendadak diam aja pas ditanya langkah awalnya. Pas aku samperin setelah sesi selesai, mereka bilang sungkan nanya karena takut dikira nggak ngerti matematika dasarnya."
+>
+> **Saya:** "Valid banget koreksinya, Rak. Angka 18 jadi 7–8 itu memang catatan historis tahun lalu dari Kak Bima, bukan angka pasti angkatan kita sekarang — salahku kalau tadi belum langsung menegaskan batas datanya di kalimat awal. Aku nggak mau pakai asumsi tahun lalu tanpa cek kondisi riil kita. Boleh nggak minggu ini aku bantu rekap presensi khusus anggota baru kelas 10 selama empat pertemuan terakhir, plus tanya santai 3–4 anak yang mulai jarang hadir, supaya kita punya gambaran akurat dulu sebelum bahas perubahan materi apa pun?"
+>
+> **Raka:** "Boleh banget, aku juga penasaran kenapa dua anak kemarin bisa sungkan nanya padahal soalnya masih tahap pengantar. Nanti aku kirim catatan daftar 14 anak kelas 10 yang terdaftar di grup Astronomi, tapi aku minta tolong kalau ngobrol sama mereka jangan kesannya kayak sidak absensi atau interogasi pengurus ya."
+>
+> **Saya:** "Siap, aku bakal tanya sebagai kakak kelas dan rekan belajar yang pengen tahu kendala awal mereka, bukan evaluasi kedisiplinan. Hasil rekapnya aku tunjukin ke kamu sebelum rapat minggu depan."
+
+**4. Perubahan Target Map / State sesudah percakapan:**
+
+- **State Raka sebelum pitch:** *Problem aware parsial* (tahu peserta berkurang, belum menghubungkannya dengan rasa sungkan dan jeda penguasaan konsep dasar).
+- **State Raka sesudah pitch:** **Attention tercapai (dengan koreksi scope)** — Raka mengoreksi generalisasi angka tahun lalu menjadi estimasi kondisi angkatan berjalan, namun *mengonfirmasi relevansi masalah* lewat kejadian dua adik kelas 10 pada Jumat sebelumnya yang sungkan bertanya karena takut dianggap belum menguasai dasar hitungan. Belum masuk *Interest* karena ia belum meminta rancangan modul jembatan materi.
+- **Observer note (Farhan, rekan pemateri kelas 11, via WhatsApp pukul 17.20):** *"Pembukaanmu enak, nggak terkesan menggurui karena kamu bilang 'belum berani menyimpulkan'. Tapi pas awal nyebut angka 18 turun jadi 7–8, ekspresi Raka sempat agak mengernyit kayak mau membela sesi latihannya sebelum dia sadar itu data tahun lalu. Lain kali langsung sebut 'data tahun lalu' di kalimat pertama."*
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Raka dipetakan sebagai koordinator materi yang berorientasi pada kelancaran latihan soal olimpiade, bukan sekadar rekan seangkatan. Saya mempertimbangkan dinamika relasi setara: meskipun saya menjabat ketua bidang, pendekatan kolaboratif ("bantu rekap presensi") jauh lebih efektif dibanding datang dengan instruksi perubahan jadwal atau modul. |
+| Objective & state | Objective dijaga ketat hanya pada Base 1 (*Target → Attention*). Saat Raka mengoreksi angka 18→7–8, saya tidak memaksa mempertahankan angka tersebut; justru menggeser objective ke penyepakatan pengumpulan data kehadiran angkatan berjalan agar tidak melompat ke solusi secara prematur. |
+| Repertoire & language | Menggunakan pola *problem-oriented attention pitch*: menyertakan sumber evidence (catatan wawancara Kak Bima), batas klaim ("belum mengecek rekap hadir bulan ini"), dan ditutup pertanyaan verifikasi pengalaman nyata Raka di kelas. Bahasa kasual dan setara sesama pengurus kelas 11 ("dari pengamatan kamu..."). Namun, penandaan bahwa angka tersebut berasal dari tahun lalu kurang tegas di kalimat pertama sehingga memicu koreksi kecil. |
+| Response & adaptation | Sinyal *Attention* terbaca jelas: Raka bukan sekadar mengiyakan secara pasif, melainkan mengoreksi skala angka ("sekitar sepertiga") dan menambahkan bukti baru (dua adik kelas 10 yang sungkan bertanya pada sesi Jumat lalu). Saya merespons koreksi itu dengan mengakuinya langsung, lalu menyesuaikan langkah menjadi pengecekan 14 anggota kelas 10 dengan batasan gaya komunikasi yang diminta Raka (tidak seperti sidak absensi). |
+| Agreement/action | *Micro-agreement* eksplisit tercapai: Raka membagikan daftar 14 anggota kelas 10 bidang Astronomi; saya merekap presensi empat pertemuan terakhir dan mengobrol santai dengan 3–4 anggota yang mulai jarang hadir untuk diserahkan sebelum rapat pekan depan. Masih berupa kesepakatan verifikasi data awal, belum menyentuh perubahan kurikulum lintas bidang Olympus. |
+| Relationship outcome | Relasi kerja dengan Raka semakin solid — dari sekadar pembagian jadwal mengajar menjadi mitra evaluasi pengalaman belajar anggota baru. Permintaan batasan pendekatan komunikasi ("jangan kesannya kayak sidak absensi") dihormati secara eksplisit. |
+
+## Penggunaan AI
+
+AI (Gemini) digunakan **sebelum** percakapan berlangsung untuk menguji dua draf *attention pitch* saya terhadap kriteria Minggu 6.
+- **Instruksi penting:** *"Periksa apakah draf pitch 30 detik ini masih menyelipkan solusi (feature-first) atau membesar-besarkan masalah tanpa bukti lapangan. Jangan ubah fakta angka hasil wawancara Minggu 5."*
+- **Output yang digunakan & ditolak:** AI menandai kalimat draf pertama saya (*"kalau dibiarkan terus, tim Astronomi bakal gagal meloloskan wakil ke OSN-P tahun ini"*) sebagai asumsi tanpa bukti yang bisa membuat Raka bersikap defensif, sehingga kalimat tersebut saya hapus. Saya juga **menolak** saran AI yang menambahkan pembukaan dramatis (*"bidang Astronomi sedang mengalami krisis regenerasi"*), karena tidak didukung data semester berjalan dan bukan gaya bicara alami saya dengan teman seangkatan di Kesatuan Bangsa.
+- **Pemeriksaan accuracy, privacy, dan authority:** Angka ~18 dan ~7–8 diverifikasi terhadap catatan wawancara Minggu 5; nama asli adik kelas 10 tidak dimasukkan ke dalam *prompt* AI; keputusan pemilihan target utama serta kesepakatan pengecekan data tetap saya tentukan dan jalankan langsung bersama Raka.
+- **Yang tetap dipelajari secara mandiri:** Menangkap ekspresi wajah Raka yang sempat mengernyit saat mendengar angka 18→7–8 dan membaca momen yang tepat untuk langsung mengakui ketidakjelasan cakupan data di tengah percakapan tatap muka.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Observer (Farhan) mencatat bahwa penyebutan angka "18 turun jadi 7–8" tanpa label eksplisit *"data tahun lalu"* tepat di awal kalimat membuat Raka sempat terlihat defensif sejenak sebelum ia mengoreksi sendiri. Sementara itu, Raka memberikan syarat cara pendekatan kepada adik kelas 10 agar tidak terasa seperti sidak pengurus.
+
+**Adaptation/replay:** Saya merevisi catatan kerangka *pitch* untuk diskusi dengan pengurus Olympus lainnya ke depan agar selalu menyebut cakupan populasi dan waktu data tepat di frasa pertama (*"catatan kepengurusan tahun lalu..."*). Untuk tindak lanjut kepada adik kelas 10, saya menyiapkan dua pertanyaan non-evaluatif (*"Bagian materi awal mana yang paling bikin bingung pas baru gabung sesi?"* dan *"Format rangkuman seperti apa yang paling membantu sebelum masuk latihan soal?"*) lalu menunjukkannya kepada Raka terlebih dahulu sebelum menghubungi mereka.
+
+**Next practice:** Menyampaikan batasan cakupan (*scope*) dan keterbatasan bukti tepat di kalimat pembuka sebelum lawan bicara perlu mengoreksinya, lalu menguji jembatan dari *Attention* menuju **Interest** pada diskusi berikutnya bersama Raka setelah hasil rekap kehadiran terkumpul.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Target map membandingkan 4 person berdasarkan *pain*, pengaruh, authority, dan TAIDA state; memilih Raka atas Pak Hendra dan Nadia dengan alasan strategis yang jelas |
+| Objective & State | 4 | Objective dijaga di Base 1 (tidak melompat ke solusi); state Raka dinilai akurat dari koreksi angka + bukti dua adik kelas 10 pada sesi Jumat (Attention, belum Interest) |
+| Repertoire, Language & AI | 3 | Pitch ringkas dengan batas evidence dan pertanyaan verifikasi, AI dipakai terukur untuk mengaudit klaim; namun penandaan cakupan angka "data tahun lalu" kurang tegas di kalimat awal sehingga memicu kerutan Raka |
+| Response & Adaptation | 4 | Mengakui koreksi Raka tanpa defensif dan langsung menyesuaikan objective menjadi rekap 14 anggota kelas 10 + pendekatan komunikasi non-interogatif |
+| Agreement, Action & Relationship | 3 | Micro-agreement (daftar 14 anggota kelas 10 + laporan sebelum rapat pekan depan + batas gaya bertanya) jelas dan menjaga kepercayaan, namun masih terbatas pada verifikasi data satu bidang |
+
+**Total:** 18 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

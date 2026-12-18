@@ -1,8 +1,8 @@
 ---
 title: "Character Map"
 week: 1
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "Evidence person, personality, character, objective, repertoire, language, action, dan relationship."
 categories: [Fondasi, Person]
@@ -22,4 +22,110 @@ Membedakan person, personality, dan character serta memilih objective, repertoir
 [Buka contoh fiktif Minggu 1](../examples/week-01.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Lima character
+
+| Domain dan character | Person & relationship | Objective & responsibility | Repertoire & language | Risiko dan latihan |
+|---|---|---|---|---|
+| Intra-Self - reflective learner | Diri sendiri saat mengevaluasi pemahaman konsep astrofisika atau soal olimpiade yang terasa janggal | Membedakan "soal ini keliru" dari "penurunan rumus saya belum utuh"; menjaga objektivitas sebelum menyimpulkan | Catatan refleksi singkat: "asumsi fisika apa yang terlewat?"; pertanyaan internal: "dalam batas kondisi apa persamaan ini berlaku?" | Terlalu cepat menganggap diri sudah paham karena hafal rumus jadi; latihan: menurunkan ulang persamaan dari hukum dasar sebelum melihat pembahasan |
+| Community - ketua bidang Astronomi Olympus | Anggota bidang Astronomi SMA Kesatuan Bangsa (kelas 10 dan 11) yang memiliki tingkat penguasaan materi berbeda | Menyelaraskan kurikulum dan memilih materi *peer-tutoring* agar relevan bagi pemula maupun anggota yang siap lomba | Pemetaan silabus OSN, pertanyaan pemandu: "topik mana yang paling sering bikin macet saat latihan soal?"; pengambilan keputusan berbasis musyawarah | Terlalu mendominasi penyusunan silabus dengan topik tingkat lanjut; membuka ruang usulan topik dari anggota kelas 10 sebelum mengunci jadwal |
+| Friends - rekan belajar olimpiade | Teman sebaya sesama peserta olimpiade sains yang saling bertukar strategi penyelesaian soal | Membantu teman memetakan langkah analisis soal tanpa langsung membocorkan kunci jawaban | Sketsa bola langit di kertas coretan, analogi mekanika klasik, pertanyaan eksploratif: "besaran apa saja yang kekal di sistem ini?" | Langsung mendiktekan langkah matematis karena ingin cepat pindah soal; menahan diri dan menanyakan pendekatan awal teman terlebih dahulu |
+| Community - peer-tutor Astronomi | Adik kelas (kelas 10) yang baru mengenal konsep dasar tata koordinat langit dan mekanika benda langit | Membangun intuisi visual dan pemahaman bertahap dari fenomena sehari-hari menuju perhitungan matematis | Ilustrasi diagram dua dimensi, analogi gerak benda di sekitar kita, pertanyaan cek pemahaman: "kalau posisi pengamat pindah ke lintang selatan, apa yang berubah?" | Menggunakan istilah teknis astronomi terlalu cepat tanpa penjelasan visual; memastikan peserta mampu menggambar sketsa sistem sebelum masuk ke rumus |
+| Family - kakak di rumah | Adik yang menanyakan tugas sekolah atau fenomena langit sehari-hari (gerhana, fase bulan) | Menjelaskan konsep sains secara sederhana, sabar, dan mudah dibayangkan tanpa bahasa buku teks yang kaku | Perumpamaan menggunakan benda-benda di rumah (senter, bola), kalimat pendek, nada santai dan suportif | Menjelaskan terlalu panjang dan teoritis hingga membuat adik kehilangan minat; membatasi penjelasan maksimal dua menit lalu memancing pertanyaan balik |
+
+## Konteks performance
+
+**Tanggal dan setting:** Jumat, 10 November 2023, pukul 15.30–16.30 WIB. Sesi diskusi tatap muka di ruang kelas SMA Kesatuan Bangsa setelah jam pelajaran usai. Peserta diskusi adalah anggota bidang Astronomi dalam kelompok olimpiade Olympus pada tahun ajaran 2023/2024: saya (ketua bidang Astronomi, kelas 11), dua rekan seangkatan kelas 11 (inisial R dan F), serta tiga adik kelas 10 (termasuk inisial D).
+
+**Persons dan relationship:** Kelompok belajar olimpiade sekolah yang baru memasuki bulan ketiga kepengurusan semester ganjil. Anggota kelas 11 sudah terbiasa mengerjakan soal tingkat kabupaten/kota (OSN-K), sedangkan anggota kelas 10 masih beradaptasi dengan dasar-dasar astronomi bola dan fisika pendukung. Sebagai ketua bidang, saya bertanggung jawab menyusun arah belajar bersama agar persiapan seluruh anggota berjalan efektif.
+
+**Objective dan initial state:** State awal - jadwal *peer-tutoring* mingguan sering terhambat karena belum ada kesepakatan materi prioritas antara anggota kelas 10 (yang membutuhkan penguatan konsep dasar) dan anggota kelas 11 (yang ingin segera mendalami soal analisis astrofisika). Objective saya: menentukan susunan materi *peer-tutoring* untuk empat pertemuan ke depan secara adil tanpa membuat adik kelas merasa tertinggal maupun membuat rekan kelas 11 merasa bosan.
+
+## Evidence
+
+::: {.evidence-block}
+**Rekonstruksi diskusi ruang kelas (dari catatan rapat bidang Astronomi, nama disamarkan dengan inisial):**
+
+> **Saya:** "Sebelum kita kunci jadwal materi *peer-tutoring* bulan ini, saya ingin dengar dulu kebutuhan masing-masing. Dari teman-teman kelas 11 dan kelas 10, materi apa yang paling mendesak buat dibahas bareng?"
+>
+> **R (kelas 11):** "Kalau bisa kita langsung fokus ke astrofisika bintang dan fotometri, soalnya latihan soal OSN-K tahun lalu banyak keluar di bagian itu dan lumayan berat."
+>
+> **D (kelas 10):** "Kak, kalau langsung masuk fotometri, kami yang kelas 10 masih agak bingung di konsep magnitudo dan trigonometri bola dasar."
+>
+> **Saya:** "Masukan yang bagus. Kalau kita langsung lompat ke fotometri lanjutan, teman-teman kelas 10 bakal kesulitan mengikuti alur hitungannya. Tapi kalau kita mengulang dasar dari nol terus, target latihan soal kelas 11 juga bakal tertahan. Bagaimana kalau tiap sesi 90 menit kita bagi dua tahap: 40 menit pertama penguatan konsep dasar dan penurunan rumus bersama, lalu 50 menit sisanya bedah soal bertingkat?"
+>
+> **R (kelas 11):** "Berarti di bagian bedah soal, kelas 11 bisa tetap ngerjain soal tingkat olimpiade sementara kelas 10 latihan soal dasar dulu?"
+>
+> **Saya:** "Betul, dan di 40 menit awal, rekan kelas 11 ikut bantu jelasin konsep dasarnya ke kelas 10 sekaligus menguji pemahaman kita sendiri. Menurut kalian, skema pembagian waktu seperti ini pas atau masih ada yang keberatan?"
+>
+> **D (kelas 10):** "Pas banget, Kak. Jadi kami tetap dapat pondasi sebelum lihat contoh soal aslinya."
+>
+> **R (kelas 11):** "Oke, setuju. Mulai minggu depan kita pakai pola itu dari topik tata koordinat langit dan magnitudo."
+
+**Catatan observer (F, rekan kelas 11, disampaikan saat merapikan kelas setelah diskusi):** "Tadi pembagian waktunya adil sih, cuma R sempat bilang ke aku kalau dia khawatir jatah bahas soal berat buat kelas 11 jadi berkurang."
+
+**Catatan silabus *peer-tutoring* Olympus (dokumen Google Docs bidang Astronomi):** Tersimpan; memuat rincian topik empat pertemuan (Tata Koordinat Horison & Ekuator, Konsep Magnitudo & Hukum Pogson, Mekanika Benda Langit Dasar, dan Pengantar Fotometri) beserta pembagian peran pemateri.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya memosisikan diri sebagai ketua bidang Astronomi yang menjembatani perbedaan tingkat kesiapan antarangkatan, bukan sekadar menentukan materi secara sepihak. Saya menyadari bahwa R membutuhkan tantangan soal tingkat tinggi untuk persiapan seleksi, sementara D membutuhkan ruang belajar yang aman agar tidak terintimidasi oleh materi lanjutan. |
+| Objective & state | State awal: perbedaan kebutuhan materi antara kelas 10 dan kelas 11 yang menghambat penyusunan jadwal *peer-tutoring*. Objective: menyepakati format dan urutan materi yang mengakomodasi kedua kelompok tanpa menurunkan motivasi belajar. State akhir: skema pembagian sesi 40/50 menit disepakati dan silabus empat pekan berhasil disusun. |
+| Repertoire & language | Saya membuka forum dengan meminta masukan dari kedua angkatan sebelum menawarkan solusi jalan tengah. Penggunaan frasa "menguji pemahaman kita sendiri" membingkai kegiatan mengajar adik kelas sebagai keuntungan akademis bagi kelas 11, bukan beban tambahan. Bahasa yang dipakai bersifat terstruktur dan inklusif, berbeda dengan gaya saat menjadi *peer-tutor* (lebih banyak analogi visual) atau *reflective learner* (lebih banyak pertanyaan kritis terhadap asumsi diri). |
+| Response & adaptation | Respons positif dari D dan persetujuan R menunjukkan bahwa skema dua tahap berhasil meredam potensi kebuntuan diskusi. Namun, catatan informal dari F setelah rapat menyadarkan saya bahwa kekhawatiran R mengenai kedalaman latihan soal kelas 11 masih perlu diantisipasi secara khusus. |
+| Agreement/action | Kesepakatan eksplisit: setiap pertemuan dibagi menjadi 40 menit konsep dasar dan 50 menit latihan soal berjenjang; saya menyusun draf silabus di Google Docs; R dan F bergantian menyiapkan bank soal tingkat lanjut untuk sesi kedua. |
+| Relationship outcome | Kegiatan *peer-tutoring* berjalan lebih terarah dengan partisipasi aktif dari kelas 10 maupun kelas 11. Masukan dari F menjadi pengingat bagi saya untuk tetap peka terhadap kebutuhan anggota seangkatan di balik kesepakatan forum. |
+
+## Perubahan language antar character
+
+Situasi yang sama - menghadapi anggota yang kesulitan dengan konsep magnitudo dan fotometri - memunculkan pilihan language yang berbeda sesuai character yang sedang dijalankan:
+
+**Sebagai ketua bidang Astronomi Olympus**, saya berkata: *"Kita bagi sesi menjadi 40 menit penguatan konsep magnitudo dasar dan 50 menit bedah soal bertingkat supaya semua angkatan tetap terfasilitasi."* - berorientasi pada keadilan kurikulum, koordinasi waktu, dan keberlangsungan program kelompok.
+
+**Sebagai peer-tutor Astronomi**, saya akan berkata: *"Bayangkan skala magnitudo itu seperti peringkat juara lomba: semakin kecil angkanya, justru semakin terang bintangnya. Coba kita gambar dulu perbandingan fluksnya."* - berorientasi pada penyederhanaan konsep agar mudah dipahami adik kelas.
+
+**Sebagai reflective learner** saat mengevaluasi penguasaan materi saya sendiri, saya bertanya: *"Apakah saya benar-benar paham asal-usul konstanta 2,512 pada Hukum Pogson, atau selama ini hanya menghafal rumusnya saat mengerjakan soal?"* - berorientasi pada kedalaman pemahaman konsep pribadi.
+
+Perbedaan objective pada setiap peran secara langsung membentuk repertoire dan pilihan bahasa yang digunakan, meskipun topik yang dibahas sama-sama berkaitan dengan materi astronomi.
+
+## Penggunaan AI
+
+AI (ChatGPT) dimanfaatkan setelah rapat bidang selesai untuk dua keperluan:
+
+1. **Memisahkan observasi dan interpretasi:** Saya menuliskan ulang jalannya diskusi ruang kelas dan meminta bantuan AI untuk memisahkan mana fakta yang benar-benar terucap ("R mengusulkan topik astrofisika bintang dan fotometri") dan mana interpretasi saya ("R khawatir target pribadinya terhambat"). Langkah ini membantu saya menyadari bahwa kekhawatiran R baru terkonfirmasi lewat cerita F setelah diskusi selesai.
+
+2. **Merapikan kerangka tabel character map:** Saya mendaftar peran-peran yang saya jalani di sekolah, rumah, dan komunitas olimpiade, lalu meminta AI menyusunnya ke dalam tabel. Saya merevisi cukup banyak bagian pada kolom "risiko dan latihan" karena saran awal AI terlalu umum dan belum mencerminkan kebiasaan spesifik saya yang terkadang terlalu cepat masuk ke penurunan rumus matematis.
+
+Output AI yang ditolak: AI sempat menyarankan penambahan peran "pengawas disiplin belajar" dalam struktur Olympus. Saran tersebut saya tolak karena budaya belajar di Olympus bersifat kolaboratif antar-siswa, bukan pengawasan hierarkis.
+
+Hal yang tetap saya pelajari secara mandiri: kepekaan membaca bahasa tubuh anggota diskusi—seperti ekspresi ragu adik kelas saat mendengar istilah teknis atau nada bicara rekan seangkatan yang menahan keberatan—merupakan keterampilan sosial yang hanya bisa diasah lewat interaksi langsung di kelas.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Catatan dari F (rekan kelas 11) setelah diskusi selesai: *"Tadi pembagian waktunya adil sih, cuma R sempat bilang ke aku kalau dia khawatir jatah bahas soal berat buat kelas 11 jadi berkurang."*
+
+**Adaptation/replay:** Keesokan harinya saat jam istirahat di sekolah, saya menghampiri R secara langsung untuk membahas kekhawatirannya: *"Soal pembagian waktu peer-tutoring kemarin, kalau 50 menit sesi soal dirasa masih kurang buat bahas soal OSN-K/OSN-P, gimana kalau kita tambah sesi diskusi soal khusus kelas 11 di luar jam rutin setiap Rabu sore?"* R menyambut baik usulan tersebut dan bersedia mengumpulkan paket soal tahun-tahun sebelumnya untuk dibahas bersama.
+
+**Next practice:** Pada setiap akhir diskusi penentuan materi Olympus berikutnya, saya akan membiasakan diri menanyakan secara spesifik kepada perwakilan tiap angkatan: *"Apakah porsi materi ini sudah sesuai dengan target persiapan kalian masing-masing?"* - agar keberatan atau kebutuhan khusus dapat langsung ditampung di dalam forum.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Lima character dipetakan dari domain sekolah, komunitas olimpiade, pertemanan, keluarga, dan diri sendiri dengan konteks yang konkret; kekhawatiran R dipahami sebagai kebutuhan persiapan lomba, bukan sekadar penolakan terhadap adik kelas |
+| Objective & State | 4 | State awal, tujuan, dan akhir dirumuskan secara jelas; dua objective berbeda (penguatan dasar kelas 10 dan pendalaman soal kelas 11) dikelola secara seimbang melalui pembagian struktur sesi |
+| Repertoire, Language & AI | 4 | Pilihan language dibedakan secara konsisten pada tiga peran berbeda dalam topik astronomi yang sama; penggunaan AI dibatasi secara kritis dengan menolak saran peran yang tidak sesuai dengan budaya Olympus |
+| Response & Adaptation | 4 | Sinyal tidak langsung mengenai kekhawatiran R ditangkap melalui masukan rekan seangkatan dan segera ditindaklanjuti keesokan harinya dengan menawarkan sesi tambahan yang konstruktif |
+| Agreement, Action & Relationship | 4 | Pembagian waktu sesi dan penyusunan silabus disepakati secara konkret beserta penanggung jawabnya; komunikasi lanjutan dengan R menjaga kekompakan tim kelas 11 sekaligus mendukung pembelajaran kelas 10 |
+
+**Total: 20/20 - Lanjut.** Seluruh dimensi mencapai tingkat 4: koordinasi bidang Astronomi Olympus dikelola dengan menyeimbangkan kebutuhan lintas angkatan, sinyal tersirat ditindaklanjuti secara proaktif, kompromi disampaikan secara inklusif, dan tindak lanjut personal menjaga kualitas persiapan olimpiade seluruh anggota.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

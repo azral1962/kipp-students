@@ -1,10 +1,10 @@
 ---
 title: "Professional Discovery Interview"
 week: 5
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "18"
 assessor_score: "—"
-description: "Discovery menuju shared problem statement."
+description: "Discovery interview bersama senior alumni bidang Astronomi Olympus soal penurunan kehadiran sesi peer-tutoring - asumsi awal dibalik oleh data interview."
 categories: [Professional, Discovery]
 ---
 
@@ -22,4 +22,95 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan person
 [Buka contoh fiktif Minggu 5](../examples/week-05.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Pertengahan semester ganjil tahun ajaran 2023/2024, beberapa pekan setelah rangkaian sesi rutin *peer-tutoring* bidang Astronomi Olympus di SMA Kesatuan Bangsa berjalan. Saya berbincang dengan Kak Bima, kakak kelas 12 yang menjabat sebagai ketua bidang Astronomi Olympus pada periode tahun ajaran sebelumnya, di selasar ruang kelas sekitar 25 menit setelah jam pulang sekolah selesai.
+
+**Persons dan relationship:** Saya (ketua bidang Astronomi Olympus, kelas 11) dan Kak Bima (mantan ketua bidang Astronomi periode sebelumnya, kelas 12). Hubungan kami adalah relasi senior-junior yang akrab—Kak Bima kerap memberi masukan terkait strategi persiapan seleksi OSN-K dan OSN-P. Tingkat kepercayaan cukup tinggi, namun saya belum pernah berdiskusi secara mendalam mengenai pola penurunan keaktifan anggota di tengah semester.
+
+**Objective dan initial state:** Saya memulai percakapan dengan asumsi bahwa tingkat kehadiran adik-adik kelas 10 pada sesi *peer-tutoring* menurun di bulan kedua karena jadwal latihan bentrok dengan kegiatan ekstrakurikuler lain atau tugas sekolah yang mulai menumpuk. Saya berencana mengusulkan pemindahan jadwal *peer-tutoring* ke akhir pekan, tetapi ingin memverifikasi asumsi tersebut terlebih dahulu kepada Kak Bima yang pernah mengelola bidang ini. Objective interview: memahami faktor sebenarnya di balik penurunan partisipasi anggota, bukan langsung menawarkan perubahan jadwal.
+
+## Evidence
+
+::: {.evidence-block}
+Catatan percakapan ditulis dari ingatan segera setelah diskusi berakhir. Daftar pertanyaan sudah saya siapkan di catatan ponsel sebelumnya, tetapi tidak saya baca kaku—hanya dipakai sebagai panduan alur pembicaraan.
+
+**Initial assumption sebelum interview:**
+- Jadwal *peer-tutoring* sore hari bentrok dengan kegiatan ekstrakurikuler lain dan tugas harian siswa kelas 10
+- Anggota merasa waktu belajar terlalu melelahkan setelah jam pelajaran reguler
+- Solusi yang sudah saya bayangkan: memindahkan jadwal *peer-tutoring* ke Sabtu pagi dan menambah durasi per pertemuan
+
+**Pertanyaan yang saya siapkan:**
+1. Boleh ceritakan pengalaman Kak Bima menjaga keaktifan anggota bidang Astronomi saat kepengurusan tahun lalu?
+2. Di fase atau bulan ke berapa biasanya jumlah peserta mulai turun?
+3. Apa dampak langsungnya terhadap persiapan lomba tim saat itu?
+4. Pendekatan apa yang dulu paling efektif untuk mengatasinya?
+5. Hal apa yang menurut Kak Bima tetap harus dipertahankan dari format belajar Olympus sekarang?
+
+**Ringkasan percakapan (sekitar 20 menit):**
+
+> **Saya:** "Kak, saya lagi berencana menyusun ulang skema sesi *peer-tutoring* Astronomi karena kehadiran kelas 10 mulai berkurang belakangan ini. Sebelum saya ajukan perubahan jadwal, boleh cerita pengalaman Kak Bima tahun lalu soal menjaga keaktifan anggota?"
+> **Kak Bima:** "Tahun lalu polanya mirip. Awal semester yang daftar dan datang pertama kali ramai, hampir 18 anak. Tapi masuk bulan kedua, yang rutin datang tinggal 7 atau 8 orang."
+> **Saya:** "Jadi memang dari tahun lalu polanya langsung turun di bulan kedua ya, Kak? Biasanya karena jadwal sore bentrok sama ekskul lain?"
+> **Kak Bima:** "Awalnya saya juga mikir gitu. Tapi setelah saya tanya ke anak-anak yang jarang datang, ternyata bukan soal jamnya. Mereka mundur pelan-pelan karena merasa lompatan materinya terlalu cepat—baru dua pertemuan bahas tata koordinat dasar, minggu ketiga sudah langsung disodori soal hitungan astrofisika."
+> **Saya:** "Berarti bukan soal mereka tidak punya waktu luang, tapi karena mereka merasa tertinggal di tengah jalan dan bingung harus mengejar dari mana?"
+> **Kak Bima:** "Betul. Begitu sekali absen atau tidak paham satu konsep dasar, minggu depannya mereka makin sungkan datang karena merasa tidak bisa mengikuti diskusi soal."
+> **Saya:** "Apa dampak paling terasa ke tim Astronomi waktu itu, Kak?"
+> **Kak Bima:** "Menjelang seleksi tingkat kota, stok anggota yang siap ikut simulasi jadi sangat terbatas. Selain itu, tutor kelas 11 jadi capek sendiri karena materi harus diulang terus dari nol setiap ada yang baru datang lagi."
+> **Saya:** "Menurut Kak Bima, bagian mana dari sistem belajar Astronomi Olympus yang sebaiknya tidak diubah?"
+> **Kak Bima:** "Format *peer-tutoring* antar-siswa dan pembahasan soal bareng jangan dihapus, karena di situ suasana belajarnya cair. Yang perlu dibenahi itu jembatan materi dasar sebelum masuk ke soal latihan berat."
+
+**Pembaruan pembacaan setelah interview:**
+
+Asumsi awal saya ("jadwal sore bentrok dan melelahkan") tidak didukung oleh pengalaman Kak Bima. Penurunan kehadiran bukan dipicu oleh masalah waktu pelaksanaan, melainkan kesenjangan pemahaman konsep dasar di bulan pertama. Root cause yang muncul dari interview: belum ada rangkuman konsep prasyarat atau sesi jembatan yang membantu anggota kelas 10 mengejar ketertinggalan sebelum masuk ke pembahasan soal tingkat olimpiade.
+
+**Shared problem statement yang dikonfirmasi Kak Bima:**
+
+> "Anggota baru bidang Astronomi Olympus di kelas 10 membutuhkan jembatan materi dasar yang bertahap dan mudah diakses ulang sebelum masuk ke pembahasan soal olimpiade, karena lompatan tingkat kesulitan yang terlalu cepat membuat mereka merasa tertinggal dan enggan hadir kembali, sehingga jumlah anggota yang siap mengikuti seleksi lomba menyusut di tengah semester."
+
+Saya membacakan ulang rumusan tersebut kepada Kak Bima. Beliau mengoreksi satu frasa: "lompatan tingkat kesulitan yang terlalu cepat" diubah menjadi "jeda penguasaan konsep dasar yang belum merata" agar tidak terkesan menyalahkan cara mengajar para tutor kelas 11. Revisi tersebut saya terima.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Kak Bima adalah mantan ketua bidang yang mengalami langsung siklus naik-turunnya keaktifan anggota di SMA Kesatuan Bangsa. Saya memosisikan beliau sebagai narasumber pengalaman nyata, bukan sekadar pemberi persetujuan atas ide perubahan jadwal yang sudah saya bawa sejak awal. |
+| Objective & state | Saya masuk membawa hipotesis awal (masalah jadwal sore) untuk diuji kebenarannya. Meskipun sempat menyelipkan pertanyaan yang agak mengarah pada soal bentrok ekskul di menit awal, saya segera mengoreksi arah pembicaraan setelah mendengar jawaban beliau. |
+| Repertoire & language | Pertanyaan pembuka bersifat eksploratif ("boleh cerita pengalaman..."), diikuti *paraphrase* untuk memastikan inti masalah ("berarti bukan soal mereka tidak punya waktu luang, tapi karena merasa tertinggal?"), lalu pertanyaan dampak dan batasan (*constraint*). Saya menahan diri untuk tidak menawarkan solusi pemindahan jadwal hingga akar masalah disepakati. |
+| Response & adaptation | Ketika data percakapan membalikkan asumsi awal saya dari isu jadwal ke isu kesenjangan materi, saya tidak mempertahankan ide pindah ke hari Sabtu. Saya langsung mengikuti alur informasi baru mengenai bagaimana anggota kelas 10 merasa tertinggal di bulan kedua. |
+| Agreement/action | *Shared problem statement* dirumuskan secara lisan, dibacakan ulang kepada Kak Bima, disesuaikan frasanya agar lebih objektif bagi tim tutor, dan disepakati sebagai dasar evaluasi program *peer-tutoring*. |
+| Relationship outcome | Kak Bima mengapresiasi langkah saya berdiskusi sebelum mengubah jadwal dan menawarkan diri untuk membagikan catatan rangkuman materi dasar dari kepengurusan tahun lalu sebagai bahan referensi. |
+
+## Penggunaan AI
+
+AI (Gemini) digunakan setelah wawancara selesai untuk membantu memisahkan catatan percakapan ke dalam tiga kategori: `fact` (pengalaman konkret yang disampaikan Kak Bima), `interpretation` (kesimpulan saya atas pola tersebut), dan `assumption` awal yang gugur. Saya mengecek ulang hasil pengelompokan AI karena sempat ada pernyataan Kak Bima mengenai perkiraan jumlah peserta tahun lalu ("hampir 18 anak") yang dilabeli sebagai angka pasti, padahal itu estimasi ingatan beliau. AI tidak digunakan selama wawancara berlangsung maupun dalam merumuskan *shared problem statement*.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Kak Bima mengoreksi frasa "lompatan tingkat kesulitan yang terlalu cepat" menjadi "jeda penguasaan konsep dasar yang belum merata" agar rumusan masalah tetap adil bagi rekan-rekan tutor kelas 11 yang sudah meluangkan waktu mengajar. Masukan ini menunjukkan pentingnya pemilihan kata yang tidak menyudutkan tim internal.
+
+**Adaptation/replay:** Saya memperbarui rumusan masalah sesuai saran Kak Bima sebelum membawanya ke rapat internal pengurus bidang Astronomi. Usulan pemindahan jadwal ke Sabtu pagi saya batalkan karena tidak menjawab akar masalah yang sebenarnya.
+
+**Next practice:** Pada sesi *discovery interview* berikutnya, saya perlu memperbaiki teknik bertanya agar benar-benar netral sejak awal—tidak menyelipkan asumsi pribadi di dalam pertanyaan lanjutan (seperti saat saya sempat bertanya *"biasanya karena jadwal sore bentrok sama ekskul lain?"*) sehingga narasumber memiliki ruang penuh untuk menyampaikan sudut pandangnya tanpa terdorong oleh hipotesis saya.
+
+## Self-assessment
+
+| Dimensi | Skor 1-4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Kak Bima diperlakukan sebagai narasumber pengalaman langsung; diskusi berjalan setara dan ditutup dengan kesediaan beliau berbagi arsip materi dasar |
+| Objective & State | 3 | Asumsi awal dituliskan secara eksplisit sebelum wawancara dan berhasil diuji, namun pada pertanyaan kedua saya sempat menyelipkan pertanyaan yang mengarah (*leading question*) ke soal bentrok jadwal sebelum akhirnya kembali netral |
+| Repertoire, Language & AI | 4 | Kombinasi pertanyaan terbuka, *paraphrase*, pertanyaan dampak, dan batasan diterapkan secara runtut; AI hanya dipakai pasca-wawancara untuk pemilahan fakta dan asumsi |
+| Response & Adaptation | 3 | Mampu mengalihkan fokus dari isu jadwal ke kesenjangan materi begitu data wawancara muncul, meski penyesuaian terhadap kerangka pertanyaan lanjutan sempat membutuhkan jeda sejenak di tengah percakapan |
+| Agreement, Action & Relationship | 4 | *Shared problem statement* dirumuskan, dibacakan ulang, direvisi berdasarkan masukan frasa Kak Bima, dan disepakati bersama sebelum merancang solusi apa pun |
+
+**Total:** 18 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

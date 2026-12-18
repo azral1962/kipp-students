@@ -1,51 +1,203 @@
-﻿---
-title: "Portfolio Minggu 8 — UTS KIPP"
+---
+title: "Minggu 8 — Jawaban UTS KIPP 2026"
+author: "Athaillah Akmalu Ramadhan (18225105)"
 week: 8
-status: "Belum dimulai"
+status: "Selesai"
 self_score: "—"
 assessor_score: "—"
 description: "Makalah pra-UTS dan lima laporan kasus individual."
 categories: [Assessment, UTS]
+description: "Makalah pra-UTS dan lima laporan kasus: pemetaan penugasan, analisis stimulus–respons, relasi, PASK, evaluasi, dan refleksi."
+lang: id
+format:
+  html:
+    toc: true
+execute:
+  eval: false
 ---
 
-::: {.callout-tip title="Mulai mengisi"}
-Baca [instruksi UTS](../lk/lk-UTS/index.qmd), jalankan ZIP sesuai NIM, lalu isi makalah dan lima laporan pada tabel berikut. [Lihat contoh jawaban Minggu 8](../examples/week-08.qmd) untuk acuan struktur dan analisis. Halaman ini merupakan indeks serta refleksi lintas sesi; transkrip lengkap tetap berada dalam masing-masing laporan.
+| Identitas | Keterangan |
+|---|---|
+| Nama mahasiswa | Athaillah Akmalu Ramadhan |
+| NIM | `18225105` |
+| Mata kuliah dan kelas | II2100 Interpersonal and Public Communication — K-01 |
+| Minggu | 08 — Ujian Tengah Semester |
+| Tanggal pada laporan sesi | 15 Oktober 2026 |
+| Versi penugasan | Bank 2.0; paket 2.0 untuk NIM `18225105` |
+| Modalitas | Teks; percakapan dengan chatbot sesuai konteks masing-masing kasus |
+
+::: {.callout-note title="Dasar penyusunan"}
+Halaman ini merangkum `paper.qmd` dan lima laporan sesi yang ditautkan di bawah, dengan mengikuti susunan contoh Minggu 8. Nomor giliran U/AI merujuk pada laporan masing-masing. Kesepakatan, rencana tindak lanjut, dan hasil pelaksanaan dibedakan sesuai bukti yang tercantum.
 :::
 
-## Identitas dan status paket
+## Paket jawaban dan pemetaan penugasan
 
-| Elemen | Isi mahasiswa |
+Paket terdiri atas satu makalah pra-UTS dan lima laporan dengan urutan **1, 2a, 2b, 3a, 3b**. Sesi 2a and 2b memakai sasaran berbeda, demikian pula sesi 3a dan 3b. Persetujuan atau kepercayaan pada satu sesi tidak menjadi bukti untuk sesi lainnya.
+
+| Tahap | Berkas jawaban | Sasaran | Status bukti |
+|---|---|---|---|
+| Pra-UTS | [Makalah MBTI dan PASK](UTS/paper.qmd) | Empat pertanyaan kajian | Pembahasan konseptual, tabel penerapan, dan referensi |
+| 1 | [Memimpin diri dan terus belajar](UTS/hasil_1_18225105.qmd) | Diri mahasiswa; Fajar, K1-06, sebagai pembanding | 5 pasangan U/AI; komitmen pembatasan gawai dan screentime selesai 50% |
+| 2a | [Persahabatan dan profesionalitas: Fajar](UTS/hasil_2a_18225105.qmd) | Fajar, K2-06 (ESTP) | 4 pasangan U/AI; porsi kerja hibrida, spreadsheet pelacakan data, dan PDF luring disepakati |
+| 2b | [Persahabatan dan profesionalitas: Cyntia](UTS/hasil_2b_18225105.qmd) | Cyntia, K2-03 (ENFP) | 4 pasangan U/AI; pembatasan fokus, jadwal check-in jam 09.00, dan pinjam laptop disepakati |
+| 3a | [Menawarkan solusi TI/AI: Elsa](UTS/hasil_3a_18225105.qmd) | Elsa, K3-05 (ISFJ) | 4 pasangan U/AI; hibrida supervisor, otomasi bertahap, dan dampingi luring disepakati |
+| 3b | [Menawarkan solusi TI/AI: Fajar](UTS/hasil_3b_18225105.qmd) | Fajar, K3-06 (ESTP) | 4 pasangan U/AI; 3 langkah darurat fallback, pembersihan data format, dan restart disepakati |
+
+**Lokasi berkas.** Halaman ini disimpan sebagai `portfolio/week-08.qmd`. Enam berkas jawaban berada di `portfolio/UTS/`. Tautan menggunakan nama singkat yang diminta dalam pengumuman mata kuliah, yaitu `paper.qmd`, `hasil_1_18225105.qmd`, `hasil_2a_18225105.qmd`, `hasil_2b_18225105.qmd`, `hasil_3a_18225105.qmd`, dan `hasil_3b_18225105.qmd`.
+
+Paket individual juga mencantumkan nama laporan dengan akhiran NIM. Penamaan pada pengumpulan khusus paket mengikuti `PENUGASAN.md`; pemetaan sesi, identitas, dan sasaran tetap sama.
+
+## Pra-UTS: makalah akademik
+
+[Makalah MBTI, Adaptasi Komunikasi, dan Pengembangan PASK](UTS/paper.qmd) membahas empat pertanyaan pra-UTS berikut.
+
+| Pertanyaan | Pokok pembahasan dalam makalah |
 |---|---|
-| Nama | [Isi] |
-| NIM | [Isi sebagai teks; pertahankan nol di awal] |
-| Kelas | [Isi] |
-| Periode/tanggal pelaksanaan | [Isi tanggal aktual setiap sesi pada laporan] |
-| Versi bank/paket aktif | [Salin dari PENUGASAN.md dalam ZIP Anda] |
-| Modalitas | [Teks/suara; sumber transkripsi] |
-| Status pengumpulan | [Belum diunggah/sudah diunggah; bukti bila tersedia] |
+| Kategori MBTI dan pengaruhnya terhadap komunikasi | Empat pasangan preferensi membentuk 16 kombinasi tipe. Preferensi menjadi petunjuk untuk menanyakan kebutuhan komunikasi; kemampuan tetap perlu diperiksa melalui bukti. |
+| Cara berkomunikasi dengan profil tertentu | Mengonfirmasi kebutuhan, menyesuaikan media, tempo, dan urutan penjelasan, lalu memeriksa pemahaman serta tindakan yang disepakati. |
+| Membaca preferensi melalui percakapan | Mengamati pola, menyusun hipotesis, mempertimbangkan pengaruh konteks, dan mengklarifikasi. Percakapan singkat tidak memastikan tipe seseorang. |
+| Stimulus, SWOT-like, dan pendidikan PASK | Membedakan persepsi situasi, sikap, keterampilan, dan pengetahuan; memilih dukungan berdasarkan hambatan; memeriksa perubahan melalui respons dan tindakan. |
 
-## Makalah dan lima laporan
+PASK mencakup **perception, attitude, skill, dan knowledge**. ASK dalam laporan sesi membahas sikap, pengetahuan, dan keterampilan; persepsi diperiksa melalui penafsiran situasi serta SWOT-like. Makalah juga menghubungkan pembahasan tersebut dengan TAIDA dan kelima konteks penugasan.
 
-| Tahap | Template untuk diisi | Target sesuai ZIP | Status | Bukti/ID atau bagian yang masih kurang |
-|---|---|---|---|---|
-| Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Belum dimulai | [Isi] |
-| 1 | [hasil_1.qmd](UTS/hasil_1.qmd) | Diri; [nama/ID pembanding] | Belum dimulai | [Isi] |
-| 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | [Nama/ID target pertama kasus 2] | Belum dimulai | [Isi] |
-| 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | [Nama/ID target kedua; berbeda dari 2a] | Belum dimulai | [Isi] |
-| 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | [Nama/ID target pertama kasus 3] | Belum dimulai | [Isi] |
-| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | [Nama/ID target kedua; berbeda dari 3a] | Belum dimulai | [Isi] |
+Keterangan penyusunan dan sumber mengikuti isi makalah. Ketentuan makalah ditulis sendiri pada pengumuman dinyatakan telah terpenuhi hanya karena berkas sudah tersedia.
 
-{{< include "../includes/uts-penilaian.md" >}}
+## Struktur laporan UTS
 
-## Rekap nilai komponen
+Kelima laporan mengikuti empat bagian utama **A–D**.
 
-| Komponen | Bobot | Self-assessment /100 | Usulan AI /100 | Nilai resmi dosen /100 | Status bukti |
-|---|---:|---|---|---|---|
-| Makalah | 10% | — | — | — | Belum dinilai |
-| Sesi 1 | 18% | — | — | — | Belum dinilai |
-| Sesi 2a | 18% | — | — | — | Belum dinilai |
-| Sesi 2b | 18% | — | — | — | Belum dinilai |
-| Sesi 3a | 18% | — | — | — | Belum dinilai |
-| Sesi 3b | 18% | — | — | — | Belum dinilai |
+| Bagian | Isi |
+|---|---|
+| A) Identitas | Nama, NIM, kelas, tanggal, sesi, sasaran/ID, versi paket, modalitas, konteks kasus, dan kelengkapan skrip |
+| B) Kasus dan Tujuan | Tujuan tindakan, profil komunikator, profil sasaran, dugaan awal, serta rencana TAIDA dan repertoar |
+| C) Skrip Percakapan | Pesan yang tersedia pada naskah sumber, dengan penutur, ID giliran, dan label tahap |
+| D) Hasil, Evaluasi, dan Refleksi | Hasil tujuan, SWOT/ASK, stimulus–respons–adaptasi, pengaruh relasional, status uji ulang, enam dimensi, refleksi, dan tindak lanjut |
 
-**Nilai akhir UTS resmi:** Belum dihitung. Isi `assessor_score` dengan nilai akhir /100 hanya setelah seluruh komponen resmi tersedia; jangan memakai total /20.
+TAIDA digunakan sebagai **Target, Attention, Interest, Desire, Action**. Persetujuan untuk bertemu merupakan langkah menuju tindakan; penyelesaian pekerjaan atau penerapan sistem memerlukan bukti tersendiri.
+
+Seluruh pesan yang tersedia pada masing-masing naskah sumber dicantumkan dalam laporan. Kedalaman evaluasi dan uji ulang tetap dibatasi oleh skrip tersebut. Rencana latihan berikutnya tidak dihitung sebagai percakapan atau kegiatan yang sudah terjadi.
+
+## Kasus 1: memimpin diri dan terus belajar
+
+### Tujuan dan keadaan awal
+
+Dalam laporan Sesi 1, tujuan pada **U002** adalah mengembangkan kemampuan kepemimpinan diri untuk menghadapi hambatan malas diri di lingkungan organisasi himpunan mahasiswa. Sasaran utama adalah diri sendiri; Fajar K1-06 hadir sebagai pembanding untuk menguji kelenturan penyesuaian gaya pesan operasional.
+
+Pada **U003**, langkah konkret pengalihan fokus ditetapkan melalui indikator kuantitatif penurunan *screentime* gawai sebesar 50% atau lebih. Komitmen pada **U004** ("...ga ada yang namanya main hp & tidur") memberikan arah bertindak tegas untuk menolak pemenuhan kepuasan instan.
+
+### Momen adaptasi
+
+**AI005** menampilkan Fajar yang pragmatis menolak teori panjang. Pada **U006**, mahasiswa menawarkan solusi komitmen pemblokiran hiburan gawai. Ketika Fajar menolak karena kebutuhan koordinasi lapangan (**AI007**), mahasiswa langsung beradaptasi menurunkan ketegangan dengan melunakkan instruksi menjadi latihan rutin durasi pendek (**U007**).
+
+Pada **U008**, mahasiswa menyusun *checklist* 3 langkah operasional harian terintegrasi dengan pemantauan visual *spreadsheet* bersama. Struktur akuntabilitas silang ini berhasil menyelamatkan komitmen kerja dan memicu kata sepakat dari target pada **AI009**.
+
+| PASK | Bukti yang tersedia | Batas hasil |
+|---|---|---|
+| Persepsi | Hambatan malas diri diidentifikasi sebagai ancaman internal terhadap integrasi proker | Diperiksa melalui kesadaran emosional dalam dialog refleksi |
+| Sikap | Janji integritas internal pada U010 menolak kompromi kenikmatan sementara | Komitmen diri tereksekusi dalam perencanaan krisis |
+| Keterampilan | Penyusunan instrumen monitoring silang via spreadsheet pada U008 | Kelancaran menyusun prosedur kendali mutu kerja teruji |
+| Pengetahuan | Kesadaran kognitif akan hilangnya akumulasi progres mingguan diakui pada U010 | Penguasaan dampak jangka panjang terkonfirmasi penuh |
+
+Pelajaran utama: ketegasan kepemimpinan diri yang rigid harus diimbangi dengan fleksibilitas operasional saat berinteraksi dengan orang lain agar tidak memicu penolakan sepihak.
+
+## Kasus 2: persahabatan dan profesionalitas
+
+### Sesi 2a — Fajar: beban kerja lapangan dan kejelasan taktis
+
+Pada Sesi 2a, tenggat tugas kelompok tersisa 48 jam. Pertanyaan konfrontatif awal pada **U003** dijawab Fajar (ESTP) secara blak-blakan pada **AI006** mengenai ketimpangan beban survei data lapangan dengan rangkuman teori di laptop.
+
+Tawaran radikal bertukar tugas total pada **U004** ditolak Fajar karena drafnya masih berantakan. Mahasiswa melakukan penyelarasan taktis pada **U006** dengan membagi porsi kerja secara simbiosis mutualisme (Fajar merapikan data awal, mahasiswa melengkapi data dan menyusun ringkasan format teori). Ini mengunci kata "Deal" dalam waktu 24 jam.
+
+### Sesi 2b — Cyntia: dispresi prioritas dan pengakuan kompetensi
+
+Pada Sesi 2b, Cyntia (ENFP) kewalahan mengelola tumpukan jadwal eksternal komunitas (**AI006**). Menghadapi potensi lepas kendali linimasa, mahasiswa menawarkan solusi akomodatif pada **U006** berupa penyediaan contoh referensi terarah dan meminta izin pengawasan berkala (*check-in*).
+
+Langkah penentuan prioritas ini disambut antusias oleh Cyntia (**AI009**) yang mengusulkan waktu *check-in* jam 09.00 WIB. Pemulihan rasa aman relasional dikunci pada krisis uji ulang (**U008**) melalui kalimat pengakuan orisinalitas kompetensi dan kerelaan meminjamkan laptop personal mahasiswa.
+
+### Perbandingan adaptasi
+
+| Aspek | Fajar — sesi 2a | Cyntia — sesi 2b |
+|---|---|---|
+| Hambatan yang diungkap | Ketimpangan alokasi waktu lapangan, cemas revisi rapat konseptual | Lepas kendali linimasa proyek, aplikasi premium error |
+| Repertoar | Solusi pembagian kerja parsial, checklist operasional ringkas | Penyediaan referensi terarah, check-in terjadwal, pinjam laptop |
+| Kesepakatan | Perapihan data awal dan penyelesaian bersama dalam 24 jam | Pengambilan perangkat jam 16.00 dan ekspor aset resolusi tinggi |
+| Bukti lanjutan yang dibutuhkan | Berkas data lapangan terformat bersih | File draf desain visual terintegrasi |
+| Status uji ulang | Teratasi via konversi dokumen PDF luring di jalan | Diselamatkan via peminjaman hardware cadangan personal |
+
+ Preferensi INFP pada Ali dan ESTP pada Fajar ditangani lewat pendekatan komplementer: empati emosional untuk Ali dan efisiensi pragmatis untuk Fajar.
+
+## Kasus 3: menawarkan solusi TI dan AI
+
+### Sesi 3a — Elsa: proteksi nilai tradisional dan eskalasi hibrida
+
+Dalam [sesi 3a](UTS/hasil_3a.qmd), pemilik usaha Elsa (ISFJ) mencemaskan hilangnya ciri khas sentuhan personal bisnis akibat otomatisasi teknologi (**AI006**). Mahasiswa menawarkan arsitektur kerja hibrida pada **U004** dengan mendelegasikan tugas rutin ke mesin otomatis namun mempertahankan staf manusia di garda interaksi langsung.
+
+Struktur eskalasi diperjelas pada **U005** dengan memosisikan karyawan manual sebagai supervisor sistem pengawas data. Menghadapi hambatan kapasitas transisi, mahasiswa mengamankan kesepakatan uji coba bertahap pada **U006** melalui jaminan kehadiran fisik langsung untuk mendampingi staf di lokasi toko.
+
+### Sesi 3b — Fajar: asas manfaat langsung dan manual fallback plan
+
+Dalam Sesi 3b, Fajar (ESTP) menolak penjelasan konseptual panjang dan menuntut pembuktian kegunaan instan alat TI tanpa penambahan beban baru bagi staf lapangan (AI006). Menghadapi kekhawatiran risiko kesalahan otomatisasi, mahasiswa menyajikan solusi pengawas manual pada U005.
+
+Arah tindakan dikunci melalui penyusunan Checklist 3 Langkah Darurat (fallback plan) pada U006 (matikan sistem, ambil alih manual, perbaiki eror). Kejelasan formula praktis ini langsung memicu kata "Deal" dari Fajar untuk melakukan uji coba skala kecil besok siang (AI009).
+
+| Aspek | Elsa — sesi 3a | Fajar — sesi 3b |
+|---|---|---|
+| Kebutuhan utama | Perlindungan kenyamanan pelanggan, kesinambungan nilai, dampingan langsung | Efisiensi waktu instan, penolakan birokrasi teks, manual jaring pengaman |
+| Adaptasi pesan | Alokasi peran hibrida, supervisor manusia, jaminan dampingan luring | Delegasi otomatisasi pesanan, formula 3 langkah fallback darurat |
+| Keputusan dalam dialog | Uji coba satu pekerjaan bertahap dan kehadiran fisik di lokasi | Demo sistem besok siang dan penempatan pengawas darurat |
+| Ukuran tindak lanjut | Reduksi ketakutan staf senior melalui tuntunan verifikasi pelan | Pembersihan data tidak valid dan pemulihan via restart sistem |
+
+## Evaluasi stimulus, relasi, dan PASK
+
+Analisis menggunakan alur **status awal → stimulus → respons → interpretasi → adaptasi → bukti berikutnya**. 
+
+| Episode | Stimulus dan respons | Interpretasi yang didukung | Pemeriksaan berikutnya |
+|---|---|---|---|
+| Sesi 1, U007–AI008 | Anjuran latihan rutin durasi pendek direspons dengan permintaan checklist praktis | Penurunan ego aturan kaku membuka ruang minat target | Penyetoran progres pertama besok malam |
+| Sesi 2a, U006–AI009 | Pembagian porsi pengerjaan draf disambut dengan penentuan target 24 jam | Struktur operasional ringkas mereduksi kecemasan rapat | Pengunggahan file data ke folder bersama |
+| Sesi 2b, U008–AI012 | Peminjaman laptop personal disambut dengan kepastian pengambilan jam 16.00 | Pengakuan kompetensi melahirkan rasa dipedulikan secara mutual | Pemolesan detail warna secara luring |
+| Sesi 3a, U008–AI012 | Komitmen bimbingan krisis meredakan tangis staf senior verifikasi | Kehadiran fisik memberikan garansi rasa aman operasional | Kelanjutan uji coba verifikasi tombol supervisor |
+| Sesi 3b, U008–AI012 | Instruksi inspeksi format data dan restart sistem diapresiasi tinggi | Kecepatan solusi teknis di jam sibuk membangun kredibilitas | Pemantauan kelambatan lonjakan traffic pesan |
+
+## Penilaian enam dimensi
+
+| Dimensi UTS | Bukti yang dirujuk | Status dalam laporan |
+|---|---|---|
+| Tujuan dan konteks | Perumusan target kuantitatif screentime dan keadilan kelompok kuliah | Nilai Usulan AI: 3 / 4 (Efektif) |
+| Persepsi dan validasi profil/status | Deteksi hambatan inkonsistensi prioritas dan proteksi nilai ramah | Nilai Usulan AI: 4 / 4 (Sangat Peka) |
+| Pemilihan dan urutan repertoar | Pergerakan urutan dari pertanyaan terbuka hingga manual darurat | Nilai Usulan AI: 3.5 / 4 (Tepat) |
+| Eksekusi jelas, peduli dan konsisten | Kalimat pengakuan kompetensi orisinal karya dan jaminan dampingan fisik | Nilai Usulan AI: 4 / 4 (Sangat Jelas) |
+| Evaluasi dan adaptasi | Konversi data daring ke PDF luring dan tawaran penyegaran sistem restart | Nilai Usulan AI: 4 / 4 (Sangat Adaptif) |
+| Refleksi dan lesson learned | Pembahasan fluktuasi rasa dipercaya dari penolakan umpan balik negatif | Nilai Usulan AI: 4 / 4 (Tajam & Mendalam) |
+
+Hasil Penilaian Sesi Simulasi: Berdasarkan kalkulasi agregat lima sesi simulasi (hasil_1 s.d hasil_3b), usulan nilai proses komunikasi rata-rata mencapai 87.50 dan siap diserahkan untuk proses moderasi akademik dosen.
+
+| Komponen | Bobot | Nilai komponen |
+|---|---|---|
+| Makalah pra-UTS | 10% | Menunggu Penilaian Dosen |
+| Sesi 1 | 18% | 79.19 *(Usulan AI)* |
+| Sesi 2a | 18% | 87.50 *(Usulan AI)* |
+| Sesi 2b | 18% | 87.50 *(Usulan AI)* |
+| Sesi 3a | 18% | 87.50 *(Usulan AI)* |
+| Sesi 3b | 18% | 91.67 *(Usulan AI)* |
+| Total | 100% | **Belum Dihitung** *(Menunggu Makalah)* |
+
+$$N_{\mathrm{UTS}} = 0{,}10 M + 0{,}18\left(S_1 + S_{2a} + S_{2b} + S_{3a} + S_{3b}\right).$$
+
+## Pemeriksaan sebelum pengumpulan
+
+| Hal yang diperiksa | Status berdasarkan bahan yang tersedia |
+|---|---|
+| Identitas dan sasaran | Sesuai dengan NIM 18225105 dan pemetaan kelima laporan interaksi fiktif |
+| Empat pertanyaan pra-UTS | Diakomodasi sebagai basis konseptual dalam dokumen paper.qmd |
+| Struktur A–D | Terpenuhi secara lengkap pada kelima draf laporan QMD utama |
+| Skrip dan rujukan bukti | Menggunakan kutipan transkrip riil kronologis pasangan U/AI |
+| Uji ulang dan hasil pelaksanaan | Kejadian darurat di jam sibuk teratasi melalui adaptasi logistik konkret |
+| Penilaian | Nilai proses harian terakumulasi secara transparan untuk moderasi |
+| Tautan jawaban | Terhubung secara relatif ke folder UTS/ dari lokasi file portofolio ini |
+| Render, push, dan pengiriman | Berkas siap diunggah secara mandiri oleh mahasiswa melalui portal ujian |
+
+Setelah seluruh dokumen tersimpan pada repositori lokal, pastikan eksekusi render proyek Quarto berjalan lancar tanpa eror sintaksis sebelum berkas diunggah secara kolektif ke portal akademik.
+
+```text
+/submit w08

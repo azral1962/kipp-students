@@ -1,10 +1,10 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
-description: "Barrier, authority, negotiation, agreement, dan action evidence."
+description: "Menutup desire-action gap program Jembatan Konsep Awal bersama sekretaris Olympus dan koordinator bank soal Astronomi - menghormati penolakan label resmi dan menyepakati micro-pilot eksplisit."
 categories: [TAIDA, Action]
 ---
 
@@ -22,4 +22,105 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 [Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Senin sore, beberapa hari setelah diskusi Minggu 9 di pertengahan semester ganjil tahun ajaran 2023/2024, pukul 15.40–16.20 WIB (koordinasi langsung di ruang kelas SMA Kesatuan Bangsa + utas grup WhatsApp pengurus bidang Astronomi Olympus) dan bukti eksekusi awal hingga akhir pekan yang sama.
+
+**Persons dan relationship:** Saya (ketua bidang Astronomi dalam kelompok olimpiade Olympus, kelas 11), Raka (koordinator materi dan penyusun bank soal — sudah berada di state *Desire*), Nadia (sekretaris umum Olympus angkatan 2023/2024 — memegang otoritas standar administrasi dan pengumuman resmi ke seluruh anggota baru lintas bidang olimpiade), serta Farhan (rekan tutor pendamping kelas 11). Hubungan saya dengan Nadia lebih formal-struktural dibanding dengan Raka; sebelumnya Nadia cukup berhati-hati agar tiap bidang olimpiade tidak membuat aturan administratif yang tumpang tindih dengan sekretariat pusat Olympus.
+
+**Objective dan initial state:** Beberapa hari setelah Minggu 9, meskipun Raka sudah menginginkan outcome kejelasan kesiapan konsep dasar adik kelas 10 (*Desire*), **belum ada satu pun langkah eksekusi yang berjalan** (*desire–action gap*). Raka berkata: *"Iya nanti kita jalanin kalau udah sempet koordinasi sama pengurus inti."* Objective saya: memetakan hambatan nyata (*affordability* dan *authority*), membahas opsi beserta *trade-off* tanpa mendesak atau melangkahi wewenang Nadia maupun guru pembina (Pak Hendra), menghormati penolakan bila ada batas yang ditetapkan, serta mengubah niat (*intention*) menjadi *micro-agreement* operasional yang langsung menghasilkan bukti tindakan nyata.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh dokumen peta barrier/authority, catatan negosiasi opsi, isi kesepakatan final dari utas WhatsApp pengurus bidang Astronomi, revisi pesan chat pribadi pasca-feedback Nadia, dan log respons peserta per akhir pekan didokumentasikan langsung di bawah ini. Kontribusi saya: memetakan dimensi affordability & authority sebelum diskusi, menyusun 3 opsi bertingkat, menampung penolakan Nadia tanpa memaksa, merumuskan detail owner/deadline/stop rule, dan mengeksekusi kontak awal ke 5 anggota kelas 10.
+
+**1. Barrier dan Authority Map (mengidentifikasi Desire–Action Gap):**
+
+| Dimensi / Barrier | Situasi aktual (fakta vs asumsi awal) | Pemegang Authority | Keputusan yang dibutuhkan |
+|---|---|---|---|
+| **Time** | Pertengahan semester bertepatan dengan ulangan harian & persiapan simulasi OSN-K; saya, Farhan, dan Raka maksimal punya waktu luang 2–3 jam/pekan di luar jam pelajaran | Saya, Farhan, Raka | Pembatasan durasi check-in (maks. 10 menit/orang) & jumlah peserta uji coba |
+| **Effort & Capability** | Adik kelas 10 yang masih bingung trigonometri bola dan magnitudo akan menyerah jika langsung disuruh mengerjakan paket soal simulasi OSN-K berat | Saya & Raka | Desain pemanasan berbasis 1 lembar visual & latihan bertahap di Google Docs dulu, bukan wajib paket soal lomba |
+| **Money** | Rp 0 (menggunakan Google Docs, WhatsApp, dan kertas fotokopi sekolah yang sudah tersedia); biaya sebenarnya adalah *opportunity cost* waktu belajar pengurus kelas 11 | — | Menjaga skala tetap kecil agar tidak menyita waktu persiapan olimpiade pengurus |
+| **Change & Organizational Risk** | Nadia (sekretaris Olympus) khawatir jika bidang Astronomi membuat "program wajib anggota baru", bidang olimpiade lain (Fisika, Matematika, dll.) bingung standar mana yang berlaku | **Nadia (Sekretaris Olympus)** | Menentukan izin kontak anggota baru kelas 10 & batasan nama/label kegiatan |
+| **Academic & Syllabus Integrity Risk** | Pak Hendra (pembina Astronomi) dan Raka tidak ingin jadwal simulasi utama OSN-K bagi peserta yang sudah siap terganggu oleh pengulangan materi dasar | **Pak Hendra & Raka** | Penetapan batas bahwa sesi pemanasan ini terpisah dan bersifat opsional sebelum masuk ke paket simulasi utama |
+
+*Kekeliruan awal yang saya sadari:* Di Minggu 9 saya sempat mengira kesepakatan dengan Raka saja sudah cukup untuk langsung membagikan lembar pemanasan ke adik kelas. Ternyata secara otoritas organisasi, Raka tidak memegang izin penamaan program resmi lintas bidang Olympus maupun standar komunikasi ke anggota baru di bawah koordinasi sekretaris umum (Nadia).
+
+**2. Options dan Trade-Off yang Dinegosiasikan:**
+
+1. **Opsi A — Program Matrikulasi Wajib Serentak Semua Bidang Olympus:** Data menyeluruh lintas bidang olimpiade, namun butuh SOP terpusat sekretariat, persetujuan pembina seluruh bidang, dan koordinasi di tengah jadwal ulangan harian (risiko tertunda & konflik aturan tinggi).
+2. **Opsi B — Micro-Pilot 14 Hari Internal Bidang Astronomi (5 Anggota Kelas 10 Pasif, Format Google Docs + Pilihan Jalur Visual):** *Effort* rendah, risiko terhadap jadwal simulasi OSN-K utama nol karena berjalan paralel secara opsional, cukup memerlukan izin batasan label dari Nadia serta kesediaan waktu Farhan.
+3. **Opsi C — Tunda hingga Semester Genap / Kepengurusan Baru:** Risiko saat ini nol, tetapi momentum membantu adik-adik kelas 10 angkatan tahun ajaran 2023/2024 yang masih bisa diselamatkan sebelum seleksi tingkat kota akan hilang.
+
+**3. Cuplikan negosiasi batas ("Tidak" yang dihormati) dan penajaman agreement:**
+
+> **Nadia (Sekretaris Olympus):** "Kalau kalian mau nyoba pendekatan belajar ke adik kelas 10 di Astronomi, aku nggak masalah — tapi aku bilang **tidak** dulu kalau dikasih label 'Program Matrikulasi Resmi Olympus'. Bidang Fisika sama Kimia belum punya skema begini, nanti anak kelas 10 di grup besar Olympus bingung kenapa cuma Astronomi yang ada program wajib tambahan."
+>
+> **Saya:** "Diterima penuh, Nad. Aku hormati batas itu — nggak ada klaim label program resmi Olympus dan nggak diumumkan di grup besar lintas bidang. Jadi cukup disebut 'Sesi Pemanasan Santai Bidang Astronomi' dan kontaknya lewat chat pribadi ke 5 anak kelas 10 yang sudah terdaftar di Astronomi aja. Dari sisi sekretariat, ada lagi syarat kalimat pengantarnya biar nggak tumpang tindih sama info presensi umum?"
+>
+> **Nadia:** "Coba kirim dulu draf chat-nya ke aku sebelum dikirim ke adik kelas. Dan jangan pakai nada kayak surat teguran absensi ya."
+>
+> **Raka (Koordinator Materi):** "Dari sisi penyusunan soal, aku aman selama sebelum dua pekan ke depan belum ada kewajiban ngerjain paket simulasi OSN-K berat sebelum mereka siap."
+
+**4. Explicit Operational Agreement (disepakati di utas grup WhatsApp pengurus Astronomi):**
+
+- **Scope:** Micro-pilot "Sesi Pemanasan Santai Bidang Astronomi" selama 14 hari khusus untuk 5 anggota baru kelas 10 yang belakangan mulai pasif/ragu hadir.
+- **Owner & pembagian kerja:** Saya (menyiapkan 1 halaman panduan + opsi jalur penguatan visual di Google Docs, menghubungi 5 anggota kelas 10 via WhatsApp pribadi, mendampingi 3 peserta); Farhan (mendampingi 2 peserta untuk check-in 10 menit sepulang sekolah); Raka (meninjau hasil pemanasan tanpa skor lulus/gagal dan menyelaraskan transisi ke latihan soal berikutnya); Nadia (meninjau teks chat pengantar sebelum dikirim); Pak Hendra (menerima laporan singkat bahwa uji coba bersifat opsional tanpa mengubah jadwal resmi).
+- **Deadline:** Draf Google Docs & teks chat pengantar selesai **Rabu pukul 20.00 WIB**; review & persetujuan oleh Nadia & Raka **Kamis pukul 12.00 WIB**; pesan undangan personal dikirim **Kamis malam pukul 19.30 WIB**.
+- **Stop rule:** Jika hingga **Rabu pekan berikutnya (hari ke-7)** kurang dari 2 peserta merespons, atau salah satu tutor kelas 11 kewalahan karena jadwal ulangan harian sekolah, uji coba dihentikan dan diganti menjadi satu sesi diskusi santai berdurasi 30 menit tanpa lembar latihan lanjutan.
+- **Review point:** **Rabu dua pekan kemudian pukul 15.45 WIB** bersama Raka, Nadia, dan perwakilan bidang lain bila relevan.
+
+**5. Bukti Action Nyata (bukan sekadar niat, per Kamis malam – Minggu malam):**
+
+- **Revisi draf pesan setelah review Nadia (Kamis pukul 10.30 WIB):** Draf awal saya menulis *"Halo, menindaklanjuti evaluasi kehadiran bulan pertama di bidang Astronomi, kamu masuk daftar yang belum aktif dan diajak mengikuti sesi pemanasan..."*. Nadia berkomentar di chat: *"Kata 'evaluasi kehadiran' dan 'masuk daftar' kesannya nakut-nakutin, kayak mau dikeluarin dari Olympus."* Saya mengubah total menjadi: *"Halo [Nama], aku dari pengurus bidang Astronomi Olympus. Kemarin sempat dengar beberapa teman kelas 10 masih bingung mulai dari konsep dasar mana atau lagi padat tugas sekolah. Kalau lagi luang, minggu ini ada sesi pemanasan santai tanpa penilaian (bisa pilih latihan bertahap ringan atau penguatan konsep visual). Kabari aja kalau tertarik ikut atau lagi sibuk tugas sekolah ya!"*
+- **Eksekusi Kamis malam – Minggu malam:** Setelah Nadia memberi persetujuan (*"Nah ini jauh lebih ramah dan aman"*), 5 pesan personal terkirim pada Kamis malam. Per Minggu pukul 21.00 WIB: **4 dari 5 anggota kelas 10 sudah membalas** (3 memilih slot check-in 10 menit di Google Docs; 1 orang menyampaikan jujur sedang fokus perbaikan nilai ulangan harian fisika sehingga memilih belum ikut dulu — direspons dengan menghormati pilihannya tanpa tekanan).
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Membedakan pemegang otoritas secara cermat: Raka sebagai pemilik kebutuhan kelancaran materi bidang Astronomi, Nadia sebagai penjaga standar komunikasi administratif lintas bidang Olympus, Pak Hendra sebagai pembina, dan tutor kelas 11 sebagai pelaksana lapangan. Tidak mengasumsikan satu kesepakatan dengan Raka berlaku untuk semua wewenang organisasi. |
+| Objective & state | Mengidentifikasi mengapa *Desire* Raka selama beberapa hari belum berubah menjadi tindakan (*intention ≠ commitment*). Memetakan aspek affordability (waktu belajar kelas 11, hambatan pemahaman hitungan dasar kelas 10, risiko tumpang tindih aturan sekretariat) sehingga solusi diperkecil ke *micro-agreement* 5 peserta yang benar-benar feasible. |
+| Repertoire & language | Mengubah bahasa komitmen kabur ("nanti kita kabarin adik kelas") menjadi struktur *owner–action–deadline–stop rule–review*. Namun, pada draf awal pesan outreach ke anggota kelas 10, pilihan kata saya masih berbau evaluatif-formal ("evaluasi kehadiran", "masuk daftar") sebelum akhirnya dikoreksi Nadia. |
+| Response & adaptation | Saat Nadia menolak label "Program Matrikulasi Resmi Olympus", saya tidak membujuk atau mencari celah lewat pembina; penolakan itu dihormati langsung sebagai batas yang sah dan dijadikan dasar revisi ruang lingkup kegiatan serta peninjauan ulang teks pesan. |
+| Agreement/action | Agreement memenuhi seluruh unsur operasional (scope, owner eksplisit hingga pembagian 3 vs 2 peserta antara saya dan Farhan, deadline, stop rule hari ke-7, dan tanggal review dua pekan kemudian) serta langsung menghasilkan bukti tindakan terukur (revisi pesan + 5 chat terkirim + 4 balasan terverifikasi per akhir pekan). |
+| Relationship outcome | Ketegangan potensial dengan sekretariat Olympus berhasil dicegah sebelum terjadi; Nadia justru mengapresiasi sikap kooperatif dan menyetujui teks akhir pesan. Di sisi adik kelas 10, 1 peserta yang menolak ikut karena fokus ulangan harian merasa aman menyampaikannya secara jujur alih-alih menghilang diam-diam. |
+
+## Penggunaan AI
+
+AI (Gemini) digunakan **setelah** diskusi kesepakatan awal untuk melakukan **AI agreement review** terhadap draf notulen kesepakatan yang saya tulis.
+- **Instruksi penting:** *"Periksa draf kesepakatan uji coba ini. Pisahkan kalimat mana yang masih berupa wish atau intention kabur versus agreement operasional. Tandai bagian yang belum menyebut owner, deadline, dependency, authority, atau stop rule."*
+- **Output yang digunakan, diubah, dan ditolak:** AI menandai satu kalimat draf saya (*"Pengurus kelas 11 akan membantu mendampingi peserta selama dua minggu kalau ada yang bingung"*) sebagai komitmen ambigu karena tidak menyebut siapa mendampingi berapa orang dan kapan waktunya. Saya memperbaikinya menjadi pembagian konkret: saya pegang 3 peserta, Farhan pegang 2 peserta, dengan deadline template Rabu malam. Sebaliknya, AI **tidak** digunakan untuk menulis teks pesan personal ke 5 adik kelas 10 maupun mengevaluasi kelayakan penolakan Nadia — penulisan pesan personal dikerjakan sendiri agar tetap wajar dan tulus.
+- **Pemeriksaan accuracy, privacy, dan authority:** Tidak ada nama atau identitas asli ke-5 siswa kelas 10 yang dikirimkan ke AI; seluruh tenggat waktu (Rabu, Kamis, hari ke-7, hari ke-14) diverifikasi langsung terhadap jadwal sekolah & kesanggupan pengurus di WhatsApp; AI hanya bertindak sebagai pemeriksa kelengkapan struktur kesepakatan, bukan pengambil keputusan.
+- **Yang tetap dipelajari secara mandiri:** Kepekaan menangkap bahwa kata "evaluasi" di mata adik kelas 10 terasa seperti ancaman (pelajaran dari feedback Nadia), dan kemampuan menahan ego ketika kata "tidak" muncul dari pemegang otoritas lain di organisasi.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Nadia (sekretaris Olympus) memberi dua catatan penting: koreksi langsung pada nada draf pesan (*"kata 'evaluasi kehadiran' kesannya nakut-nakutin"*) dan konfirmasi setelah revisi (*"Nah ini jauh lebih ramah dan aman, makasih udah hormatin batas supaya nggak bawa nama program resmi dulu"*).
+
+**Adaptation/replay:** Mengganti seluruh kosakata evaluatif dalam komunikasi ke anggota baru kelas 10 menjadi bahasa undangan opsional yang memberi ruang untuk menolak secara aman — terbukti dari 1 peserta yang langsung jujur soal fokus ulangan harian tanpa rasa sungkan.
+
+**Next practice:** Mempersiapkan sesi evaluasi pada **hari ke-14** sebagai negosiasi multipihak (*multi-person negotiation*) apabila hasil micro-pilot ini menarik perhatian pembina (Pak Hendra) dan bidang olimpiade lain di Olympus yang memiliki batasan berbeda-beda (seperti bidang Fisika atau Matematika yang jumlah tutornya terbatas).
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peta authority & barrier memisahkan peran Raka (kebutuhan materi bidang), Nadia (komunikasi sekretariat Olympus), Pak Hendra (pembina), dan Farhan (tutor pendamping) secara tepat |
+| Objective & State | 4 | Menemukan *desire–action gap* melalui unsur affordability; membedakan *wish* ("nanti kita jalanin") dari *explicit agreement* dengan stop rule |
+| Repertoire, Language & AI | 3 | Agreement sangat operasional dan audit AI berhasil menutup ambiguitas owner; namun draf pertama teks pesan ke adik kelas 10 masih memakai bahasa kaku/evaluatif sampai dikoreksi oleh Nadia |
+| Response & Adaptation | 4 | Menghormati kata "tidak" dari Nadia atas label resmi Olympus tanpa memaksa, sekaligus merevisi total nada pesan undangan sesuai feedback |
+| Agreement, Action & Relationship | 4 | Agreement lengkap (scope, owner, deadline, stop rule, review 14 hari) plus bukti eksekusi nyata (revisi teks, 5 pesan terkirim, 4 respons jujur termasuk 1 penolakan terhormat) |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

@@ -1,10 +1,10 @@
 ---
 title: "Five-Language Translation Portfolio"
 week: 4
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "20"
 assessor_score: "—"
-description: "Satu meaning untuk lima person atau character."
+description: "Satu meaning soal kendala unggah jawaban simulasi olimpiade Astronomi untuk lima person berbeda: teman, rekan teknis, guru pembina, peserta didik, dan publik."
 categories: [Fondasi, Language]
 ---
 
@@ -22,4 +22,72 @@ Mengadaptasi repertoire dan language tanpa mengubah core meaning.
 [Buka contoh fiktif Minggu 4](../examples/week-04.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Jumat sore setelah sesi *peer-tutoring* dan uji coba simulasi olimpiade tingkat sekolah (OSN-K) bidang Astronomi dalam kelompok olimpiade Olympus di SMA Kesatuan Bangsa pada semester genap kelas 11 (tahun ajaran 2023/2024). Saya perlu mengomunikasikan satu fakta yang sama kepada lima pihak dengan latar belakang dan kebutuhan informasi yang berbeda-beda.
+
+**Persons dan relationship:** Saya (ketua bidang Astronomi Olympus, kelas 11). Lima target dengan karakter berbeda: (1) teman satu kelas di luar kelompok olimpiade yang tidak mendalami astronomi, (2) rekan teknis sesama anggota tim inti Astronomi kelas 11, (3) guru pembina olimpiade Astronomi sekolah, (4) adik-adik kelas 10 anggota *peer-tutoring* sebagai "customer" yang mengikuti program bimbingan kami, dan (5) publik umum di unggahan media sosial akun resmi Olympus sekolah.
+
+**Objective dan initial state:** Tim bidang Astronomi baru saja mengikuti uji coba tryout nasional daring sebagai persiapan OSN-K, sekaligus menjadikannya bahan evaluasi *peer-tutoring*. Seluruh soal analisis astrofisika dan tata koordinat berhasil kami selesaikan dengan perhitungan yang akurat, tetapi peringkat tim kami tidak masuk papan klasemen resmi putaran uji coba karena ada kesalahan prosedur unggah—lembar jawaban perhitungan akhir dikirim lewat formulir cadangan panitia, bukan portal utama sebelum batas waktu sinkronisasi. Tim tetap dinyatakan lolos dan berhak mengikuti simulasi tahap berikutnya karena berkas jawaban valid, namun skor putaran ini tidak tercatat di klasemen. Saya perlu menyampaikan fakta ini secara jujur tanpa distorsi, tanpa membesar-besarkan kesalahan teknis tersebut, dan tanpa mengecilkan dampak evaluasinya bagi jadwal *peer-tutoring*.
+
+**Core meaning yang tidak boleh berubah:** Tim bidang Astronomi berhasil menyelesaikan seluruh soal dengan jawaban yang valid. Skor putaran uji coba ini tidak masuk papan klasemen resmi karena kesalahan prosedur unggah berkas. Tim tetap berhak melanjutkan ke simulasi tahap berikutnya dan program *peer-tutoring* tetap berjalan normal. Ada perbaikan alur teknis pengumpulan berkas yang akan segera diterapkan.
+
+## Evidence
+
+::: {.evidence-block}
+Lima versi pesan ditulis langsung sore itu setelah pengumuman teknis dari panitia keluar. Saya mengecek terlebih dahulu apakah setiap versi tetap memuat keempat fakta inti (jawaban valid, skor putaran ini tidak tercatat, tetap lanjut ke tahap berikutnya, dan ada perbaikan prosedur) tanpa ada informasi penting yang hilang maupun dilebih-lebihkan.
+
+| Target/character | Versi language | Alasan adaptasi |
+|---|---|---|
+| Friend (teman sekelas non-olimpiade) | "Tadi tim Astronomi habis ikut tryout olimpiade online—semua soal hitungannya berhasil kami kerjain dengan bener, tapi skornya nggak muncul di klasemen karena salah jalur kirim berkas. Kayak udah ngerjain ujian dengan jawaban tepat tapi lembar jawabannya masuk ke map kelas lain. Untungnya kami tetap bisa lanjut ke putaran simulasi berikutnya kok." | Menggunakan analogi map kelas untuk menggantikan istilah teknis portal sinkronisasi; langsung menekankan hasil akhir (tetap lanjut) agar tidak terkesan gagal total |
+| Technical peer (rekan tim inti Astronomi kelas 11) | "Semua hasil penurunan rumus dan jawaban kita valid, tapi satu berkas akhir masuk lewat form cadangan bukan portal utama sebelum cut-off, jadi skor putaran ini void di klasemen sementara. Kita tetap qualified ke simulasi tahap dua karena timestamp pengerjaan sah. Jadwal peer-tutoring besok tetap jalan, tapi kita harus bikin checklist teknis submit sebelum sesi berikutnya." | Istilah teknis lomba dan astronomi aman dipakai karena memiliki kosakata bersama; langsung fokus pada akar masalah teknis dan tindakan perbaikan |
+| Manager (guru pembina Astronomi sekolah) | "Selamat sore Pak/Bu, izin melaporkan hasil uji coba simulasi Astronomi Olympus hari ini. Tim berhasil menyelesaikan seluruh paket soal dengan jawaban yang valid. Namun, skor putaran ini tidak tercatat di klasemen resmi karena kendala prosedur unggah—berkas jawaban terkirim melalui tautan cadangan, bukan portal utama. Tim tetap dinyatakan lolos untuk mengikuti tahap simulasi berikutnya. Sebagai tindak lanjut, kami akan menyusun daftar periksa prosedur pengumpulan sebelum sesi simulasi dan peer-tutoring berikutnya agar kendala serupa tidak terulang." | Guru pembina membutuhkan laporan yang utuh, objektif, dan memuat bentuk tanggung jawab nyata (daftar periksa prosedur), bukan sekadar kabar mentah |
+| Customer (adik kelas 10 peserta peer-tutoring Astronomi) | "Halo teman-teman kelas 10, untuk hasil tryout simulasi tim Astronomi hari ini, semua soal berhasil kita pecahkan dengan jawaban yang tepat dan tim kita tetap lolos ke putaran simulasi berikutnya. Sempat ada kendala teknis saat unggah berkas yang bikin skor putaran ini belum masuk papan klasemen, tapi alurnya sudah kami evaluasi dan perbaiki. Jadi, jadwal peer-tutoring besok tetap jalan seperti biasa dan pembahasan soalnya bakal kita pakai bareng-bareng!" | Peserta bimbingan perlu kepastian bahwa program belajar tetap berjalan baik dan para tutornya kompeten (jawaban valid, tetap lolos) tanpa terjebak detail administratif yang membingungkan |
+| Public (caption Instagram akun Olympus sekolah) | "Putaran uji coba simulasi Astronomi tuntas! Tim Astronomi Olympus berhasil menuntaskan seluruh tantangan soal dan melaju ke tahap simulasi berikutnya. Ada catatan penting soal ketelitian prosedur teknis yang kami bawa sebagai bahan evaluasi ke depan. Semangat terus untuk persiapan OSN!" | Publik sekolah tidak perlu mengetahui rincian teknis kesalahan portal internal; pesan difokuskan pada capaian positif (melaju ke tahap berikutnya) serta sikap bertumbuh (*growth mindset*) dengan nada ringan khas media sosial |
+
+**Uji understanding:** Saya memperlihatkan draf versi *friend* kepada teman sebangku saya (yang tidak ikut olimpiade) dan menanyakan apakah ia menangkap maksud kejadiannya. Ia paham bahwa tim saya berhasil menjawab soal tetapi nilainya tidak masuk klasemen, lalu ia bertanya, *"Terus kalian didiskualifikasi atau masih bisa ikut tahap selanjutnya?"*—yang menandakan bahwa informasi kunci mengenai status tetap lolos belum cukup menonjol di draf awal. Setelah mendapat masukan tersebut, saya menambahkan kalimat penutup *"Untungnya kami tetap bisa lanjut ke putaran simulasi berikutnya kok"* agar pesan utamanya langsung tuntas.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Kelima target dipetakan berdasarkan sejauh mana mereka memahami istilah lomba (kosakata bersama), informasi apa yang paling relevan bagi peran mereka, dan dampak praktisnya. Guru pembina membutuhkan kejelasan akuntabilitas, adik kelas 10 membutuhkan kepastian kelanjutan *peer-tutoring*, sementara teman sekelas membutuhkan penjelasan tanpa istilah teknis lomba. |
+| Objective & state | Empat poin *core meaning* ditetapkan secara tertulis sebelum menyusun kelima pesan: seluruh soal terjawab valid, skor tidak tercatat akibat prosedur unggah, status tetap lolos ke tahap berikut, serta rencana perbaikan alur teknis. Setiap versi diperiksa ulang terhadap keempat poin tersebut sebelum dikirim. |
+| Repertoire & language | Istilah seperti *cut-off*, *void*, dan *timestamp* hanya digunakan pada versi *technical peer* karena adanya kesamaan latar belakang teknis. Pada versi lain, saya memakai analogi keseharian (map kelas), pelaporan formal yang akuntabel (untuk guru pembina), bahasa yang menenangkan (untuk adik kelas 10), dan gaya ringkas media sosial. Pengemasan bahasa disesuaikan tanpa mengubah fakta maupun nilai kejadian. |
+| Response & adaptation | Uji pemahaman bersama teman sekelas mengungkap bahwa status kelolosan tim kurang menonjol pada kalimat awal. Saya segera menyesuaikan versi *friend* dengan menegaskan informasi kelolosan di kalimat penutup—menggeser penekanan pesan tanpa mengubah kebenaran faktanya. |
+| Agreement/action | Setiap versi mengarahkan target pada respons atau tindakan yang sesuai: rekan tim inti menyiapkan *checklist* teknis sebelum *peer-tutoring* berikutnya, guru pembina menerima rencana perbaikan prosedur, adik kelas 10 bersiap mengikuti pembahasan soal di *peer-tutoring*, dan publik sekolah memberikan dukungan moral. |
+| Relationship outcome | Tidak muncul kesalahpahaman maupun kepanikan di antara anggota kelas 10 menjelang sesi *peer-tutoring* keesokan harinya. Guru pembina juga merespons laporan dengan positif dan menyetujui penggunaan soal simulasi tersebut sebagai bahan bedah materi bersama adik kelas. |
+
+## Penggunaan AI
+
+Saya tidak menggunakan AI saat menyusun kelima versi pesan tersebut. Penyusunan dilakukan secara manual karena inti dari latihan ini adalah memahami karakter setiap lawan bicara di lingkungan sekolah dan komunitas Olympus secara langsung, sehingga pilihan katanya harus lahir dari kepekaan situasi sendiri. AI (Gemini) baru digunakan setelah draf selesai untuk membantu mengecek ulang apakah keempat poin *core meaning* sudah muncul secara konsisten di semua versi. Satu saran kalimat dari AI untuk versi publik sempat saya tolak karena terdengar terlalu berlebihan ("kemenangan sejati di balik layar") dan kurang sesuai dengan fakta kejadian.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Uji pemahaman dengan teman sekelas menunjukkan bahwa informasi status kelolosan tim perlu diletakkan lebih eksplisit agar pendengar tidak salah mengira tim terkena diskualifikasi. Sementara itu, guru pembina merespons laporan dengan mendukung rencana pembuatan daftar periksa teknis, menandakan bahwa penyampaian masalah secara jujur disertai solusi diterima dengan baik.
+
+**Adaptation/replay:** Saya mengubah struktur penekanan pada versi *friend* dengan menambahkan penegasan mengenai kelolosan tim di akhir pesan. Hal ini memperlihatkan bahwa urutan dan penekanan informasi dalam bahasa turut menentukan pemahaman penerima pesan, bukan sekadar kelengkapan datanya.
+
+**Next practice:** Sebelum menyampaikan situasi yang sensitif atau memuat kendala teknis kepada beberapa pihak sekaligus, saya akan membiasakan diri merangkum *core meaning* dalam tiga hingga empat poin singkat terlebih dahulu, baru menyesuaikannya dengan kebutuhan tiap audiens agar tidak terjadi pergeseran makna.
+
+## Self-assessment
+
+| Dimensi | Skor 1-4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Kelima target dianalisis berdasarkan kosakata bersama, kebutuhan informasi, dan relevansi perannya di sekolah maupun kelompok Olympus |
+| Objective & State | 4 | Empat poin *core meaning* dirumuskan sebelum menulis dan diverifikasi kembali pada seluruh versi pesan |
+| Repertoire, Language & AI | 4 | Istilah teknis hanya dipakai untuk rekan satu tim; analogi dan register formal digunakan sesuai konteks audiens; AI dibatasi untuk pengecekan konsistensi fakta |
+| Response & Adaptation | 4 | Umpan balik dari uji pemahaman teman sekelas langsung diterapkan dengan memperjelas penekanan status kelolosan tim |
+| Agreement, Action & Relationship | 4 | Setiap pesan memicu tindak lanjut yang tepat sesuai peran masing-masing pihak; komunikasi dengan pembina dan peserta *peer-tutoring* tetap terjaga baik |
+
+**Total:** 20 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

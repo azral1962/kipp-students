@@ -1,8 +1,8 @@
 ---
 title: "Intra-Self Communication Journal"
 week: 2
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
@@ -22,4 +22,121 @@ Memisahkan event, fact, story, emotion, internal character, choice, dan action.
 [Buka contoh fiktif Minggu 2](../examples/week-02.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Episode
+
+**Event:** H-1 sebelum pertemuan rutin *peer-tutoring* Astronomi Olympus pada semester genap kelas 11, saya membuka dokumen silabus bersama di Google Drive dan mendapati bahwa modul latihan soal mekanika benda langit yang sudah saya susun diubah sepihak oleh rekan sesama pemateri kelas 11 menjadi materi pengenalan instrumen optik tanpa konfirmasi sebelumnya.
+
+| Lapisan | Catatan saya |
+|---|---|
+| Fact | Daftar soal mekanika benda langit di dokumen silabus diganti menjadi materi teleskop dan instrumen optik; tidak ada pesan pemberitahuan di grup WhatsApp bidang Astronomi sebelumnya |
+| Initial story | "Rekan saya menganggap susunan silabus saya tidak relevan dan seenaknya mengganti materi tanpa menghargai peran saya sebagai ketua bidang. Persiapan modul saya jadi sia-sia." |
+| Emotion/body signal | Kesal 8/10, merasa tidak dihargai 7/10, bahu menegang, dorongan spontan untuk langsung mengirim teguran panjang di grup |
+| Reactive character | "Controller" yang ingin menegakkan aturan koordinasi dan menuntut penjelasan atas perubahan sepihak |
+| Desired character | "Ketua bidang yang curious" yang ingin menggali alasan perubahan materi sebelum menyimpulkan niat rekan |
+
+Initial story melompati dua lapisan: dari "isi dokumen silabus berubah" langsung ke "saya tidak dihargai sebagai ketua bidang". Faktanya, belum ada informasi mengenai alasan perubahan tersebut—bisa jadi ada pertimbangan kebutuhan teknis siswa atau informasi mendadak terkait kisi-kisi latihan soal yang belum sempat disampaikan.
+
+## Alternative narratives
+
+1. **Kebutuhan mendesak peserta:** rekan pemateri menemukan bahwa sebagian besar adik kelas 10 masih kesulitan memahami cara kerja teropong bintang sebelum jadwal pengamatan malam sekolah, sehingga ia berinisiatif mendahulukan materi instrumen optik.
+2. **Celah protokol koordinasi:** kami memang belum menyepakati aturan tertulis bahwa perubahan pada dokumen silabus bersama harus dikonfirmasi terlebih dahulu di grup—ini bukan bentuk ketidakhormatan, melainkan kebiasaan kerja sama yang belum diatur secara eksplisit.
+3. **Keterbatasan konteks modul awal:** modul mekanika benda langit yang saya buat mungkin terlihat terlalu padat untuk satu sesi berdurasi 90 menit sehingga rekan saya mencoba menyisipkan topik alternatif yang dirasa lebih ringan tanpa sempat berdiskusi.
+
+Alternative pertama dan kedua paling berguna: keduanya bertumpu pada fakta yang ada, tidak mengasumsikan niat buruk rekan satu tim, dan mengarah pada tindakan konkret—mengonfirmasi alasan perubahan secara terbuka serta menyepakati alur pembaruan silabus ke depannya.
+
+## Internal conversation dan agreement
+
+> **Controller:** "Ini tidak bisa dibiarkan. Tegur sekarang di grup supaya jelas siapa yang bertanggung jawab mengatur silabus bidang Astronomi."
+>
+> **Ketua bidang yang curious:** "Kita belum tahu konteksnya. Kalau langsung menegur dengan nada tinggi sebelum bertanya, suasana kerja tim kelas 11 malah jadi kaku dan kita tetap tidak tahu alasan sebenarnya."
+>
+> **Saya:** "Tahan dulu selama 25 menit. Tuliskan dulu mana yang murni fakta dan mana yang cuma cerita di kepala saya. Setelah tenang, kirim satu pertanyaan terbuka lewat chat pribadi, bukan teguran."
+
+**Internal agreement:** sebelum mengirim pesan apa pun, saya akan menuliskan tiga baris—`fact`, `story`, `pertanyaan yang ingin dijawab`—lalu mengirimkan satu pertanyaan terbuka secara personal kepada rekan pemateri tersebut, bukan pernyataan tuntutan di grup.
+
+## Konteks performance
+
+**Tanggal dan setting:** Kamis, 15 Februari 2024, pukul 20.30 WIB. Sesi persiapan mandiri di kamar asrama/rumah menjelang pertemuan *peer-tutoring* Astronomi Olympus SMA Kesatuan Bangsa keesokan sorenya. Saya mengecek dokumen silabus Google Drive sendirian.
+
+**Persons dan relationship:** Saya (ketua bidang Astronomi Olympus, kelas 11) dan rekan pemateri seangkatan kelas 11 (inisial R). Hubungan kami cukup akrab sebagai sesama anggota tim olimpiade, namun pembagian wewenang penyuntingan dokumen materi memang belum pernah dibahas secara formal.
+
+**Objective dan initial state:** State awal—saya hampir mengirim pesan panjang di grup yang mempertanyakan perubahan dokumen dengan nada defensif. Objective: memperoleh penjelasan akurat mengenai alasan perubahan topik *peer-tutoring* sekaligus menjaga kekompakan tim pemateri menjelang sesi keesokan harinya.
+
+## Evidence
+
+::: {.evidence-block}
+**Jurnal fact/story (ditulis sebelum mengirim pesan, Kamis 20.35 WIB):**
+
+```
+Fact: topik mekanika benda langit di Google Docs silabus diganti menjadi instrumen optik per pukul 20.30 WIB tanpa chat pemberitahuan
+Story: R meremehkan susunan silabus saya dan bertindak sesuka hati tanpa menghormati posisi ketua bidang
+Pertanyaan yang sebenarnya ingin dijawab: apa pertimbangan R mengganti topik untuk sesi besok?
+```
+
+**Pesan yang dikirim ke R lewat WhatsApp pribadi (20.48 WIB):**
+
+> "Halo R, aku barusan cek Google Docs silabus buat persiapan peer-tutoring besok. Kelihatannya bagian mekanika benda langit diganti jadi materi instrumen optik ya? Ada pertimbangan khusus atau info baru soal kebutuhan materi anak-anak kelas 10? Pengen tahu konteksnya biar besok alurnya nyambung."
+
+**Response R (21.02 WIB):**
+
+> "Eh iya maaf banget belum sempat kabarin di grup, tadi sore habis latihan baru ingat minggu depan jadwal observasi malam bareng pembina. Anak-anak kelas 10 tadi banyak yang nanya cara pakai teleskop ekuatorial, jadi aku pikir lebih kepakai kalau besok bahas optik dulu. Modul mekanikanya aku simpan di tab kedua kok."
+
+**Catatan pribadi setelah response masuk:**
+
+Story awal ("meremehkan susunan silabus") terbantahkan seluruhnya hanya dengan satu pertanyaan terbuka. Alasannya sangat masuk akal dan berorientasi pada kebutuhan adik kelas. Masalah utamanya murni karena kami belum punya kesepakatan cara memberi kabar saat mengubah dokumen silabus bersama.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya mengenali dua internal character yang muncul bersamaan—"Controller" yang reaktif ingin mempertahankan otoritas dan "Ketua bidang yang curious" yang reflektif. Saya memilih secara sadar untuk memberi ruang pada karakter kedua sebelum mengambil tindakan. |
+| Objective & state | State awal: hampir mengirim teguran berbasis asumsi di grup. Objective: mendapatkan kejelasan alasan perubahan materi + menjaga hubungan kerja sesama pemateri kelas 11. State akhir: kedua tujuan tercapai—alasan dipahami dan komunikasi tetap hangat. |
+| Repertoire & language | Jurnal tiga baris (`fact`/`story`/`pertanyaan`) berfungsi sebagai jeda kognitif (*interrupt*) sebelum bereaksi. Pemilihan kalimat tanya terbuka ("ada pertimbangan khusus atau info baru...") menghindari kesan menyudutkan rekan bicara. |
+| Response & adaptation | Jawaban R mengubah pemahaman saya secara menyeluruh—dari "mengabaikan ketua bidang" menjadi "menyesuaikan kebutuhan observasi lapangan". Fokus tindakan pun bergeser dari konfrontasi menjadi penyelarasan jadwal dua topik tersebut. |
+| Agreement/action | Internal agreement dijalankan: jeda 25 menit, menulis jurnal singkat, dan mengirim pesan personal berbasis rasa ingin tahu. Tindak lanjut: pada rapat evaluasi singkat setelah *peer-tutoring*, kami menyepakati aturan saling memberi kabar di grup setiap kali menyunting dokumen silabus. |
+| Relationship outcome | Sesi *peer-tutoring* keesokan harinya berjalan lancar; R membawakan materi instrumen optik dengan baik sementara saya menambahkan pengantar singkat tentang kaitannya dengan koordinat langit. Hubungan kerja kami justru menjadi lebih terbuka. |
+
+## Perubahan dari reaction ke response
+
+| | Reaction (Controller) | Response (Ketua bidang yang curious) |
+|---|---|---|
+| Trigger | Topik silabus di Google Docs berubah sepihak | Topik silabus di Google Docs berubah sepihak |
+| Interpretasi | "Tidak dihargai sebagai ketua bidang, modul saya dibuang" | "Ada konteks atau kebutuhan baru yang belum saya ketahui" |
+| Tindakan | Teguran panjang bernada defensif di grup WhatsApp | Jurnal 3 baris, satu pertanyaan terbuka lewat chat pribadi |
+| Outcome | Ketegangan antaranggota kelas 11 tanpa kejelasan alasan | Dialog konstruktif yang mengungkap kebutuhan observasi lapangan |
+
+## Penggunaan AI
+
+AI (Gemini) digunakan setelah peristiwa selesai untuk membantu merumuskan bagian "alternative narratives" agar lebih terstruktur. Saya menuliskan kronologi kejadian, lalu meminta AI memetakan beberapa kemungkinan penyebab dari sudut pandang objektif. Saya memilih dua alternatif yang selaras dengan fakta lapangan dan menolak satu saran alternatif yang terlalu berasumsi soal masalah pribadi rekan saya tanpa bukti nyata.
+
+Hal yang tetap saya kerjakan sepenuhnya secara mandiri: keputusan untuk menahan diri selama 25 menit sebelum mengirim pesan, penulisan catatan `fact` vs `story`, serta penyusunan pesan WhatsApp kepada R—semuanya dilakukan langsung pada saat kejadian berlangsung.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Balasan WhatsApp dari R malam itu menjadi umpan balik langsung yang mengonfirmasi bahwa perubahan materi dilakukan demi kesiapan observasi malam adik kelas 10, bukan untuk mengabaikan peran ketua bidang.
+
+**Adaptation/replay:** Setelah sesi *peer-tutoring* hari Jumat selesai, saya mengajak R dan rekan kelas 11 lainnya berdiskusi santai selama lima menit dan mengusulkan kesepakatan sederhana: *"Kalau ada yang perlu ubah urutan topik di Google Docs silabus, kabari singkat di grup ya biar pemateri lain bisa langsung menyesuaikan."* Semua sepakat tanpa keberatan.
+
+**Next practice:** Setiap kali menemui perubahan rencana atau keputusan mendadak dalam kepengurusan organisasi maupun kelompok belajar, saya akan membiasakan diri menulis tiga baris terlebih dahulu—`fact`, `story`, dan `pertanyaan yang ingin dijawab`—sebelum memberikan respons kepada orang lain.
+
+## Self-assessment
+
+| Dimensi | Skor 1-4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Dua internal character diidentifikasi secara jelas; pemilihan karakter reflektif dilakukan secara sadar untuk mengendalikan dorongan reaktif; dinamika relasi antaranggota seangkatan turut dianalisis |
+| Objective & State | 4 | Objective ganda (kejelasan informasi dan keharmonisan tim) dikelola secara bersamaan; state awal, tujuan, dan state akhir terdokumentasi dengan konkret tanpa berasumsi buruk terhadap niat orang lain |
+| Repertoire, Language & AI | 4 | Jurnal tiga baris digunakan sebagai teknik jeda sebelum bertindak; pemilihan bahasa tanya terbuka dijelaskan alasannya; penggunaan AI dibatasi pada penyusunan kerangka alternatif setelah kejadian |
+| Response & Adaptation | 4 | Jawaban rekan tim langsung memperbarui cerita awal; adaptasi tidak berhenti pada penyelesaian masalah malam itu, tetapi berlanjut menjadi kesepakatan tata cara koordinasi silabus bersama |
+| Agreement, Action & Relationship | 4 | Internal agreement dipatuhi dengan jeda waktu dan langkah tertulis yang jelas; tindak lanjut menghasilkan protokol komunikasi yang disepakati bersama serta menjaga kolaborasi tim tetap solid |
+
+**Total: 20/20 - Lanjut.** Seluruh dimensi mencapai tingkat 4: narasi internal diuji secara sistematis sebelum bertindak, narasi alternatif disusun berdasarkan fakta yang tersedia, dan pergeseran dari sikap reaktif menuju responsif menghasilkan perbaikan koordinasi tim yang nyata.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

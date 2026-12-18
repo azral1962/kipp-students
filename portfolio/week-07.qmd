@@ -1,10 +1,10 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
-description: "Problem–solution fit dan signal Interest."
+description: "Interest pitch konsep Jembatan Konsep Awal ke koordinator materi kelas 11 bidang Astronomi Olympus - layered communication mengungkap hidden concern beban koreksi latihan tutor."
 categories: [TAIDA, Interest]
 ---
 
@@ -22,4 +22,98 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 [Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Senin sore, satu pekan setelah diskusi Minggu 6 di pertengahan semester ganjil tahun ajaran 2023/2024, pukul 15.45–16.15 WIB, di ruang kelas SMA Kesatuan Bangsa. Sesi lanjutan untuk menyerahkan hasil rekap kehadiran serta obrolan santai dengan adik-adik kelas 10 bidang Astronomi Olympus kepada Raka, sekaligus menguji ketertarikan (*Interest*) terhadap kerangka solusi awal, disaksikan Farhan (rekan pemateri kelas 11) sebagai observer.
+
+**Persons dan relationship:** Saya (ketua bidang Astronomi dalam kelompok olimpiade Olympus, kelas 11) dan Raka (koordinator materi dan penyusun paket soal latihan *peer-tutoring*, sesama kelas 11). Setelah kolaborasi pengecekan data anggota baru pekan lalu berjalan mulus tanpa terasa seperti sidak absensi, rasa saling percaya meningkat; Raka menunggu hasil temuan lapangan sebelum memutuskan apakah perlu ada penyesuaian alur materi awal.
+
+**Objective dan initial state:** State awal Raka: sudah berada di **Attention** (mengonfirmasi relevansi masalah dua adik kelas 10 yang sungkan bertanya pada sesi materi magnitudo), namun belum mengetahui rancangan solusi apa pun dan sangat menjaga waktu latihan soal kelas 11 karena mendekati jadwal simulasi OSN-K. Objective saya: menjembatani data Attention menjadi **Interest** yang jujur terhadap mekanisme *Jembatan Konsep Awal* (tanpa menumpuk terlalu banyak ide sekaligus atau melebih-lebihkan hasilnya), membaca *hidden concern* di balik pertanyaannya, dan menyesuaikan mekanisme berdasarkan respons tersebut.
+
+## Evidence
+
+::: {.evidence-block}
+Artefak dan catatan disusun dari lembar rekap lapangan, draf satu halaman konsep di Google Docs yang ditunjukkan saat penjelasan singkat 90 detik, serta rekonstruksi dialog yang dicatat segera setelah sesi selesai bersama catatan Farhan. Kontribusi saya: mengobrol santai secara non-interogatif dengan adik kelas 10 yang mulai jarang hadir, memetakan rantai *problem–mechanism–benefit–value*, menyusun draf konsep satu halaman, dan mengadaptasi pembagian peran pendampingan secara langsung saat diskusi.
+
+**1. Attention evidence dari tindak lanjut Minggu 6:**
+
+Dari daftar 14 anggota baru kelas 10 bidang Astronomi semester ini, tercatat 5 orang mulai absen setelah pertemuan ketiga. Saya mengajak ngobrol santai 4 dari 5 anak tersebut saat jam istirahat (termasuk Damar yang masih ragu untuk kembali ikut); 3 orang menyampaikan pola alasan yang senada: *"takut jawabannya salah total pas ditunjuk ngerjain soal di papan"*, *"belum kebayang rumus trigonometri bola dan magnitudo dasarnya pas langsung dikasih soal olimpiade"*, dan *"sungkan nanya di forum karena takut ngelambatin jadwal kakak kelas 11."* Ketika ringkasan ini ditunjukkan di awal pertemuan, Raka mengonfirmasi: *"Oke, berarti 3 dari 5 anak kelas 10 yang mulai jarang datang alasannya nyambung sama dua anak yang sungkan nanya pas sesi magnitudo kemarin."*
+
+**2. Problem–Solution Link dan pemetaan Benefit–Value untuk Raka:**
+
+*Solution hypothesis:* Paket **Jembatan Konsep Awal** (bukan penambahan jam wajib baru) — satu lembar *Peta Prasyarat 2 Pekan* + 1 *latihan pengantar bertahap di lembar terpisah* sebelum anggota baru bergabung ke sesi soal olimpiade utama.
+
+| Problem yang disepakati | Mechanism solusi | Expected benefit (langsung) | Value spesifik bagi Raka (Koordinator Materi) |
+|---|---|---|---|
+| Adik kelas 10 takut salah dan sungkan bertanya di tengah sesi soal olimpiade | Latihan pengantar dikerjakan pada lembar kerja bertahap terpisah yang tidak dinilai sebagai simulasi lomba | Adik kelas 10 berani mencoba penurunan rumus dasar tanpa tekanan harus langsung bisa soal OSN-K | Mengurangi waktu terpotong di sesi utama karena Raka tidak perlu mengulang konsep dasar dari nol di tengah pembahasan |
+| Adik kelas 10 bingung mengejar konsep prasyarat saat sempat tertinggal | Satu halaman *Peta Prasyarat 2 Pekan* berisi ringkasan rumus dasar + jalur tanya singkat 10 menit sebelum sesi dimulai | Anggota baru punya panduan mandiri yang jelas dan jalur aman untuk bertanya | Mempercepat kesiapan anggota kelas 10 untuk masuk ke paket soal latihan tingkat lanjut yang disusun Raka |
+
+**3. Interest pitch (layered — Lapis 1 inti mekanisme + demo 90 detik, tanpa feature dumping):**
+
+> **Saya:** "Rak, dari temuan 3 adik kelas tadi, akarnya bukan mereka malas latihan, tapi nggak punya ruang aman buat salah di materi prasyarat awal. Aku nggak bikin program tambahan yang ribet — aku coba rangkum mekanismenya dalam konsep satu halaman bernama *Jembatan Konsep Awal*: isinya peta prasyarat 2 pekan plus satu lembar latihan bertahap sebelum mereka ikut bedah soal olimpiade beneran. Benefit langsungnya, anak kelas 10 bisa paham dasar trigonometri bola dan magnitudo tanpa takut ngelambatin forum; dan buat kamu sebagai koordinator materi, harapannya pas masuk pekan ketiga kamu dapet peserta yang udah siap diajak bahas soal OSN-K tanpa kamu harus ngulang penurunan dasar terus di papan. Ini baru draf Google Docs satu halaman. Bagian mana dari alur ini yang menurutmu masuk akal atau justru kelihatan bermasalah kalau diterapkan di kelas kita?"
+
+*(Saya menunjukkan halaman Google Docs selama ~90 detik yang berisi bagan 3 langkah: Pertemuan 1 Peta Prasyarat → Pertemuan 2–3 Latihan Bertahap → Pertemuan 4 Gabung Sesi Soal Utama, lalu berhenti dan menunggu tanggapan Raka).*
+
+**4. Respons Raka, pembacaan hidden concern, dan adaptasi (Lapis 2):**
+
+> **Raka:** *(membaca tabel Google Docs ~40 detik)* "Konsep lembar bertahap terpisah itu masuk akal sih, emang itu yang bikin anak kelas 10 kemarin kaku pas lihat soal hitungan. Tapi bentar — siapa yang tiap pekan nyiapin soal pengantarnya dan meriksa kerjaan belasan anak kelas 10 itu? Aku sama tim penyusun soal aja udah keteteran nyiapin bank soal simulasi OSN-K bulan ini. Jangan-jangan niatnya bantu, malah nambah kerjaan baru ke jadwal kita?"
+
+- **Pembacaan Hidden Concern:** Di balik pertanyaan teknis *"siapa yang nyiapin dan meriksa?"*, concern sebenarnya adalah **kapasitas waktu tim penyusun soal kelas 11** dan kekhawatiran bahwa inisiatif ketua bidang justru membebani koordinator materi dengan koreksi tambahan di tengah persiapan lomba.
+- **Adaptasi mekanisme di Lapis 2 (hanya membuka detail yang relevan dengan concern Raka):**
+
+> **Saya:** "Poinmu kena banget, Rak. Kalau kamu atau tim penyusun soal yang harus bikin soal baru dan meriksa kerjaan belasan anak tiap pekan, itu jelas nggak sustain dan malah kontra-produktif. Yang belum aku buka di lapis awal tadi: latihan pengantarnya nggak dibuat baru tiap pekan, melainkan **satu paket template statis per siklus dasar** — misalnya 5 soal bertahap konsep magnitudo dan koordinat — dan **proses cek 10 menitnya dipegang bergantian oleh saya dan Farhan**, bukan oleh kamu. Kamu nggak perlu nyentuh lembar latihan dasar itu sama sekali; kamu baru terima adik kelas yang sudah lewat tahap pengantar di pekan keempat. Kalau pembagian bebannya kayak gitu, masih terasa memberatkan buat jadwalmu atau layak kita lihat contoh isi lembar latihannya?"
+>
+> **Raka:** "Oh, kalau template-nya tetap sekali susun dan yang ngecek itu kamu sama Farhan bukan tim bank soal, itu beda urusannya. Coba deh, minggu depan aku mau lihat contoh konkret satu paket latihan pengantarnya itu seberat apa buat anak kelas 10 — biar aku kebayang nyambungnya ke soal latihanku."
+
+**5. State assessment sesudah sesi:**
+
+State Raka berpindah dari **Attention** menuju **Interest** (sinyal jelas: meminta melihat contoh konkret paket latihan pengantar pekan depan untuk menilai kesesuaiannya dengan transisi ke soal OSN-K, setelah kekhawatiran beban kerja dijawab lewat pembagian peran pendampingan). Belum berada di **Desire** atau **Action**, karena Raka belum menyatakan kesiapan mengadopsi maupun menjalankan uji coba di kelas.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Raka diposisikan sebagai koordinator materi yang menjaga fokus dan energi persiapan lomba tim kelas 11. Saya tidak menafsirkan pertanyaannya sebagai penolakan terhadap ide, melainkan bentuk tanggung jawabnya menjaga target penyusunan soal simulasi tetap berjalan lancar. |
+| Objective & state | Attention dibuktikan terlebih dahulu lewat temuan obrolan dengan 3 dari 5 adik kelas 10 yang pasif sebelum memperkenalkan gagasan solusi. Saya menjaga batas antara *Interest* dan *Desire/Action*: saat Raka tertarik melihat contoh soal pengantar pekan depan, saya tidak mendesaknya langsung menyetujui penerapan untuk seluruh angkatan. |
+| Repertoire & language | Menerapkan *layered communication*: Lapis 1 hanya memaparkan inti mekanisme (peta prasyarat + latihan bertahap) dalam ~35 detik plus tampilan dokumen 90 detik tanpa menumpuk fitur (tidak ada pembahasan kuis daring otomatis atau sistem poin). Bahasa diarahkan ke value bagi Raka ("dapet peserta yang udah siap diajak bahas soal OSN-K"), bukan kerumitan format. Kekurangan kecil: pembagian beban pengecekan oleh saya dan Farhan baru dibuka di Lapis 2 setelah Raka menanyakannya, padahal sempat memicu kekhawatiran sesaat. |
+| Response & adaptation | Pertanyaan Raka mengungkap *hidden concern* beban kerja penyusun soal. Saya langsung memvalidasi kekhawatiran itu ("itu jelas nggak sustain") tanpa membela draf secara defensif, lalu mengadaptasi fokus penjelasan pada paket template statis sekali susun dan pembagian peran pengecekan oleh saya dan Farhan. |
+| Agreement/action | Disepakati langkah lanjut yang proporsional dengan state Interest: saya menyusun satu contoh konkret paket latihan pengantar (topik magnitudo & tata koordinat) dan menunjukkannya pekan depan untuk ditinjau kesesuaiannya, tanpa komitmen uji coba kelas terlebih dahulu. |
+| Relationship outcome | Kepercayaan Raka terhadap inisiatif ini terjaga karena saya menunjukkan kepedulian nyata pada beban persiapan lombanya dan tidak menyembunyikan risiko pekerjaan tambahan di balik kalimat "gampang kok". |
+
+## Penggunaan AI
+
+AI (Gemini) digunakan **sebelum** pertemuan sebagai *skeptical character simulator* untuk melatih antisipasi pertanyaan kritis koordinator materi.
+- **Instruksi penting:** *"Mainkan peran koordinator materi olimpiade SMA yang sudah mengakui masalah adik kelas 10 bingung mulai, tapi sangat sibuk menyiapkan soal lomba dan skeptis terhadap ide baru yang berpotensi menambah beban kerja. Uji draf interest pitch saya."*
+- **Output yang digunakan, diubah, dan ditolak:** Dari simulasi tersebut, AI menyoroti bahwa draf awal saya terlalu berfokus menjelaskan "apa isi lembar petanya" daripada "siapa yang memeriksa latihannya", sehingga saya menyiapkan skema pembagian peran dengan Farhan. Namun saya **menolak** usulan AI untuk membuat *quiz bot otomatis di grup WhatsApp* dan *sistem lencana pencapaian* karena itu berlebihan (*feature dumping*) dan tidak sesuai dengan kebutuhan nyata kelompok belajar kami yang membutuhkan alur sederhana.
+- **Pemeriksaan accuracy, privacy, dan authority:** Data 5 dari 14 anggota kelas 10 dan ringkasan pendapat 3 anggota diambil langsung dari catatan saya tanpa memasukkan nama lengkap siswa ke dalam *prompt* AI. Desain pembagian peran pendampingan berasal dari kesepakatan nyata tim pengurus Astronomi Olympus, bukan keputusan AI.
+- **Yang tetap dipelajari secara mandiri:** Menahan dorongan untuk menjelaskan seluruh rencana sekaligus (*feature dumping*), membaca perubahan nada bicara saat Raka mempertanyakan beban koreksi, dan membedakan antara sekadar persetujuan sopan versus ketertarikan nyata (*Interest*).
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Catatan observer (Farhan) setelah sesi: *"Cara kamu berhenti setelah 90 detik buat nanya bagian mana yang bermasalah itu bikin Raka langsung buka concern aslinya. Tapi pas di pitch awal kamu belum nyebut sekilas siapa yang meriksa latihannya, jadi Raka sempat keburu mikir itu bakal jatuh ke tim bank soal."*
+
+**Adaptation/replay:** Dalam catatan persiapan diskusi untuk pertemuan pekan depan, saya langsung menambahkan satu klausa singkat di Lapis 1 setiap menawarkan alur baru: siapa yang menanggung beban pelaksanaannya (*"dicek bergantian oleh ketua bidang dan tutor pendamping, tanpa menyentuh waktu tim bank soal"*), agar kekhawatiran beban kerja tidak menghalangi pemahaman mekanisme sejak awal.
+
+**Next practice:** Memproyeksikan dan menanyakan batasan (*constraint*) waktu atau tenaga lawan bicara secara proaktif di Lapis 1 sebelum menunggu mereka merasa terbebani terlebih dahulu, serta menyiapkan jembatan dari **Interest** menuju **Desire** bersama Raka setelah contoh paket latihan pengantar selesai disusun.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Mengenali peran Raka sebagai penjaga ritme latihan lomba kelas 11; menerjemahkan mekanisme peta prasyarat & latihan bertahap ke benefit dan value spesifik baginya |
+| Objective & State | 4 | Membedakan Attention (berbasis data 3/5 adik kelas 10) dengan Interest (meminta lihat contoh paket soal pengantar); tidak melakukan *premature closing* |
+| Repertoire, Language & AI | 3 | *Layered communication* dan demo dokumen 90 detik berjalan ringkas tanpa feature dumping; AI dipakai sebagai simulator skeptis. Namun Lapis 1 belum mengantisipasi info pembagian beban koreksi sehingga sempat memicu kekhawatiran Raka |
+| Response & Adaptation | 4 | Mendeteksi *hidden concern* beban kerja penyusun soal di balik pertanyaan teknis, mengakuinya secara jujur, dan langsung menawarkan mekanisme template statis + cek oleh ketua bidang & Farhan |
+| Agreement, Action & Relationship | 4 | Menghasilkan kesepakatan tindak lanjut yang pas untuk level Interest (meninjau contoh paket latihan pekan depan) sambil menjaga rasa aman dan kepercayaan Raka |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

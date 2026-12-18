@@ -1,27 +1,145 @@
 ---
-title: "Capstone Performance Portfolio"
+title: "Capstone Performance"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
-description: "Integrated person-centered communication performance."
-categories: [Assessment, Capstone]
+description: "Capstone rapat evaluasi penutup masa transisi semester ganjil Olympus SMA Kesatuan Bangsa bersama 5 stakeholder - merangkai hasil pilot, FAQ terverifikasi, suara kelas 10, dan keputusan transisi ke semester genap."
+categories: [Capstone, Synthesis]
 ---
 
 ## Kompetensi target
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+Mengintegrasikan seluruh layer komunikasi secara adaptif pada situasi nyata yang kompleks.
 
 ## Evidence wajib
 
-Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
-
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+- Desain komunikasi end-to-end (persons, TAIDA, AI policy).
+- Artefak utama serta evidence interaksi nyata.
+- Outcome action, relationship review, dan refleksi course.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** Senin sore, **18 Desember 2023** (saat saya duduk di kelas 11 SMA Kesatuan Bangsa dan menjabat sebagai ketua bidang Astronomi dalam kelompok olimpiade Olympus, tahun ajaran 2023/2024 — tepat setelah pekan Penilaian Akhir Semester selesai dan menjelang penutupan semester ganjil), pukul 15.30–16.50 WIB. Rapat evaluasi penutup masa transisi lintas bidang olimpiade di ruang pertemuan SMA Kesatuan Bangsa menggunakan dokumen *Capstone Brief & Notulen Keputusan Bersama* di Google Docs serta lembar rekap data sekretariat. Farhan (rekan pemateri kelas 11 bidang Astronomi) bertindak sebagai pencatat notulen dan observer.
+
+**Persons, characters, dan relationship:** Saya bertindak sebagai **koordinator evaluasi masa transisi sekaligus ketua bidang Astronomi (kelas 11)** yang mengintegrasikan hasil kerja Minggu 5–14 di hadapan lima stakeholder dengan relasi dan sejarah interaksi yang sudah terbangun sepanjang semester:
+1. **Rizky** (Ketua Umum Olympus, kelas 12) — berada di akhir masa kepengurusan semester ganjil dan perlu menyerahkan rekomendasi transisi yang terukur dan realistis kepada guru pembina serta pengurus berikutnya.
+2. **Nadia** (Sekretaris Umum Olympus, kelas 11) — pemegang otoritas administrasi data keaktifan dan penayangan informasi resmi di kanal anggota baru Olympus; baru saja memverifikasi jadwal PAS pada draf FAQ di Minggu 14.
+3. **Raka** (Koordinator Materi & Bank Soal Astronomi, kelas 11) — mitra utama yang menjalankan skema *Latihan Pemanasan Mandiri (Opsional)* dan mengevaluasi transisi peserta ke latihan soal OSN-K.
+4. **Dimas** (Ketua Bidang Fisika Olympus, kelas 11) — menjalankan jalur *Bedah Modul Dasar Q&A* 30 menit dengan kapasitas 2 tutor aktif kelas 11 dan menyimpan catatan *specific dissent* soal kepadatan jadwal PAS.
+5. **Damar** (Perwakilan anggota baru kelas 10 bidang Astronomi) — mewakili perspektif peserta baru yang kini jauh lebih berani bersuara setelah proses *repair* dan keterlibatannya sejak Minggu 11.
+
+**Objective dan initial state:** Mengakhiri masa transisi 1 bulan tanpa terjebak pada dua ekstrem: memaksakan program seragam wajib ke semua bidang olimpiade, atau membiarkan hasil uji coba berhenti begitu saja saat pergantian semester. State awal: data akhir masa transisi sudah terkumpul (di bidang Astronomi, 3 dari 5 peserta awal menyelesaikan pemanasan ringan dan kembali mengikuti sesi latihan konsep tata koordinat serta magnitudo, sementara 1 anggota baru berinisial A mengambil jeda sementara secara terbuka karena fokus nilai PAS tanpa menghilang diam-diam; di bidang Fisika, 1 sesi *Bedah Modul Dasar Q&A* diikuti 9 anggota kelas 10 sebelum minggu PAS; di publik, 14 masukan menghasilkan draf FAQ terverifikasi). Objective saya: menyatukan layer **Intra-Self**, **Interpersonal**, **TAIDA**, **Multi-Person Negotiation**, **Community**, **Public**, dan **AI Policy** dalam satu forum keputusan akhir semester untuk menyepakati paket rekomendasi semester genap 2023/2024 yang disahkan oleh pemilik otoritas, mencatat keberatan yang tersisa, dan menutup semester dengan hubungan kerja yang sehat.
+
+## Evidence
+
+::: {.evidence-block}
+Seluruh desain komunikasi *end-to-end*, cuplikan artefak utama (*Capstone Brief & FAQ Terverifikasi* 1 halaman), rekonstruksi momen krusial rapat evaluasi 18 Desember 2023, keputusan final + *specific dissent* + *owner/deadline*, catatan *relationship review* pasca-rapat, serta ringkasan lintasan perkembangan Minggu 1–15 terdokumentasikan langsung di bawah ini. Kontribusi saya: merancang arsitektur komunikasi sebelum rapat, memfasilitasi deliberasi lima stakeholder secara ringkas, menjaga batas klaim di hadapan Ketua Umum kelas 12, memastikan suara anggota kelas 10 tetap terlindungi, serta menyusun notulen akhir untuk diteruskan ke guru pembina.
+
+**1. Desain Komunikasi End-to-End (Persons, TAIDA, & AI Policy):**
+
+- **Pemetaan Multi-Person & Multi-State TAIDA saat masuk rapat:**
+  - *Rizky (Ketua Umum, kelas 12):* **Action (evaluatif)** — ingin menutup kepengurusan dengan rekomendasi kaderisasi yang jelas bagi pembina, namun kini lebih realistis setelah melihat hasil sheet sekretariat.
+  - *Nadia (Sekretaris Umum, kelas 11):* **Desire → Action** — siap mengesahkan penayangan FAQ terverifikasi di kanal info anggota baru bila format pelacakan semester genap tetap satu pintu.
+  - *Raka (Koordinator Materi Astronomi, kelas 11):* **Action (praktisi)** — melihat manfaat langsung karena 3 adik kelas 10 yang sempat pasif sudah masuk latihan dasar magnitudo tanpa mengulang materi dari nol di tengah sesi.
+  - *Dimas (Ketua Bidang Fisika, kelas 11):* **Interest bersyarat** — sesi Q&A 30 menit terbukti ringan bagi 2 tutornya, tetapi tetap waspada agar semester genap tidak berubah menjadi kewajiban koreksi lembar tugas.
+  - *Damar (Anggota baru kelas 10):* **Desire (aktif)** — ingin kepastian bahwa anggota kelas 10 yang sempat fokus PAS di semester ganjil (seperti teman seangkatannya) tetap bisa bergabung kembali di awal semester genap tanpa stigma tertinggal.
+- **Layering Komunikasi yang Diterapkan:**
+  - *Intra-Self (Minggu 2):* Menahan dorongan pribadi untuk mengklaim kesuksesan besar di akhir semester; memisahkan fakta angka kecil dari cerita keberhasilan berlebihan.
+  - *Interpersonal & Multi-Person (Minggu 3, 11):* Menerapkan *fair paraphrase*, aturan ringkasan fasilitator maksimal 30 detik (perbaikan dari feedback Minggu 11), dan memberi giliran bicara eksplisit kepada Damar sejak awal.
+  - *Community & Public (Minggu 12–13):* Menjaga *safeguard* privasi identitas anggota kelas 10 (tidak menyebut nama A di depan forum umum) dan menempelkan penanda batas wewenang + tanggal validitas pada draf FAQ.
+  - *AI Policy (Minggu 14):* AI *tidak* digunakan saat rapat berlangsung maupun untuk menyusun keputusan; draf FAQ yang dibawa ke rapat sudah melalui revisi manusia dan verifikasi jadwal PAS dari Nadia serta Dimas.
+
+**2. Artefak Utama — Ringkasan Capstone Brief & FAQ Transisi Semester Genap (1 Halaman):**
+
+> **Rekomendasi Pendampingan Awal Anggota Baru Olympus (Hasil Evaluasi Masa Transisi Sem. Ganjil 2023/2024)**  
+> **Disusun oleh:** Ketua Bidang Astronomi (inisiator uji coba) bersama Sekretaris Umum & Koordinator Materi  
+> **Status Dokumen:** Rekomendasi operasional modular untuk ditinjau Guru Pembina Olimpiade sebelum pembukaan semester genap Januari 2024 (bukan aturan wajib seragam lintas bidang).  
+>
+> **1. Data Fakta Masa Transisi (Nov–Des 2023):**  
+> - *Bidang Astronomi (14 anggota baru kelas 10):* Dari 5 anggota yang sempat pasif, 4 merespons pendekatan personal; 3 menyelesaikan pemanasan konsep dasar tanpa penilaian dan aktif kembali hingga sesi latihan tata koordinat & magnitudo; 1 anggota mengambil jeda sementara secara terbuka selama pekan PAS dan berencana aktif kembali di semester genap.  
+> - *Bidang Fisika:* 1 sesi *Bedah Modul Dasar Q&A* (30 menit) diikuti 9 anggota kelas 10 tanpa tambahan beban koreksi lembar tugas bagi 2 tutor kelas 11.  
+> - *Kanal Publik & FAQ:* 14 masukan anonim terangkum ke dalam 1 lembar FAQ terverifikasi lintas karakter bidang (hitungan/visual & peta konsep) dengan penanda validitas jadwal.  
+>
+> **2. Paket Rekomendasi Semester Genap (Modular 2 Jalur + Pintu Masuk Ulang):**  
+> - **Jalur A (Bidang dengan tutor memadai, mis. Astronomi & Kimia):** *Peta Prasyarat 2 Pekan + Latihan Pemanasan Mandiri (Opsional)* tanpa skor lulus/gagal.  
+> - **Jalur B (Bidang dengan tutor terbatas, mis. Fisika):** 1× sesi *Bedah Modul Dasar Q&A* (30 menit) di awal siklus materi baru.  
+> - **Jalur Pintu Masuk Ulang (Re-entry) Awal Semester Genap:** Anggota kelas 10 yang mengambil jeda selama minggu PAS semester ganjil dapat bergabung kembali di pertemuan pertama Januari tanpa penilaian ulang maupun stigma.
+
+**3. Cuplikan Interaksi Nyata Rapat Evaluasi 18 Desember 2023:**
+
+> **Saya:** *(membuka rapat dan merangkum dalam ~25 detik)* "Terima kasih semuanya sudah hadir setelah pekan PAS selesai. Data masa transisi satu bulan sudah ada di dokumen: di Astronomi 3 dari 5 peserta awal kembali aktif dan 1 memilih jeda terbuka selama PAS; di Fisika sesi Q&A 30 menit jalan dengan 9 peserta tanpa nambah koreksi tutor; dan FAQ lintas bidang sudah dikoreksi jadwalnya oleh Nadia dan Dimas. Hari ini target kita satu: menyepakati rekomendasi realistis untuk semester genap beserta catatan keberatannya agar bisa kita serahkan ke guru pembina. Sebelum kita bahas rekomendasi, saya minta pandangan dari **Damar** dulu sebagai perwakilan kelas 10, lalu **Dimas** dari Fisika."
+>
+> **Damar:** "Dari teman-teman kelas 10, hal paling kerasa selama sebulan terakhir itu nggak ada lagi rasa takut disuruh maju ngerjain soal berat pas baru paham dasarnya. Cuma ada satu titipan dari teman yang kemarin izin jeda pas minggu PAS: di awal Januari nanti boleh nggak dibikin satu sesi pembuka santai 15 menit buat nyambungin materi terakhir biar yang kemarin fokus PAS nggak ngerasa ketinggalan kereta?"
+>
+> **Dimas:** "Dari Fisika, format Q&A 30 menit kemarin beneran aman buat jadwal kami yang cuma berdua tutor kelas 11. Saya setuju opsi modular dua jalur dilanjut ke semester genap — **asal** tetap dicatat bahwa kalau jumlah tutor Fisika belum bertambah, Fisika tetap di Jalur B dan tidak wajib bikin lembar pemanasan mingguan."
+>
+> **Nadia:** "Untuk FAQ yang sudah direvisi kemarin, dari sekretariat sudah oke untuk ditayangkan di kanal informasi anggota Olympus awal Januari nanti bareng pembukaan jadwal semester genap, selama baris tanggal verifikasi jadwal di bagian bawah tetap dipertahankan."
+>
+> **Rizky (Ketua Umum, kelas 12):** "Jujur di awal dulu saya pengennya ada target persentase wajib semua bidang. Tapi melihat data di sheet sekretariat — ada angka nyata peserta yang terbantu, nol kasus menghilang tanpa kabar di kelompok uji coba, dan nggak ada tutor kelas 11 yang tumbang pas minggu PAS — rekomendasi modular dua jalur plus pintu masuk ulang Januari ini sudah paling masuk akal buat saya serahkan ke Pak Hendra dan pembina bidang lain sebagai pegangan pengurus berikutnya."
+
+**4. Final Agreement, Specific Dissent, Owner & Deadline:**
+
+- **Keputusan yang Disahkan Bersama (5 dari 5 stakeholder sepakat pada arsitektur modular):**
+  1. **Pengesahan FAQ Lintas Bidang:** Nadia (Sekretaris Umum) menayangkan FAQ 1 halaman hasil revisi Minggu 14 di kanal informasi resmi anggota Olympus pada **Senin, 8 Januari 2024 pukul 16.00 WIB** (hari pertama pekan aktif semester genap) setelah konfirmasi jadwal tiap bidang.
+  2. **Penerapan Paket Modular 2 Jalur di Semester Genap 2023/2024:** Bidang Astronomi (saya & Raka) dan Kimia menjalankan Jalur A (pemanasan opsional tanpa nilai), sedangkan Bidang Fisika (Dimas) menjalankan Jalur B (1× sesi Q&A 30 menit per siklus materi).
+  3. **Sesi Re-Entry 15 Menit Awal Semester Genap:** Raka dan saya menambahkan sesi pengantar penyambung materi 15 menit di pertemuan perdana Januari untuk menyambut anggota kelas 10 yang sempat mengambil jeda selama PAS (termasuk menyambut kembalinya anggota A secara wajar tanpa sorotan khusus).
+  4. **Penyerahan Rekomendasi ke Guru Pembina:** Rizky dan saya menyerahkan ringkasan *Capstone Brief* kepada Pak Hendra (pembina Astronomi) dan koordinator pembina olimpiade pada **Rabu, 20 Desember 2023 pukul 13.00 WIB** sebelum libur akhir semester.
+- **Specific Dissent / Syarat Batas yang Tetap Dicatat Resmi:**
+  - **Dimas (Ketua Bidang Fisika)** mencatat syarat eksplisit bahwa keikutsertaan Fisika terbatas pada Jalur B (*Bedah Modul Dasar Q&A* 30 menit) dan tidak dapat dialihkan ke Jalur A sebelum ada penambahan tutor pendamping kelas 11.
+
+**5. Relationship Review Pasca-Rapat & Perkembangan Lintas Minggu (1–15):**
+
+- **Relationship Review:** Semua pihak menutup rapat dengan kepercayaan kerja yang utuh: Rizky mendapatkan dokumen transisi berbasis bukti nyata menjelang akhir masa jabatannya; Nadia memegang kendali penuh atas standar informasi resmi dan tanggal validitas jadwal; Dimas merasa kapasitas terbatas tim Fisika terlindungi tanpa tekanan sosial; Raka dan saya memiliki pijakan jelas untuk memimpin bidang Astronomi di semester genap; serta Damar membuktikan pergeseran nyata dari anggota kelas 10 yang sempat diam 20 menit di Minggu 11 menjadi kontributor aktif yang usulannya (*sesi re-entry 15 menit*) langsung diadopsi ke dalam keputusan final.
+- **Lintasan Integrasi 15 Minggu:** Dimulai dari pemetaan peran diri sebagai ketua bidang Astronomi di Minggu 1, regulasi emosi *fact vs. story* saat silabus diubah mendadak (Minggu 2), negosiasi durasi sesi dan terjemahan bahasa lintas audiens (Minggu 3–4), wawancara penemuan bersama senior Kak Bima yang membalikkan asumsi jadwal menjadi kesenjangan konsep dasar (Minggu 5), proses bertahap *TAIDA* dari *Attention* ke *Action* bersama Raka dan Nadia (Minggu 6–10), fasilitasi negosiasi multi-pihak dan komunitas lingkungan sekitar sekolah (Minggu 11–12), hingga kontribusi publik yang dikoreksi secara terbuka dan desain batas penggunaan AI yang etis (Minggu 13–14).
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Mengintegrasikan lima stakeholder dengan kebutuhan, kewenangan, dan kerentanan yang berbeda-beda dalam satu ruang keputusan tanpa memperlakukan mereka secara seragam; melindungi privasi anggota A (tidak menyebut namanya dalam forum lintas bidang) sekaligus mengangkat usulan nyata Damar dari kelas 10. |
+| Objective & state | Menjaga fokus pada keputusan transisi semester genap yang realistis, membedakan bukti nyata skala kecil dari janji berlebihan, dan menyatukan semua pihak dari tahap *Interest/Desire* menuju *Action* operasional yang berpemilik jelas. |
+| Repertoire & language | Mempraktikkan perbaikan dari seluruh minggu sebelumnya: ringkasan pembuka ringkas (~25 detik), *turn-giving* langsung kepada suara paling junior (Damar) sebelum pengurus senior mengambil alih, bahasa opsi modular tanpa label wajib-lulus, dan artefak ringkas 1 halaman. |
+| Response & adaptation | Usulan mendadak Damar mengenai sesi penyambung materi 15 menit di awal Januari langsung diintegrasikan ke paket kesepakatan bersama Raka; syarat batas Dimas dicatat eksplisit sebagai *specific dissent* agar kesepakatan tetap jujur terhadap kapasitas lapangan. |
+| Agreement/action | Menghasilkan empat butir keputusan operasional lengkap dengan *owner* (Nadia, Raka, Dimas, Rizky, saya) dan *deadline* spesifik (20 Desember 2023 dan 8 Januari 2024), tanpa melangkahi otoritas guru pembina sekolah. |
+| Relationship outcome | Relasi lintas angkatan (kelas 10, 11, dan 12) serta lintas bidang olimpiade di SMA Kesatuan Bangsa menjadi jauh lebih kolaboratif, terbuka terhadap koreksi, dan bebas dari rasa saling menyalahkan. |
+
+## Penggunaan AI
+
+Pada **Capstone Performance (Minggu 15)** ini, AI **tidak digunakan** selama persiapan akhir rapat, jalannya rapat evaluasi 18 Desember 2023, maupun penulisan kesepakatan dan refleksi akhir ini. Seluruh keputusan, negosiasi, dan sintesis pembelajaran sepenuhnya merupakan hasil penilaian manusia. Satu-satunya artefak yang sebelumnya dibantu penyusunannya oleh AI adalah draf awal pengelompokan pertanyaan FAQ pada Minggu 14 — yang itu pun telah melalui 4 revisi manusia serta verifikasi jadwal PAS secara manual oleh Nadia dan Dimas sebelum dibawa ke forum ini.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+1. **Farhan (observer & pencatat notulen, 18 Des pukul 17.15 WIB):** *"Rapat penutup hari ini jauh lebih rapi dan ringkas dibanding rapat evaluasi pertama bulan lalu. Pembukaanmu pas di bawah setengah menit, Damar langsung dikasih panggung di awal jadi suaranya nggak tenggelam, dan semua orang pulang bawa tugas yang jelas."*
+2. **Rizky (Ketua Umum Olympus, 18 Des via WhatsApp malam):** *"Terima kasih sudah ngawal uji coba masa transisi ini sampai rapi dan nggak maksain satu pola ke semua bidang. Besok Rabu kita bareng menghadap Pak Hendra buat serahin ringkasannya."*
+
+**Adaptation/replay:** Menyimpan format *Capstone Brief 1 Halaman* (Data Fakta + Batas Sampel + Paket Modular + Catatan Keberatan + Owner & Tanggal Validitas) sebagai template standar evaluasi setiap akhir siklus kegiatan di bidang Astronomi Olympus pada semester genap 2023/2024.
+
+**Next practice:** Menerapkan seluruh prinsip komunikasi ini dalam peran nyata sebagai **ketua bidang Astronomi Olympus** saat menyambut kembali anggota baru di semester genap Januari 2024 dan mendampingi proses serah terima estafet kepengurusan kepada adik kelas di akhir tahun ajaran — dengan terus mendahulukan pemahaman *person*, kejelasan *state*, komunikasi berlapis, serta kendali manusia atas teknologi.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Mengintegrasikan kebutuhan, batas otoritas, dan kerentanan 5 stakeholder lintas angkatan (kelas 10, 11, 12) sekaligus menjaga privasi anggota A |
+| Objective & State | 4 | Menggerakkan kelima pihak dari evaluasi masa transisi ke kesepakatan tindakan semester genap yang realistis tanpa klaim berlebihan |
+| Repertoire, Language & AI | 4 | Menerapkan ringkasan <30 detik, *turn-giving* ke anggota junior, artefak 1 halaman terverifikasi, dan pembatasan ketat peran AI (*human-owned* di forum keputusan) |
+| Response & Adaptation | 4 | Mengakomodasi usulan sesi *re-entry* 15 menit dari Damar dan syarat Jalur B dari Dimas secara langsung ke dalam notulen keputusan |
+| Agreement, Action & Relationship | 3 | Menghasilkan 4 keputusan berpemilik & bertenggat jelas (20 Des & 8 Jan) serta relasi lintas angkatan yang solid; skor 3 karena eksekusi aktual semester genap baru akan berjalan pada Januari 2024 setelah persetujuan guru pembina |
+
+**Total:** 19 / 20 — Lanjut.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
