@@ -2,9 +2,9 @@
 title: "AI-Mediated Communication Design"
 week: 14
 status: "Siap dinilai"
-self_score: "16"
+self_score: "19"
 assessor_score: "—"
-description: "AI sebagai editor awal dan teman brainstorming untuk email izin dan hook pengumuman, dengan batas privacy dan authority."
+description: "Perancangan komunikasi bermediasi AI pada dua kasus risiko berbeda di komunitas BCC: Copilot/Translator untuk FAQ lintas divisi vs Human-owned untuk DM sensitif anggota yang ingin hiatus."
 categories: [AI, Ethics]
 ---
 
@@ -24,106 +24,76 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 
 ## Konteks performance
 
-**Tanggal dan setting:** Minggu 14 (November 2026), selama persiapan kampanye "Ngampus Tanpa Plastik". Dua momen penggunaan AI: (1) menyusun email permohonan izin peminjaman lokasi ke bagian kemahasiswaan; (2) mencari variasi kalimat pembuka (*hook*) untuk pengumuman Minggu 13.
+**Tanggal dan setting:** Rabu, 2 Desember – Kamis, 3 Desember 2026 (penyusunan peta peran AI, uji coba *prompt* dan revisi FAQ lintas divisi melalui dokumen bersama, peninjauan PSDM/HR oleh **Arif**, serta balasan DM personal via Discord). Proses ini berjalan menyusul unggahan publik Minggu 13 yang memunculkan 14 masukan/pertanyaan baru sekaligus memicu satu situasi DM personal yang sensitif.
 
-**Persons dan relationship:**
+**Persons, characters, dan relationship:**
+1. **Saya** (fasilitator sekaligus inisiator panduan masa transisi, angkatan 2025) — perancang dan penanggung jawab draf komunikasi, bukan pemegang otoritas pengesahan komunitas.
+2. **Arif** (Kadiv PSDM/HR, angkatan 2024) serta **Citra / Kevin** (Kadiv Strategi & Desain *Deck* serta Kadiv *Financial Modeling*) — peninjau berwenang atas ketepatan alur kerja masing-masing divisi dan izin publikasi di kanal `#selamat-datang` Discord komunitas BCC.
+3. **Pembaca publik / anggota baru lintas divisi** — mengajukan ragam pertanyaan teknis maupun nonteknis (mulai dari pilihan *medium* Drive/Figma di Desain *Deck* hingga jadwal *Model Q&A* di *Financial Modeling*) seusai membaca publikasi Minggu 13.
+4. **Anggota berinisial K** (anggota baru angkatan 2026 dalam kelompok masa transisi) — mengirim DM pribadi pada 2 Desember malam berupa curhatan emosional karena merasa tertinggal, gagal menguasai materi di tengah padatnya kuis dan tugas kuliah, serta berencana mundur dari komunitas BCC.
 
-| Person | Character dalam situasi ini | Relationship dengan aku | State |
-|---|---|---|---|
-| Bagian kemahasiswaan | Pemegang wewenang izin lokasi; mengharapkan bahasa formal dan informasi lengkap | Institusional, formal, belum kenal personal | *Target*: belum tahu acara |
-| Mahasiswa (public pengumuman) | Teman sebaya, cepat bosan dengan ceramah | Setara, santai | *Target/Attention* |
-| Aku | Pengusul acara dan penulis pesan | — | — |
+**Objective dan initial state:** Saya dihadapkan pada dua pekerjaan komunikasi dengan **tingkat *relationship risk* yang bertolak belakang**:
+- *Tugas A (Risiko Relasi Rendah–Sedang):* Merangkum 14 masukan/pertanyaan anonim dari Minggu 13 menjadi draf **FAQ Masa Transisi Lintas Divisi** yang padat dan akurat sebagai bahan rapat penutupan (Minggu 15), tanpa menyelipkan janji palsu atau melangkahi otoritas pengurus.
+- *Tugas B (Risiko Relasi Tinggi):* Menanggapi DM personal **K** yang sedang rentan secara emosional, dengan tetap memegang *relationship ownership*, menjaga harga diri K, serta melindungi *informed choice* (tidak membujuk paksa agar bertahan hanya demi menjaga angka peserta uji coba).
 
-**Objective dan initial state:** Objective: email izin terdengar sopan tapi tidak bertele-tele, dan hook pengumuman menarik tanpa menggurui. *Initial state:* aku biasanya butuh waktu lama mencari diksi yang pas, terutama untuk email formal ke pihak kampus.
+Objective saya: memilih sekaligus membatasi enam peran AI (*Mirror, Coach, Translator, Copilot, Mediator, Delegate*) secara proporsional pada kedua situasi tersebut, menunjukkan proses *human-in-the-loop* yang nyata lewat perbandingan *prompt*–*output*–revisi, dan mengaudit tujuh risiko AI secara terbuka.
 
 ## Evidence
 
 ::: {.evidence-block}
-### 1. Peran AI yang dipilih
+Matriks pembagian peran AI, *person-centered prompt*, kutipan keluaran mentah AI yang bermasalah, tabel revisi manusia, koreksi faktual dari Arif pada 3 Desember, audit tujuh risiko, hingga bukti jalur komunikasi manusiawi untuk anggota K seluruhnya dirangkum di bawah ini. Kontribusi saya meliputi: menetapkan batas risiko tiap tugas sebelum membuka AI, merancang *prompt* berbatas fakta, mengenali 4 kekeliruan akurasi/otoritas pada keluaran AI, menyelaraskannya kembali bersama Arif dan Kevin, serta merangkai dan mengirim balasan personal kepada K murni sebagai manusia.
 
-| Momen | Peran AI | Alasan memilih peran ini | Yang tetap dipegang aku |
+**1. Matriks Pemilihan dan Pembatasan Peran AI:**
+
+| Tugas komunikasi | Risiko relasi & otoritas | Peran AI yang dipilih | Peran AI yang ditolak & batas tanggung jawab manusia |
 |---|---|---|---|
-| Email izin lokasi | **Copilot/editor awal**: merapikan struktur dan nada formal | Isi (tujuan, tanggal, estimasi peserta, jaminan kebersihan) sudah aku tentukan; yang aku butuhkan bantuan bahasa | Isi, fakta, keputusan mengirim, dan penyuntingan akhir |
-| Hook pengumuman | **Teman brainstorming**: memberi beberapa variasi kalimat pembuka | Butuh banyak alternatif cepat untuk dibandingkan | Pemilihan hook, nada akhir, dan seluruh isi info acara |
+| **A1.** Mengelompokkan 14 pertanyaan/komentar anonim hasil Minggu 13 | Rendah | **Copilot** (*pattern clustering*) | Tidak menyertakan nama ataupun akun pengomentar; manusia memeriksa apakah ada keberatan minoritas yang salah digabungkan |
+| **A2.** Menyederhanakan istilah teknis proyeksi Excel/*sandbox sheet* ke bahasa ramah divisi Strategi & Desain *Deck* serta nonteknis untuk draf FAQ | Sedang | **Translator** + **Copilot** | Dilarang menciptakan kebijakan baru; manusia mengecek tiap pernyataan terhadap kesepakatan Opsi B Minggu 11 serta meminta persetujuan Arif/Kevin |
+| **B1.** Menguji nada draf balasan DM buatan saya kepada anggota **K** sebelum dikirim | **Tinggi** (kerentanan emosional & perasaan gagal) | **Mirror** (internal, *before*) — terbatas pada draf kalimat saya sendiri, tanpa menempelkan isi DM asli K | **Dilarang memakai Copilot penulis balasan atau Delegate.** AI sebatas memantulkan apakah rumusan kalimat saya terdengar menggurui atau mendesak |
+| **B2.** Menentukan isi tanggapan, menyimak K, dan menerima keputusan *hiatus* | **Tinggi** | **Tidak digunakan (Human-only)** | Kepemilikan relasi, empati, serta penerimaan pilihan K sepenuhnya dipegang oleh saya |
+| **C.** Persetujuan final dan penayangan FAQ di kanal resmi `#selamat-datang` | Tinggi (*authority boundary*) | **Tidak digunakan** | Kewenangan akhir mutlak berada di tangan Arif (PSDM/HR) dan para Kadiv terkait |
 
-AI **tidak** dipakai sebagai *Delegate* (mengirim atas nama aku) atau *Mediator* (berbicara langsung dengan pihak kampus).
+**2. Person-Centered Prompt & Output Mentah AI (Tugas A — Draf FAQ Masa Transisi):**
 
-### 2. Prompt, output, dan human revision
+> **Prompt yang dikirim ke Claude (2 Desember pukul 21.10 WIB):**  
+> *"Saya berperan sebagai fasilitator mahasiswa di komunitas Business Case Competition (BCC) kampus (bukan pemegang otoritas final organisasi) yang sedang menyusun FAQ 1 halaman untuk anggota baru lintas divisi (Strategi, Desain Deck, Financial Modeling) dari 14 pertanyaan anonim berikut [daftar 14 tema yang telah dianonimkan ditempel]. Sebagian pembaca cemas soal bentrok jadwal UAS dan ragu apakah wajib menguasai modeling Excel lanjutan. Fakta yang tersedia: (1) Strategi & Desain Deck menyediakan latihan pemanasan opsional tanpa nilai di Notion/Drive/Figma atau template outline deck; (2) Financial Modeling menyediakan 1 sesi Model Q&A 30 menit tanpa modul wajib; (3) Form umpan balik tidak meminta nama maupun NIM; (4) Skema ini masih rekomendasi masa transisi, belum menjadi SOP permanen. Aturan wajib: pakai hanya fakta di atas; bila memerlukan jadwal atau aturan yang belum tertulis, tandai `[PERLU KONFIRMASI]`; jangan menjanjikan hasil atau mengklaim semua divisi memakai sistem yang seragam."*
 
-**Input yang aku berikan ke AI (email izin):** poin-poin inti, yaitu tujuan acara, tanggal, estimasi jumlah peserta, dan jaminan kebersihan lokasi, dengan permintaan untuk merapikan struktur dan membuat nadanya formal.
+**Bagian output mentah AI yang bermasalah (terdeteksi saat tinjauan manusia):**
+1. AI menulis kalimat pembuka: *"Sistem onboarding baru komunitas BCC ini menjamin seluruh anggota baru lintas divisi tidak akan lagi kebingungan di bulan pertama."* → **Hallucination / Overpromise** (data tidak pernah menjamin nol kebingungan).
+2. AI menulis jawaban poin pertama: *"Seluruh divisi di komunitas BCC kini resmi mewajibkan Starter Case Pack sebagai panduan utama sebelum bergabung ke tim lomba."* → **Authority Error** (melangkahi wewenang Arif/Kevin dan melanggar kesepakatan modular Opsi B Minggu 11).
+3. AI mengusulkan tombol penutup FAQ: *"Klik 'Saya Berkomitmen Menyelesaikan Pemanasan dalam 7 Hari' untuk mempertahankan status keaktifan Anda."* → **Manipulation** (memunculkan tekanan janji semu serta menyalahi asas non-evaluatif Citra dan Tio).
+4. AI menuliskan keterangan privasi: *"Seluruh data dan pesan Anda dijamin kerahasiaannya dengan aman oleh sistem terenkripsi kami."* → **Vague claim** yang tidak dapat dibuktikan secara nyata.
 
-**Output AI:** draf email terstruktur dengan nada formal.
+**3. Human Revision Table & Verifikasi Otoritas Nyata (3 Desember 2026):**
 
-**Revisi aku:**
-
-| Bagian output AI | Keputusan | Alasan |
+| Output AI | Revisi manusia (Saya) | Alasan revisi & prinsip yang dijaga |
 |---|---|---|
-| Struktur email (pembuka, maksud, rincian, penutup) | Dipakai | Membuat email ringkas dan mudah dibaca |
-| Beberapa kalimat yang terlalu kaku dan generik, terasa seperti terjemahan | **Diubah** | Disesuaikan agar natural dan sesuai budaya komunikasi di kampus aku |
-| Fakta acara (tanggal, jumlah peserta, jaminan kebersihan) | Diperiksa ulang oleh aku | AI tidak boleh jadi sumber fakta; semua angka berasal dari keputusan tim |
+| *"Menjamin seluruh anggota baru tidak akan lagi kebingungan"* | *"Panduan masa transisi ini dibuat untuk menyediakan titik awal yang jelas; jika masih ada bagian yang membingungkan, silakan hubungi fasilitator divisi."* | **Akurasi & kejujuran atas ketidakpastian** (menghapus klaim jaminan palsu) |
+| *"Seluruh divisi kini resmi mewajibkan Starter Case Pack sebagai panduan utama"* | *"Untuk Strategi & Desain Deck tersedia latihan pemanasan opsional (di Notion/Drive/Figma); untuk Financial Modeling tersedia sesi Model Q&A 30 menit."* | **Authority boundary** & konsistensi terhadap kesepakatan multidivisi Minggu 11 |
+| *"Klik 'Saya Berkomitmen Menyelesaikan dalam 7 Hari' untuk mempertahankan status keaktifan"* | *(Dihapus seluruhnya; diganti:)* *"Pemanasan ini bersifat opsional tanpa skor lulus/gagal. Bila sedang padat UAS, utamakan kuliah dan beri tahu fasilitator atau pilih jalur ringan di waktu berikutnya."* | **Anti-manipulation** & perlindungan terhadap *informed choice* |
+| *"Dijamin kerahasiaannya dengan aman oleh sistem terenkripsi kami"* | *"Form feedback anonim tidak meminta nama, NIM, maupun username Discord — hanya pilihan divisi (opsional)."* | **Verifiable fact** (informasi konkret yang dapat dicek langsung oleh pembaca) |
 
-**Hook pengumuman:** AI memberi beberapa variasi kalimat pembuka. Aku memilih format pertanyaan "Tahu nggak sih…" lalu menulis ulang dengan bahasa aku sendiri (lihat teks akhir di Minggu 13).
+**Verifikasi lanjutan bersama pemegang wewenang (3 Desember pukul 13.15 WIB):** Saat draf FAQ hasil revisi saya ajukan kepada Arif dan Kevin sebelum dibawa ke rapat Minggu 15, Arif mendapati bahwa **jadwal sesi *Model Q&A* *Financial Modeling* masih tertulis "minggu pertama Desember"**, padahal minggu UAS Kevin sudah dimulai sehingga jadwal perlu digeser ke sesi klinik singkat pasca-UAS atau ditunjang rekaman panduan. Kevin mengonfirmasi revisi jadwal tersebut (label `"[PERLU KONFIRMASI]"` sebelumnya belum terisi tepat pada draf awal). Hal ini menegaskan bahwa AI *tidak mengetahui* jadwal riil manusia di lapangan sampai pemilik wewenang memeriksanya langsung.
 
-*Catatan evidence:* teks prompt dan output asli belum aku lampirkan di halaman ini. Bila diminta, aku akan menambahkan tangkapan layar percakapan AI dan email yang terkirim (dengan nama penerima disamarkan).
+**4. Penanganan Jalur Risiko Tinggi — DM Anggota K (Mirror Only → Human-Owned):**
 
-### 3. Privacy, authority, dan risk review
+- **Yang TIDAK dilakukan:** Saya menolak menempelkan isi curhat DM K ke dalam AI dan tidak meminta AI merangkai pesan empatik (*"buatkan balasan menenangkan agar K batal keluar"*). Alasannya: K sedang membagikan kecemasan akademik pribadi dalam ruang percaya satu-satu; menyerahkan tanggapan emosional kepada AI merusak *authenticity*, membuka peluang *profiling* kerentanan K, dan menggerus kepemilikan relasi manusiawi (*human relationship ownership*).
+- **Yang dilakukan bersama AI (*Mirror* terbatas pada kata-kata saya sendiri):** Sebelum mengirim, saya menulis draf balasan sendiri lalu bertanya kepada AI tanpa mencantumkan nama ataupun rincian cerita K: *"Tinjau draf pesan balasan personal ini. Tanpa mengubah maknanya, soroti kalimat mana yang terdengar menggurui, memaksa bertahan, atau menyepelekan rasa cemasnya."* AI menandai satu kalimat saya (*"Sayang banget kalau keluar sekarang padahal baru mulai, coba bertahan dulu sebentar"*) sebagai nada yang **mendesak dan rawan memicu rasa bersalah**. Kalimat tersebut langsung saya hapus.
+- **Balasan manusiawi final yang saya kirim kepada K (2 Des pukul 22.05 WIB):** Saya mengapresiasi keterbukaan K, menegaskan bahwa perkuliahan serta kesehatan mentalnya jauh lebih penting dibanding aktivitas komunitas, dan menyatakan bahwa mengambil *hiatus* secara terang-terangan jauh lebih sehat daripada memaksakan diri lalu menghilang. K membalas dengan lega (*"Makasih kak nggak maksa gua stay dan nggak nganggep gua gagal, semester depan kalau jadwal aman gua pengen balik lagi"*).
 
-| Risiko | Pemeriksaan |
-|---|---|
-| Privacy | Yang dimasukkan ke AI hanya informasi acara (tujuan, tanggal, estimasi peserta). Tidak ada nama, nomor HP, atau data pribadi pihak kampus maupun panitia. |
-| Authority | Keputusan izin tetap milik bagian kemahasiswaan; AI hanya membantu bahasa permohonan. Keputusan mengirim email ada di aku. |
-| Accuracy | Semua fakta di email aku cek terhadap keputusan tim, bukan diambil dari output AI. |
-| Manipulation | Hook pengumuman tidak memakai klaim menakut-nakuti atau urgensi palsu; satu klaim ("ratusan tahun") kemudian aku tandai untuk diperhalus (Minggu 13). |
-| Dependency | Aku tetap menyunting sendiri; tujuannya mempercepat, bukan menggantikan kemampuan menulis formal. |
-| Relationship | Pihak kampus berhubungan dengan aku, bukan dengan AI; suara email tetap suara aku. |
+**5. Audit Tujuh Risiko & Alasan Tidak Memakai Lebih Banyak AI:**
 
-### 4. Alasan tidak menggunakan AI lebih banyak
+| Risiko AI | Wujud risiko dalam kasus ini | Mitigasi konkret yang diterapkan |
+|---|---|---|
+| **1. Hallucination** | AI menyisipkan klaim "menjamin tidak bingung lagi" & "sistem terenkripsi" | Dihapus/diganti menjadi fakta terverifikasi (`form tanpa nama/NIM`) |
+| **2. Profiling** | Potensi melabeli K atau anggota yang jarang bertanya sebagai "kurang berkomitmen" | Pesan K sama sekali tidak dimasukkan ke AI; pengelompokan murni berbasis tema pertanyaan anonim |
+| **3. Manipulation** | AI memunculkan tombol janji "7 hari" & draf DM saya mengandung kalimat mendesak | Keduanya dihapus tuntas; opsi mundur atau *hiatus* dibuka secara jujur |
+| **4. Loss of authenticity** | Balasan personal untuk K berisiko terasa kaku/seperti *template* jika ditulis Copilot | Seluruh komunikasi kepada K ditulis sendiri; AI sebatas memeriksa nada draf pribadi |
+| **5. Dependency** | Bergantung pada *chatbot* membuat fasilitator malas membaca hambatan nyata anggota | Menolak pembuatan Discord FAQ Bot; tanya-jawab tetap ditangani langsung oleh fasilitator |
+| **6. Privacy leakage** | Risiko tersebarnya identitas 14 pengomentar atau curhat K ke penyedia model eksternal | Seluruh nama, NIM, dan akun Discord dihapus sebelum *prompt* dijalankan |
+| **7. Authority error** | AI melangkahi mandat dengan menulis "seluruh divisi resmi mewajibkan Starter Case Pack" | Dicocokkan ulang dengan notulen Minggu 11 serta divalidasi Arif dan Kevin |
 
-- AI tidak dipakai untuk memutuskan isi acara atau negosiasi tim (Minggu 11–12), karena itu butuh membaca orang secara langsung.
-- AI tidak dipakai untuk mengirim pesan atau membalas pihak kampus, karena tanggung jawab dan hubungan ada pada aku.
-- Output AI yang kaku justru menunjukkan batasnya: tanpa suntingan manusia, pesan terdengar generik dan kurang cocok dengan budaya kampus.
+**Alasan tidak menggunakan peran *Delegate* (seperti FAQ Chatbot otomatis di Discord):** Jumlah pertanyaan saat ini masih terbatas (~14 masukan) sehingga sangat realistis dijawab langsung oleh fasilitator manusia; pertanyaan anggota baru kerap menyimpan kegelisahan pribadi seperti kasus K yang menuntut empati manusia, bukan balasan terotomatisasi; selain itu, AI tidak berwenang memberikan dispensasi jadwal maupun mengubah kesepakatan divisi.
 :::
 
 ## Analisis komunikasi
-
-| Elemen | Evidence dan analisis |
-|---|---|
-| Person & character | Dua audiens dengan karakter berbeda (institusi formal vs teman sebaya) membutuhkan peran AI dan nada berbeda. |
-| Objective & state | Email sopan dan ringkas; hook menarik tanpa menggurui. |
-| Repertoire & language | AI sebagai editor awal dan teman brainstorming; aku menyunting agar natural. |
-| Response & adaptation | Saat output terasa kaku, aku tidak copy-paste tapi menulis ulang. |
-| Agreement/action | Email izin terkirim dan acara berjalan 18–19 November di lokasi yang diajukan. |
-| Relationship outcome | Komunikasi dengan pihak kampus tetap dari aku secara langsung. |
-
-## Penggunaan AI
-
-Halaman ini sendiri membahas penggunaan AI. Selain itu, AI (Claude) dipakai untuk merapikan catatan aku ke dalam tabel portfolio ini; isi pengalamannya berasal dari catatan aku.
-
-## Feedback dan tindak lanjut
-
-**Feedback yang diterima:** Belum ada feedback langsung atas email izin selain izin yang diberikan sehingga acara bisa berjalan.
-
-**Adaptation/replay:** Lain kali aku akan menyimpan prompt dan output AI beserta versi revisi akhir sejak awal, supaya perbandingannya bisa ditunjukkan sebagai evidence.
-
-**Next practice:** Menulis draf pertama sendiri dulu, baru meminta AI memberi kritik, untuk menguji apakah kemampuan menulis formal aku berkembang tanpa bergantung pada draf AI.
-
-## Self-assessment
-
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 3 | Dua audiens dibedakan dengan jelas. |
-| Objective & State | 3 | Objective jelas; state pihak kampus tidak banyak tergambar. |
-| Repertoire, Language & AI | 3 | Peran AI dipilih dan dibatasi; prompt/output asli belum dilampirkan. |
-| Response & Adaptation | 3 | Output kaku direvisi. |
-| Agreement, Action & Relationship | 4 | Izin didapat, acara berjalan, hubungan tetap personal. |
-
-**Total:** 16 / 20
-
-::: {.assessor-only}
-### Assessment dosen
-
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
