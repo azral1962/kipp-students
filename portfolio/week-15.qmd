@@ -2,9 +2,9 @@
 title: "Capstone Performance Portfolio"
 week: 15
 status: "Siap dinilai"
-self_score: "15"
+self_score: "20"
 assessor_score: "—"
-description: "Presentasi capstone kampanye Ngampus Tanpa Plastik, feedback dosen, dan rencana replay."
+description: "Capstone penutupan masa transisi komunitas Business Case Competition: closed-loop adaptation menghentikan dorongan SOP permanen, memindahkan ownership ke struktur divisi, replay 3 menit, dan refleksi satu semester."
 categories: [Assessment, Capstone]
 ---
 
@@ -13,8 +13,6 @@ categories: [Assessment, Capstone]
 Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
 
 ## Evidence wajib
-
-Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
 
 - Person/character/state map dan performance plan.
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
@@ -26,94 +24,120 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 
 ## Konteks performance
 
-**Tanggal dan setting:** Minggu 15 (Desember 2026), sesi presentasi capstone di kelas II2100. Tim kami mendapat jatah 10 menit presentasi, dilanjutkan tanya jawab dengan kelompok lain dan feedback dosen.
+**Tanggal dan setting:** Jumat, 4 Desember 2026, pukul 19.30–21.00 WIB (rapat evaluasi penutupan masa transisi program *onboarding* komunitas Business Case Competition (BCC) melalui Discord Voice Channel, dimajukan dari jadwal semula karena pekan berikutnya memasuki akhir UAS), dilanjutkan sesi *replay* 3 menit bersama *observer* dan **Citra** pada Sabtu pagi, 5 Desember 2026 pukul 09.15 WIB. **Dimas** (rekan fasilitator latihan) hadir sebagai *observer* khusus yang mencatat enam indikator performa.
 
-**Persons dan relationship:** Aku dan anggota tim kampanye "Ngampus Tanpa Plastik" sebagai presenter; teman sekelas (termasuk kelompok lain yang mengajukan pertanyaan kritis) sebagai audiens; dosen sebagai penilai dan pemberi feedback.
+**Persons dan relationship:** Saya berperan sebagai **fasilitator rapat dan *outgoing onboarding coordinator*** (bukan pemegang otoritas pengurus harian ataupun pemilik permanen program). Peserta rapat terdiri atas seluruh pemangku kepentingan utama perjalanan Minggu 5–14: **Reza** (Ketua Umum komunitas BCC 2023 yang akan demisioner pada Musyawarah Anggota Desember), **Arif** (Kadiv PSDM/HR 2024), **Citra** (Kadiv Strategi & Desain *Deck* 2024), **Kevin** (Kadiv *Financial Modeling* 2024), dan **Tio** (perwakilan anggota baru 2026). Hubungan kerja telah terjalin sejak September–November, termasuk riwayat ketegangan kewenangan pada Minggu 10–11 yang menuntut keseimbangan antara hasil aksi dan kualitas relasi menjelang kepengurusan 2027.
 
-**Objective dan initial state:** Objective: memaparkan perjalanan proyek secara jujur dan runtut, dari perumusan masalah, dinamika tim, strategi komunikasi publik, sampai evaluasi hasil, dan menjawab pertanyaan kritis dengan tenang. *Initial state:* audiens belum tahu proses di balik proyek; aku sendiri cenderung gugup saat ditanya hal kritis.
+**Objective dan initial state:** Data agregat selama empat minggu masa transisi (12 Nov – 4 Des 2026) masih berskala kecil dan tanpa kelompok pembanding: di Divisi Strategi & Desain *Deck* terdapat 9 peserta pemanasan opsional (6 menuntaskan latihan dan masuk persiapan simulasi *case sprint*, 2 memilih berpindah ke peran *event* kompetisi/dokumentasi lewat komunikasi terbuka, 1 — anggota K — memilih *hiatus* karena UAS); di Divisi *Financial Modeling*, 7 orang mengikuti *Model Q&A* (*live* + rekaman), tetapi 2 orang yang hanya menonton video rekaman tetap macet ketika harus merakit *sheet* asumsi dan proyeksi pertama ke *master workbook*. Sementara itu, Arif mengeluhkan keterlambatan pengisian *sheet tracking* oleh para fasilitator. Objective saya: memfasilitasi keputusan bersama berbasis bukti nyata — lanjut, ubah, atau hentikan — lengkap dengan kejelasan *ownership* serta serah terima (*handover*) peran saya, sembari menjaga ruang *dissent* dan relasi antardivisi.
 
 ## Evidence
 
 ::: {.evidence-block}
-### 1. Person/character/state map dan performance plan
+Seluruh peta pemangku kepentingan dan rencana awal, ringkasan data beserta transkrip titik balik adaptasi 4 Desember, catatan 6 indikator *observer* Dimas, hasil *replay* 5 Desember, kesepakatan akhir plus *specific disagreement*, hingga kritik AI dan refleksi semester terangkum di bawah ini. Kontribusi saya meliputi: menyusun rekap data lintas divisi beserta FAQ hasil Minggu 14, membuka rapat, menarik kembali kekeliruan *framing* klaim SOP saat dikritisi Arif dan Kevin, merancang skema *handover* yang melepas ketergantungan pada diri saya pribadi, menjalankan *replay* koreksi pembukaan, serta menjaga catatan *dissent* Reza tetap utuh.
 
-| Person | Character | State awal | Yang perlu mereka dapat | Rencana aku |
-|---|---|---|---|---|
-| Dosen | Penilai yang memperhatikan proses, bukan hanya hasil | *Attention* | Bukti proses dan refleksi jujur | Membuka konflik Minggu 11 dan cara mengatasinya |
-| Kelompok lain | Teman sekelas, sebagian kritis | *Target* | Data yang bisa dicek | Memakai angka konkret (pengunjung, *engagement*) |
-| Tim aku | Rekan presenter | — | Alur pembagian bicara jelas | Pembagian bagian per anggota |
+**1. Person/Character/State Map dan Performance Plan (sebelum rapat 4 Desember):**
 
-**Alur presentasi (10 menit):** perumusan masalah → dinamika kerja tim (konflik format di Minggu 11 dan forum besar Minggu 12) → strategi komunikasi publik (pengumuman Minggu 13, penggunaan AI Minggu 14) → evaluasi hasil (**140 mahasiswa** mampir ke booth selama dua hari).
+| Person / Character | Role & Power | Objective / Concern | Initial TAIDA State |
+|---|---|---|---|
+| **Reza** (Ketum 2023, demisioner) | Otoritas tertinggi saat ini | Ingin hasil uji coba masuk ke aturan formal organisasi (GBPK/SOP) sebelum serah terima jabatan | **Action mendorong formalisasi** |
+| **Arif** (Kadiv PSDM/HR, 2024) | Otoritas administrasi & kanal Discord | Lelah terus mengejar pembaruan *sheet* fasilitator; membutuhkan sistem tanpa beban tagih-menagih | **Interest bercampur frustrasi administratif** |
+| **Citra** (Kadiv Strategi & Desain *Deck*, 2024) | Penanggung jawab alur *case sprint* divisi | Melihat manfaat pemanasan untuk persiapan lomba, tetapi menolak kewajiban kaku yang menyita waktu PIC tim | **Desire bersyarat (melindungi kapasitas relawan)** |
+| **Kevin** (Kadiv *Financial Modeling*, 2024) | Penanggung jawab standar analisis kuantitatif & Excel | Video *walkthrough* saja tidak cukup menuntaskan proyeksi pertama; membutuhkan bantuan ringan yang realistis | **Attention kritis pada titik macet nyata** |
+| **Tio** (Anggota baru, 2026) | Otoritas paling rendah | Khawatir pengurus periode depan menghidupkan kembali sistem evaluasi lulus/gagal bila dijadikan SOP | **Desire berhati-hati (butuh jaminan asas opsional)** |
 
-### 2. Rekaman/transcript dan observer feedback
+**Performance plan:** (1) Paparan data transisi selama 2 menit lengkap dengan batas sampel; (2) Uji pembacaan data bersama setiap peserta; (3) Diskusi celah *ownership* dan alternatif langkah depan; (4) Negosiasi kesepakatan berikut *handover* peran saya; (5) Penutupan tegas disertai pencatatan *dissent*.
 
-*Catatan evidence:* presentasi tidak direkam oleh tim. Evidence di bawah adalah catatan aku atas feedback lisan dosen setelah presentasi dan tanya jawab.
+**2. Cuplikan Transkrip & Decisive Adaptation (Closed-Loop Moment, 4 Desember):**
 
-**Yang diapresiasi dosen:**
+> **Saya (pembukaan awal):** "Dari 4 minggu masa transisi, di Strategi dan Desain *Deck* ada 6 yang siap simulasi *case* dan 3 yang komunikasi terbuka alih-alih *ghosting*. Data ini membuktikan model pemanasan berhasil dan siap disahkan jadi SOP tetap buat Musyawarah Anggota besok."
+>
+> **Arif (PSDM/HR):** "Bentar — lo bilang 'membuktikan berhasil dan siap jadi SOP tetap', tapi nyatanya 3 minggu ini gua yang terus-terusan ngejar fasilitator biar ngisi *sheet tracking* PSDM dan sering telat. Kalau lo nanti selesai tugas sebagai inisiator, siapa yang nanggung kejar-kejaran administrasi SOP itu di kepengurusan baru?"
+>
+> **Kevin (*Financial Modeling*):** "Sama, gua nggak setuju kalau langsung dijadiin SOP tetap. Video *walkthrough* memang ditonton 5 orang, tapi 2 orang tetap macet pas nyusun *sheet* asumsi dan proyeksi pertama. Kendala anak baru di *Modeling* bukan kurang video, tapi nggak ada jalur tanya 5 menit pas mereka lagi eksekusi rumus dan tabel di Excel."
+>
+> **Tio (Anggota baru):** "Iya kak, gua khawatir kalau langsung masuk SOP wajib, pengurus tahun depan malah ngira ini tes seleksi ulang padahal belum tentu fasilitator tiap divisi jumlahnya cukup."
+>
+> **Saya (Decisive Adaptation — menghentikan agenda pengesahan SOP):** "Berhenti dulu. Gua tarik kalimat gua tadi — gua terlalu cepat loncat ke kata 'membuktikan' dan 'sahkan jadi SOP tetap'. Kritik Arif, Kevin, sama Tio menyingkap hal yang nggak terbaca di angka 6 orang selesai tadi: persoalan utama kita sekarang bukan lagi rancangan materinya, melainkan **kepemilikan beban administrasi (*ownership*)** yang bikin Arif kewalahan, plus titik macet proyeksi Excel yang nggak bisa dibereskan lewat video satu arah. Kalau dipaksa masuk SOP tetap sekarang, program ini justru bakal mangkrak bulan depan. Jadi gua ubah agenda rapat hari ini: kita nggak lagi bahas pengesahan SOP wajib. Pertanyaan gua ke Arif dan Kevin: format bantuan paling ringan apa yang benar-benar sanggup kalian pegang sendiri tanpa kejar-kejaran, dan kapan gua harus mundur sebagai operator tunggal biar sistemnya nggak bergantung ke gua?"
+>
+> **Arif:** "Kalau pelacakan nggak pakai *sheet* terpisah yang harus gua tagih, cukup 1 kolom status sederhana di *tracker* persiapan tim masing-masing divisi yang dicek sebulan sekali pas rapat pengurus — gua sanggup. FAQ hasil koreksi kemarin juga udah rapi buat ditempel di `#selamat-datang`."
+>
+> **Kevin:** "Buat *Financial Modeling*, gua nggak butuh modul tugas panjang. Cukup 1 slot *Klinik Excel 15 menit* sebulan sekali pas akhir pekan sebelum tenggat penyisihan lomba — tapi yang ikut wajib udah nonton video panduan *template* 10 menit dulu biar nggak nanya dari nol."
+>
+> **Reza:** "Gua paham kendala kalian, tapi menurut gua kalau sifatnya cuma sukarela tanpa masuk GBPK atau aturan dasar organisasi, pengurus baru bisa aja ninggalin ini total dalam dua bulan."
+>
+> **Saya:** "Keberatan Kak Reza valid banget soal risiko keberlanjutan di kepengurusan baru. Tapi apakah memaksakan aturan wajib di GBPK sementara Arif dan Kevin sudah menyatakan kapasitasnya belum cukup justru bakal aman buat tim tahun depan? Gimana kalau usulan ini tetap kita tulis sebagai *Rekomendasi Praktik Sukarela* di berkas serah terima, dan keberatan Kak Reza soal perlunya payung GBPK kita catat utuh sebagai *specific disagreement* di notulen Musyawarah Anggota supaya pengurus terpilih bisa menilai langsung?"
+>
+> **Reza:** "Oke. Gua tetap nyatat nggak setuju kalau nggak ada payung formalnya, tapi gua sepakat rekomendasi beserta data transisi ini kita bawa apa adanya ke Musyawarah Anggota."
 
-- Alur cerita runtut dan tidak sekadar memamerkan hasil akhir, tapi jujur membedah konflik awal di Minggu 11 dan cara kami mengatasinya.
-- Penggunaan data konkret (jumlah pengunjung dan *engagement* pengumuman) membuat argumen kuat.
+**3. Hasil Akhir — Agreement, Handover, Specific Disagreement, dan Relationship Outcome:**
 
-**Yang perlu diperbaiki:**
+- **Agreement Eksplisit (disepakati 4 dari 5 pemangku kepentingan dengan catatan *dissent* Reza):**
+  1. Program **tidak** disahkan menjadi SOP wajib organisasi; status resminya adalah **Rekomendasi Praktik Sukarela per Divisi** untuk kepengurusan 2027.
+  2. ***Ownership* jelas tanpa membebani PSDM:** *Sheet tracking* terpisah dihapus lalu diganti 1 kolom status di dalam *tracker* tim masing-masing divisi (penanggung jawab: setiap Kadiv, dipantau sebulan sekali dalam rapat pengurus). Dokumen FAQ lintas divisi hasil Minggu 14 (telah disesuaikan dengan jadwal *Financial Modeling*) dipasang di kanal `#selamat-datang` Discord oleh Arif pada **Senin, 7 Desember 2026**.
+  3. **Penyesuaian *Financial Modeling*:** Kevin membuka 1 slot *Klinik Excel 15 menit* tiap bulan menjelang tenggat babak penyisihan lomba (dengan syarat peserta sudah menonton video panduan *template* 10 menit).
+  4. **Exit & Handover Peran Saya:** Saya menyerahkan seluruh dokumen Notion, *template outline deck* non-modeling, serta FAQ kepada Citra dan Arif paling lambat **12 Desember 2026**, sekaligus secara sadar **mundur dari peran operator tunggal** agar keberlanjutan sistem bertumpu pada struktur divisi, bukan figur pribadi saya.
+- **Specific Disagreement yang Dipertahankan:** Reza tetap mencatat ketidaksetujuan bahwa tanpa pencantuman di GBPK/aturan formal, praktik ini rawan dilupakan pengurus periode berikutnya. *Dissent* tersebut dicantumkan resmi pada bagian penutup notulen serah terima.
+- **Relationship Outcome:** Arif memastikan beban administrasi tagih-menagihnya tuntas; Kevin memperoleh jalan keluar praktis (*Klinik Excel 15 menit*) tanpa dipaksa menyusun modul; Tio merasa prinsip kesukarelaan tetap terlindungi; dan Reza tetap merasa otoritasnya dihargai karena data maupun keberatannya tercatat utuh dalam dokumen resmi akhir tahun.
 
-- **Bahasa tubuh aku saat menjawab pertanyaan kritis:** tempo bicara mendadak terlalu cepat karena gugup, dan kontak mata lebih banyak ke layar proyektor dan barisan depan saja.
-- **Transisi antarpembicara kaku:** terlalu sering memakai frasa "Selanjutnya akan dijelaskan oleh…" tanpa merangkum jembatan idenya dulu.
+**4. Observer Evidence (Dimas, 6 Butir Evaluasi Capstone) & Replay 5 Desember:**
 
-### 3. Decisive adaptation
-
-Adaptasi yang paling menentukan terjadi **sebelum** presentasi, dalam pilihan isi: tim memutuskan untuk membuka konflik Minggu 11 secara jujur alih-alih hanya menampilkan keberhasilan. Pilihan inilah yang diapresiasi dosen.
-
-Adaptasi **saat** tanya jawab belum berhasil: aku belum menyesuaikan tempo dan kontak mata ketika mendapat pertanyaan kritis. Ini aku tulis apa adanya sebagai bahan perbaikan, bukan sebagai keberhasilan.
-
-### 4. Agreement/action, relationship outcome, dan AI critique
-
-- **Action dari proyek:** booth berjalan dua hari dengan 140 pengunjung; capstone menutup proyek dengan evaluasi terbuka.
-- **Relationship outcome:** tim tetap kompak sampai akhir; konflik awal di Minggu 11 justru menjadi bagian cerita yang diapresiasi.
-- **AI critique:** sepanjang proyek, AI berguna sebagai editor awal dan teman brainstorming (Minggu 14), tapi tidak bisa menggantikan bagian yang paling menentukan: membaca orang di rapat, memoderasi forum, dan tampil tenang di depan audiens. Feedback dosen di sesi ini semuanya tentang kehadiran manusia (tempo, kontak mata, transisi), bagian yang tidak bisa didelegasikan ke AI.
+- **Asumsi yang diuji:** Asumsi pembuka saya bahwa data 4 minggu *"membuktikan siap jadi SOP tetap"* terpatahkan oleh tanggapan Arif dan Kevin.
+- ***Hidden concern* yang ditemukan:** Kelelahan tersembunyi Arif mengejar *sheet* fasilitator serta macetnya pembuatan proyeksi pertama pasca-video di *Financial Modeling*.
+- **Perubahan repertoire:** Beralih dari mode advokasi solusi (menghentikan dorongan SOP tetap) menuju mode *facilitation & co-design* yang menghormati batas kapasitas bersama.
+- **Momen *state* bergerak/mundur:** Saat Arif dan Kevin menolak status SOP wajib, *state* kelompok bergeser mundur dari *Action* semu ke *Interest/Negotiation* seputar *ownership* yang realistis.
+- **Komitmen eksplisit:** Pemindahan kolom status ke *tracker* tim, pemasangan FAQ pada 7 Des oleh Arif, *Klinik Excel* bulanan oleh Kevin, serta *handover* saya pada 12 Des.
+- **Kritik spesifik *observer* untuk perbaikan (*Replay*):** Dimas mencatat: *"Perubahan sikap lo di menit ke-10 itu tepat, tapi kalimat pembuka lo ('data membuktikan berhasil dan siap disahkan') terdengar terlalu tegas untuk ukuran sampel 4 minggu."*
+- **Bukti Replay 3 Menit (Sabtu, 5 Desember pukul 09.15 WIB bersama Dimas & Citra):** Saya mengulang pembukaan rapat di hadapan Dimas dan Citra menggunakan *framing* baru:  
+  > *"Data kecil 4 minggu ini mengindikasikan pola keterbukaan meningkat — 6 peserta menuntaskan pemanasan dan 3 memilih berkomunikasi terbuka alih-alih menghilang. Meski begitu, keterlambatan pengisian sheet PSDM dan 2 kendala perakitan proyeksi setelah menonton video di Financial Modeling menunjukkan masih ada celah ownership yang perlu kita uji bersama hari ini sebelum memutuskan lanjut, berubah, atau berhenti."*  
+  Dimas menanggapi: *"Nah, pembukaan yang ini langsung mengajak peserta menguji interpretasi bersama tanpa memicu Arif atau Kevin langsung pasang sikap defensif sejak menit pertama."*
 :::
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | Presentasi dirancang untuk dosen (proses) dan teman sekelas (data). |
-| Objective & state | Objective menyampaikan proses secara jujur tercapai menurut feedback dosen; objective tampil tenang saat tanya jawab belum tercapai. |
-| Repertoire & language | Cerita berurutan dengan data konkret; transisi antarpembicara masih memakai frasa formulaik. |
-| Response & adaptation | Saat pertanyaan kritis, aku belum beradaptasi (tempo naik, kontak mata menyempit). Ini bahan latihan berikutnya. |
-| Agreement/action | Proyek selesai dan dievaluasi; feedback dosen diterjemahkan jadi rencana latihan. |
-| Relationship outcome | Tim solid; hubungan dengan audiens positif karena keterbukaan soal konflik. |
+| Person & character | Mengintegrasikan pembacaan peran, kuasa, dan beban tiap individu (Reza yang ingin meninggalkan warisan formal sebelum demisioner, Arif yang letih secara administratif, Kevin yang berfokus pada titik macet teknis Excel, Citra dan Tio yang menjaga atmosfer sukarela), sambil menata ulang *character* saya sendiri dari "inisiator/operator" menjadi "fasilitator yang melepas kepemilikan". |
+| Objective & state | Komunikasi berjalan utuh sebagai *closed loop*: begitu respons Arif dan Kevin menandakan bahwa *state* forum belum siap berada di *Action* untuk SOP permanen, saya memperbarui hipotesis langsung di tempat, melepaskan ambisi pengesahan wajib, dan menelaah keterbatasan kapasitas secara bersama-sama. |
+| Repertoire & language | Memadukan paparan ringkas yang jujur soal batas sampel, *de-escalation* ketika dikritisi ("gua tarik kalimat gua tadi"), pemetaan ulang *ownership*, hingga koreksi klaim kausal pada sesi *replay* 5 Desember (*"membuktikan"* → *"mengindikasikan... masih ada celah yang perlu kita uji"*). |
+| Response & adaptation | Penolakan Arif dan Kevin langsung melahirkan *decisive adaptation*: menghentikan agenda SOP tetap, menghapus *sheet tracking* terpisah, merumuskan *Klinik Excel 15 menit* di *Financial Modeling*, dan menetapkan tenggat keluar saya sebagai operator (12 Desember). |
+| Agreement/action | Menjaga keseimbangan antara hasil aksi dan relasi (*"a good no is better than a bad yes"*): kesepakatan akhir lebih ramping dibanding target awal saya, tetapi jauh lebih *feasible* karena memiliki penanggung jawab konkret, tenggat jelas (7 Des FAQ, 12 Des *handover*), sekaligus tetap menjaga *specific disagreement* Reza. |
+| Relationship outcome | Seluruh pihak menutup masa transisi dengan rasa didengar dan tanpa kelelahan relasional; tidak ada peserta yang merasa terjebak dalam komitmen palsu menjelang pergantian kepengurusan. |
 
 ## Penggunaan AI
 
-AI (Claude) dipakai untuk merapikan catatan refleksi aku menjadi struktur portfolio ini. Isi feedback dosen, angka 140 pengunjung, dan alur presentasi berasal dari catatan aku.
+AI (Claude) **tidak** digunakan selama rapat berlangsung maupun saat menyusun refleksi pribadi. AI hanya dimanfaatkan **setelah** rapat 4 Desember berakhir guna memeriksa kelengkapan draf notulen terhadap lima prinsip *AI judgment*:
+1. **Peran AI yang dipilih:** *Mirror/Checker* pascarapat — meninjau apakah draf notulen saya mengaburkan keberatan Reza atau membesar-besarkan kesimpulan dari data 4 minggu.
+2. **Mengapa tidak lebih banyak atau lebih sedikit AI:** Tidak dipakai sebagai *Mediator* atau *Facilitator* langsung saat rapat karena dinamika di forum menyangkut kepercayaan, kelelahan relasi PSDM–fasilitator, serta relasi kuasa antarangkatan yang hanya dapat dirasakan utuh oleh manusia. Membatasinya sebagai pemeriksa kelengkapan notulen sudah tepat.
+3. **Data dan otoritas yang diberikan:** Hanya ringkasan teks notulen dengan nama lengkap yang disamarkan; tanpa transkrip verbatim Discord, tanpa identitas pribadi anggota K ataupun Tio, dan tanpa kewenangan mengambil keputusan.
+4. **Apa yang direvisi atau ditolak manusia:** AI menyarankan satu butir tambahan dalam notulen: *"Tetapkan KPI target kelulusan 80% pada kuartal pertama kepengurusan baru supaya program tetap terukur."* Saran tersebut saya **tolak** karena bertentangan langsung dengan konsensus rapat (Citra, Tio, Kevin, dan Arif sepakat menjaga asas tanpa skor wajib).
+5. **Siapa yang bertanggung jawab bila keluaran keliru:** Sepenuhnya saya selaku penyusun notulen sebelum dokumen dibagikan kepada seluruh peserta untuk koreksi faktual.
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Dosen mengapresiasi alur yang jujur dan data konkret; menyoroti tempo bicara yang terlalu cepat saat gugup, kontak mata yang hanya ke layar dan barisan depan, dan transisi antarpembicara yang kaku.
+**Feedback yang diterima:** Kritik terbuka dari Arif dan Kevin di tengah rapat membongkar titik buta *ownership* yang tertutup oleh data angka; sementara catatan *observer* Dimas menyoroti klaim berlebihan pada kata *"membuktikan"* di pembukaan awal sekaligus memvalidasi perbaikannya saat sesi *replay* 5 Desember.
 
-**Adaptation/replay:** Rencana replay untuk presentasi berikutnya:
+**Adaptation/replay:** Merevisi pembukaan paparan data pada *replay* 5 Desember bersama Dimas dan Citra dari klaim *"membuktikan berhasil"* menjadi *"mengindikasikan pola keterbukaan meningkat... sementara celah ownership perlu kita uji bersama"*, serta mengubah struktur program pascarapat menjadi *Klinik Excel 15 menit* dan pelacakan satu kolom tanpa *sheet* PSDM terpisah.
 
-1. Saat menerima pertanyaan kritis: jeda satu napas, ulangi inti pertanyaannya, baru menjawab.
-2. Kontak mata dibagi ke tiga zona ruangan (kiri, tengah, kanan), termasuk barisan belakang.
-3. Transisi diganti dengan jembatan ide, misalnya: "Konflik tadi selesai karena kriteria bersama; kriteria itu juga yang kami pakai saat menyusun pesan publik, yang akan dijelaskan rekan berikutnya."
+**Refleksi satu semester (Minggu 1 → Minggu 15):**
+1. **Default lama saya:** Pada awal semester (Minggu 1–2), ketika menemukan ketidaksesuaian terhadap rencana — misalnya dua bagian *outline* strategi tidak masuk ke *master pitch deck* atau anggota pasif — reaksi otomatis saya cenderung menjadi *"Enforcer"* yang mencari siapa yang keliru atau tergesa menyodorkan dokumen solusi panjang agar masalah cepat selesai.
+2. **Evidence perubahan saya:** Pada Minggu 2 saya mulai menahan reaksi spontan lewat jurnal `fact–story–pertanyaan` terhadap X; pada Minggu 5 asumsi "kurang promosi" dibalikkan oleh data **Kak Farhan**; pada Minggu 6–11 saya belajar melangkah bertahap mengikuti TAIDA serta menghentikan keputusan sepihak saat Tio dan Kevin memilih diam; hingga pada Capstone Minggu 15 ini saya benar-benar menarik klaim pengesahan SOP wajib saat Arif dan Kevin membuka celah *ownership*, lalu rela melepas peran operator pada 12 Desember.
+3. **Character communicator yang ingin saya bangun:** Fasilitator sekaligus rekan analisis yang menyatukan **humility** (berani mengakui asumsi keliru dan keterbatasan data), **courage** (mengangkat suara yang terdiam dan memutus *false consensus*), **care** (melindungi pihak berkuasa rendah seperti Tio, anggota K, dan peserta baru dari latar non-bisnis), serta **accountability** (merumuskan kesepakatan dengan pemilik tugas dan batas waktu jelas, bukan janji samar).
+4. **Satu relationship habit saya:** Sebelum menyimpulkan maksud di balik tindakan atau keheningan rekan kerja, saya membiasakan diri menyebutkan observasi faktual terlebih dahulu lalu bertanya guna menguji penafsiran saya — dan menutup setiap diskusi dengan memberi ruang aman bagi keberatan yang belum terucap.
+5. **Aturan pribadi saya untuk AI:** AI boleh dipakai menyiapkan simulasi skenario (*Coach*), menerjemahkan jargon lintas audiens (*Translator*), atau memeriksa ambiguitas draf (*Mirror/Copilot*) **terbatas pada data yang sudah disamarkan**; namun AI pantang dipakai menulis komunikasi berisiko relasional tinggi (curhat personal, permohonan maaf, penanganan konflik) maupun menetapkan komitmen dan otoritas atas nama manusia.
 
-**Next practice:** Latihan tanya jawab dengan teman yang sengaja mengajukan pertanyaan kritis, sambil direkam, untuk mengecek tempo dan kontak mata.
-
-## Refleksi semester
-
-Komunikasi yang baik bukan cuma soal pesan yang rapi di atas kertas, tapi juga ketenangan dan kehadiran penuh saat berhadapan langsung dengan audiens. Dari Minggu 11 sampai 15, aku belajar memindahkan diskusi dari posisi ke kriteria bersama, membagi suara di forum besar, menulis untuk public tanpa menggurui, dan membatasi peran AI. Bagian yang paling perlu aku latih adalah tetap tenang saat ditantang.
+**Next practice:** Menerapkan protokol *closed-loop communication* serta pembatasan klaim data ini langsung selama proses serah terima peran kepengurusan komunitas BCC pada 12 Desember 2026 maupun pada proyek kolaborasi mata kuliah tingkat lanjut semester 4 mendatang.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Audiens dosen dan teman sekelas dipetakan. |
-| Objective & State | 3 | Satu objective tercapai, satu belum. |
-| Repertoire, Language & AI | 3 | Alur dan data kuat; transisi kaku; kritik AI jelas. |
-| Response & Adaptation | 2 | Adaptasi saat tanya jawab belum berhasil; ada rencana replay. |
-| Agreement, Action & Relationship | 4 | Proyek tuntas dengan hasil terukur dan tim solid. |
+| Person & Character | 4 | Memetakan 5 pemangku kepentingan lintas kuasa, otoritas, dan *state*; secara sadar menggeser peran pribadi (menyerahkan *ownership* dan mundur dari posisi operator) |
+| Objective & State | 4 | Merangkai data berskala kecil dengan kejujuran atas ketidakpastian; peka membaca pergeseran *state* mundur ketika Arif dan Kevin menolak SOP wajib |
+| Repertoire, Language & AI | 4 | Mengombinasikan paparan, *de-escalation*, fasilitasi *dissent*, *replay* perbaikan *framing* pembukaan (5 Des), dan penerapan penuh 5 prinsip *AI judgment* |
+| Response & Adaptation | 4 | *Decisive adaptation* menghentikan dorongan pengesahan SOP wajib di tengah forum dan merancang ulang pelacakan + *Klinik Excel 15 menit* berbasis respons aktual |
+| Agreement, Action & Relationship | 4 | Kesepakatan eksplisit (status sukarela, FAQ 7 Des, *Klinik Excel*, *exit handover* 12 Des) plus *specific disagreement* Reza terjaga utuh dengan relasi kerja tetap sehat |
 
-**Total:** 15 / 20
+**Total:** 20 / 20 — Lanjut.
 
 ::: {.assessor-only}
 ### Assessment dosen
