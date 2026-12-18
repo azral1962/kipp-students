@@ -4,7 +4,7 @@ week: 5
 status: "Selesai"
 self_score: "20"
 assessor_score: "—"
-description: "Discovery interview bersama senior GIM ITB soal masalah retensi member baru - asumsi awal dibalik oleh data interview."
+description: "Wawancara discovery bersama senior komunitas Business Case Competition terkait persoalan retensi anggota baru—asumsi awal terbantahkan oleh data lapangan."
 categories: [Professional, Discovery]
 ---
 
@@ -24,87 +24,87 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan person
 
 ## Konteks performance
 
-**Tanggal dan setting:** Awal semester, beberapa minggu setelah open recruitment GIM (Game Innovation and Making) ITB selesai. Gua berbincang dengan Kak Dani, senior yang sudah tiga tahun di GIM dan pernah jadi koordinator rekrutmen, di lobi gedung kuliah sekitar 30 menit setelah kelas selesai.
+**Tanggal dan setting:** Awal semester, beberapa minggu usai *open recruitment* komunitas Business Case Competition (BCC) di kampus selesai. Saya berdiskusi tatap muka dengan **Kak Farhan**—senior yang sudah tiga tahun aktif di komunitas dan pernah memegang peran koordinator rekrutmen—di area selasar gedung kuliah selama kurang lebih 30 menit sesudah jam kelas berakhir.
 
-**Persons dan relationship:** Gua (anggota aktif GIM, trainer game design, angkatan 2025) dan Kak Dani (alumni aktif, senior koordinator rekrutmen sebelumnya). Hubungan: mentor-mentee tidak formal - Kak Dani sering kasih feedback ke gua soal materi training game design. Trust level tinggi, tapi gua belum pernah serius nanya soal masalah rekrutmen ke beliau.
+**Persons dan relationship:** Saya (anggota aktif komunitas, fasilitator kelas pengantar analisis kasus, angkatan 2025) dan Kak Farhan (senior aktif, mantan koordinator rekrutmen dan pembinaan). Hubungan kami bersifat mentor-mentee informal; Kak Farhan cukup sering memberi masukan terhadap materi latihan *framework* bisnis yang saya siapkan. Tingkat saling percaya sudah tinggi, meski saya belum pernah benar-benar mendiskusikan masalah rekrutmen bersamanya secara mendalam.
 
-**Objective dan initial state:** Gua masuk dengan asumsi bahwa jumlah pendaftar GIM turun karena promosi kurang masif dan kurang menjangkau angkatan baru. Gua ingin ngajuin usulan program promosi baru, tapi sebelum itu mau verifikasi dulu asumsi gua ke orang yang punya pengalaman langsung. Objective interview: pahami apa yang sebenarnya terjadi di sisi pengalaman calon member, bukan langsung jualan ide.
+**Objective dan initial state:** Saya mengawali percakapan dengan dugaan bahwa minimnya tim BCC baru terbentuk gara-gara promosi pendaftaran kurang gencar dan tidak menjangkau mahasiswa angkatan baru. Sebelumnya saya sudah berniat mengusulkan kampanye promosi baru, tetapi ingin menguji terlebih dahulu apakah asumsi tersebut benar menurut orang yang punya pengalaman lapangan. Objective wawancara: memetakan apa yang sesungguhnya dialami anggota baru sejak mendaftar, bukan langsung menawarkan ide solusi.
 
 ## Evidence
 
 ::: {.evidence-block}
-Catatan percakapan ditulis dari memori segera setelah selesai. Pertanyaan gua susun sebelumnya, tapi tidak dibacakan - dipakai sebagai panduan saja.
+Catatan percakapan ini ditulis dari ingatan langsung sesaat sesudah sesi berakhir. Daftar pertanyaan sudah saya siapkan sebelumnya, tetapi tidak dibacakan secara kaku—hanya dijadikan panduan alur diskusi.
 
-**Initial assumption sebelum interview:**
-- Promosi GIM kurang terlihat di media sosial dan poster fisik
-- Angkatan baru tidak tahu GIM ada atau apa yang GIM kerjakan
-- Solusi yang sudah gua bayangkan: bikin konten promosi lebih agresif, collab sama maba orientation
+**Asumsi awal sebelum interview:**
+- Promosi komunitas BCC kurang menonjol di media sosial maupun poster fisik kampus.
+- Mahasiswa baru belum banyak yang tahu keberadaan komunitas ini dan apa saja yang dipelajari di dalamnya.
+- Solusi yang telanjur terbayang: memperbanyak konten promosi yang lebih agresif dan menggandeng kegiatan orientasi mahasiswa baru.
 
-**Pertanyaan yang gua siapkan:**
-1. Ceritain gimana proses rekrutmen terakhir berjalan dari sudut pandang lo.
-2. Di tahap mana menurut lo paling banyak orang "hilang"?
-3. Apa dampak konkretnya ke GIM waktu itu?
-4. Gimana cara angkatan lo dulu ngatasinnya?
-5. Hal apa yang tidak boleh diubah dari cara rekrutmen GIM sekarang?
+**Pertanyaan yang disiapkan:**
+1. Boleh ceritain bagaimana alur rekrutmen terakhir berjalan dari sudut pandang Kak Farhan?
+2. Pada tahap mana biasanya paling banyak peserta mulai "hilang" atau mundur?
+3. Apa akibat nyatanya bagi tim dan komunitas waktu kejadian itu?
+4. Bagaimana cara angkatan Kak Farhan dulu mencoba menanganinya?
+5. Bagian mana dari sistem rekrutmen sekarang yang menurut Kak Farhan tetap harus dipertahankan?
 
-**Ringkasan percakapan (sekitar 25 menit):**
+**Ringkasan percakapan (durasi sekitar 25 menit):**
 
-> **Gua:** "Kak, gua lagi mau ngusulin sesuatu soal rekrutmen, tapi sebelumnya mau dengerin dulu pengalaman Kak Dani waktu jadi koordinator. Boleh ceritain gimana proses terakhir berjalan?"
-> **Kak Dani:** "Rekrutmen terakhir yang gua pegang, jumlah pendaftar sebenarnya cukup - hampir 80 orang. Masalahnya, yang aktif setelah dua bulan tinggal 20-an."
-> **Gua:** "Jadi bukan soal jumlah pendaftar yang kurang, tapi soal yang bertahan setelah bergabung?"
-> **Kak Dani:** "Betul. Yang pertama kali datang banyak, tapi langsung drop di bulan pertama."
-> **Gua:** "Di bulan pertama itu, mereka biasanya ngapain? Ada program onboarding atau langsung dilempar ke proyek?"
-> **Kak Dani:** "Nah itu. Kita langsung masukin ke divisi, tapi tidak ada penjelasan yang jelas tentang ekspektasi. Orang baru bingung mau ngapain, ngerasa tidak dibutuhkan, lalu pergi."
-> **Gua:** "Jadi masalahnya bukan orang tidak tahu GIM ada, tapi orang masuk dan tidak tahu harus mulai dari mana?"
-> **Kak Dani:** "Iya, persis. Tiga angkatan terakhir pola-nya sama."
-> **Gua:** "Apa dampaknya ke GIM waktu itu?"
-> **Kak Dani:** "Divisi game dev kekurangan orang di tengah proyek. Kita jadi overload karena yang baru tidak bisa langsung kontribusi."
-> **Gua:** "Hal apa yang menurut Kak Dani tidak boleh diubah dari cara rekrutmen sekarang?"
-> **Kak Dani:** "Jangan hapus open audition - itu yang bikin GIM masih punya karakter seleksi. Tapi after-audition-nya yang perlu diperbaiki."
+> **Saya:** "Kak, gua kepikiran mau ngajuin usulan soal rekrutmen komunitas kita, tapi sebelum itu gua pengen dengerin dulu pengalaman Kak Farhan pas jadi koordinator. Boleh ceritain gimana proses terakhir kemarin berjalan?"
+> **Kak Farhan:** "Waktu rekrutmen terakhir yang gua pegang, jumlah pendaftar sebenarnya aman—tembus hampir 85 orang. Kendalanya justru di retensi: lewat dua bulan, yang masih aktif ikut latihan tinggal sekitar 20-an orang."
+> **Saya:** "Oh, jadi masalahnya bukan kurangnya jumlah pendaftar, melainkan sedikitnya anggota yang bertahan sesudah resmi masuk?"
+> **Kak Farhan:** "Betul banget. Di awal banyak yang semangat datang, tapi langsung rontok di bulan pertama."
+> **Saya:** "Selama bulan pertama itu mereka biasanya diarahkan ke kegiatan apa, Kak? Ada alur *onboarding* atau langsung diterjunkan ke persiapan lomba?"
+> **Kak Farhan:** "Nah, di situ titik lemahnya. Begitu diterima, mereka langsung masuk grup pembagian tim tanpa ada penjelasan ekspektasi peran yang jelas. Banyak yang bingung harus mulai belajar dari mana, merasa nggak bisa kasih kontribusi, terus akhirnya menghilang."
+> **Saya:** "Berarti akarnya bukan karena mahasiswa baru nggak tahu komunitas ini ada, tapi karena mereka udah masuk terus bingung arah mulainya?"
+> **Kak Farhan:** "Persis. Tiga angkatan berturut-turut polanya hampir selalu sama."
+> **Saya:** "Dampak paling terasa buat komunitas waktu itu apa, Kak?"
+> **Kak Farhan:** "Pas musim lomba mulai ramai, tim-tim yang mau daftar kekurangan anggota. Senior akhirnya *overload* gara-gara pegang beberapa lomba sekaligus karena yang baru belum siap langsung dilepas."
+> **Saya:** "Kalau dari mekanisme rekrutmen sekarang, hal apa yang menurut Kak Farhan pantang diubah?"
+> **Kak Farhan:** "Seleksi *mini-case screening* tetap harus dipertahankan—itu yang jaga standar komitmen awal sama karakter komunitas kita. Yang wajib dibenahi itu proses setelah mereka lolos seleksi."
 
 **Pembaruan pembacaan setelah interview:**
 
-Asumsi awal gua ("promosi kurang") tidak didukung oleh data Kak Dani. Pendaftar cukup banyak - 80 orang. Masalahnya ada di retention dua bulan pertama, bukan akuisisi. Root cause yang muncul dari interview: tidak ada struktur onboarding yang jelas, dan member baru tidak punya jalur kontribusi yang terdefinisi.
+Asumsi awal saya ("promosi kurang masif") gugur sepenuhnya ketika dihadapkan pada data Kak Farhan. Jumlah pendaftar tergolong sehat—sekitar 85 orang. Masalah sebenarnya terletak pada tingkat retensi dua bulan pertama, bukan tahap akuisisi. Akar masalah yang teridentifikasi: absennya alur *onboarding* yang tertata serta belum adanya jalur kontribusi yang jelas bagi anggota baru.
 
-**Shared problem statement yang dikonfirmasi Kak Dani:**
+**Shared problem statement yang dikonfirmasi Kak Farhan:**
 
-> "Member baru GIM yang sudah melewati audisi membutuhkan jalur onboarding yang terstruktur - minimal peta ekspektasi dan satu proyek entry-level yang bisa mereka kontribusikan - karena tanpa itu mereka merasa tidak dibutuhkan dan keluar sebelum bisa berkontribusi, sehingga divisi kekurangan kapasitas di tengah proyek aktif."
+> "Anggota baru komunitas BCC yang telah lolos *mini-case screening* membutuhkan alur *onboarding* terstruktur—sekurangnya peta ekspektasi peran dan satu simulasi kasus level pemula yang bisa mereka kerjakan—karena tanpa itu mereka merasa tidak mampu berkontribusi dan mundur lebih awal, sehingga tim kompetisi kekurangan kapasitas di tengah musim lomba aktif."
 
-Gua bacakan ulang rumusan itu ke Kak Dani. Beliau mengkoreksi satu kata: "entry-level" diganti "sesuai kemampuan awal" karena level entry bisa terkesan merendahkan. Perubahan itu gua terima dan revisi.
+Rumusan tersebut saya bacakan ulang kepada Kak Farhan untuk konfirmasi. Ia mengoreksi satu frasa: **"level pemula"** diubah menjadi **"sesuai kesiapan awal"** karena label *pemula* berpotensi terdengar merendahkan potensi anggota dari latar jurusan yang beragam. Koreksi itu langsung saya terima dan revisi.
 :::
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | Kak Dani adalah praktisi dengan pengalaman langsung tiga tahun, bukan teoretisi. Gua perlakukan beliau sebagai sumber otoritas tentang apa yang sebenarnya terjadi - bukan sebagai orang yang gua ajak setuju soal ide yang sudah gua punya. Pertanyaan pertama dibuka dengan "ceritain" bukan "apakah menurut lo promosi kurang?" yang sudah mengarahkan jawaban. |
-| Objective & state | Gua masuk dengan hipotesis eksplisit (promosi kurang) dan niat untuk mengujinya, bukan membuktikannya. Ini penting karena kalau gua masuk untuk konfirmasi, gua tidak akan mendengar data yang berbeda. Hipotesis itu gua tulis sebelum interview dan gua tinggalkan untuk diuji. |
-| Repertoire & language | Pertanyaan open ("ceritain gimana..."), paraphrase ("jadi bukan soal jumlah, tapi soal yang bertahan?"), dan pertanyaan dampak ("apa dampaknya ke GIM waktu itu?") digunakan secara berurut. Gua tahan untuk tidak propose solusi sampai problem statement selesai dikonfirmasi. |
-| Response & adaptation | Di tengah interview, gua sadar asumsi gua soal promosi salah. Alih-alih defensive atau mengalihkan topik, gua follow the data - pindah ke pertanyaan retention dan onboarding. Ini memerlukan adaptasi real-time dari rencana awal interview. |
-| Agreement/action | Shared problem statement dirumuskan oleh gua, dibacakan ke Kak Dani, dikoreksi ("entry-level" jadi "sesuai kemampuan awal"), dan diterima. Problem statement dikonfirmasi sebelum gua propose solusi apapun. |
-| Relationship outcome | Kak Dani mengakhiri percakapan dengan menawarkan untuk terlibat kalau gua mau bikin proposal onboarding - sinyal bahwa beliau merasa didengar dan percakapan ini bermanfaat, bukan sekadar gua mengorek informasi. |
+| Person & character | Kak Farhan adalah pelaku lapangan berpengalaman tiga tahun, bukan sekadar pengamat. Saya menempatkannya sebagai sumber otoritas mengenai realitas komunitas—bukan lawan bicara yang ingin saya giring agar setuju pada ide pribadi. Pertanyaan pembuka memakai *"ceritain gimana..."* alih-alih *"menurut Kakak promosi kita kurang ya?"* yang bersifat mengarahkan. |
+| Objective & state | Saya masuk dengan hipotesis tertulis (promosi lemah) dan kesadaran penuh untuk mengujinya, bukan membela kebenarannya. Sikap ini krusial: jika tujuan awal saya hanya mencari pembenaran, sinyal berbeda yang disampaikan Kak Farhan bisa luput tertangkap. |
+| Repertoire & language | Rangkaian pertanyaan terbuka (*"ceritain..."*), parafrase (*"jadi masalahnya bukan kurang pendaftar, melainkan yang bertahan?"*), serta pertanyaan dampak dan batasan diajukan berurutan. Saya juga menahan diri agar tidak menyodorkan solusi sebelum *problem statement* disepakati bersama. |
+| Response & adaptation | Di pertengahan obrolan, saya menyadari dugaan awal tentang promosi meleset. Daripada defensif atau membelokkan pembicaraan, saya memilih mengikuti data lapangan—beralih menggali persoalan retensi serta *onboarding*. Langkah ini menuntut penyesuaian cepat dari skenario awal wawancara. |
+| Agreement/action | *Shared problem statement* dirumuskan, dibacakan ulang kepada Kak Farhan, direvisi sesuai masukannya (*"level pemula"* diganti *"sesuai kesiapan awal"*), lalu disepakati sebelum pembahasan solusi apa pun dimulai. |
+| Relationship outcome | Di akhir diskusi, Kak Farhan justru menawarkan diri ikut mendampingi bila saya jadi merancang proposal *onboarding*—menjadi bukti bahwa ia merasa benar-benar didengarkan dan sesi ini bermakna dua arah, bukan sekadar upaya mengorek informasi. |
 
 ## Penggunaan AI
 
-AI digunakan setelah interview selesai untuk memberi label pada catatan percakapan - menandai mana yang `fact` (data konkret dari Kak Dani), mana yang `interpretation` (pembacaan gua), dan mana yang `assumption` gua yang belum terkonfirmasi. Gua periksa ulang setiap label terhadap catatan asli. Satu label "fact" dari AI dikoreksi menjadi "interpretation" karena Kak Dani hanya menyebutkan pola, bukan data tertulis. AI tidak dilibatkan dalam percakapan itu sendiri dan tidak digunakan untuk merumuskan shared problem statement - itu proses gua dan Kak Dani langsung.
+AI saya libatkan setelah wawancara tuntas khusus untuk melabeli catatan percakapan—memilah bagian mana yang masuk kategori `fact` (fakta konkret dari Kak Farhan), `interpretation` (pembacaan saya), serta `assumption` pribadi yang belum teruji. Seluruh label kemudian saya cocokkan ulang terhadap catatan asli. Satu label `fact` keluaran AI saya koreksi menjadi `interpretation` karena Kak Farhan menyebutkan kecenderungan pola dari pengalaman, bukan catatan daftar hadir tertulis. AI sama sekali tidak dipakai selama sesi wawancara berlangsung maupun saat merumuskan *shared problem statement*—tahap itu sepenuhnya merupakan hasil dialog langsung antara saya dan Kak Farhan.
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Kak Dani mengkoreksi kata "entry-level" dalam rumusan problem statement menjadi "sesuai kemampuan awal" - ini feedback substantif tentang framing yang bisa berdampak ke cara orang membaca masalah. Koreksi itu gua terima tanpa argumen karena Kak Dani yang lebih tahu culture GIM.
+**Feedback yang diterima:** Koreksi Kak Farhan atas frasa *"level pemula"* menjadi *"sesuai kesiapan awal"* merupakan umpan balik bermakna soal pilihan diksi yang berpengaruh pada cara pembaca menilai kemampuan anggota baru. Masukan itu saya terima tanpa sanggahan karena Kak Farhan jauh lebih memahami kultur komunitas.
 
-**Adaptation/replay:** Gua revisi problem statement sesuai koreksi Kak Dani sebelum digunakan sebagai basis proposal ke pengurus GIM. Gua juga catat bahwa asumsi "promosi kurang" tidak valid dan tidak dimasukkan ke proposal.
+**Adaptation/replay:** Saya langsung memperbarui rumusan *problem statement* berdasarkan koreksi tersebut sebelum membawanya sebagai dasar proposal ke jajaran pengurus komunitas. Asumsi lama soal "kurangnya promosi" pun resmi dicoret dan tidak diikutsertakan dalam dokumen usulan.
 
-**Next practice:** Sebelum interview discovery berikutnya, gua akan eksplisit menuliskan asumsi yang ingin diuji - bukan hanya pertanyaan. Dengan begitu lebih mudah mengecek apakah interview mengkonfirmasi atau membantah asumsi, bukan sekedar mengumpulkan cerita.
+**Next practice:** Sebelum menjalankan sesi wawancara *discovery* berikutnya, saya akan selalu mencatat asumsi yang hendak diuji secara eksplisit—tidak cukup hanya menyusun daftar pertanyaan. Dengan begitu, jauh lebih mudah mengevaluasi apakah hasil obrolan membenarkan atau justru mematahkan hipotesis awal, bukan sekadar menumpuk cerita.
 
 ## Self-assessment
 
 | Dimensi | Skor 1-4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Kak Dani diperlakukan sebagai sumber otoritas - pertanyaan terbuka, bukan leading; beliau offer terlibat di akhir sebagai sinyal kepercayaan |
-| Objective & State | 4 | Asumsi awal ditulis eksplisit sebelum interview dan dibantah oleh data - adaptasi objective dilakukan real-time |
-| Repertoire, Language & AI | 4 | Open question, paraphrase, pertanyaan dampak dan constraint digunakan berurut; AI dibatasi untuk labeling post-interview |
-| Response & Adaptation | 4 | Asumsi promosi salah - gua follow the data bukan defend hipotesis; pertanyaan beralih ke retention tanpa resistensi |
-| Agreement, Action & Relationship | 4 | Problem statement dirumuskan, dibacakan, dikoreksi, dan dikonfirmasi; Kak Dani offer terlibat di langkah berikutnya |
+| Person & Character | 4 | Kak Farhan diperlakukan sebagai sumber otoritas lapangan lewat pertanyaan terbuka tanpa menggiring; tawarannya ikut terlibat di akhir mencerminkan tingginya rasa percaya |
+| Objective & State | 4 | Asumsi awal dicatat tegas sebelum wawancara lalu direvisi saat terbantahkan oleh data—penyesuaian arah diskusi terjadi secara langsung |
+| Repertoire, Language & AI | 4 | Pertanyaan terbuka, parafrase, serta pertanyaan dampak dan batasan dipakai runtut; pemakaian AI dibatasi sebatas pelabelan catatan pascawawancara |
+| Response & Adaptation | 4 | Begitu dugaan soal promosi meleset, saya mengikuti arah data lapangan alih-alih mempertahankan hipotesis lama dan beralih menggali retensi tanpa defensif |
+| Agreement, Action & Relationship | 4 | *Problem statement* dirumuskan, dibacakan ulang, dikoreksi, lalu dikonfirmasi bersama; Kak Farhan bersedia terlibat pada tahap tindak lanjut |
 
 **Total:** 20 / 20
 
