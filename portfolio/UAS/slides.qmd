@@ -368,5 +368,5 @@ Muhammad Aquilla Arizqy · 18225017 · Tim 10
 Prompt 05.03.02 · Academic Presentation Coach
 
 ::: {.notes}
-Penutup: terima kasih, buka sesi tanya jawab. Sebutkan bahwa revisi v0.2 masih berupa rencana dan belum diuji ulang.
+Penutup: terima kasih, buka sesi tanya jawab. Revisi v0.2 sudah diuji ulang pada 7 Desember 2026; sisa masalahnya ("6% lebih tinggi" pada T3 dan penjelasan istilah di skrip) menjadi bahan v0.3.
 :::
